@@ -1,0 +1,54 @@
+MK04-VISUELLER-ERHALTSVERGLEICH-757C / 181b79d6-d687-4d1e-a6c6-cfc4770fe504
+Technischer Abschluss PASS. Genau1 Forschungsworker und1 passiver Auditworker,
+beide Exit0. Kein Retry, keine Parameteraenderung, keine zusaetzliche Probe.
+56 Bilder/Rezeptoraufrufe,672 Rezeptorwerte,8 Serien,224PRE und224POST.
+A/B je28 Bilder, Reset/NOOPnachPOST18, primaerPRE28 vor erneutem Lernen.
+
+A: ERHALT IM GEBUNDENEN KONTEXT BELEGT. Beide keep-Arme(k4/k5) sagen192
+korrekt vorher, jeweils Originalzeuge18; reset enthaelt sich. Der urspruengliche
+Zeuge entstand vor der Intervention und bleibt ueber Zwischenwahrnehmung nutzbar.
+B: BREITER EINSATZ DER ROTPROJEKTION ABGELEHNT. Beide keep-Arme sagen192
+statt224, jeweils Originalzeuge18; reset enthaelt sich. Pro k ein zusaetzlicher
+Fehler am primaeren Endpunkt. Der geaenderte Blaukanal ist in den12Belegwerten
+sichtbar, wird von der festgelegten Projektion jedoch verworfen.
+Kein Ausgleich des B-Schadens durch A-Erfolg.
+
+Treffer/Fehler/Enthaltungen ueber alle28 Beobachtungen:
+             A                 B
+4-keep       10/1/17            9/2/17
+4-reset       8/0/20            8/0/20
+5-keep        8/1/19            7/2/19
+5-reset       7/0/21            7/0/21
+Auch A hat beim Uebergang in die Zwischenwahrnehmung einen Fehler je keep-Arm.
+Das primaere Erhaltskriterium bleibt davon getrennt. OUTCOMES.json enthaelt
+Treffer/Fehler/Enthaltungen je Phase, Bytekontext und Arm; Primaerwerte separat.
+
+Unabhaengiger Archivnachweis: skalarer Pixelpruefer und passiver61A3-Bankoracle
+rekonstruieren Rohbilder,alle12Werte/Floatbits,Quantisierung,PRE/POST,Bankbilder,
+Gewinnerherkunft,Reset/NOOP,Journal undPRE-Barriere. Beide Worker protokollieren
+16 tatsaechliche Projektimporte einschliesslich Oraclepfad/Hash/Signatur.
+39 Quellenbindungen unveraendert. Der Forschungsabschluss wurde vor Auditstart
+vollstaendig geprueft. Finale Dateiliste stimmt exakt mit Auditledger ueberein;
+Forschungsledger bleibt als historischer Praefix erhalten. Kein Pipeline-Replay
+im passiven Audit. 84D6 FAIL und3599 PASS bleiben unveraendert archiviert.
+
+Workerressourcen inklusive Imports/Abschluss:
+Forschung Wand6.4064325s,CPU1.953125s,PeakWS43384832B,PeakCommit37289984B.
+Audit Wand1.1797631s,CPU0.984375s,PeakWS43171840B,PeakCommit36851712B.
+Gesamt Wand7.5861956s,CPU2.9375s; Grenzen60s/20s,
+je30s/10s/128MiB eingehalten. Keine Erst-/Folgefehler,keinPeakreset.
+Abschlussmesspunkte separat inRESOURCES.json;SteuerungsCPU UNKNOWN.
+
+Budget1572864B inklusive393216BReserve einmalig aus4F08 umgewidmet:
+1318582BTrace+198156BPOST+56126BJournal. Elternrest2583277B,
+geschuetzte569486B undGesamtobergrenze16470016B unveraendert.
+Keine Doppelbelastung des vorhandenen Codes; neue Runtime/Release hier gebucht.
+BALANCE.json weist Ist/Rest aus. INVENTORY.json.gz ist eine verlustfreie
+vollstaendige Liste aller neuen Dateien mit Laenge/Hash; keine Auslassung.
+
+Naechster Vorschlag: kleinsten Anschlussvertrag fuer einen festen, mehrkanaligen
+Wahrnehmungskontext vorbereiten, der die hier nachgewiesene Verwechslung
+adressiert. Vor Implementierung Byte-/Speicherbudget und unabhängige neue
+Prueffaelle festlegen; A/B bleiben verbrauchte Forschungsbelege, keine
+Optimierung oder Wiederholung anhand dieser Faelle als neuer Nutzenbeleg.
+Keine allgemeine Bilderkennung,Festigung,eigenstaendigerFeldbeitrag oderEchtzeit.

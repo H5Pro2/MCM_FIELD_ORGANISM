@@ -1,0 +1,73 @@
+CONFLICT-COST-QUAL-01-START-01: GESAMT-PASS, nurneutralerQualifikationsumfang
+Auftrag230218c3-f1fd-4d44-934a-594d34fd04ec;2026-11-28.
+Genau1Worker+1Supervisor,1Launcherattempt;keinRetry/Resume/Ersatz.
+31/31SzenarienPASS,632neueerfundeneDetailzeilen in8Dateien;keineForschung.
+Quellenmanifest8b12a62f8e313c14ec0f767646270667479a3cd37aea8f5909d560b288c12000.
+START_APPROVAL bindetdiesesManifest;SERIES-Gate verbraucht,nichtzuruecksetzen.
+Vorbereitungsdateien/Code/BALANCE/REPORT undhistorischeFAILs unveraendert.
+Dieser Bericht undRUN_BALANCE ersetzen keine historischen Dateien.
+
+ABSCHLUSS
+CHECKS31 entspricht QUALIFICATION-Praefix mit31vollstaendigenUrteilen.
+AGGREGATE_COMPLETE:8*79,verlustfreie32B-Datensaetze,alleDetail-/Summary-/Result-
+Hashes passen. Einvollstaendiger unabhaengigerDetailaudit jeForm amGesamtseal.
+Einzelrekonstruktion amaltenneutralenArchiv:1Aufruf/1Zeile,12Hashlinks,
+keineFehler/Luecken;kein neuerModell- oderRezeptorfall.
+Hauptledger geschlossen:36Eintraege,37Dateien,53143Bphysisch=charged,
+Kappe65536. SeparatesInventarfixture:432Eintraege/433Dateien,62272B.
+Kostenjournal10vollstaendigeZeilen,Hash imWORKER_CLOSE bestaetigt.
+PHASE_REQUEST/ACK/ACCEPTED-Hashkette stimmt. WORKER_CLOSE CANDIDATE,
+first=null,later=[];Supervisor CANDIDATE_AWAIT_TERMINAL;Terminal COMPLETE_OBSERVED.
+TatsaechlicheExits Worker/Supervisor/Launcher=0/0/0;SERIES PASS.
+Toolstart7c76e6,Session85399;Abschlussf21217,originalerExit0 unmittelbar im
+vorreserviertenLAUNCHER512-Slot gesichert;Terminalhash
+40d484b053640f41135beecce5012e08b7beeb45c703523706e05b781f50e6a3.
+RUN_CHECK dokumentiert passiveBelegvergleiche,keine erneuteQualifikationsserie.
+
+PHASENKOSTEN (Sekunden;WorkerCPU;keineOverhead-Abzuege)
+Phase                   CPU          Wand         protokollierteCalls
+Inventar                4.156250     4.6328634    9 bisPhasenende
+Export                  2.093750     3.0497321    632 Case.row
+Audit gesamt            3.000000     3.1641677    9
+  alteEinzelrekonstruk.  0.171875     0.2879664    1
+  achtDetailaudits       2.828125     2.8762013    8
+Abschluss bisCheckpoint 0.125000     0.2001473    4 Aggregat-PHASE-bindings
+SummeHauptphasen         9.375000    11.0469105
+Auditunterzeilen nichtzusaetzlich addieren. Phasenwerte kumulativ ausCOST.jsonl;
+Calls sindEndpunktzaehler,keine Behauptung ueberunprotokollierteNacharbeit.
+NachInventarphase erfolgendeInventarpruefungen sind nichtdarinzeitlichenthalten.
+WorkerCPUfinal11.125000:1.750000s nichtdiesenPhasen zugeordnet,unteranderem
+Bootstrap/Factory/Negativtests/Zwischenpunkte/abschliessendeSchreib- undExitkosten.
+SupervisorCPUfinal0.546875 separat;keineunbelegteFunktionskostenaufteilung.
+LetzterKostenpunkt zeigt10.718750WorkerCPU-s seitRecorder und17.9164256sWand;
+1.343750CPU-s innerhalb diesesFensters liegen ausserhalbderPhasensummen.
+Messpunkt-Schreiben/Flush/letzterSinkschluss/Journalabschluss/Exit bleiben
+inProzessgesamtzeiten enthalten. ExakteAufteilung derRestanteile UNKNOWN.
+KeinVergleichsgeschwindigkeitsnachweis:Release01 scheiterte beiandererGrenze
+undunvollstaendigemUmfang;statische16->8Auditreduktion ist keinMessvergleich.
+
+RESSOURCEN
+CPUfinal11.671875=Worker11.125000+Supervisor0.546875,unterSUCCESS17.
+Aktiv-PHASE-Quittung nachVeroeffentlichung:11.546875CPU,18.6976861sWand,
+unterACTIVE14/40. SERIESfinal19.2304211sWand,unterSUCCESS50/HARD55.
+GemeinsamerNativeLebenszeitpeak58126336B=36700160+21426176,unter134217728;
+keinePeakresets. AktiveDaten amWORKER_CLOSE229349B,unter262144.
+NachfolgendegebundeneRessourcenpruefungen kehrtenmitExit0zurueck;ein eigener
+numerischerAktivdaten-Endpeak danach ist nichtpersistiert undbleibtUNKNOWN.
+WorkerCPU amCLOSE11.062500,danach0.062500CPU-s bisExit.
+SupervisorCPU amSnapshot0.515625,danach0.031250CPU-s bisExit.
+NativePeaks nachdiesenSnapshots unveraendert. Kosten ausserhalbWorker/
+Supervisor(z.B.Toolhost/PowerShell) sindkeine gemessenenCPU-Anteile dieserKette.
+VierR7-UNKNOWN undMesspunktgrenzen bleiben:NumPy,CPythonJSON/Allocator,
+OS-Scratch,Transaktionsumschlag;keinelueckenloseTransientspeichergarantie.
+
+BUDGET UND FACHLICHER ANSCHLUSS
+VorbereitungmitStartfreigabe48153B;Laufartefakte116951B inklFixture/extern.
+Zusatzabschluss undexakterRest:RUN_BALANCE.json;keineerneuteBuchung.
+Reserven131072/19625 unveraendert. Paketkappe212992 bleibtverbindlich.
+Empfehlung: neutralenGesamtabschluss fachlichabnehmen;anschliessend den
+getrenntenForschungsplan mitachtFaellen und13893632B aufkonkreteEinmal-
+freigaben/Budgetbindung pruefen. Die14/17/20CPU-Freigabe gilt nurfuerdiesen
+neutralenLauf undist keineForschungsgenehmigung. Realer79er-Ressourcenbedarf,
+Feldnutzen undLernerfolg sindhier nichtnachgewiesen. Forschungsstarts0;
+alleachtForschungsfaelle weitergesperrt undunreserviert.

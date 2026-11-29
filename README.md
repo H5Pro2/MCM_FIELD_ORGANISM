@@ -1,3 +1,9 @@
+## Aktueller Abgleich: 29. November 2026
+
+Der [abgeglichene Projektstand](docs/PROJEKTSTAND_20261129.md) trennt belegten lokalen Nutzen, unvollständige Transferbefunde und die neue neutrale Konfliktqualifikation. Die acht vorbereiteten Konflikt-Forschungsfälle sind weiterhin ungestartet; Budget und Einmalfreigaben sind offen. Keine allgemeine Übertragbarkeit, Festigung oder eigenständige Feld-Memory nachgewiesen.
+
+Die folgenden Inhalte dokumentieren frühere Arbeitsstände; ältere Freigaben starten keine neue Ausführung.
+
 # MCM-KI
 
 Wahrnehmung, Gedächtnis und erfahrungsbasierte Erwartungen aus Audio und Video.

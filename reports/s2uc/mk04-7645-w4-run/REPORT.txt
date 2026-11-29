@@ -1,0 +1,56 @@
+MK04-7645-W4-RUN-01 / Auftrag3d513a8f-d61d-420a-af62-b3adaee7d858
+TECHNISCH PASS. Ein frischer W-Worker;kein S-Start,kein Retry/Resume.
+152 Quellenbindungen,428 Abhaengigkeiten,18 Imports vor Start geprueft.
+Manifest897229724c45cbee5d9aaeb5783655e6f06afca80980adce595aaf0a7e7b36a4.
+Code bytegleich zur W4-Vorbereitung;CAPACITY/AUTH separat aktiviert.
+
+79 PRE/Input/POST/Gruppencommits,158 Armzustaende,79 Rezeptoraufrufe und
+Rueckkehren,7 Interventionen,END;Zustandsaudit COMPLETE und79 W-Pixelzeilen.
+PRE49 gleich nach exakt gebundener Normalisierung. Gemeinsame Auswertung
+alle8Fenster/neunH/E/A-Zellen samtIndizes/Herkunftsstrata unabhaengig exakt
+nachgerechnet;158 archivierte S/W-Pixelzeilen passiv geprueft. Keine Wiederholung
+von Lernen/Rezeptor. Hauptledger431Records/432Dateien,1067450Byte geschlossen.
+Exits Launcher/Supervisor/Worker0/0/0;Originalquittung d91706/session34965,
+bfc785 Exit0 SERIES_PASS sofort in reserviertem LAUNCHER.json gebunden.
+
+W-Serie11.1654125s Wand,CPU5.875=Worker5.359375+Supervisor0.515625;
+gemeinsame nativeLebenszeitspitzen66256896Byte,aktiveDaten107656Byte.
+Workerabschluss10.2121543s,CPU5.21875,nativ45076480;danach Workerrest
+0.140625CPU und155648Byte nativerPeakzuwachs. Supervisorrest abSnapshot0.125CPU.
+Kein Erstfehler/Peakreset/Kostenabzug. Laufartefakte inklusiveSERIES/STDERR1070010.
+Konservative Dateispitze inklusive Temp siehe BALANCE,kein physischer
+Hochfrequenz-Peak behauptet. VierR7-UNKNOWN bleiben unveraendert.
+
+VERTRAGSURTEIL: LOKALER_NUTZEN fuer genau die beiden konstruierten Folgen.
+Primaer t10..79:
+S Erhalt42Treffer/10Fehler/18Enthaltungen,L38;Reset42/12/16,L40,D+2.
+W Erhalt33Treffer/13Fehler/24Enthaltungen,L50;Reset33/15/22,L52,D+2.
+GleichgewichtetL_E44,L_N46,D_mittel+2.
+Spaet t20..79:S28/29,W40/41,D_mittel+1.
+JeFall genau2 Fehler->Enthaltung bei19,39;kein Mehrtreffer,kein unterdrueckter
+Treffer,kein zusaetzlicher kausaler Schaden durch Erhalt. Keine anderen
+Ausgabedifferenzen. Weiterhin10 bzw13 Fehlprognosen im jeweiligen Erhaltarm,
+also keine Fehlerfreiheit. Beide Faelle teilen die Vorgeschichte:kein Beleg
+zweier unabhaengiger Replikationen.
+Herkunft:bei19 gespeicherteBewertung origin9<=Reset9;bei39 origin29<=Reset29.
+JeweilsKeyadadadad,pR173,pRBNone,StatusEVIDENCE;ErhaltNone gegenReset173,
+wirklichesZiel47. Resetarm NO_HISTORY/kein alterOrigin. Herkunft wurde im
+vollstaendigen unabhaengigen Zustandsaudit rekonstruiert;PASSIVE_REVIEW bindet
+entsprechendeAuswertungszeilen und Commit-/Archivhashes.
+
+Fenster-D(S/W):gesamt2/2,Erwerb0/0,primaer2/2,stabil2/2,Grenze0/0,
+Nachwechsel0/0,spaet1/1,Begegnungen2/2. Nachwechselverluste S6/6,W16/16.
+Hinweis:8/8 im historischen W-Vorbereitungs-BOOKING fuer S-after ist nicht
+durch die Zeilen gedeckt;korrekt6/6 wie EVALUATION. Primaer/Spät unveraendert.
+Alte Buchungsdatei bleibt erhalten;keine finanzielle/Byte-Buchung betroffen.
+Ab40kein weiterer Erhaltvorteil,auch nach veraenderter W-Fortsetzung.
+Kein Festigungs-,Feldmemory-,Transfer-,Echtzeit- oder allgemeiner Nutzenbeweis.
+K8 besitzt keinen wiederholungsabhaengigen Staerkemechanismus. Enger Befund:
+alte Bewertung kann hier falsche Prognosen durch Enthaltung verhindern.
+
+Budget unveraendert1638400;keine Neubuchung. Vorbereitung116189.
+Historische FAIL_PEAK/Fehlversuche bleiben unveraendert. Keine weitere Serie.
+Naechster Vorschlag:Vertragsergebnis abnehmen,deterministische S/W-Serie beenden.
+Falls Uebertragbarkeit fachlich priorisiert wird,zuerst separaten Pruefvertrag
+mit unbekannten zurueckgehaltenen Folgen und gleicher Resetkontrolle formulieren;
+keine Optimierung oder Festigungsbehauptung aus diesen Daten ableiten.

@@ -1,0 +1,153 @@
+MK04-KONTEXTVERGLEICH-41AC -- Abschluss: technisches PASS,fachliches PASS im gebundenen Umfang
+Auftrag c847058d-b3b4-48da-ab7c-83b3b5277a75. Quellenmanifest53D2:
+8a70babf8721ee1ae512d01b7b5adb634f2743ef566a702172dfa97461cc876a
+
+1. Vollstaendigkeit und Quelle
+12 einmalige Worker exakt research-T/audit-T/I/I/W/W/N/N/P/P/Q/Q,alle Exit0.
+576 beobachtete Inputs und Pixelbelege,576 dauerhafte Gruppencommits,
+576 erfolgreiche Gesamtrueckkehren separat ueber RETURNS.json,2304 Arm-Paare.
+Jeder Fall96 Beobachtungen,4 Arme,G4/C4/G5/C5. Kein Retry,kein Reset innerhalb
+eines Falls. Prozesslebenszeiten belegen keine Ueberlappung.
+Alle52 Quellenbindungen vor jedem Start durch gebundenen Startpfad und zum
+Abschluss MATCH;Autorisierung an genau dieses Manifest gebunden.
+Unabhaengiger Audit rekonstruiert alle PRE/POST-Banken,Ringe,History,Wahlen,
+Vorhersagen,Zeugen und Hashketten;Pixelwerte/Kanalbits unabhaengig geprueft.
+Ledger aller12 Worker mit vollstaendigem Dateiinventar identisch.
+Historische E8BE/53D2-Belege unveraendert;F8BD und alte V1 nicht ausgefuehrt.
+
+2. Primaere Fenster (H=Treffer,E=Fehler,A=Enthaltung)
+Fall Fenster k | G H/E/A | C H/E/A | Gewinn/verloren/zusaetzl.Fehler/verhindert | Urteil
+T 4:49-96 | 42/0/6 | 48/0/0 | 6/0/0/0 | PASS
+T 5:49-96 | 42/0/6 | 48/0/0 | 6/0/0/0 | PASS
+I 4:49-96 | 48/0/0 | 48/0/0 | 0/0/0/0 | PASS
+I 5:49-96 | 48/0/0 | 48/0/0 | 0/0/0/0 | PASS
+W 4:49-60 | 6/1/5 | 6/1/5 | 0/0/0/0 | PASS
+W 4:61-96 | 36/0/0 | 36/0/0 | 0/0/0/0 | PASS
+W 5:49-60 | 5/1/6 | 5/1/6 | 0/0/0/0 | PASS
+W 5:61-96 | 36/0/0 | 36/0/0 | 0/0/0/0 | PASS
+N 4:49-60 | 3/1/8 | 3/1/8 | 0/0/0/0 | PASS
+N 4:61-96 | 36/0/0 | 36/0/0 | 0/0/0/0 | PASS
+N 5:49-60 | 2/1/9 | 2/1/9 | 0/0/0/0 | PASS
+N 5:61-96 | 36/0/0 | 36/0/0 | 0/0/0/0 | PASS
+T49..96 bei JEDEM k:6 Mehrtreffer,keine verlorenen Treffer/zusatzlichen
+Fehler. C48/48 statt G42/48;G-Ausgabequote87.5%,C100%. Beide Fehlerquote0.
+PRE54 stimmt mit vorab abgeleiteten Schattenzeugen und Ring-/Kontextwahl
+ueberein;das Urteil beruht trotzdem auf allen48 Beobachtungen.
+I und W/N SchutzPASS bedeutet KEIN Mehrschaden gegen G,nicht Fehlerfreiheit.
+W/N beim Wechsel je1 gemeinsamer Fehler und mehrere Enthaltungen sichtbar.
+Kein Poolen von k4/k5,keine Verrechnung von Schaden mit Gewinnen.
+
+3. Gesamte Faelle1..96 deskriptiv,inklusive Anlaufkosten
+Fall k | G H/E/A | C H/E/A
+T 4 | 74/1/21 | 81/1/14
+T 5 | 73/1/22 | 79/1/16
+I 4 | 86/0/10 | 86/0/10
+I 5 | 85/0/11 | 85/0/11
+W 4 | 80/1/15 | 80/1/15
+W 5 | 78/1/17 | 78/1/17
+N 4 | 77/1/18 | 77/1/18
+N 5 | 75/1/20 | 75/1/20
+P 4 | 86/0/10 | 86/0/10
+P 5 | 85/0/11 | 85/0/11
+Q 4 | 85/1/10 | 85/1/10
+Q 5 | 84/1/11 | 84/1/11
+Volle Nenner,Verlustsummen,Ausgabequoten,Fehler je Ausgabe und separate
+Blockzielstatistik unverkuerzt in RESULTS.json und audit-*/METRICS.json.
+
+4. Herkunft
+Fall kArm | Ereignisse/mitBankzeuge/eindeutigeBankzeugen/eindeutigeHistoryereignisse | Historystatus
+T 4G | 96/75/74/30 | {'NO_CONTEXT': 4, 'NO_HISTORY': 62, 'TIE': 13, 'EVIDENCE': 17}
+T 4C | 96/82/81/30 | {'NO_CONTEXT': 4, 'NO_HISTORY': 62, 'TIE': 13, 'EVIDENCE': 17}
+T 5G | 96/74/73/15 | {'NO_CONTEXT': 5, 'NO_HISTORY': 76, 'TIE': 1, 'EVIDENCE': 14}
+T 5C | 96/80/79/15 | {'NO_CONTEXT': 5, 'NO_HISTORY': 76, 'TIE': 1, 'EVIDENCE': 14}
+I 4G | 96/86/86/86 | {'NO_CONTEXT': 4, 'NO_HISTORY': 6, 'TIE': 6, 'EVIDENCE': 80}
+I 4C | 96/86/86/86 | {'NO_CONTEXT': 4, 'NO_HISTORY': 6, 'TIE': 6, 'EVIDENCE': 80}
+I 5G | 96/85/85/85 | {'NO_CONTEXT': 5, 'NO_HISTORY': 6, 'TIE': 6, 'EVIDENCE': 79}
+I 5C | 96/85/85/85 | {'NO_CONTEXT': 5, 'NO_HISTORY': 6, 'TIE': 6, 'EVIDENCE': 79}
+W 4G | 96/81/80/58 | {'NO_CONTEXT': 4, 'NO_HISTORY': 34, 'TIE': 46, 'EVIDENCE': 12}
+W 4C | 96/81/81/58 | {'NO_CONTEXT': 4, 'NO_HISTORY': 34, 'TIE': 46, 'EVIDENCE': 12}
+W 5G | 96/79/79/50 | {'NO_CONTEXT': 5, 'NO_HISTORY': 41, 'TIE': 38, 'EVIDENCE': 12}
+W 5C | 96/79/79/50 | {'NO_CONTEXT': 5, 'NO_HISTORY': 41, 'TIE': 38, 'EVIDENCE': 12}
+N 4G | 96/78/78/78 | {'NO_CONTEXT': 4, 'NO_HISTORY': 14, 'TIE': 66, 'EVIDENCE': 12}
+N 4C | 96/78/78/78 | {'NO_CONTEXT': 4, 'NO_HISTORY': 14, 'TIE': 66, 'EVIDENCE': 12}
+N 5G | 96/76/76/76 | {'NO_CONTEXT': 5, 'NO_HISTORY': 15, 'TIE': 64, 'EVIDENCE': 12}
+N 5C | 96/76/76/76 | {'NO_CONTEXT': 5, 'NO_HISTORY': 15, 'TIE': 64, 'EVIDENCE': 12}
+P 4G | 96/86/86/86 | {'NO_CONTEXT': 4, 'NO_HISTORY': 6, 'TIE': 86}
+P 4C | 96/86/86/86 | {'NO_CONTEXT': 4, 'NO_HISTORY': 6, 'TIE': 86}
+P 5G | 96/85/85/85 | {'NO_CONTEXT': 5, 'NO_HISTORY': 6, 'TIE': 85}
+P 5C | 96/85/85/85 | {'NO_CONTEXT': 5, 'NO_HISTORY': 6, 'TIE': 85}
+Q 4G | 96/86/86/86 | {'NO_CONTEXT': 4, 'NO_HISTORY': 6, 'TIE': 86}
+Q 4C | 96/86/86/86 | {'NO_CONTEXT': 4, 'NO_HISTORY': 6, 'TIE': 86}
+Q 5G | 96/85/85/85 | {'NO_CONTEXT': 5, 'NO_HISTORY': 6, 'TIE': 85}
+Q 5C | 96/85/85/85 | {'NO_CONTEXT': 5, 'NO_HISTORY': 6, 'TIE': 85}
+Eindeutigkeit jeweils innerhalb dieses Falls/Arms;wiederholter Zeuge ist
+kein neuer unabhaengiger Zeuge. Jede Bewertung referenziert reale fruehere
+Beobachtungsnummern und fixiertes PRE. ORIGINS.json behaelt alle2304 Datensaetze.
+
+5. Korrigierte Verzugsmessung
+Fall k Arm Kontext Widerspruch | allgemeiner Wechsel / gleicher Kontext /
+korrekte NEUE Ausgabe / Enthaltung / Wiederaufnahme; Wert=t,Delta,Censor
+T 4 G 2f5983ad 12 | 19,7,NONE / 24,12,NONE / 24,12,NONE / 18,6,NONE / 24,12,NONE
+T 4 C 2f5983ad 12 | 18,6,NONE / 18,6,NONE / 24,12,NONE / None,None,RIGHT / None,None,RIGHT
+T 5 G 132f5983ad 12 | 13,1,NONE / 18,6,NONE / 24,12,NONE / 54,42,NONE / 78,66,NONE
+T 5 C 132f5983ad 12 | 18,6,NONE / 18,6,NONE / 24,12,NONE / None,None,RIGHT / None,None,RIGHT
+W 4 G 2f5983ad 54 | 61,7,NONE / 66,12,NONE / 66,12,NONE / 60,6,NONE / 66,12,NONE
+W 4 C 2f5983ad 54 | 66,12,NONE / 66,12,NONE / 66,12,NONE / 60,6,NONE / 66,12,NONE
+W 5 G 132f5983ad 54 | 61,7,NONE / 66,12,NONE / 66,12,NONE / 60,6,NONE / 66,12,NONE
+W 5 C 132f5983ad 54 | 66,12,NONE / 66,12,NONE / 66,12,NONE / 60,6,NONE / 66,12,NONE
+N 4 G 5983adcf 49 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+N 4 C 5983adcf 49 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+N 5 G 2f5983adcf 49 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+N 5 C 2f5983adcf 49 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+Q 4 G 2f5983ad 96 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+Q 4 C 2f5983ad 96 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+Q 5 G 132f5983ad 96 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+Q 5 C 132f5983ad 96 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+Delta*100ms ist repraesentierte Medienzeit,keine gemessene Rechenzeit.
+W:ab54 allgemeiner Wechsel G61/C66,gleicher Kontext beide66;
+korrekte neue Ausgabe66,also12 Beobachtungen/1200Medien-ms,Enthaltung60.
+first_correct verlangt nichtleere neue Prognose,die ihrem eigenen Ziel
+entspricht;gleicher Kontext. Fehlender Endpunkt rechtszensiert,kein Nullverzug.
+
+6. P/Q-Informationsgrenze und Grenzen des Nutzens
+96 komplette kausale PRE-Paare identisch bis inklusive PRE96. Ausgenommen
+nur Zeit/Chain/History-PRE-Adressen;keine Entscheidungsmerkmale entfernt.
+Input1..95 identisch,Ziel96 unterschiedlich:identische Vorhersage trifft P,
+verfehlt Q. Q je Arm/k1 Fehler. Vergangene Bewaehrung garantiert keine Zukunft.
+P/Q ist Informationspruefung,kein in T hineingerechneter Nutzengewinn.
+GesamtPASS nur fuer diese vorgebundenen konstruierten sechs Faelle.
+Keine unabhaengige Bestaetigung auf unbekannten natuerlichen Verteilungen,
+keine allgemeine Echtzeitfaehigkeit und kein Nachweis feldinterner Memory
+oder wiederholungsabhaengiger Konsolidierung. Der nachgewiesene begrenzte
+Nutzen betrifft die kontextbezogene Auswahl vorhandener Bankvorhersagen.
+
+7. Ressourcen und Abschluss
+Worker | Wand/CPU Sekunden | PeakCommit/WS Byte | Istbyte/Kappe | nachCLOSE Sekunden
+research-T | 6.2109137/1.656250 | 37445632/43794432 | 525801/6291456 | 0.2215615
+audit-T | 1.2511746/1.109375 | 36184064/42381312 | 118484/1048576 | 0.0667793
+research-I | 5.9228803/1.578125 | 38141952/44253184 | 523590/6291456 | 0.2171664
+audit-I | 1.2546887/1.093750 | 37720064/43663360 | 117214/1048576 | 0.0592081
+research-W | 5.8888210/1.671875 | 36745216/43175936 | 523347/6291456 | 0.2288198
+audit-W | 1.2529755/1.125000 | 36220928/42569728 | 118586/1048576 | 0.0569717
+research-N | 5.8952127/1.734375 | 36225024/42639360 | 522193/6291456 | 0.2134145
+audit-N | 1.2730550/1.031250 | 36741120/43175936 | 118326/1048576 | 0.0550343
+research-P | 5.9737460/1.625000 | 37462016/43692032 | 518057/6291456 | 0.2259603
+audit-P | 1.2753779/1.078125 | 36970496/43347968 | 115055/1048576 | 0.0694254
+research-Q | 5.9231994/1.750000 | 36335616/42663936 | 518262/6291456 | 0.2264190
+audit-Q | 1.3792307/1.156250 | 36749312/43225088 | 117329/1048576 | 0.0704294
+Summe Workerwand 43.5012755 <=360s;CPU 16.609375 <=120s.
+Hoechster PeakCommit38141952,WorkingSet44253184,jeweils<134217728.
+Kein Peakreset/Kostenabzug. Keine Erstfehlerspitze,da kein Erstfehler.
+CLOSE und FINAL Messpunkte je Worker in VERIFICATION.json,Prozessende separat.
+FINAL PASS,CLOSE CANDIDATE,Monitor CANDIDATE und tatsaechlicher Exit0 gemeinsam.
+Workerdateien3836244Byte. Vollbilanz inklusive Verwaltung,Autorisierung,
+Inventar,Statuspraefixen und Bilanzdatei in BALANCE.json.
+48MiB einmaliger neuer Fonds;Globalcap106647552,keine historischen Reserven
+angegriffen. Alle zwoelf Startrechte verbraucht;Autorisierung ist kein Retryrecht.
+
+8. Empfohlener fachlicher Anschluss (keine neue Ausfuehrung)
+Projektleiter soll den begrenzten Auswahlvorteil und die explizite Zukunftsgrenze
+abnehmen. Danach als separaten Vertrag Uebertragbarkeit mit bislang nicht zur
+Entwicklung verwendeten Kontext-/Wiederkehrfolgen vorregistrieren;Mechanik,
+Historyhorizont und Schadenskriterien unveraendert halten. Keine nachtraegliche
+Optimierung an T. Neue Durchlaeufe erst nach eigener konkreter Freigabe.

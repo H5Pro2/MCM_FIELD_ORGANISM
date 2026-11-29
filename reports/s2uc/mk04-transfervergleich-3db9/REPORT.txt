@@ -1,0 +1,137 @@
+MK04-TRANSFERVERGLEICH-3DB9 -- technisch FAIL,Transfergesamturteil nicht bestanden
+Auftrag31467a60-bd35-4542-9d5e-699c02c10c6d. Keine Wiederholung/kein Ersatzlauf.
+
+1. Erster Fehler und erhaltene Belege
+research-L:aktive Wandzeit 20.013861400s >20s;Messpunktueberschuss 13.861400ms.
+STOP:Beobachtung93,Stufe after_r;zuletzt bezeichnete Ledgeroperation
+write:group/93.input.json. Dies ist eine Operationsmarke,keine isolierte
+I/O-Dauermessung. Ursache der langen Wandzeit und Zeitpunkt der exakten
+Grenzueberschreitung UNKNOWN;kein unbelegter fsync-/Decoder-/Bankfehlerbefund.
+Erstfehler CPU1.609375s,PeakCommit36708352,PeakWS42995712Byte.
+CLOSE 20.033195300s/1.609375CPU;FINAL 20.225032500s/1.75CPU.
+Prozessende 20.266156000s/1.765625CPU,Exit2.
+Rest nach Erstfehlermesspunkt 0.252294600s/0.156250CPU.
+CLOSE/FINAL korrekt FAIL,kein erfolgreicher Abschluss vorgetaeuscht.
+audit-L wurde NICHT gestartet.7Starts,1Reststart ungenutzt und nach Erstfehler
+gesperrt. Keine Qualifikationswiederholung,kein weiterer Forschungsstart.
+
+2. Vollstaendigkeit strikt getrennt
+U/I/W:195 erfolgreiche Rueckkehren (RETURNS) und195 dauerhafte Gruppencommits,
+780Arm-Paare und Pixel/Zustaende/Herkunft unabhaengig vollstaendig geprueft.
+L:92 dauerhafte Commitdateien,Hashkette/Dateihashes passiv konsistent;STOP-RAM-
+Commitadresse entspricht Commit92. Volle unabhaengige Zustands-/Pixelpruefung
+fehlt und bleibt UNKNOWN,keine Ersetzung durch blossen Hashvergleich.
+L besitzt keinen END-/RETURNS-Beleg.92Rueckkehren sind aus sequenziellem
+Einstieg und PRE93 ableitbar,aber NICHT separat quittiert;Rueckkehrnachweis L
+bleibt UNKNOWN. Keine Gleichsetzung mit seinen92dauerhaften Commits.
+Gesamt287dauerhafte Gruppen (1148Arm-Paar-Inhalte,780davon unabhaengig geprueft).
+288Inputbelege:195+93. L93 PRE/INPUT/Pixel erhalten,keinPOST/Commit93,
+keinEND. Soll290Beobachtungen/1160Arm-Paare nicht erreicht.
+
+3. Abgeschlossene fachliche Teilurteile
+Fall k:Fenster | G H/E/A | C H/E/A | Gewinn/verloren/Zusatzfehler/verhindert | Urteil
+U 4:27-65 | 7/7/25 | 13/7/19 | 6/0/0/0 | PASS
+U 5:27-65 | 3/6/30 | 6/5/28 | 3/0/0/1 | PASS
+I 4:27-65 | 22/4/13 | 22/4/13 | 0/0/0/0 | PASS
+I 5:27-65 | 19/4/16 | 19/4/16 | 0/0/0/0 | PASS
+W 4:40-52 | 3/1/9 | 3/1/9 | 0/0/0/0 | PASS
+W 4:53-65 | 3/3/7 | 4/3/6 | 1/0/0/0 | PASS
+W 5:40-52 | 1/2/10 | 1/2/10 | 0/0/0/0 | PASS
+W 5:53-65 | 1/2/10 | 2/2/9 | 1/0/0/0 | PASS
+H=Treffer,E=Fehler,A=Enthaltung. Keine Verrechnung zwischen k/Fenstern.
+U27..65:k4+6Treffer,k5+3Treffer und1verhinderter Fehler,keine Zusatzfehler/
+verlorenen G-Treffer. Dennoch viele absolute Fehler/Enthaltungen;kein absolut
+zuverlaessiges Wiedererkennen. I/W-SchutzPASS heisst nur kein Mehrschaden.
+O_4 vorhanden bei [32, 44, 45, 52, 58, 64]
+O_5 vorhanden bei [32, 51, 52, 58]
+L-Nutzen/Schutz/Historygrenze/verzoegerte Reaktion:UNKNOWN ohne audit-L.
+Kein maschinelles letztes AGGREGATE,da es planmaessig audit-L erzeugt haette.
+Vertragsgesamturteil FAIL wegen belegtem technischen Fehler;fachlicher
+Transfergesamtanspruch UNKNOWN/unvollstaendig. U/I/W-Teilerfolge bleiben erhalten.
+
+4. Herkunft und korrigierter Verzug
+Alle260Herkunftsdatensaetze je abgeschlossenem Fall in ORIGINS.json:
+Bankzeugen frueher als Ziel,Historyereignisse/PRE-Hash vollstaendig gebunden.
+Fall kArm | Ereignisse/mitZeugen/eindeutigeBankzeugen/Historyereignisse | Status
+U 4G | 65/19/19/20 | {'NO_CONTEXT': 4, 'NO_HISTORY': 41, 'TIE': 9, 'EVIDENCE': 11}
+U 4C | 65/28/27/20 | {'NO_CONTEXT': 4, 'NO_HISTORY': 41, 'TIE': 9, 'EVIDENCE': 11}
+U 5G | 65/13/12/11 | {'NO_CONTEXT': 5, 'NO_HISTORY': 49, 'TIE': 3, 'EVIDENCE': 8}
+U 5C | 65/15/14/11 | {'NO_CONTEXT': 5, 'NO_HISTORY': 49, 'TIE': 3, 'EVIDENCE': 8}
+I 4G | 65/37/41/41 | {'NO_CONTEXT': 4, 'NO_HISTORY': 20, 'TIE': 21, 'EVIDENCE': 20}
+I 4C | 65/37/41/41 | {'NO_CONTEXT': 4, 'NO_HISTORY': 20, 'TIE': 21, 'EVIDENCE': 20}
+I 5G | 65/32/34/36 | {'NO_CONTEXT': 5, 'NO_HISTORY': 24, 'TIE': 24, 'EVIDENCE': 12}
+I 5C | 65/32/34/36 | {'NO_CONTEXT': 5, 'NO_HISTORY': 24, 'TIE': 24, 'EVIDENCE': 12}
+W 4G | 65/30/31/31 | {'NO_CONTEXT': 4, 'NO_HISTORY': 30, 'TIE': 24, 'EVIDENCE': 7}
+W 4C | 65/32/33/31 | {'NO_CONTEXT': 4, 'NO_HISTORY': 30, 'TIE': 24, 'EVIDENCE': 7}
+W 5G | 65/23/24/24 | {'NO_CONTEXT': 5, 'NO_HISTORY': 36, 'TIE': 16, 'EVIDENCE': 8}
+W 5C | 65/26/24/24 | {'NO_CONTEXT': 5, 'NO_HISTORY': 36, 'TIE': 16, 'EVIDENCE': 8}
+Eindeutige Zeugen je Fall/Arm,keine Unabhaengigkeitsbehauptung.
+Fall k Arm Widerspruch | allgemeinerWechsel/gleicherKontext/korrekteNeue/
+Enthaltung/Wiederaufnahme;jeweils Zeitpunkt,Delta,Censor
+U 4 G 12 | 20,8,NONE / 38,26,NONE / 38,26,NONE / 19,7,NONE / 38,26,NONE
+U 4 C 12 | 19,7,NONE / 19,7,NONE / 26,14,NONE / None,None,RIGHT / None,None,RIGHT
+U 4 G 20 | 25,5,NONE / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+U 4 C 20 | 26,6,NONE / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+U 4 G 27 | 28,1,NONE / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+U 4 C 27 | 32,5,NONE / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+U 5 G 12 | 13,1,NONE / 19,7,NONE / 38,26,NONE / 32,20,NONE / 38,26,NONE
+U 5 C 12 | 19,7,NONE / 19,7,NONE / 38,26,NONE / 26,14,NONE / 32,20,NONE
+U 5 G 20 | 26,6,NONE / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+U 5 C 20 | 26,6,NONE / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+U 5 G 27 | 28,1,NONE / None,None,RIGHT / None,None,RIGHT / 27,0,LEFT / 39,12,NONE
+U 5 C 27 | 32,5,NONE / None,None,RIGHT / None,None,RIGHT / 27,0,LEFT / 39,12,NONE
+I 4 G 13 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / 20,7,NONE / 27,14,NONE
+I 4 C 13 | 20,7,NONE / 20,7,NONE / None,None,RIGHT / 20,7,NONE / 27,14,NONE
+I 5 G 13 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / 20,7,NONE / 27,14,NONE
+I 5 C 13 | 20,7,NONE / 20,7,NONE / None,None,RIGHT / 20,7,NONE / 27,14,NONE
+W 4 G 13 | 59,46,NONE / 65,52,NONE / None,None,RIGHT / 20,7,NONE / 27,14,NONE
+W 4 C 13 | 20,7,NONE / 20,7,NONE / None,None,RIGHT / 33,20,NONE / 39,26,NONE
+W 4 G 45 | 59,14,NONE / 64,19,NONE / None,None,RIGHT / 52,7,NONE / 64,19,NONE
+W 4 C 45 | 58,13,NONE / 58,13,NONE / 58,13,NONE / 52,7,NONE / 58,13,NONE
+W 4 G 59 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+W 4 C 59 | 64,5,NONE / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+W 5 G 13 | 59,46,NONE / 65,52,NONE / None,None,RIGHT / 20,7,NONE / 27,14,NONE
+W 5 C 13 | 20,7,NONE / 20,7,NONE / None,None,RIGHT / 53,40,NONE / 65,52,NONE
+W 5 G 45 | 59,14,NONE / 64,19,NONE / None,None,RIGHT / 58,13,NONE / 64,19,NONE
+W 5 C 45 | 58,13,NONE / 58,13,NONE / 58,13,NONE / None,None,RIGHT / None,None,RIGHT
+W 5 G 59 | None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+W 5 C 59 | 64,5,NONE / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT / None,None,RIGHT
+Delta*100ms=repraesentierte Medienzeit,keine gemessene Rechenzeit.
+53D2-Endpunkt unveraendert:nichtleere neue Ausgabe korrekt zum eigenen Ziel
+im gleichen Kontext. Zensierte Werte sind keine Nullverzoegerungen.
+Vollstaendige Fallstatistiken,Zielereignisse und Nenner bleiben in den
+Original-METRICS.json. RESULTS.json ist lediglich eine kompakte Zusammenfassung.
+
+5. Ressourcen/Quellen/Finanzierung
+Worker | Wand/CPU | PeakCommit/WS | Byte/Kappe | Exit
+research-U | 4.2513312/1.250000 | 36130816/42463232 | 374197/6291456 | 0
+audit-U | 1.1200161/0.906250 | 36835328/43216896 | 104002/1048576 | 0
+research-I | 4.2911672/1.500000 | 37359616/43560960 | 372852/6291456 | 0
+audit-I | 1.1389269/0.968750 | 36630528/42823680 | 100139/1048576 | 0
+research-W | 4.6734605/1.500000 | 36511744/42676224 | 373688/6291456 | 0
+audit-W | 1.8772436/1.031250 | 36675584/42897408 | 104101/1048576 | 0
+research-L | 20.2661560/1.765625 | 36708352/42995712 | 511231/6291456 | 2
+Summe Workerwand 37.6183015<=240s;CPU 8.921875<=80s;keine Ueberlappung.
+Gesamtbudgeteinhaltung hebt die einzelne aktive20s-Verletzung NICHT auf.
+PeakCommit max37359616,WorkingSet max43560960Byte. Kein Peakreset/Kostenabzug.
+Physische Ledger aller7Worker stimmen.70Quellenbindungen erneut MATCH.
+Historische E4DC/BB37/53D2-Inventare unveraendert;keine alten Startrechte genutzt.
+Umbuchung33554432 genau einmal:6*5000000 aus41AC-Forschung und3554432Admin.
+Quellreste nach Abzug im BOOKING.json;Admin2314620 mit1873240geschuetzt.
+Kein Geldvorgang/keine globale Erhoehung,keine doppelte Verfuegbarkeit.
+Tatsaechlicher Verbrauch inklVerwaltung/Autorisierung/Inventar/Status/Bilanz
+in BALANCE.json. Unverbrauchte Mittel erteilen keine neuen Startrechte.
+Zusatzbefund im Dokumentabschluss:Duplikat aller Zielbelege ueberschritt die
+65536Byte-Zusammenfassungskappe und wurde VOR Schreiben abgewiesen;danach
+nur kompakte Zusammenfassung gespeichert. Saemtliche Originalbelege blieben
+unveraendert erhalten. Keine Modell-/Forschungsausfuehrung wiederholt.
+
+6. Aussagegrenzen und kleinster naechster Schritt
+Kein GesamtPASS und keine Extrapolation von U/I/W auf den fehlenden L-Audit.
+Neue entwicklungsinformierte Ablauffaelle,keine natuerliche/blinde Stichprobe.
+Langfristige Festigung,Neustart-Erhalt,eigener Feldbeitrag und Echtzeit bleiben offen.
+Empfehlung an Projektleiter:Abbruch und Teilbefunde uebernehmen;separat einen
+begrenzten rein lesenden Audit des vorhandenen L-Praefixes92 samt93erTail
+beauftragen,ohne neue Inputs/Rezeptor/Lernen oder Wiederholung. Zusaetzlich
+nur vorhandene Zeitbelege einordnen;Feinursache UNKNOWN belassen,wenn nicht
+belegt. Kein Ersatzlauf oder Rezeptumbau zur Rettung des Transferurteils.
