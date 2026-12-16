@@ -1,4 +1,14 @@
-## Aktueller Abgleich: 29. November 2026
+## Forschungsstand · 16. Dezember 2026
+
+Frühere Eindrücke können die Antwort auf einen neuen Reiz bis an die Ränder
+des Feldes verändern. Der [Projektstand vom 16. Dezember](docs/PROJEKTSTAND_20261216.md)
+fasst die analytischen Befunde und ihre Grenzen zusammen. Der aktuelle
+Forschungsabschnitt untersucht, ob das Feld [zusammengehörige Wahrnehmungen
+selektiv verbindet](docs/MCMKI_SELEKTIVE_VERKNUEPFUNG_20261216.txt).
+
+Die folgenden Einträge dokumentieren frühere Arbeitsstände und Freigaben.
+
+## Historischer Abgleich: 29. November 2026
 
 Der [abgeglichene Projektstand](docs/PROJEKTSTAND_20261129.md) trennt belegten lokalen Nutzen, unvollständige Transferbefunde und die neue neutrale Konfliktqualifikation. Die acht vorbereiteten Konflikt-Forschungsfälle sind weiterhin ungestartet; Budget und Einmalfreigaben sind offen. Keine allgemeine Übertragbarkeit, Festigung oder eigenständige Feld-Memory nachgewiesen.
 
