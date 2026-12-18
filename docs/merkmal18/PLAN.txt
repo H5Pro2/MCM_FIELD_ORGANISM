@@ -1,0 +1,35 @@
+DEC-MERKMALSVERKNUEPFUNG-18-EINMAL | b729567f-9287-487a-bb66-8f15eb0874bf
+Verbindlich MERKMAL17.txt §§1–3 und MERKMAL18_ENTSCHEIDUNG.txt.
+Bestehende Buchung 33554432 Byte referenziert. Vorab frei 229370994688.
+Kein Vorverbrauch vorgefunden. Matrix vor erster Integration. Schlüssel
+Arm,j,E,s,t,r,m,l, Zweig w und Ausfall k12. E=0 XY, 1 XZ. l=0/1
+setzt X allein k1/3, sonst leer. Exakt scene gemäß 17, vor k−4 leer,
+ab k9 Gegensuchen E am Ziel, gewählter Gegenort leer. 128 Präfixe je
+Arm, vier Zweige je Präfix, 512 Fortsetzungen, keine Halbfraktion.
+Zeit ab k=−4−j. Eigene Ortswahl und echte 4+2, commit vor Zweitwert.
+Nur direkte Paare buchen. Indirekt nur reale Summe im Ortsweg.
+link, last, gap, exp, separate wie 16, majority je Kante Summe
+aller realen Relationen, Gleichstand gemeinsame phasenabhängige
+Ersatzwahl. k9 zusätzlich lesend viertletzte und invertierte erste E
+mal letzte F und sichtbares Zeichen. Fehlende Geschichte Enthaltung.
+Decoder einmal mit Nullaktivierung und je einer gesperrten Bindung.
+Keine weiteren Arme oder Rückflüsse.
+
+Primär link entgegengesetzt bei s-Tausch mit identischem E-Suffix
+k4,5,8 und gleicher Multimenge, gleiche F, Prognose s*r*m, echte
+Wahl. Reserve |D_E|>.00197, |D_F|>.070, Produkt >.000137 prüfen.
+Primär k9 reale Mehrtreffer bei s=t,w=+1 je j gegenüber last,gap,exp.
+Alle Zellen inkl. Fehler berichten, k12-Zwillinge keine Replikate.
+Korrektur erste richtige Auslese E nach Detail k8..16 bezogen auf w*t,
+k11 separat, echte Bestätigung k11,12,16. Erhalt F k8..25. Rückkehr
+zu t schon k16 oder erste richtige Auslese bis k25, erste echte
+Bestätigung k19,20,23,24 getrennt. Fehlort vor Ausfall vor Fehladresse.
+Keine Generalisierung.
+
+Statisch Compile und Pfade geprüft. 6*128*(15+4*17)*3=191232 inkl.
+passiv. inspect nach cue/detail, guard nach passiv, Zweig und Abschluss.
+setup und guard 295 s intern von 300, 256 MiB Peak, ein Worker/Thread.
+Exklusive Marke mit Hashes. Platzprüfung pro Rohblock plus 1 MiB Reserve.
+Kein lückenloser Schutz zwischen Messpunkten oder beim Prozessauslauf.
+Abbruch ohne Ersatz bei Vertrags-, Zugriffs-, Integritäts-, Budgetfehler,
+nicht endlich, negativ oder Bilanzrest >1e-12. Teilstände bleiben.

@@ -1,0 +1,146 @@
+DEC-GRUPPIERUNG-05 | 09fd315d-7dfe-4d4c-9d90-1a185230f9ac
+Analytische Gegenprobe zur unbekannten Gruppenzahl
+
+1. Ausgangspunkt
+GRUPPIERUNG03, gruppierung04/README und analysis.json, ../tests/
+research_gruppierung04.py (predict_all, run). Dort je Ort 128 feste
+Treffer, 32 ältere Konflikte. Sieben Masken erzwingen zwei Gruppen.
+Die gleichwertige Tabelle link trennt 00 und 11 vorab. Der Code
+bewahrt die lokale Folge auf. Hier entfallen alle drei Vorgaben.
+Gemäß MCMKI_ERFAHRUNGSGRUPPIERUNG_20261217 bleibt zu trennen, was
+die Auslese voraussetzt und welche Verbindung die Messung begründet.
+
+2. Lokales Kriterium
+0,1,2,3 bezeichnen nur zur Darstellung 00,01,10,11 aus den jeweils
+letzten vollständigen Produkten B=YX und C=XZ. A=XY schreibt im
+aktuellen Muster, T=YZ liest. Wie bisher stabiler gemeinsamer
+letzter Wert innerhalb jeder Klasse, kein spontaner Wechsel, fehlerfreie
+Vollpaare, beobachtbare Aktualisierungen. Keine Klassenbezeichnung
+im Eingang. Die folgenden Folgen sind äußere Angebote, keine vom
+Entscheider frei angeforderten Inhalte.
+
+A(i,a), A(j,−a), T(i,r) mit i verschieden j und keiner möglichen
+weiteren Aktualisierung dazwischen. Bei r=−a sind i,j verbunden,
+bei r=a getrennt. Beweis unmittelbar durch die letzte Schreibstelle.
+Zwei gleiche Schreibwerte trennen nichts. T(i,a) statt des ersten
+A genügt ebenfalls als gesicherter Ausgangswert. Bei bereits bekanntem
+Ausgangswert braucht es noch eine gegensätzliche Aktualisierung und
+einen wirklichen Rücklesewert. Ohne Ausgangswert widerlegt ein
+abweichendes T zwar Gleichheit der Klassen, ein gleicher Wert kann
+aber schon vorher vorgelegen haben. Ohne Rücklesung fehlt jede
+Auswirkung der Aktualisierung. Somit minimal drei Vollprodukte für
+einen in beiden Richtungen entscheidenden isolierten Vergleich aus
+unbekanntem Anfang, zuzüglich der Kontextmessungen. Die Umkehr
+der Vorzeichen wiederholt die Prüfung bei gleicher Beziehung.
+
+3. Zustand und Grenzen
+Anfangs sechs unbekannte Paare. Nur unmittelbar belegte Gleichheit
+oder Verschiedenheit speichern. Verbundene Komponenten jeweils aus
+den Gleichheiten ableiten. Eine Trennung zwischen Komponenten gilt
+für alle ihre Mitglieder. Zwei Trennungen verketten sich nicht.
+Ohne Konflikt ist die größte mögliche Gruppenzahl die Anzahl der
+Komponenten. Die kleinste ist die minimale Zahl verschiedener Farben
+für benachbarte Komponenten im Graphen der Trennungen. Z.B. drei
+gegenseitig getrennte Komponenten erzwingen mindestens drei Gruppen.
+Exakte Aufteilung erst bei Trennung jedes Komponentenpaars. Eine
+feste Zahl allein ersetzt keine Prüfung der jeweiligen Zuordnung.
+
+Vier ternäre aktuelle Werte. Bei A den Wert innerhalb der belegten
+Komponente setzen, getrennte Werte behalten. Bei unbekannter Beziehung
+nur dann den anderen Wert behalten, wenn er sicher schon gleich ist,
+sonst offen markieren. Bei T zuerst aus dem vorherigen Stand lesen,
+dann den Vergleich der letzten beiden A mit T prüfen und den wirklich
+gelesenen Wert in seiner Komponente eintragen. Das zweite A darf
+den gespeicherten Vergleichsbeleg des ersten nicht löschen. Bei
+unsicherer Zuordnung kann trotz offener Struktur das Ziel feststehen,
+etwa nach zwei gleichen Schreibwerten beim Rücklesen des ersten.
+Diese konservative Regel lässt komplexere Folgerungen aus mehreren
+überlagerten Schreibvorgängen aus. Die Referenz aus 1+7+6+1=15
+Aufteilungen mit eigenem Wert je Klasse kann mehr behalten.
+
+Je Ort genügen für die A,A,T-Regel sechs zweibittige Paarzustände
+(offen, gleich, getrennt, Konflikt), acht Bit für vier ternäre Werte,
+vier für B,C, zweimal vier für die letzten A (Muster, Zeichen,
+Gültigkeit), ein Sperrbit, zusammen 33 logische Bit. Komponenten
+bei Bedarf neu ableiten, temporäre Rechnung und Feld extra.
+Kein Zählen der Vergleichspositionen. Bei unsicherem A Vergleich
+brechen, möglicherweise betroffene Werte sperren, kein Gegenzeichen
+aus Null bilden. Bei verlorener Kontextänderung auch Muster ungültig.
+Eine unbemerkte Änderung macht die Garantie unmöglich.
+
+Bei direktem oder transitivem Widerspruch keine willkürliche Kante
+beschuldigen. Betroffene Belege samt möglicher abhängiger Bindungen
+zurücknehmen, im Zweifel alle sechs öffnen, Werte und Vergleich
+sperren, neu belegen. Einfachste konservative Variante verwirft
+alle Belege beim Konflikt, ohne Feldreset. Keine eindeutige Trennung
+von Messfehler und Strukturwechsel aus einem Widerspruch. Bei beliebig
+korrelierten Fehlern garantiert auch Wiederholung keine Wahrheit.
+Ein früherer stiller Wechsel kann vor einem Gegenbeleg falsch sichere
+Antworten verursachen. Die 33 Bit tragen keine Fehlerstatistik.
+
+4. Trennende Ströme
+Für jedes ungeordnete Paar i<j nacheinander den Vergleich aus 2
+mit a=+ und a=− anbieten. Paare 01,02,03,12,13,23. Jede Richtung,
+jedes Muster und jedes Zeichen je Vergleich gleich häufig in allen
+Welten, einschließlich genau einem positiven und einem negativen
+T-Produkt. Nur deren Zuordnung wechselt. Gleichheitsbits in dieser
+Reihenfolge für vier Beispiele
+0123 zusammen       111111
+01 und 23           100001
+01 und 2 und 3      100000
+vier einzelne       000000
+Diese sechs lokalen Fragen reichen einmal je Paar. Für vier einzelne
+sind alle sechs in diesem Paarverfahren nötig, sonst könnte das
+ungeprüfte Paar allein zusammengehören. Für eine Gruppe reichen
+drei verbindende Kanten. Allgemein bei k Gruppen genügen als
+Zertifikat 4−k Gleichheiten und k(k−1)/2 Trennungen nach Schließung.
+Keine Behauptung globaler Minimalität für beliebige Messfolgen.
+
+Neuer Abruf ohne weitere Diagnose nach A(0,+), A(2,+), A(3,+),
+A(1,−), T(0,?). Die ersten drei Beispiele verlangen −, das letzte +.
+Für die Trennung von zwei und drei Gruppen analog 2 statt 0 zuerst
+und 3 zuletzt negativ, alle anderen vorher positiv. Für eins gegen
+zwei entsprechend 0 und 2. Die Schlussfolge ist neu, die Werte
+selbst sind binär und deshalb keine neuen Zeichen. Äußerer Zustand
+und letzte Messwerte des Abrufs verraten die Beziehung nicht.
+Ohne alle Belege zum Paar 01 in den letzten beiden Beispielwelten
+sind alle übrigen Vergleiche identisch. Beim ersten Abruf ist die
+Adresse offen. Ein einziges trennendes T nach geeigneten A genügt.
+
+5. Begrenzter Vorschlag, keine Ausführung
+Beide Orte, alle 15 tatsächlichen Aufteilungen ausschließlich im
+Generator und als passive Referenz. Je ein fortlaufender Erwerb,
+12 Vergleiche wie oben. Für die zweite Hälfte Paarreihenfolge
+umkehren und Gegenzeichen verwenden. Dann sechs getrennte
+Fortsetzungen je Präfix, je Paar i<j zunächst i und die zwei
+übrigen Muster positiv beschreiben, j zuletzt negativ, T bei i.
+Beide ersten Endzeichen aus getrennten Kopien. Dadurch je Ort
+180 Endangebote. Ideal lokal und vollständige Referenz 180 feste
+Treffer. Je Paar sind fünf Aufteilungen verbunden (Zusammenziehen
+auf drei Elemente), zehn getrennt. Vollständige Trennung und reine
+Tabelle letzter A je Muster damit 120, jüngstes A 60. Strikter
+Zweierfilter nur in sieben Welten konsistent, 84 feste und 96
+offen, keine Ersatztreffer als Schlüsse. Die Ankertabelle 04 kann
+schon 00=11 nicht darstellen. Stärkste Abkürzung speichert pro
+Paar ein Überschreibbit und prüft beim Abruf nur die Beziehung zum
+letzten negativen Schreiber. Ebenfalls 180. Selbst eine Tabelle der
+T-Erfolgspositionen mit bekannter Reihenfolge kann das leisten.
+Kein Nachweis einer besonderen Feldorganisation. Als passive
+Kontrolle alle Belege eines Paares entfernen, auch Erfolgshälfte
+und Wiederholung. Nur bei fehlender transitiver Entscheidung offen.
+
+Unveränderter Sensor wie 04. Je A oder T vorab zwei echte B,C,
+je B,C,A ein Suchangebot mit negativem zweitem Zeichen. Das erste
+Zeichen verrät dann das Produkt. T im Erwerb mit beiden ersten
+Zeichen vier Kontakte auseinander, gleicher Zustand, genau ein
+Vollpaar, keine doppelte Verbuchung. Nur Vollpaare auswerten.
+Keine externe Sortierung, keine Kopplung über unbekannte A hinweg.
+Ende im nächsten geraden Fokus mit gespiegelter Vorzeichenadresse.
+Je Präfix 12×10=120 nichtleere Suchen, 108 volle. Je Fortsetzung
+14 volle Suchen und zwei Enden. Maximal 30×(480+6×58)=24840
+Kontakte, 74520 Integrationen. Nach 04 linear etwa 80 s, als
+Vorschlag seriell 150 s, 256 MiB und 16 MiB einschließlich Reserve.
+Fehlorte, Ausfälle, falsche Festlegungen und Ersatz separat zählen.
+Kopien nicht unabhängig. Kein Lauf, keine Buchung. Die Gruppenzahl
+folgt aus den Beziehungen, die Kopierwirkung und das Verfahren zum
+Prüfen der Beziehungen bleiben vorgegeben.

@@ -1,0 +1,167 @@
+DEC-GRUPPIERUNG-16 | dc2c82ce-a4b7-4904-b9f7-c4a071db3a4b
+Fortlaufende Relevanz. Analytische Sollwerte, keine Ausführung.
+
+1. Beobachtungsgrenze
+GRUPPIERUNG14 und gruppierung15/README, analysis.json belegen je
+Ort 192 feste Treffer einschließlich 64 Konflikten bei stationärer
+Relevanz. Die in 07 diskutierte Ausnahme betrifft hier ein ganzes
+gemessenes T-Produkt. Ein Suchdoppel zählt höchstens einmal.
+
+Wie in 15 entstehen aus drei A und gemessenen B,C-Verläufen die
+Werte z=(N,B,C). N jüngster Inhalt, B und C jeweils Inhalt des
+eindeutig passenden Eintrags. T wird vor dem zweiten Zugriff
+prognostiziert. Erst das volle Produkt t liefert Evidenz. Sei a
+die bisher erworbene Achse, b eine andere und c die dritte. Im
+Folgenden Koordinaten nur zur Rechnung als (a,b,c) angeordnet.
+x=(−,+,−), y=(+,−,−). Alle sechs geordneten Wechsel sind durch
+Permutation abgedeckt. Der aktive Vergleich erhält nur Messungen.
+
+Nach beliebig langem korrektem Erwerb von a kommt bei x ein +.
+Einmalige Ausnahme unter a und stabiler Wechsel auf b liefern
+dieselben Messungen, einschließlich der erfolgreichen Suchhälfte.
+Ohne Ausnahme oder Wechsel wäre − richtig. Wer bisher zuverlässig
+festlegt, kann diesen ersten Fehler ohne Vorinformation nicht
+vermeiden. Enthaltung ist möglich, kostet aber unter Stabilität.
+Bei erneutem x sind Ausnahme und Wechsel vor Messung gegensätzlich.
+Ein weiterer wirklich trennender Vollbeleg genügt hier und ist
+nötig. Bei −x liefert a jetzt +, b dagegen −. Neue A und neue
+Messung erforderlich. Eine Kopie des alten Ereignisses zählt nicht.
+
+Annahme für diese Garantie ist ein sauberer Ersterwerb, danach
+je Verdacht entweder genau die erste Antwort abweichend oder ein
+bereits erfolgter Wechsel, dann unverändertes Gesetz und fehlerfreie
+Messungen bis zur Klärung. Kein bekannter Zeitpunkt. Bei erstem
+Gegenbeleg, der b und c zulässt, bleiben a,b,c möglich. Ein binäres
+Ergebnis kann drei Fälle nicht trennen. Zwei weitere volle Antworten
+etwa an x,y genügen mit Codes a=(−,+), b=(+,−), c=(−,−).
+Bei fehlender Trennung keine endliche Frist. Bei möglicher weiterer
+Ausnahme kann auch die Bestätigung täuschen. Bei höchstens einem
+Fehler in einer neuen stationären Prüfserie genügt je Konflikt
+Mehrheit aus drei disjunkten Antworten. Beliebige Fehlerfolgen,
+verborgene Wechsel und spätere Rückkehr sind endlich nicht sicher
+von passenden Ausnahmen zu unterscheiden.
+
+2. Lokale Regel
+M(z,t) enthält alle Achsen mit z_j=t. Beim Ersterwerb Schnitt
+ausgehend von allen drei, bei Einzelrest fest. Im festen Zustand
+bei Übereinstimmung erhalten. Bei Widerspruch alte Achse merken,
+vorläufige Menge {alt} vereinigt mit M bilden. Keine der beiden
+Erklärungen bevorzugen. Ab jetzt jede weitere volle Beobachtung
+durch Schnitt einarbeiten. Bei Einzelrest sofort bestätigen, auch
+wenn es die alte Achse ist. Leere Menge sperrt als Modellbruch.
+In jeder offenen Menge nur bei Einstimmigkeit antworten. Kein
+Zähler für Pausen, keine Abschwächung ohne Gegenbeleg. Bei Rückkehr
+gleicher Vorgang mit vertauschten Rollen. Die frühere Achse wird
+wieder erworben, kein gesonderter Rückkehrspeicher ist nötig.
+Nach einer leeren Menge ist ohne neue Annahme kein sicherer Neustart
+ableitbar. Eine einfache Tabelle dieser Maskenübergänge ist identisch.
+
+20 Bit für Pegel und A wie 15, drei für die mögliche Menge. Schon
+deren Größe trennt fest von offen. Zwei optionale Bits für die alte
+Achse einschließlich unbekannt erlauben die Unterscheidung zwischen
+Erhalt und Ersatz im Bericht. 23 bzw. 25 logische Bit je Ort.
+Die 20 Inhaltsbits bleiben bei Verdacht erhalten, andere Orte bleiben
+unberührt. Unvollständige sichtbare Quellen als ungültige Plätze,
+bei fehlendem eindeutigen Vergleich keine Wertung. Ausgebliebenes
+T oder leere zweite Messung ändern nichts. Keine Ergänzung aus
+Erstzeichen, Adresse oder Prognose. Auch ohne Messung kann sich die
+Welt ändern. Fest bedeutet bedingt auf bisherige Evidenz.
+
+3. Kleine Gegenrechnung
+Erwerb je k vollständige Viererfolgen aus 14 unter a. Testfolgen
+ohne Rücksetzung. Die folgende Notation nennt nur volle Produkte.
+Je Zeile anschließend x und y getrennt aus demselben Zustand
+prüfen, ohne Rückfluss. Bei L nur x prüfen.
+
+Fall     Beobachtungen                           Ziel x,y
+S stabil x−, (−x)+                               − +
+E einmal x+, (−x)+                               − +
+W Wechsel x+, (−x)−                              + −
+R zurück wie W, dann y+, (−y)−                   − +
+L zwei Welten x+, zweite T-Messung fehlt         − bzw. +
+
+L in beiden Welten mit identischen Quellen für −x und ganz
+ausbleibendem T, gleichen Leerzeiten. Kein verstecktes Vorzeichen
+im Ausfall. S,E,W,R und beide L ergeben zehn Produktprüfungen.
+Bei E und W bis einschließlich x+ genau gleiche Geschichte.
+Vor (−x) enthält die lokale Menge a,b. Bei (−x) offen, danach
+eindeutig. R ebenso bei y und −y. Nach einem Gegenbeleg genügen
+hier jeweils eine weitere informative Messung und null zusätzliche
+Fehlfestlegungen. Ein neutrales +++ mit t=+ kann beliebig oft
+dazwischenstehen. Es lässt die Menge unverändert. Bei unabhängiger
+Chance r je Gelegenheit auf einen vollen trennenden Beleg beträgt
+die mittlere weitere Wartezeit 1/r, nach m Gelegenheiten bleibt
+(1−r)^m offen. Keine gemessene Rate.
+
+Vergleich nach den Folgen              richtig falsch offen Treffer/20
+Lokale Menge                               8      0     2      18
+Starre erworbene Achse                     7      3     0      14
+Additiv k=1 ohne Maske                     7      2     1      15
+Additiv k≥2 ohne Maske                     7      3     0      14
+Maske 15 bleibend                          2      0     8      12
+Letztes volles t je exaktem z              7      3     0      14
+Sofort auf M bei Widerspruch               8      1     1      17
+Vollständiger Regelreset ohne Gegenwert    7      0     3      17
+
+Treffer/20 sind bedingte Detailerträge bei zwei ersten Endzeichen
+je Fall, korrektem Ort und konstantem Phasenersatz. Fest richtig
+bringt zwei, falsch null, offen einen Ersatz. Keine Feldmesszahlen.
+Sofortregel schneidet bei Verträglichkeit weiter, sonst übernimmt
+sie M. Sie schaltet bei E fälschlich auf b und hat danach a,c,
+also x sicher, y offen. Bei L legt sie zweimal b fest. Reset
+verwirft beim Widerspruch auch den auslösenden Beleg, beginnt
+mit allen Achsen und schneidet danach neu. Bei E ebenso a,c,
+bei L zweimal offen. Auch gelöschte A werden hier vor jeder Probe
+vollständig ersetzt. Die lokale Regel erhält bei E die Information
+gegen c und vermeidet die falsche Zwischenumschaltung. Die alte
+Maske verliert bei jedem ersten Widerspruch ihre letzte Achse.
+Die exakte Tabelle hat x,y bereits im Erwerb gesehen, überschreibt
+x auch bei E und behält bei R dessen veraltetes +. Eine Tabelle
+mit Inversionsübertrag behebt E, behält aber bei R den falschen
+x-Wert. Eine Tabelle mit der lokalen Zustandsregel erreicht Gleichstand.
+
+Nach k Viererfolgen w=4k e_a. E hebt beide Updates auf, S verstärkt
+a an x. W gibt w=4k e_a+2x, Scores (−4k+6,4k−2).
+R ergänzt 2y, Scores (−4k+4,4k+4). Damit bei k=1 an R x offen
+und y richtig. L hat x-Score −4k+3. Für k=1 ergeben S,E je zwei,
+W einen, R einen und L einen richtigen Wert, also sieben richtige,
+zwei falsche und eine offene Antwort. Bei k≥2 bleibt die alte
+Richtung auf beiden W-Proben erhalten. Erst nach m gleichgerichteten
+x-Belegen ist −4k+3m positiv bei m>4k/3. Bei vollständigen neuen
+orthogonalen Viererfolgen überwiegt b in Konflikten erst nach k+1
+Folgen. Exakte Addition verlangt wachsende Zähler. Die Vierbitfelder
+aus 15 sind auf vier Updates begrenzt, Überlauf ist keine Anpassung.
+
+Die ersten Fehler an x in E,W,L und zusätzlich y in R sind getrennt
+von der Endbilanz zu zählen. Bei sechs separat gezählten Folgen
+sechs erste Abweichungen einschließlich des W-Teils von R. Die
+lokale Regel enthält sich danach an vier Bestätigungen (E,W,R
+zweimal), bei S trifft sie beide. Sofortiges Umschalten trifft die
+drei echten Bestätigungen, irrt bei E. Suchdoppel sichern in allen
+Fällen je einen vollen Treffer unabhängig vom vorläufigen Urteil.
+Bei einer einzelnen Fokusmessung kann die Enthaltung dagegen den
+nächsten Beleg kosten. Keine allgemeine Dominanz. Bei bekanntem
+Wechselanteil über 1/2 unter Verdacht lohnt direktes Raten auf
+b im Zweifall mehr als halber Ersatz, mit Fehlerrisiko.
+
+4. Sparsame Funktionsprobe als Vorschlag
+Beide Orte, je drei zyklische a→b mit Rückweg in R, k=1.
+Je Präfix einmal S, einmal x+ gemeinsam für E,W,L, W auch als
+Elternzustand von R. L physisch nur einmal mit identischer
+Vorgeschichte, zwei gegensätzliche Endziele isoliert. Wie 14
+jede Zeile mit frischen drei A und V, Erwerb (+,−), Folge und
+Ende wechselnde gleich vorgeplante ++ und −−, alte Reihenfolge
+abwechselnd, unabhängig von Ziel und Welt. Keine Rollenmarken
+außer den bisherigen Richtungen. Keine zusätzlichen Pausen nötig.
+Je vollem Vergleich 19 Quellsuchen plus zwei T-Suchen, bei L
+die beiden T durch gleich lange Leerkontakte ersetzen. Je Endprobe
+19 Quellsuchen und zwei isolierte erste Zeichen. Sensor 4+2.
+Sechs Präfixe mit je vier Erwerbs- und acht Folgezeilen
+(S zwei, x+ eine, E und W je eine, R zwei, L eine), acht regulären
+Endproben und einer L-Probe mit vier Enden. Maximal
+6×(12×84+8×78+80)×3=30816 Integrationen, 120 Endangebote.
+Je Ort 48 feste Treffer und zwölf offene mit sechs Ersatztreffern.
+Gegenregeln passiv. Planwert 90 s seriell, 256 MiB, 8 MiB inkl.
+Reserve. Stopp bei Leck, Fehlort, Pflichtlücke, Budget-, Kopier-
+oder Integritätsfehler. Keine Buchung oder Ausführung. Rollen,
+Eindeutigkeit, stabile Prüfstrecke und Suchhilfen bleiben Vorgaben.

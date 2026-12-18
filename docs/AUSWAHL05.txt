@@ -1,0 +1,146 @@
+DEC-AUSWAHL-05 | ffd39a0f-5da3-4962-b4aa-87bf930e398e
+Analytische Vorhersage auf Grundlage von AUSWAHL03 und auswahl04.
+Keine neuen Messungen.
+
+1. Tatsächlich vorhandene Wirkung
+In auswahl04/field_Q0.json, erster Block, Takt 2, bindet (+1,−1)/256
+an Ort 1 bei Kontrast null 0,1812692469. Frei bleiben 0,8187307531.
+Alle vier Kanten einschließlich Refraktäranteilen bleiben exakt leer.
+Vor dem Detail von Takt 3 stehen dort 0,1560198867 gebunden und
+0,0252493602 refraktär. Der neue gerichtete Bestand 2→1 beträgt
+1,501247425e−5. An Ort 3 ergibt der gleich starke Hinweis in Takt 6
+für 0→3 hingegen 1,833627564e−5. Das Verhältnis entspricht rund
+0,81873. Verschiedene Kontakte sind noch kein isolierter Eingriff.
+In auswahl04/README trat Gleichstand mit getrenntem Nachhall auf.
+
+mcm_field_organism/research_merkmal02.py, free und joint, belastet
+volle Produkte unabhängig vom Vorzeichen. Der Kantenbetrag verwendet
+dagegen den Absolutwert der Summe und min(frei Quelle, frei Ziel).
+A=1−exp(−0,2), B=exp(−0,15), D=exp(−0,1). Nach einer isolierten
+Vollmessung U an leerem Ort und n weiteren Halbschritten ohne Last
+bleiben p=A B^n und r=A(1−B)(D^n−B^n)/(D−B). Frei ist 1−p−r.
+Die Umlagerung in r gibt zunächst nichts frei. Erst (1−D)r erholt
+sich je Schritt. Ein leerer Zugriff bindet weder p noch eine Kante.
+
+2. Zwei durchlaufende Vorgeschichten
+Äußere Aufgabe vorab definieren. Zwei Orte bieten nach einer früheren
+einmaligen Nutzung je eine gemeinsame weitere Messgelegenheit. Beim
+nächsten Abruf ist nur der zuvor seltener genutzte Ort wieder ergiebig
+(gleicher Vorrat, je vollem Angebot eine Einheit Verbrauch). Außen
+zählen die angebotenen vollen Paare unabhängig von der Wahl. Keine
+Feldgröße bestimmt das Ziel. Bei umgekehrter Umweltregel würde der
+vorhergesagte Vorteil zum Nachteil. Keine allgemeine Nutzenbehauptung.
+
+Wie 04, stets numerische Quelle 0, Suchphasen 1 und 3, freie Phasen
+0 und 2. U=(+,−), G=(−,−), jeweils /256. Punkt bedeutet leeres
+Angebot beidseits. Nur am angegebenen Ort liegen die zwei Werte.
+Takt           0  1  2  3  4  5  6  7  8
+Hinweis ×10    1  1  1  1  1  2  1  1  1
+P              . U1  .  .  . G1  . G3  ?3
+Q              .  .  . U3  . G1  . G3  ?1
+Am Ende d=−1, Erstzeichen +, zweites Zeichen −(2−j) am Ziel j.
+Vorher gleiche Einzelhäufigkeiten, identische Angebote ab 4 und
+gleiche örtliche Suchbesuche. Vor G entstehen keine Kanten. Bei
+exakter Symmetrie wählt der freie Fokus 1. Bei 6 besteht nur 0→1.
+Somit auch gleiche erwartete Besuche in freien Phasen. Gleiche
+Summe null bei U und leer bedeutet denselben numerischen Antrieb
+im Detailintegrator am selben gewählten Ort, einschließlich derselben
+Dämpfung. joint sieht zusätzlich das volle Paar. Die Kontrastfolge
+samt Hinweis und Ort ist bis zur Wahl für getrennten Nachhall gleich.
+Fehlende Details sind kein Gegenbeleg. Takt 8 ist die erste freie
+Phase nach zwei späteren Suchkontakten derselben Quelle, wenn zuerst
+beide Suchorte Gelegenheit für U haben sollen. Keine globale Minimalität.
+
+3. Größenordnung und Schwelle
+Vor G am vorbelasteten Ort vergehen jeweils sieben Halbschritte
+(einschließlich des Hinweises). p=0,063433, r=0,083907, f=0,852660.
+Die andere Seite ist lokal frei. Vor G3 begrenzt in P die Quelle
+den Zuwachs minimal durch die halbe Last der ersten Kante. Diese
+Korrektur liegt in der Größenordnung 2e−5. Die Paarlast A f und
+halbe Kantenlast liegen deutlich unter f, Zulassungsfaktor eins.
+
+Mit gleichem G und symmetrischer Ausgangsgeometrie wächst der erste
+Bestand beim doppelten Hinweis doppelt so stark. Bis zum letzten
+Hinweis altert er vier Halbschritte länger. Für das Verhältnis
+Score(1)/Score(3) folgt in erster Ordnung K f1/f3 mit K=2 B^4
+=1,097623. P ergibt 0,93590 und Wahl 3, Q 1,28729 und Wahl 1.
+Trennung erfordert f<K<1/f. Bei identischen Hinweisstärken auch
+zwischen 5 und 7 wäre K=0,54881 und beide wählten 3. Die beiden
+Welten haben denselben Stärkeplan. Dieser kompensiert gezielt Alter.
+Eine spontane zeitliche Zuordnung lässt sich daraus nicht ableiten.
+
+Mit dem gespeicherten Zuwachs 1,8336e−5 für einfachen Hinweis ergeben
+sich vor 8 ungefähr (1,716,1,834) bzw. (2,013,1,563) mal 1e−5.
+Die aktuelle Differenzantwort Quelle minus Nachbar ist nach 03
+von Ordnung 0,02. Erwartete Abstände daher etwa 2e−8 und 9e−8,
+deutlich über 1e−12. Die kleinen gerichteten Bestände verändern Δ
+selbst. Die Abschätzung ist keine exakte Integratorrechnung.
+Prüfen, ob vor jedem G die Quelle den größeren Überschuss liefert,
+welches Minimum bindet und ob beide Abstände robust sind.
+
+4. Trennende Kontrollen
+Getrennter Kontrastnachhall aus 04 sieht nur die beiden gleich großen
+G und bevorzugt den jüngeren Ort 3 in beiden Welten. Additiver
+Vollmessnachhall mit λ=B² je Kontakt und Einheitszuwachs ergibt vor 8
+P (λ^6+λ²,1)≈(0,714,1), Q (λ²,1+λ^4)≈(0,549,1,301).
+Auch die inverse Wahl ist konstant. Ein reiner Besuchszähler sieht
+keinen Weltunterschied bei identischer Suche. Dagegen reichen der
+ungewichtete Vollzähler mit Wahl des selteneren Ortes oder das Bit
+„U war links“ bereits für beide Enden. Dasselbe Bit ist durch das
+erste positive Zeichen und dessen Position 1 oder 3 verfügbar.
+Bei festen Suchadressen und binären Werten hat ein volles Nullsummenpaar
+zwingend positives Erstzeichen. Ein leeres Paar mit gleichem Erstzeichen
+und gleicher Summe ist unmöglich. Deshalb diesen Hinweis nicht durch
+ein erfundenes Gegenangebot wegdefinieren. Spiegelung der Suchreihenfolge
+durch zwei vorgeschaltete Leertakte derselben Quelle und Vertauschung
+der Ortsrollen (Stärke 0,2 weiterhin am ersten G) bricht absolute
+Positionsbindung. Kein zusätzlicher Pfad im Kernvorschlag.
+
+Einfache Alternative ohne Ringintegration als passive Rechnung.
+Je Ort p,r wie oben aus den Vollkontakten fortschreiben und den
+Kontrastnachhall bei Zuwachs mit Hinweisstärke mal freiem Anteil
+gewichten. Sechs reelle Werte bei einer Quelle, kein Ressourcenfluss
+zwischen Orten. Sie liefert dieselben beiden Prognosen. Selbst ein
+Nachhall früherer Vollmessungen mit langsamerem Verfall kann reichen.
+Keine Überlegenheit gegenüber lokaler Ermüdung behaupten.
+
+5. Kleinste vorgeschlagene mechanische Prüfung
+Zwei Geschichten je Feld, getrenntem Kontrastnachhall, Vollmessnachhall
+und einfacher ressourcenabhängiger Alternative auf eigenen Pfaden.
+Die Alternative kann auch nur passiv bleiben, dann entfällt ihr Pfad.
+Pro Verfahren 18 Kontakte, zehn leere Angebote, sechs volle Suchen.
+Vorhersage Feld und Alternative 8/18 Zweittreffer, beide einfachen
+Nachhalle 7/18. Bei der Alternative volle Zusatzlast nach dem
+Kantenzuwachs buchen und jeden Halbschritt abbauen. Phase und
+Suchadresse immer wie 04. Keine Richtungsnamen oder Zusatzlerner im Feld.
+
+Auf Kopien nach Takt 3 vor dem nächsten Hinweis nur die lokalen
+Gesamtbindungen p, nur r oder beide zwischen 1 und 3 vertauschen.
+Freie Kapazität lokal neu bilanzieren. Keine Kante, Phase, Aktivierung
+oder weitere Last ändern. Die Ortskapazitäten bleiben eins, die Summe
+freier Mittel bleibt gleich. Bei P stehen vor dem Eingriff p=0,09948
+und r=0,06952 an 1. Bis G1 bzw. G3 noch 3 bzw. 7 Halbschritte.
+Nur p getauscht gibt K·(1−0,05150)/(1−0,08086)>1, nur r getauscht
+K·(1−0,09584)/(1−0,03452)>1, beides getauscht K/0,88461>1.
+Alle drei sollen P auf 1 drehen. Bei Q liegt zu diesem Zeitpunkt
+nur p=A an 3. p- oder Gesamttausch ergibt K·0,82538<1 und Wahl 3.
+Reiner r-Tausch ist dort eine wirkungslose Kontrolle. Bei jeder Kopie
+5–8 samt Takt 4 als vollständige Fortsetzung neu messen.
+
+Zusätzlich vor 8 nur lokale p,r tauschen, Kanten festhalten. Erwartet
+unveränderte Wahl, da focus vor neuer Ressourcenvergabe bewertet.
+Separat an beiden Quellkanten forward/reverse intern umkehren wie 04.
+Erwartet Gleichstand und Ortswahl 1. Alle Eingriffe separat zählen.
+Vorher und nachher freie und gebundene Mittel samt refraktären
+Beständen, Kanten, Δ, Adressen, Scoreabstand und echte Treffer sichern.
+Nur wenn frühere Last den späteren Zuwachs, dieser die Bewertung und
+die Bewertung die Wahl ändert, ist eine zeitlich vermittelte selektive
+Veränderung der Kantenbildung belegt. Ihre einfache Erklärung bleibt
+ortsgebundene Ermüdung. Keine erworbene Regel über Zusammengehörigkeit.
+
+Mit vier Verfahren 72 Kontakte plus 2×3×5 und 2×2 Enden, höchstens
+106 Kontakte mit 4+2 und 318 Integrationen. Vorschlag 30 s, 256 MiB,
+2 MiB Belege. Bei Fehlort einer Pflichtsuche, Leck, Zusatzmessung,
+Kopier- oder Bilanzfehler über 1e−12, negativer Ressource, nicht
+endlichem Wert oder Grenzüberschreitung abbrechen. Freie Fehlwahlen
+zählen, |Abstand|≤1e−12 als ungeklärt berichten. Keine Freigabe.

@@ -1,0 +1,188 @@
+DEC-VERLAESSLICHKEIT-05 | d2af773f-5376-4bb8-bf0c-d5c8a61ac238
+Wie weit trägt die erworbene Richtung?
+
+1  Befund und Annahmen
+Nur R auf den sechs alten Folgen wurde mechanisch gemessen. Abgleich mit
+verlaesslichkeit04/README.txt, analysis.json und complete.json ergibt für
+S 0001111, A 0100110, K 0011010, s 1110000, a 1011001, k 1100101
+81,81,80,83,81,80 Funde. Die fünf Kopienkontakte gehören nicht zum
+Ertrag. Alles Weitere ist exakte bedingte Rechnung nach 02 und 03.
+Insbesondere sind die 122 übrigen Folgen kein zufälliger Kontrollsatz.
+Ihr Ausschluss der sechs gezielt gewählten Fälle beeinträchtigt die
+Symmetrie zwischen den beiden möglichen Fortsetzungen eines Präfixes.
+
+Alle Wörter 0000000 bis 1111111 genau einmal. Das erste Bit ist fair.
+Für Übergang i=1 bis 6 sei d_i gleich +1 bei gleichem Bit, sonst −1.
+Die Außenmodelle ziehen die Übergänge unabhängig. Gleich hat p=1/2
+für Gleichheit, P25 und P75 haben p=1/4 und 3/4. Wechsel hat für die
+ersten drei Übergänge 3/4 und danach unangekündigt 1/4. Kein Parameter
+gelangt ins Feld. Gewicht pro Wort bei Gleich 1, sonst Produkt der
+sechs Faktoren 2−d_i für P25, 2+d_i für P75, beim Wechsel erst plus,
+dann minus. Summe D=2 mal 4 hoch 6. Alt und Neu separat ungewichtet.
+
+2  Nachrechenbare Auszählung
+Jede Stelle ausschließlich aus dem davor liegenden Präfix bewerten.
+R beginnt bei 0, addiert jeden abgeschlossenen Übergang mit sofortiger
+Begrenzung auf ±3. Positiv letzten Status L übernehmen, negativ umkehren,
+null offen. V vorletzter Status, I feste Umkehr von L, H Mehrheit der
+bisherigen Bits, N letzter beobachteter Nachfolger von L. A Konfliktanker
+als feste Erwartung gültig bei hier jeweils wiederhergestellter Gruppe.
+Z Diagonale minus Nebendiagonale der vier Übergangszahlen ohne Begrenzung,
+gleiche Vorzeichenregel. K bezeichnet in den Tabellen die Abkürzung aus
+03, ab drei vorliegenden Zeichen L bei gleichen ersten drei, sonst I.
+Fehlende Vorgänger und Gleichstand offen. Ersatz immer 1. Bit 1 bedeutet
+Gültigkeit des Ankers an 3, Bit 0 Vollbeleg an 1. Die erwartete Handlung
+gilt bedingt auf denselben Differenzfokus, volle Zulassung, hinreichende
+Marge und erfolgreichen Zweitzugriff wie in 04. Keine neuen Feldmessungen.
+
+Für jedes Wort zählt ein richtiger Erstzugriff je Übereinstimmung der
+Handlung mit dem Bit. Dazu kommen 44 Suchfunde, 16 erste Spalte, ein
+Ankerfund, sechs sichere zweite Funde bei Direktwiederholung sowie dort
+ein zusätzlicher Erstfund je Eins unter den ersten sechs Zeichen und
+sieben sichere zweite Prüfzugriffe. Also 74 + Einsen der ersten sechs
++ richtige Erstzugriffe je 353 Kontakte. Die oft verwendete Basis 77
+gilt im Mittel. Bei 0000000 ergibt R mit fünf richtigen Erstwahlen 79,
+bei 1111111 mit sieben 87. Gleiche Korrekturkosten im Paarvergleich.
+
+Spalten von links nach rechts, jeweils gewichtete Summen
+richtig bestimmt | bestimmt | Ersatz richtig | Ersttreffer | Gesamtfunde |
+letzte Wahl richtig | letzte bestimmt | letzte bestimmt richtig.
+Deckung = Spalte 2 / (7D), Qualität = 1. Spalte / 2. Spalte,
+Ersatzanzahl = 7D minus Spalte 2. Für den letzten Test Spalten 6–8
+mit D Gelegenheiten. Erwartete Funde je Pfad = Gesamtfunde / D.
+Betragszeile zeigt richtige/bestimmte R-Urteile vor der Wahl.
+
+Gleich D=128
+R    264    528    184    448  10304     64    128     64
+L    384    768     64    448  10304     64    128     64
+V    320    640    128    448  10304     64    128     64
+I    384    768     64    448  10304     64    128     64
+H    308    616    140    448  10304     64     88     44
+N    258    516    190    448  10304     64    124     62
+A    448    896      0    448  10304     64    128     64
+Z    264    528    184    448  10304     64    128     64
+K    256    512    192    448  10304     64    128     64
+Betrag 1/2/3 152/304 68/136 44/88
+
+P25 D=8192
+R  24568  36160  10592  35160 665944   5720   8192   5720
+L  12288  49152   4096  16384 647168   2048   8192   2048
+V  25600  40960   8192  33792 664576   5120   8192   5120
+I  36864  49152   4096  40960 671744   6144   8192   6144
+H  10884  33744  11800  22684 653468   3500   3920   1364
+N  19462  32776  12284  31746 662530   5114   8168   5102
+A  28672  57344      0  28672 659456   4096   8192   4096
+Z  24568  36160  10592  35160 665944   5720   8192   5720
+K  23552  32768  12288  35840 666624   5888   8192   5888
+Betrag 1/2/3 9800/15680 6764/9632 8004/10848
+
+P75 D=8192
+R  24568  36160  10592  35160 665944   5720   8192   5720
+L  36864  49152   4096  40960 671744   6144   8192   6144
+V  25600  40960   8192  33792 664576   5120   8192   5120
+I  12288  49152   4096  16384 647168   2048   8192   2048
+H  29700  44016   6664  36364 667148   4924   6768   4212
+N  24038  34712  11316  35354 666138   5282   7544   4958
+A  28672  57344      0  28672 659456   4096   8192   4096
+Z  24568  36160  10592  35160 665944   5720   8192   5720
+K  17408  32768  12288  29696 660480   4352   8192   4352
+Betrag 1/2/3 9800/15680 6764/9632 8004/10848
+
+Wechsel D=8192
+R  16840  35008  11168  28008 658792   3624   8192   3624
+L  24576  49152   4096  28672 659456   2048   8192   2048
+V  23552  40960   8192  31744 662528   5120   8192   5120
+I  24576  49152   4096  28672 659456   6144   8192   6144
+H  25324  43760   6792  32116 662900   3620   6512   2780
+N  19362  32984  12180  31542 662326   4958   7544   4634
+A  28672  57344      0  28672 659456   4096   8192   4096
+Z  16840  35008  11168  28008 658792   3624   8192   3624
+K  15872  32768  12288  28160 658944   3840   8192   3840
+Betrag 1/2/3 9464/18496 5300/10144 2076/6368
+
+Alt D=6
+R     16     26      8     24    486      6      6      6
+L     18     36      3     21    483      2      6      2
+V     12     30      6     18    480      4      6      4
+I     18     36      3     21    483      4      6      4
+H      8     26      8     16    478      3      0      0
+N     10     24      9     19    481      4      6      4
+A     21     42      0     21    483      3      6      3
+Z     16     26      8     24    486      6      6      6
+K     16     24      9     25    487      6      6      6
+Betrag 1/2/3 12/16 2/8 2/2
+
+Neu D=122
+R    248    502    176    424   9818     58    122     58
+L    366    732     61    427   9821     62    122     62
+V    308    610    122    430   9824     60    122     60
+I    366    732     61    427   9821     60    122     60
+H    300    590    132    432   9826     61     88     44
+N    248    492    181    429   9823     60    118     58
+A    427    854      0    427   9821     61    122     61
+Z    248    502    176    424   9818     58    122     58
+K    240    488    183    423   9817     58    122     58
+Betrag 1/2/3 140/288 66/128 42/86
+
+
+3  Übertragbarkeit und Nettoschwelle
+Gleich ergibt für jede Präfixregel 1/2 je Wahl, auch bedingt auf jede
+vorab bestimmte Teilmenge mit offenem nächsten Bit. R deckt 528/896,
+davon 264 richtig. 80,5 Funde je Pfad. Die alten +3 gegenüber A werden
+durch −3 auf den übrigen Folgen exakt aufgehoben. Letzte Wahl dort
+58/122 statt 61/122 bei A. K erreicht auf Alt sogar einen Fund mehr
+als R. Eine allgemeine Verbesserung ist damit ausgeschlossen.
+
+Bei konstantem p und fairer Startseite liefert R in beiden gerichteten
+Modellen 81,292 Funde gerundet und 5720/8192 letzte Treffer. Die zum
+Modell passende feste Richtung erreicht 82 und 6144/8192. Die Auswahl
+dieser festen Regel nach Kenntnis von p ist Vorwissen des Auswerters.
+Bei gleich wahrscheinlicher unbekannter stabiler Richtung P25/P75
+erreichen L und I je 80,5. R gewinnt 6488/8192 gegenüber beiden und A,
+1368/8192 gegenüber V. Auch H,N,K liegen im Mischmittel darunter.
+Z bleibt gleichwertig. Bei Anteil q von P75 im stabilen Gemisch schlägt
+R L genau für q < 18776/24576, I für q > 5800/24576. Allgemein zählt
+nur die Masse abweichender Handlungen. Pro solcher Wahl mit bedingter
+R-Trefferchance h ist die Differenz 2h−1. Die gewichtete Summe muss
+positiv sein. Bei Mischung der symmetrischen stabilen Umwelt mit Wechsel
+überwiegt R gegenüber A ab einem stabilen Anteil über 664/7152.
+Das sind Modellbedingungen, keine lokal beobachteten Gütekennungen.
+
+Wechsel kostet R gegenüber A 664/8192 Funde. Bei Betrag 3 bleiben nur
+2076/6368 richtig, weniger als bei 1 oder 2. In stabilen P25/P75
+steigen die Quoten von 62,5 über rund 70,2 auf 73,8 Prozent. Betrag
+misst vergangene Übereinstimmung der Übergänge. Bei bekanntem festem p
+ist die nächste Gleichheitschance stets p, unabhängig vom Betrag.
+Ohne Annahme der Beständigkeit ist er keine kalibrierte Sicherheit.
+
+Sättigung kann vor Wahl sieben erstmals nach vier gleichgerichteten
+Übergängen bereits die Stärke verändert haben. Nach viermal + und
+anschließend − steht etwa +2 statt +3. Bis fünf Übergänge kann kein
+abgeschnittener Überschuss das Vorzeichen oder Offenheit ändern.
+Damit gleiche Entscheidungen wie Z auf allen 128 Wörtern. Frühestens
+nach ++++−−− entsteht 0 statt +1 vor Wahl neun. Ein ebenso gesättigter
+Zähler bleibt stets äquivalent.
+
+4  Trennender Fall und fehlender Zugang
+Ungeprüftes Paar 0011111 und 0011110. Nach 001111 ist R=+3
+(+−+++), L=1. R erwartet 3, K wegen 001 Ort 1. Die erste Fortsetzung
+belohnt R, die zweite K. Vorher kein zugänglicher Unterschied. Diese
+Trennung prüft die Abkürzung, sie trennt R nicht von Z.
+
+Kleinste Ausfallkontrolle mit späterer Richtungswirkung im bestehenden
+Fensterablauf. Erstes bb mit Bit 0, Ersatz 3 verfehlt bei 158.
+Nur den Vollfund an 1 bei 160 in der zweiten Außenfolge entfallen
+lassen. Bis dahin identische Wahl. Regulär L=0, im Ausfall L offen.
+Die erneute Suche verwirft die offene Vormerkung. Beim zweiten bb
+mit Ziel 3 ist die reguläre Zelle schon belegt und wird bei 176
+korrigiert. Im Ausfall ist sie neu, der Anker trifft bei 174 und
+erzeugt erst jetzt L=1. Somit kann der zusätzliche Ersttreffer den
+Ausfall ausgleichen. Keinesfalls das fehlende Bit als 0 einsetzen.
+Nächstes cb mit Ziel 3 bestätigt in beiden bei 190. Nun stehen bei
+gleichem L=1 die Summen −1 und +1. Nach direkter Wiederholung von cb
+erwartet die nächste neue Kombination db bei 222 Ort 1 bzw. 3.
+Ziel 1 oder 3 vorab kreuzen. Ein entfernter Zugang, zwei vergleichbare
+Abschlüsse für die Richtung und eine spätere Wahl genügen. Ertrag bis
+222 getrennt ausweisen, da ein Ausfall die Bedeutung der Wiederholung
+ändert. Das Feld sieht nur eigene Leere, keinen Ausfallgrund. Diese
+Gegenprobe ist eine bedingte Vorhersage ohne Ausführung oder Buchung.

@@ -1,0 +1,30 @@
+17.12.2026 | Projektleitung MCM KI
+DEC-MERKMALSVERKNUEPFUNG-10-EINMAL
+Workflow 189ae105-01ce-442c-b504-bcdc8193c581, Lauf 2db1e0e4-e302-47dd-8d50-1a3dae8aaca9
+Prüfbericht 001794e1-4591-472f-b7e4-6859b6e573b7, Grundlage MERKMAL09_PLAN.txt und merkmal09/complete.json.
+
+Einmalige Budgetentscheidung für die neue Hauptuntersuchung. Kein bisheriger
+Eintrag oder Verbrauch für merkmal10 im Projektbestand gefunden. Bisher
+keine Hauptfreigabe. Der Techniktest 09 (5760 Integrationen, 120 s,
+256 MiB) ist verbraucht und bleibt unverändert. Keine Umbuchung daraus.
+Neuer eigener Belegrahmen workspace/docs/merkmal10/ von 0 auf 805306368 Byte
+(768 MiB), einschließlich Manifest, Verbrauch, temporärer Dateien, Messdaten,
+Auswertung und Abschluss. Dies ist die einmalige Buchung. Im Manifest
+nur referenzieren. Keine Änderung fremder Budgets oder Geldfreigabe.
+1161031 Byte Testrohdaten mal 480 ergeben 557294880 Byte. Reserve für
+variable Zeilenlängen, Metadaten und Prüfbelege. Freier Platz vor Entscheidung
+229904171008 Byte. Vor Start erneut prüfen. Schreibgrenze vor jedem
+Schreibblock einschließlich Abschlussreserve sichern.
+
+Ein Hauptlauf mit 800 Verläufen, 2880 Armverläufen, 2764800 Integrationen.
+4200 s Prozesslaufzeit (4190 s intern), 256 MiB Prozessspitze, ein serieller
+Worker, ein Rechenthread. Hochrechnung 2684 s intern aus 5,592 s mal 480.
+Messpunkte nach jeder Integration und jedem Arm sowie im Abschluss. Keine
+lückenlose Garantie zwischen Messpunkten oder für den Prozessauslauf.
+Vor Ziehung exklusive Verbrauchsmarke. Bei Vorverbrauch kein Start.
+Abbruch ohne Ersatz bei Grenz- oder Vertragsverletzung, unerlaubtem Zugriff,
+unvollständiger oder doppelter Zuordnung, ungültigen Zahlen, negativen
+Ressourcen, Bilanzrest über 1e-12 oder Integritätsfehler. Teilstände erhalten,
+Gesamtaussage sperren. Keine Zwischenentscheidung oder Nachziehung.
+Die acht primären Vergleiche gelten nur für das vorregistrierte Modell.
+Keine Architekturübernahme. Keine weiteren Versuche mit dieser Entscheidung.

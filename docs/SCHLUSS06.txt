@@ -1,0 +1,133 @@
+DEC-SCHLUSSFOLGERUNGEN-06 | 40cdc557-4784-4f5e-be64-8217eb6a9796
+17.12.2026 | Analytische Entscheidung
+
+1. Scharfe Grenze
+Binäre nicht maskierte Zeichen derselben Szene. Feste Bezugsrichtungen
+a,b für XY,XZ, damit ab für YZ. Fehler I=[XY≠a], J=[XZ≠b],
+K=[YZ≠ab]. Alle Wahrscheinlichkeiten müssen dieselbe Grundgesamtheit
+betreffen, für die nächste Wahl ggf. bedingt auf denselben Kontext,
+einschließlich sichtbarem Zeichen. In 01 ist das Zeichen fair unabhängig
+von den Paritäten. Getrennt nach verschiedenen sichtbaren Merkmalen
+selektierte Quoten darf man nicht ohne diese Brücke kombinieren.
+
+K=I xor J. Für Fehlerquoten x,y,z sind die einzigen möglichen Massen
+(I,J,K) 000,110,101,011 in dieser Reihenfolge
+1-(x+y+z)/2, (x+y-z)/2, (x+z-y)/2, (y+z-x)/2.
+Nichtnegativität verlangt alle drei Dreiecksungleichungen und Summe
+höchstens 2. Hinreichend und scharf für Paritätsdaten allein, denn
+man kann jede solche Mischung mit fairem X, Y=aX(-1)^I, Z=bX(-1)^J
+realisieren. Bei anderen bekannten Zeichenrändern ggf. weiter einengen.
+Bei drei unabhängig gewählten Referenzen mit Produkt -1 vor Anwendung
+eine Richtung komplementieren. Insbesondere zyklisch für jede Kante
+|x-y| ≤ z ≤ min(x+y,2-x-y). Für Zuverlässigkeiten p=1-x,q=1-y
+ist P(YZ=ab) in [|p+q-1|,1-|p-q|].
+
+Die Verkettung ist strikt besser als Zufall genau dann garantiert,
+wenn die Untergrenze >.5 ist. Für mehrheitlich richtige Teilrichtungen
+also p+q>1.5. Gegenrichtung sicher besser bei |p-q|>.5. Bei Berührung
+von .5 keine strikte Garantie, bei Einschluss ist Enthaltung als
+Unsicherheitsausgabe begründet. Falls zwingend gewählt werden muss,
+garantiert gleichverteilte Wahl im Erwartungswert .5 Richtungsquote.
+Der bestehende phasenfeste Ersatz ist nicht in jedem Kontext fair.
+Keine zusätzliche Messung folgt aus einer Enthaltung.
+
+Beispiele p=.9,q=.8 liefern [.7,.9], unabhängig .74. Bei .75,.75
+ist .5 möglich. Bei .7,.7 liefern A/B/N aus 01/02 1/.4/.5 trotz
+gleicher Teilquoten. Unabhängigkeit ergäbe stets pq+(1-p)(1-q)=.58.
+Bei .9,.2 ergibt sich [.1,.3]. Die einfache Produktregel trägt keine
+Untergrenze mit sich. Unter p,q≥.5 wählt auch die Unabhängigkeitsregel
+bei strikten Mehrheiten dieselbe Richtung. Sie kann zu sicher sein.
+
+2. Dritte Messreihe und Widerspruch
+Für simultan gültige Fehlerintervalle [l_i,u_i] schneide den Quader
+mit obigem Tetraeder. Exakte Projektion auf z (zyklisch ebenso x,y)
+L=max(l_z,0,l_x-u_y,l_y-u_x), U=min(u_z,1,u_x+u_y,2-l_x-l_y).
+Die Extremwerte folgen aus minimalem Abstand der ersten beiden Intervalle
+und Abstand ihrer Summenmenge von 1. Konvexität füllt alle Zwischenwerte.
+L>U bedeutet keine gemeinsame Lösung. Leere Evidenz als [0,1] führen.
+Beispiel x,y je [.05,.15] erlauben z von 0 bis .30. Reale z-Daten
+[.12,.18] verengen, [.4,.6] widersprechen. Auch zwei Teilintervalle
+[.25,.35] plus z in [.55,.65] erzwingen Gegenrichtung, obwohl
+Verkettung positiv ist. Die direkte YZ-Evidenz alleine genügt dann
+bereits für diese Umkehr. Umgekehrt bei schwacher direkter Evidenz
+[.2,.8] und den ersten starken Teilintervallen bleibt [.2,.3].
+Hier hilft die Verkettung schon ohne YZ-Erinnerung. Der Schnitt zweier
+Intervalle, die beide .5 enthalten, kann .5 niemals entfernen.
+
+Bei bekannten drei Quoten ist die gemeinsame Fehlerverteilung bestimmt,
+nicht die Ursache eines einzelnen Fehlers. K=1 lässt 101 und 011 zu.
+Bei z>0 ist P(I=1|K=1)=(x+z-y)/(2z), eindeutig nur bei verschwindender
+Alternativmasse. Bei x=y=.3,z=.6 je zur Hälfte. Selbst K=0 kann zwei
+Fehler verdecken. Eine leere Schnittmenge kann auch durch Stichproben-
+fehler, Selektion, Kontextwechsel oder Messfehler entstehen. Kein Grund
+für gezieltes Überschreiben eines Pfads. Für Einzelzuordnung fehlt bei
+realem YZ das gleichzeitige X. Ein weiterer direkter Kontakt in neuer
+Szene klärt den früheren Einzelfall nicht. Ein dritter Wert derselben
+Szene ist im bestehenden 4+2-Kreis nicht zulässig.
+
+3. Was der Messweg trägt
+Kleinste zusätzliche Information für die Verteilung ist ein angebotener
+YZ- oder ZY-Kontakt mit vorhandenem erstem Zeichen und verbindlicher
+zweiter Adresse. Man kann den Paarweg nicht frei wählen. Eine vollständige
+Messung liefert eine Parität, kein allgemeines Mehrheitszertifikat.
+Gegenzeichen schließt perfektes ab aus. Gültige Null zählt als Versuch
+der tatsächlich geprüften Richtung, nie als beobachtetes Gegenteil.
+Bei gleicher unbekannter Verfügbarkeit s>0, stationären Szenen und
+beiden Richtungen mit ausreichender Unterstützung gelten Trefferchancen
+t+=s(1-z), t-=sz relativ zu ab. Dann z=t-/(t++t-). Bei unbekannten
+richtungsspezifischen Verfügbarkeiten bleibt t-≤z≤1-t+ ohne weitere
+Struktur. Die Messwahl richtet sich dann nach Trefferchancen, nicht
+zwangsläufig nach Paritätsmehrheit. Fehlendes erstes Merkmal, ungewählte
+Adresse und falscher Ort liefern keinen solchen Paritätsversuch.
+
+Fokus-Erfolge allein bevorzugen die eigene Wahl. Weder Bindungsstärke
+noch letzte vollständige Paarrelation sind repräsentative Quoten. Unter
+den fairen frischen Bedingungen 04 liefert die reguläre Suche an beiden
+Orten bei physisch fester Adresse ein unverzerrtes Erfolgszeichen je
+Paarart, auch rückwärts gelesen. Das benötigt symmetrische Verfügbarkeit,
+unabhängige Maskierung und keine phasenabhängige Fehlerstruktur.
+Kein Schluss aus intern erzeugtem X, keine Aktualisierung durch Prognosen.
+Bestehende Suchsumme allein enthält keine Stichprobengröße. Eine externe
+Diagnose bräuchte je Paar Anzahl und positive Bestätigungen, sechs kleine
+Zähler je Ort (12 Byte bei 16 Bit), ohne Eingriff in die Feldbilanz.
+
+Beispiel simultaner Unsicherheit je Verlauf und Ort, nicht über alle
+Verläufe. Für jede feste Plusreferenz exakte zweiseitige Binomialgrenzen
+wie 04, je Schwanz .025/3 für drei Paare zu festem Endzeitpunkt bei
+nichtinformativer Anzahl. Bei laufendem Blick je Schwanz .025/(3×80)
+für alle positiven Suchumfänge, leer [0,1]. Komplementierung bei
+Richtungswechsel symmetrisch. Kein Unabhängigkeitsbedarf zwischen
+Intervallen, wohl aber repräsentative unabhängige Szenen innerhalb der
+Stichprobe. Keine Garantie unter Drift. Bei m ausnahmslos gleichen
+Erfolgen ist die untere Grenze alpha^(1/m). Bei gleich großen perfekten
+Teilstichproben werden je 17 bzw. 32 Erfolge für >.75 benötigt.
+Das ist eine Schranke dieses Verfahrens, kein universelles Minimum.
+Bei m=9 sogar perfekt nur .587 bzw. .361. Erwartet werden je Paar
+80×(1/3)×.9×.75×.5=9. Die B-Teilquoten .7 verfehlen die strikte
+Bedingung selbst bei unendlicher Genauigkeit.
+
+4. Entscheidung und Beleggrenze
+SCHLUSS01,02,04 und schluss05/README, secondary.json (calibration)
+geben für A/B/N 2383/11618/2383 sichtbare indirekte Prognosen,
+250/1175/234 ohne Sucherfolg im Vorzustand. Mittlere punktweise
+YZ-Intervallbreite .616/.779/.786, Brier .026/.316/.337. Das sind
+wiederholte Kontakte. Die Tabelle enthält keine gemeinsamen zeitgleichen
+Suchintervalle für alle drei Kanten. Keine empirische Zahl gesicherter
+Dreiecke daraus abgeleitet. Runde 05 zeigt praktische Gleichwertigkeit
+der Suchsumme mit letzter und mehrheitlicher Paarerinnerung in B.
+
+Ein Nutzen ist denkbar, wenn starke Teilbeziehungen bei fehlender oder
+irreführender direkter Erinnerung deren Wahl verbessern und in anderen
+Kontexten echte YZ-Daten eine schwache Verkettung korrigieren. Für gleiche
+Verfügbarkeit ist bei unterer Zuverlässigkeit .7 der Mindestabstand
+zur Gegenwahl .4s, aber gegenüber gleich wählender Verkettung null.
+Der Schnitt liefert Konsistenzprüfung und Grenzen, keine dritte unabhängige
+Stimme. In A/B/N fehlen starke Teilquoten. Keine neue Serie allein
+für diese Regel empfohlen. Kleinster nächster Entscheid wäre zunächst
+eine rein externe Zählung aus vorhandenen Kontaktprotokollen, wie oft
+vor dem Zugriff eine abgesicherte Richtung überhaupt eine andere
+Fokusadresse als beide einfachen Auslesen nahelegt. Bei reinen Intervall-
+schnitten muss mindestens eine der beiden Intervallquellen die Richtung
+bereits tragen. Getrennt Abdeckung, Widersprüche und mögliche unmittelbare
+Treffer prüfen. Erst ein eigener geschlossener Vergleich könnte künftigen
+Mehrertrag belegen. Keine neue Ausführung, Ziehung oder Feldänderung.

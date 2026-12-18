@@ -1,0 +1,66 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-27-EINMAL
+Workflow 44058aac-4622-479f-ab3b-db38a79901ee
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte vollständige Kreuzung gemäß AUSWAHL26.txt.
+24 verbraucht, 25 und 26 analytisch. Keine Buchung oder Ausführung
+für 27 gefunden. Einmalige Buchung workspace/docs/auswahl27 von 0 auf
+20971520 Byte inklusive temporärer Dateien und 2 MiB Abschlussreserve.
+24 benötigte ca. 4,83 MB für 1523 Kontakte. Hier 3098 mit Prüfnachweis
+der Verzweigung und vier Leseregeln. Frei 228444848128 Byte, vor
+Start und Schreibblöcken prüfen. Nur referenzieren.
+
+Ziel: Verhindert lokale Sperrung eine weitere Fehlübertragung und
+erhält sie zugleich einen nützlichen Zugriff in der intakten Gruppe?
+Vier eigene Arme gemäß 26 Abschnitte 2–4: selektiv, global, fester
+erster Anker, Einzelzellen. Je C,D-Kombination und Arm eigener Start
+ab leerem Ring. Die beiden Testreihenfolgen sind bis einschließlich
+128 identisch. Diesen Präfix je Arm und C,D einmal real messen,
+danach vollständigen Zustand vor 129 getrennt kopieren und beide
+Folgen 129–160 mit eigener Sicht fortführen. Keine gemeinsame Messung
+zwischen Verfahren. Präfixgleichheit vorab sicherstellen. Keine Kopie
+als unabhängige Wiederholung zählen. Keine weiteren Varianten laufen.
+
+Unveränderter 4+2-Sensor, Suchphasen, Zweierfenster, Vorrang direkter
+Zellen, Prüfbit, Last, Zulassung und Differenzfokus wie 23/24 mit
+fünf gleich behandelten Beträgen. Keine Welt-, Gruppen-, Termin-,
+Reihenfolge- oder Zielinformation im Lernpfad. Online-Spalten.
+Nur eigene freie Vollfunde schreiben Evidenz. Kein gemeinsames Modul ändern.
+
+Primär je Arm acht vollständige Verlaufserträge einschließlich Erwerb
+und Leerstellen, Nenner 1288. Prognose selektiv 276, global und fest
+je 268, Einzelzellen 276. Strikten Gewinn je Pfad separat prüfen.
+126 Fehlzugriff ohne Sperre in den übertragenden Armen, Widerspruch
+erst bei 128. Bei 142 selektiv 8/8 gegen je 4/8 erwartet. 144,158,160
+getrennt, kein zweiter unabhängiger Ersttransfer. Konfliktgruppe,
+intakte Gruppe, offene Zellen und tatsächliche Lesewege, Rohwerte,
+Prüfbit, Angebote, Zulassung, Mittel, Kanten, Delta, Gradienten,
+Phase, Scores, Abstand, Ort und Treffer sichern.
+
+Selektiv C+,D+, db zuerst. Exakt die sechs isolierten Kopien nach
+Abschnitt 6. Nur beim Schreiben 141 Sperre mit ab überbrücken bzw.
+157 intakten gemeinsamen Zugriff entziehen. Erwartet 142 Ort 3 statt
+1 bzw. 158 Ort 1 statt 3. Je sofortiger Rücktausch reproduziert
+Original, später Eingriff vor Wahl bei erhaltenen Kanten wirkungslos.
+Prüfbit, direkte Belege und übrige Ausgangsgrößen konstant. Zulassung
+eins, min G>0,01, relative Spreizung <0,01 und Abstände über 1e-12
+prüfen. Keine Kausalaussage bei unklarer Marge oder Ausgangsdifferenz.
+Kopien separat bilanzieren. Lokale Ausnahme und Ausfall nur analytisch
+gemäß Abschnitt 5. Ankertabelle mit Konfliktprüfung, jüngsten Anker
+und Gleichheitsabkürzung ausweisen. Keine Überlegenheit aus Gleichstand
+oder Behauptung über freie Kategorienbildung.
+
+Neue Grenzen ab null: 16×129 + 32×32 + 10 = 3098 tatsächlich berechnete
+Kontakte, 9294 Integrationen. 24 brauchte 6,248 s für 1523 Kontakte.
+Wie dort 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vorab ohne Integration Matrix, Sensor, Phasen, Präfixe, Kopien,
+Leseregeln und JSON prüfen. Kein Start bei Vorverbrauch, unklarer
+Zuordnung oder Vorprüffehler. Quellhashes und exklusive Verbrauchsmarke
+vor erster Integration, Messende vor Auswertung sichern. Bei Leck,
+Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-, Integritäts-
+oder Grenzfehler, negativer Ressource, nicht endlichen Werten oder
+Bilanzrest über 1e-12 abbrechen und Teilstände bewahren. Abweichende
+Prognosen erhalten. Keine Nachjustierung, Wiederholung, Nachziehung
+oder Architekturübernahme.

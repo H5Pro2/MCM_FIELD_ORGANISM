@@ -1,0 +1,15 @@
+DEC-GRUPPIERUNG-17-EINMAL | 8ad9b3fb-a6de-4d72-baf7-6fd690eaa92e
+Nur Referenz GRUPPIERUNG17_ENTSCHEIDUNG. 16 Abschnitt 4, k=1.
+Sechs Präfixe je 12 Vergleichszeilen inklusive L und neun Prüfzustände.
+120 Endangebote. 4+2, aktiv 20 Inhaltsbits und 3 Mengenbits.
+Prognose vor jedem T, eine volle Messung je Suchdoppel. Nach f und r
+genau a,b, nach E und R a, nach W b, L offen an x. Je Ort 48 feste
+Treffer, 12 offen, sechs Ersatz, keine falsche feste Endantwort.
+Vergleiche aus 16 Abschnitt 3 passiv. Je Präfix 18/20 gegen 17 bei
+Sofortwahl und Reset. Häufigkeiten bedingt ausweisen.
+Maximal 30816 Integrationen, ein Worker und Rechenthread, 85 intern
+von 90 s, 256 MiB Spitze, 8 MiB inkl. 1 Reserve. Messpunkte je
+Integration, Zweig und Abschluss, Auslauf und Zwischenräume unsicher.
+Bei Leck, Fehlort, Pflichtlücke, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlich, negativ oder Rest über
+1e-12 Abbruch ohne Ersatz. Teilstände bewahren. Keine Nachziehung.

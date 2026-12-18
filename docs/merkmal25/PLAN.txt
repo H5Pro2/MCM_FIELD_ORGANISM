@@ -1,0 +1,31 @@
+DEC-MERKMALSVERKNUEPFUNG-25-EINMAL | a0cb6bbf-7f52-4391-87d3-3cf02ae46cd5
+Vorab gemäß merkmal24/README §4, MERKMAL19_PLAN und bestehender
+Buchung MERKMAL25_ENTSCHEIDUNG. Kein Vorverbrauch gefunden.
+Domäne MV25-a0cb6bbf-v1, Schlüssel S/W,j,a,b,E,n wie 19. n=0/1
+und 2/3 je ein Paar je Schicht. Je Folge 320 Gelegenheiten ab leerem
+Zustand. Basis link, warn erste reguläre Prüfung ab k0 nach 23, rank
+einziger Sollrang aus Partner-warn. Rang ab 1 zählt direkten Fokus mit
+erstem Wert und Prognose. Keine Ersatzprüfung. Sonst gleiche eigene
+Messung, 4+2, Suchphase unverändert. Kein Erwerb über YZ. Keine
+Rückführung analytischer Auswertung, nur Rang an Partner. Nach Eingriff
+Warnlogik stillgelegt. Erreichbarkeit, lokale Stufen, Entscheidung vor
+Zugriff und Übereinstimmung mit Basis bis Eingriff prüfen.
+
+Entscheidung über 320 je Welt. W warn strikt mehr echte zweite Werte
+als beide und mehr indirekte als link. S Verlust gegen link <64.
+Sonst Ende. Prüfzahlen separat. Paar als Einheit, keine Inferenz.
+Pro Arm direkte/indirekte Treffer k0–63 und k64–319. Gegen Basis je
+Eingriff Sofort-, danach Bruttogewinne und -verluste. Warn gegen rank
+zusätzlich beide Prüfzeitpunkte und spätere Abschnitte trennen.
+W-Wechsel ab k0 bis vor Folgewechsel oder Ende. Vorab passend getrennt,
+erste richtige Nachorientierung und erste passende volle E-Messung.
+F-Erhalt, Wiederkehr und Fehlumschaltung am Prüfkontakt gegen aktuelle
+latente Relation, Wiederherstellung bis nächster Pfadwechsel oder Ende.
+Keine Deutung externer Marker als Auswahlinformation.
+
+64 Paare × 2 × 3 × 320 × 3 = 368640 inkl. passiv. Armweise Ausgabe,
+Rücklesen, SHA256, kein Ersatz. Ein Worker/Rechenthread. 590 s intern
+von 600, Peak 256 MiB, 32 MiB inkl. 2 MiB Reserve. Platz je Schreibblock,
+Zeit/Peak nach Integration, Arm und Abschluss. Zwischenpunkte und Auslauf
+unsicher. Abbruch bei Vertrags-, Zugriffs-, Zuordnungs-, Integritäts-,
+Budgetfehler, nicht endlich, negativ oder Bilanzrest >1e-12.

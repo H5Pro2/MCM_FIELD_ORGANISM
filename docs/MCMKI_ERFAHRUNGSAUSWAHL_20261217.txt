@@ -1,0 +1,85 @@
+Wie entscheidet das Feld, welche Erfahrungen es verknüpft?
+Nutzerentscheidung vom 17.12.2026 | Vorbereitung vor manuellem Start
+
+Der Nutzer startet den Workflow selbst. Erst dann bis zu 30 neue Runden
+für diese Frage. Maßgeblich ist der neue Laufzähler. Die abgeschlossenen
+30 Runden zur Erfahrungsgruppierung bleiben getrennt. Diese Notiz löst
+keine Zustellung aus und gibt keinen Versuch frei.
+
+Ausgangspunkt
+MCMKI_ERFAHRUNGSGRUPPIERUNG_BILANZ_20261217.txt und
+gruppierung30/README.txt, analysis.json und complete.json.
+Erworbene frühere Information ermöglichte je Ort 128/128 feste Treffer
+gegenüber 64/128 bei einer festen Wahl allein aus der zweiten Lernphase.
+Ein Bit mit passendem Vorwissen genügte. Quellen, Ränge, Vergleich und
+Angebotsfolge waren vorgegeben. Die Wahl der zu prüfenden Beziehungen
+in einem fortlaufenden Strom ist weiterhin offen. Siehe auch die
+Fehlverknüpfungen in gruppierung10, die Prüfwahl in gruppierung20 und
+die Kosten der Anpassung in gruppierung26, jeweils README.txt.
+
+Leitfrage und Nachweis
+Welche zeitlich getrennten Beobachtungen behandelt das Feld aus seiner
+eigenen Vorgeschichte heraus als zusammengehörig? Kann es zwischen
+konkurrierenden Beziehungen auswählen, unergiebige lösen und sich bei
+unbekannten Wechseln neu orientieren? Wann verbessert das die nächste
+tatsächliche Wahrnehmung im Verhältnis zum gesamten Messaufwand?
+
+Getrennt ausweisen, wer mögliche Beziehungen überhaupt erzeugt, wer
+aus ihnen auswählt und wie sie später genutzt werden. Eine vorgegebene
+Kandidatenliste prüft nur die Auswahl innerhalb dieser Liste. Eine
+programmierte Vergleichsoperation bleibt als Vorgabe kenntlich. Für
+einen besonderen Feldbeitrag muss eine gezielte Änderung der relevanten
+Nachwirkung bei sonst gleichem Zugang eine vorab benannte Entscheidung
+verändern. Ein passiv ausgelesenes Muster allein genügt dafür nicht.
+
+Erster Schritt nach zugeordnetem Start | DEC-AUSWAHL-01
+Nur analytisch. Vom tatsächlichen Messweg ausgehend zwei fortlaufende
+Geschichten entwerfen. Mindestens zwei zeitlich verschränkte Verläufe
+konkurrieren um begrenzte Aufmerksamkeit. Bei gleichem aktuellem Eingang,
+gleichen Einzelhäufigkeiten und möglichst identischer jüngster Folge
+soll jeweils eine andere frühere Beobachtung die ergiebigere Messwahl
+vorhersagen. Benenne die vor der Wahl zugängliche trennende Information
+und den frühesten Zeitpunkt, an dem sie erworben werden kann. Konstruiere
+auch den Grenzfall ohne diese Information. Prüfe, ob die entscheidenden
+Messungen unter dem bestehenden 4+2-Zugang überhaupt erreichbar sind.
+
+Keine markierten Erwerbsabschnitte, vorbestimmte Vergleichsfolge,
+Episodenkennung, Rücksetzung beim Wechsel, Lösungsvorgabe oder Information
+aus der Zukunft. Prüfen, ob Position, Richtung, Erstzeichen, Takt, Lücken,
+Sichtbarkeit oder Reihenfolge die Lösung verraten. Quellenzeit, Rechentakt
+und innere Entwicklung trennen. Eigene Prognosen und fehlende Werte sind
+keine neuen äußeren Belege. Prüfkenntnis bleibt außerhalb des Feldes.
+
+Erwartet wird nach Start eine knappe Herleitung in docs/AUSWAHL01.txt
+mit Vorhersagen, einfachster Gegenerklärung, Informationsgrenze und
+kleinster trennender Gegenprobe oder einem begründeten Ausschluss.
+Keine Implementierung, Feldintegration oder Budgetbuchung im ersten Schritt.
+
+Entscheidungen für den weiteren Verlauf
+Gegen zeitliche Nähe, bloßen Nachhall, feste oder wechselnde Abfrage
+und eine einfache gelernte Tabelle bei gleichem Messzugang und gleichem
+Speicherrahmen prüfen. Zusätzliche Zustände und Vorwissen offenlegen.
+Kontrollen mit anderer Messwahl brauchen eigene Folgezustände. Passive
+Rechnungen getrennt ausweisen. Keine Kopie als unabhängige Wiederholung.
+Vor einem Versuch Vergleich, Prüfbedingungen und Abbruch festlegen.
+Neue Reihenfolgen, Abstände und unangekündigte Wechsel zurückhalten.
+
+Primär reale richtige Detailzugriffe je gleicher Zahl von Gelegenheiten
+über den gesamten Verlauf einschließlich Erwerb und Umstellung vergleichen.
+Unmittelbare, spätere und Ersatztreffer, falsche Festlegungen, Enthaltungen,
+verlorene Gelegenheiten und Korrekturdauer getrennt nennen. Bei Gleichstand
+mit einfacheren Verfahren die Aussage begrenzen. Auch eine nachgewiesene
+Informationsgrenze oder eine widerlegte Abkürzung kann die Frage klären.
+
+Organisation und Ende
+Jeweils nur einen offenen Entwicklungsauftrag über den Workflow. Prüfung
+nach je drei Ergebnissen wie bisher. Nach jedem Befund die stärkste offene
+Erklärung, Erkenntnisgewinn, Kosten und Restzähler abwägen. Bei fehlender
+Trennwirkung den Ansatz innerhalb der Leitfrage ändern. Keine Füllrunden.
+Vor neuen Einmalläufen Zuordnung, vorhandene Buchungen und Verbrauch prüfen.
+Jeweils gesonderte Entscheidung mit ID, Grenzen, Abbruch und Nachweisen.
+Frühere Einmalversuche bleiben verbraucht. Keine automatische Übernahme.
+Projektregeln und Schutzgrenzen bleiben bestehen. Bei klarer Antwort,
+fehlendem sinnvollem Anschluss, erforderlicher Nutzerentscheidung oder
+spätestens am Laufende Bilanz mit Belegen, Aufwand, offenen Grenzen und
+Empfehlung vorlegen. Auf Rückmeldung warten. Keine automatische Verlängerung.

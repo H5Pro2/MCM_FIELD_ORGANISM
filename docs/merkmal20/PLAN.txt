@@ -1,0 +1,38 @@
+DEC-MERKMALSVERKNUEPFUNG-20-TECHNIK | c5d86957-b801-4a82-a6be-aff9e9eca1af
+MERKMAL19_PLAN und bestehende Buchung MERKMAL20_ENTSCHEIDUNG referenziert.
+Vorab 229356388352 Byte frei, kein Vorverbrauch. Keine Hauptdomäne.
+Vier feste Folgen n=0..3, j=1+2(n mod 2), E=n div 2 (XY,XZ).
+a bei geradem n negativ, b bei E=0 negativ. E kippt vor k=80,83,147,
+229,318. XY,YX,XZ,ZX,YZ,ZY zyklisch mit Index (k+k div 7+n) mod 6.
+X=(-1)^(n+k+k div 5), Abweichungen Y wenn (k+n)%13=3, Z wenn
+(k+2n)%17=7. Null im ersten Slot bei (k+n)%11=0, im zweiten bei
+(k+n)%5=1, beide bei k100. Vollständige Folgen vor Verbrauch in cases.
+Alle sieben Verfahren aus 19 je Folge ab leerem Zustand, keine
+Präfixteilung. 64+256 Gelegenheiten. 4*7*320*3=26880 inkl. passiv.
+Auswertung gemäß 19. Unterbrechung der Nachbeobachtung vor nächstem
+Wechsel. Zeit 0 bei richtiger Auslese nach erstem Detailkontakt.
+Wiederkehr wenn Zustand schon früher auftrat. Erste richtige indirekte
+Fokuswahl erfordert echte passende Prognose und tatsächlichen Treffer.
+
+Statisch hint, advance und sensor aus 18 abgeglichen. Eigene Wahl,
+commit vor get, keine Umweltmarker im Decoder. Ortskontrast auch YZ,
+Paarerwerb nur bei echten direkten Werten in beiden Richtungen. Prüfe
+explizite Leiter, Salden, korrekte Slotfolge, endliche Werte, getrennte
+Arme, komprimierte Rücklese und erneute Auswertung ohne Integration.
+TECH20 allein, 64 Prüfpositionen pro S,W,N, unabhängige Hexprüfung
+und SHA-Präfix 3ce4caeb56253675 für TECH20|T|3|-1|1|XY|0|0|pair|0.
+Regeltests leere, kurze, widersprechende, gleichstarke Historien,
+gap mit Abstand vier/sechs. Künstliche 16×18 Messpaare mit gemeinsam
+variierender Grundquote, Differenzen ±(Schichtparität+(-1)^n)/128.
+Erwartung ±50/128 Punkte, SE 100/(128 sqrt(272)), Faktor 3,30.
+Zusätzlich konstante Differenz und 15 Abweichungen offen. ±1 strikt,
+kurze ungelöste Episode und Wiederkehr mit zwei richtigen Zuständen.
+Keinerlei Leistungsinterpretation.
+
+Exklusive Marke und Hashes vor Tests, ein Worker/Thread, 115 s intern
+von 120, Peak unter 256 MiB, 8 MiB inkl. 1 MiB Reserve, Prüfung je
+Schreibblock, Integration, Arm und Abschluss. Keine lückenlose Garantie
+zwischen Messpunkten oder beim Auslauf. Abbruch ohne Ersatz bei Zugriff-,
+Vertrags-, Integritäts-, Budgetfehler, nicht endlich, negativ oder
+Bilanzrest über 1e-12. Hauptprognose aus Gesamtkosten je Armgelegenheit
+und komprimierten Bytes samt Auswertung pro Arm, getrennte Reserve.

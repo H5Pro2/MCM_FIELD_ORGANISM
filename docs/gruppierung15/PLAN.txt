@@ -1,0 +1,17 @@
+DEC-GRUPPIERUNG-15-EINMAL | 6c83fe75-072f-48f2-81a2-a1eeb5f787ea
+Nur Referenz GRUPPIERUNG15_ENTSCHEIDUNG. Kreuzung aus 14, keine
+zusätzlichen Leerstellen nach jüngstem A. Je Ort 3 Präfixe,
+4 volle Updates auf 4e_d, je 32 Zweige mit zwei Endzeichen.
+Aktiv lokale Summenregel mit Kompatibilitätsschutz, 35 Bit je Ort.
+Soll 192 feste reale Treffer je Ort inklusive 64 Konflikten.
+B/C 32 Rangwechsel, 16 Adresswechsel vor Spiegelung. Kontrollen
+gemäß 14 Abschnitt 3, 64 Nähe, 72 Mehrheit, 80 ohne Zuordnung,
+96 Diagnose mit Auslese, Übergangstabelle und direkte plus inverse
+Tripel. Passiv zusätzlich Rang- und Inhaltspaare sowie B/C-Tausch.
+4+2, maximal 57888 Integrationen, 115 intern von 120 s, ein Worker
+und Rechenthread, 256 MiB Spitze, 16 MiB einschließlich 2 Reserve.
+Kontrollen je Integration, Zweig und Abschluss. Zwischenpunkte und
+Auslauf unsicher. Bei Leck, Fehlort, Pflichtlücke, Zusatzmessung,
+Vertrags-, Kopier-, Integritäts- oder Grenzfehler, nicht endlich,
+negativer Ressource oder Bilanzrest über 1e-12 Abbruch ohne Ersatz.
+Teilstände bewahren. Keine Nachziehung.

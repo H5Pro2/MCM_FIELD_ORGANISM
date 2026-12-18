@@ -1,0 +1,53 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-15-EINMAL
+Workflow 42a5f444-2448-4b3e-a3c9-263ed9d8c7be
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG14 Abschnitte 1–4
+
+Einmalige Buchung workspace/docs/gruppierung15 von 0 auf 16777216 Byte
+inklusive temporärer Dateien und 2 MiB Abschlussreserve für 192 Zweige
+mit Messprotokollen und Zustandssiegeln. Keine frühere Buchung oder
+Ausführung für 15 gefunden. Frei 230520328192 Byte, vor Start und
+Schreibblöcken prüfen. Nur referenzieren. 12 verbraucht (9648
+Integrationen, 60 s, 256 MiB, 8 MiB). 13 und 14 nur analytisch.
+Keine Umbuchung. Isolierter Forschungscode im bisherigen Rahmen.
+
+Einmal die Kreuzung aus 14. Bei beiden Testverläufen dieselben vier
+und acht Leerstellen vor den älteren A. Die vier zusätzlichen Leerstellen
+nach jüngstem A bei −− entfallen, damit die Pause keine Abfrage verrät.
+Zwei Orte × drei Gesetze, je vier Erwerbszeilen. Pro versiegeltem Präfix
+32 getrennte Fortsetzungen, je zwei isolierte erste Endzeichen, kein
+Rückfluss. Kopien nicht als unabhängige Wiederholungen zählen.
+Sensor 4+2 und Suchzugang wie 14. Aktiv nur lokale Gewichtung mit
+höchstens 35 persistenten logischen Zusatzbits je Ort. Kein Zugriff
+auf Plan, Welt, Positionsindex oder Protokoll. Kein Reset an T.
+Nur vollständige T-Produkte ändern Gewichte, jedes einmal. Lücken
+gemäß 14 behandeln. Entscheidung vor zweitem Endzugriff sichern.
+
+Primär je Ort 192/192 tatsächliche feste Endtreffer, darunter 64/64
+ältere Konflikte mit n. Vier Updates pro Präfix, Gewichte 4e_d.
+Vor Spiegelung B gegen C bei gleicher neuer Messfolge 32/32 andere
+ältere Ränge und 16/32 andere Produkte. Rang aus der aktiven
+Zuordnung belegen, nicht aus Sollwerten. Auch bei gleichem Inhalt
+Rang und Ergebnis trennen. Paare mit gleicher Inhaltsfolge und
+vertauschten älteren Verläufen sowie isoliert geändertem älterem
+Inhalt prüfen. Bei festem Testzustand B/C-Gewichte passiv tauschen.
+Unmittelbare, spätere, Ersatztreffer und Fehlorte getrennt zählen.
+
+Passiv auf gleichen Daten die Kontrollen aus 14 Abschnitt 3, insbesondere
+vor Spiegelung 64/96 für jüngstes A, 72/96 Mehrheit, bis 80/96 ohne
+alte Zuordnung. Diagnoseindex mit Inhaltsauslese, einfache Tabelle je
+Übergangszeichen und exakte plus invertierte Erinnerung nach Zuordnung
+als gleichwertige Erklärungen prüfen. Keine passiven Felderträge.
+Eindeutige Übereinstimmungen, Rollen und Suchhilfen vorgegeben.
+Kein Nachweis einer bestimmten Speicherform oder freier Merkmalsbildung.
+
+Höchstens 6 × (336 + 32 × 90) = 19296 Kontakte, 57888 Integrationen.
+Nach 12 rund 61 s erwartet. 120 s ab Prozessstart, intern 115 s,
+256 MiB Prozessspitze, ein serieller Worker und Rechenthread. Kontrolle
+nach jeder Integration, je Zweig und bis Abschluss. Zwischenräume
+und Auslauf bleiben unsicher. Vor Lauf Plan, Matrix, Quellhashes und
+exklusive Verbrauchsmarke sichern. Bei unklarer Zuordnung oder
+Vorverbrauch kein Start. Bei Leck, Fehlort, Pflichtlücke, Zusatzmessung,
+Vertrags-, Kopier-, Integritäts- oder Grenzfehler, nicht endlichen Werten,
+negativer Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen.
+Teilstände bewahren. Fachliche Abweichungen berichten. Keine Nachziehung,
+Architekturübernahme oder Anschlussserie.

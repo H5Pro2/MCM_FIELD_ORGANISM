@@ -1,0 +1,144 @@
+DEC-MERKMALSVERKNUEPFUNG-01 | 29ac6f43-2f62-4ed9-bb48-0cf92cdfd494
+Analytischer Nachweis. Keine Ausführung oder Änderung der Feldmechanik.
+
+1. Was den Kontakt überlebt
+Quellen relativ zu workspace. Rahmen docs/MCMKI_MERKMALSVERKNUEPFUNG_20261217.txt
+und docs/MCMKI_ZIELBILD_UND_FORTSETZUNG_20261029.txt Z.390–400.
+docs/main17/README.txt belegt Ortsaufnahme mit unabhängigen Polaritäten.
+docs/cause27/README.txt belegt gleiche lokale Doppelnull trotz verschiedener
+Ursachen. Keiner dieser Versuche prüfte eine Vorhersage des Merkmals.
+
+Unter mcm_field_organism wählt research_detail_loop.prepare nach vier
+Grundwerten einen Nachbarn. receive liest dort Slot 0 und 1. Das geordnete
+Paar (x,y) steht dem Aufrufer kurz zur Verfügung. Schon vor der Integration
+wird daraus ein einziger signierter Antrieb s=fsum(x,y). Kein Zwischenabruf
+mit bereits festgelegter Prognose. research_detail_contact._detail_system
+und research_shared19.system addieren am Ort j (s-z_j)/tau. Gültige Null
+dämpft, fehlender Kontakt fügt keinen Term hinzu. Im Referenzweg |s|<=1
+beachten. Alle Beispiele unten liegen auch einzeln im zulässigen Bereich.
+research_ring.c Z.1–30 überträgt aus Vorbeständen positive und negative
+Gefälle getrennt und integriert netto mit 256 RK4-Schritten. _commit speichert
+z und reicht das bisherige Nachbild weiter. Einzelwerte werden dort nicht
+hinterlegt. Ein Protokoll außerhalb des Felds ist kein erworbener Zustand.
+
+Im verbesserten Weg ist delta die Hinweisantwort minus passive Antwort ab
+gleichem Vorzustand. research_shared19.py Z.28–59,108–110,182–185 bildet
+w_ij=[|delta_i|-Mittel der |delta| an Nachbarn von j]_+ |sum(x,y)|.
+DTS-1 (dynamic_substrate_dts1_step.py Z.303–372) begrenzt das Angebot
+über freie Vorbestände und beide lokalen Zulassungen. Die zugelassene
+Menge wird proportional zu w in zwei Richtungen geteilt. q'=bq+g-X,
+R'=(1-r)R+(1-b)(q_ij+q_ji)+X_ij+X_ji, b=exp(-.3T), r=1-exp(-.2T).
+Jedes Ende trägt halbe Kantenlast. research_turn24.turnover sieht für Z
+zusätzlich echte Doppelnull vor der Summierung, für G tatsächliches g
+der Konkurrenz. (a,-a) erzeugt weder Doppelnull noch Erwerb durch s.
+Eine echte Doppelnull kann daher trotz gleicher Summe anders wirken.
+
+research_change.focus nutzt Hinweis-Vorbestände q und beide Polaritäten
+der delta-Gefälle, F wählt den größeren Score, Gleichstand links, S sucht
+fest. Der ältere prepare-Weg benutzt positiven Zufluss. Beides entscheidet
+über Orte. Vorzeichen von s kann über z, wechselnde Gefälle, Überlagerung
+mit späteren Reizen, delta und spätere Zulassung indirekt bis in q,R und
+freie Anteile wirken. Daher keine allgemeine Vorzeichenblindheit. Die
+Bestände altern, enthalten aber keine getrennte Slotbindung. Die temporären
+samples wären eine Schnittstelle vor dem Verlust. Das bisherige receive
+erlaubt keine Feldprognose zwischen den beiden Lesevorgängen.
+
+2. Gegenbeweise am selben Ort, Einheit a=1/256, exakte Binärwerte
+Minimal ++ und -- gegen +- und -+, jeweils beide Reihenfolgen. Je Slot
+gleich häufig beide Vorzeichen. Bei sichtbarem + bzw. - muss die Antwort
+mit der Geschichte wechseln. Der Mittelwert s ist beidseits null, doch
+|s|=2a gegen 0. Bereits ein einziger Summenbetrag oder die Summenenergie
+trennt die Klassen, ebenso kann q unterschiedlich wachsen. Zuletzt nur y
+zu behalten reicht bei beiden gleich gewichteten Abrufen nicht, das letzte
+vollständige Paar reicht hier sehr wohl.
+
+Vollständige Gleichheit aller Betragsränder und der Summenverteilung ist
+bei strikt gleichen gegen strikt gegensätzliche Nichtnullzeichen unmöglich:
+2 E[xy]=E[s²]-E[x²]-E[y²] müsste zugleich positiv und negativ sein.
+Zwei getrennte Kontrollen lösen dieses Problem.
+
+I. (+1,+1),(-1,-1) gegen (+3,-1),(-3,+1). Beide Regeln rein, Summen
+schrittgleich +2,-2. Auch bei gemeinsamer Umordnung identischer Feldpfad.
+Die sichtbare Trainingsamplitude verrät hier noch die Klasse.
+
+II. Stärkere Kontrolle mit identischen vollständigen Einzelverteilungen.
+Je Zeile links P, rechts N. Jeweils zusätzlich die drei simultan negierten
+Zeilen, also sechs Kontakte. Genau diese Paarung der Zeilen beibehalten.
+      P           N          s
+   (-1,-1)     (-3,+1)      -2
+   (+1,+1)     (-1,+3)      +2
+   (-3,+3)     (+1,-1)       0
+Für x und y je zweimal +1,-1 und je einmal +3,-3 in beiden Geschichten.
+Bei x=+1 oder -1 ist das y-Vorzeichen in P gleich, in N entgegengesetzt.
+P hat insgesamt 4 gleiche, 2 gegensätzliche Paare, N nur gegensätzliche.
+Die gemischte Kontrolle ist bewusst auf |x|=1 für den Abruf begrenzt.
+Selbst das unnormierte mittlere Produkt ist hier gleich. Eine bloße
+Produktakkumulation ohne Trennung von Stärke und Zeichen genügt nicht.
+
+Induktion: gleiche Startzustände, Grundkontakte, Phasen, Zeiten und gleiche
+gewählte Adresse. Je Schritt gleiches s und kein Doppelnullpaar. Daher
+gleiche Integration, delta, g, X, R, q, freie Anteile und Folgewahl.
+An anderen Orten identische Kontakte. Das gilt auch bei beliebigem
+gemeinsamen Anfangsrest und identischer anschließender Ruhe. Somit kann
+kein Decoder allein dieser Zustände und desselben sichtbaren x beide
+Antworten liefern. Bei gleich gewichteten gegensätzlichen Sollzeichen
+höchstens 1/2 richtig ohne Enthaltung. Dies betrifft den geprüften Pfad,
+nicht beliebige zeitversetzte Einzelkontakte oder zusätzliche Speicher.
+
+3. Kleinste lokale Arbeitshypothese für binäre Polarität
+Vor Summierung bei zwei wirklich gültigen, von null verschiedenen Werten
+den normierten lokalen Gleichlauf p=(x/|x|)(y/|y|) bilden. Er folgt aus
+gleich- minus gegenpolarer Beteiligung der beiden lokalen Rezeptoren.
+Ein signierter Freiheitsgrad pro Paar ist die minimale Unterscheidung
+zweier Beziehungen, seine bloße Existenz garantiert keinen Nutzennachweis.
+Bilanzierbare Realisierung als lokale Kontaktbindung mit zwei nichtnegativen
+Anteilen L+,L- und gemeinsamem refraktärem R am Ort. Eine Gesamtheit
+L plus signierter Differenz D ist äquivalent. Bei gleichzeitigem Empfang
+Angebot (1-exp(-.4T)) |p| mal freie Vorressource, nur dem
+passenden Polaritätsanteil zuweisen. Auch bei s=0 möglich. Als interne
+Bindung beide halben Lasten demselben Ort belasten, mit allen anderen
+Angeboten gemeinsam zulassen, keine doppelte Kapazität. L'±=bL±+g±,
+R'=(1-r)R+(1-b)L. Gesamtänderung g+ + g- - rR. Kein freier Verstärker.
+Neuer Vorschlag, im aktuellen Graphen keine vorhandene Selbstkante.
+Zusatz je Paar drei dauerhafte Skalare (24 Nutzbytes bei float64),
+ein temporärer x-Wert samt Gültigkeit und Kontaktkennung, konstante
+Zusatzarbeit für ein Paar. Kein zweiter Feldlauf aus dieser Formel nötig.
+Bei vielen Paaren wächst der Bedarf quadratisch. Eine Aufspaltung von
+g_ij allein versagt bei Auslöschung. Ein reines Vorzeichenbit könnte
+weder Konkurrenzstärke noch Alterung und Abwesenheit abbilden.
+
+Vor y nur gemessenes x und D=L+ - L- aus dem Vorbestand verwenden.
+sign(x D) als erwartete Polarität, bei x=0, fehlendem x oder D=0
+enthalten. Keine Behauptung über Betrag, sichere Kalibrierung oder
+unbekannte Amplituden. Erwartung niemals als Messung, Antrieb, Angebot
+oder Z-Nichtbestätigung einspeisen. Nur reale passende Kontaktpaare
+bestätigen oder korrigieren. Ohne zweites Sample nur natürlicher Umsatz.
+Eine Gewichtung mit min(|x|,|y|) ergäbe in P bereits ohne Alterung
+4 gegen 6 Einheiten zugunsten der falschen Polarität. Normierung vermeidet
+das, macht aber kleinste Nichtnullwerte voll wirksam. Alterung kann
+die Mehrheit weiterhin umkehren. Die Alternative ist eine Hypothese.
+
+4. Kleinster entscheidender Folgeversuch, gesonderte Freigabe erforderlich
+Zunächst II in Folge 1,2,3,-3,-2,-1 und umgekehrt, je Geschichte am gleichen
+Zielort nur bei festem Suchzugriff, alle Zwischenkontakte identisch und
+ohne Paarerwerb. Gleiche letzte Beobachtung durch gemeinsamen neutralen
+Nachlauf aus allen vier Paaren (±1,±1) je einmal, zusätzlich dessen
+Umkehrung. Dieser Nachlauf ist marginal und im Mittel neutral, wegen
+Alterung nicht zwingend zustandsneutral. Auch vor Nachlauf auswerten.
+Beide Enden stützen P. Als Belastung zusätzlich 1,2,3,-1,-2,-3 mit
+Gegenpaar am Ende. Vorab festlegen,
+keine Auswahl der günstigeren Reihenfolge. Identische Abrufzweige je
+Vorzustand für beide x=±1, Feldrest erhalten und als eigene Kontrolle
+schnelle Aktivierung angeglichen. Zusätzliche Spiegelung des Ortes.
+Getrennte Freigabe der zwei Slots bei unverändert 4+2, Zeitstempel und
+Gültigkeit sichern. Vor y Prognose, Reserve und Enthaltung festschreiben.
+Verdecktes y vertauschen oder weglassen, bis zum Abruf exakte Invarianz.
+Kein y-Zugriff zum Lernen im Prüfzweig. Vergleiche Frischstart, bloße
+Summe, Häufigkeit, letztes Paar, Phasenuhr und unterbrochenes D.
+Erfolg nur bei korrekter Umkehr für beide Zeichen in beiden Geschichten
+über die Kontrollreihenfolgen, ohne verborgenen Zugriff, mit gleicher
+Messzahl und erhaltener Bilanz. Treffer und Enthaltungen getrennt zählen.
+Kontrolliere außerdem unabhängige Paarung und fehlendes y auf Scheinsicherheit
+und Selbstverstärkung. Bei Scheitern D vor/nach Nachlauf und Zulassung
+trennen. Spätere Korrektur bei Regelwechsel und mehr echte Detailtreffer
+durch aktive Auswahl gemäß Zielbild E/F sind eigenständige offene Nachweise.

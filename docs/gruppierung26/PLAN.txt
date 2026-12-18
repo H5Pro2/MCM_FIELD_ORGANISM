@@ -1,0 +1,17 @@
+DEC-GRUPPIERUNG-26-EINMAL | 2850f130-4b41-48d9-b1b2-b1078001810e
+Nur Referenz GRUPPIERUNG26_ENTSCHEIDUNG. Zwei Wurzeln, je F am
+geschützten und danach am untersuchten Ort. 4+2, 60 Bits je Ort.
+Vorab aus Sichtplan mit unabhängiger Paarprüfung ermittelt, genaue
+Sichtpositionen und Sollzustände in matrix.json vor Verbrauch.
+Beide Wurzeln F ab Angebot 5. Sperre/Freigabe in Angeboten ab eins
+Lage − E 1/5, G 1/8, J 1/9, I 1/10, R 3/12
+Lage + E unsichtbar, G 3/10, J 3/10, I 2/5, R 1/10
+S und L erhalten F. Je Ort 14 korrekte Verweise, 28 feste Treffer,
+70 korrekte skalare Auslesen, 14 gleiche geschützte Ortswörter.
+Sperre und Rücktausch passiv. Mischfehler 02 gegen lokal 02,23.
+80280 Integrationen, ein Worker und Rechenthread. 145 intern
+von 150 s, 256 MiB Spitze, 16 MiB inkl. 2 Reserve. Messpunkte je
+Integration, Zweig und Abschluss. Auslauf und Zwischenräume unsicher.
+Bei Leck, Fehlort, Pflichtlücke, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlich, negativ oder Rest über
+1e-12 Abbruch ohne Ersatz. Teilstände bewahren. Keine Nachziehung.

@@ -1,0 +1,63 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-19-EINMAL
+Workflow 92c251a9-ae70-4957-9855-304dd38e3882
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte vollständige Kreuzung gemäß AUSWAHL18.txt.
+17 verbraucht, 18 analytisch. Keine Buchung oder Ausführung für 19
+gefunden. Einmalige Buchung workspace/docs/auswahl19 von 0 auf
+6291456 Byte einschließlich temporärer Dateien und 512 KiB
+Abschlussreserve. 13 benötigte ca. 1,54 MB für 532 Kontakte. Hier
+877 Kontakte mit Eintragsprotokoll, Vergleich und Kopien. Frei
+228477120512 Byte, vor Start und Schreibblöcken prüfen. Nur referenzieren.
+
+Ziel: Trägt vor der Summenbildung erhaltener Messinhalt nach variablen
+Lücken über gerichtete Kanten zur realen Ortswahl bei? Je Arm 16 eigene
+fortlaufende Geschichten ab leerem Ring, A/B × 24/28 × a± × b±,
+exakt Abschnitt 2. Keine zusätzliche kleine Variante. Regel 15 ohne
+Zusatzprüfung unverändert gegen Ersatz ihres zeitlichen Angebotsterms
+durch die zwei dynamischen Einträge aus Abschnitt 3. 15 bzw. 10
+logische Bits, keine physische Speicherbehauptung. Unveränderter
+Sensor, 4+2, Phase, focus, Ressourcen und gemeinsame Zulassung.
+Nur eigene lokale Messhandlung und wirkliche Rohwerte. Keine Vorgabe
+von Welt, Zeit, Zuordnung, Ziel, Varianten oder künftiger Sicht.
+Leere liefert keine Evidenz. Keine Änderungen gemeinsamer Module.
+
+Primär realer Gesamtertrag je 432 Kontakte einschließlich Erwerb.
+Prognose 216 gegen höchstens 208, Mehrertrag nur bei strikt höherer
+Trefferzahl. Je Welt, Abstand und Zeichenpaar getrennt. Erwartet
+16/16 Endtreffer gegen höchstens 8/16. Eindeutigkeit in A erst bei 8,
+in B erst bei 12. Je Welt und Endzeit Vergleichszustände der Regel 15
+vor Endwahl auf Gleichheit über a,b prüfen, Rohprotokoll getrennt.
+Belegung, Schlüssel, Inhalt, Produkte, Sperrung, Angebot, Zulassung,
+Lasten, Kanten, Delta, Gradienten, Scores, Abstand, Phase, Ort und
+Details sichern. Bedingungen aus Abschnitt 4 prüfen, Gleichstände und
+Abstände bis 1e-12 offen ausweisen. Keine Fälle aussortieren.
+
+Nur neuer Arm B,24,a+,b−. Zwei isolierte Kopien vor 19 über 19–24.
+Nach identischer Messung 19 allein aufgenommenes Zeichen vor Nutzung
+invertieren bzw. sofort zurückinvertieren. Erwartet Endwahl 3 auf 1,
+Rücktausch exakte Originalfolge. Dritte Kopie vor 24 nur Inhalt des
+Eintrags von Ort 3 invertieren, Kanten erhalten, Wahl weiter 3.
+Kopien getrennt bilanzieren. Keine Kausalaussage bei ungleicher
+Ausgangslage. Alternativen aus 18 rein analytisch abgrenzen, keine
+fremden Folgebelege. Insbesondere ortsfeste Tabelle, letzte Quelle,
+Negation des vorletzten Inhalts derselben Quelle bei 13/15 und
+gelernte oder vorgegebene Polarität. Kein Nachweis freier Erzeugung
+der Schlüsselart, notwendiger dynamischer Speicherform oder allgemeiner
+Überlegenheit. Zwei Inhaltsbits nur bei später freier Quellenauswahl
+als Untergrenze behandeln.
+
+Neue Grenzen ab null: 432+432+6+6+1=877 Kontakte, 2631 Integrationen.
+13 brauchte 2,544 s für 532 Kontakte. Wie dort 30 s ab Prozessstart,
+intern 25 s, 256 MiB Prozessspitze, ein serieller Worker und Rechenthread.
+Kontrollen nach jeder Integration, je Zweig und bis Abschluss.
+Zwischenräume und Auslauf unsicher. Vorab ohne Integration Sensorwerte
+beider Beträge, Summe null bei voller Paarlast, Sicht, Phasen, Matrix, Kopien,
+JSON und Quellen prüfen. Kein Start bei Vorverbrauch, unklarer
+Zuordnung oder Vorprüffehler. Quellhashes und exklusive Verbrauchsmarke
+vor erster Integration, Messende vor Auswertung sichern. Bei Leck,
+Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-, Integritäts-
+oder Grenzfehler, negativer Ressource, nicht endlichen Werten oder
+Bilanzrest über 1e-12 abbrechen und Teilstände bewahren. Abweichende
+Prognosen als Befund erhalten. Keine Nachjustierung, Wiederholung,
+Nachziehung oder Architekturübernahme.

@@ -1,0 +1,118 @@
+DEC-GRUPPIERUNG-27 | 973e11a2-e6de-4f74-8a74-946b53ff5625
+Analytische Vorhersage, keine Feldmessung
+
+1. Was neu wäre
+Nach MCMKI_ERFAHRUNGSGRUPPIERUNG_20261217.txt zählt der Nutzen für
+weitere Verknüpfungen. GRUPPIERUNG23 und gruppierung24/README belegen
+den Unterschied zwischen Paarbildung und vorbereiteter Auslese.
+GRUPPIERUNG25 und gruppierung26/README begründen die Sperre bei
+Widerspruch und die Gefahr gemischter Fenster. Das Wort aus 26 hat
+nur einen Verweis auf Rohplätze. Es kann keinen zweiten abhängigen
+Verweis halten. Folgendes ist eine begrenzte Erweiterung des lokalen
+Speichers und der Auslese, keine Aussage über spontane Feldorganisation.
+
+2. Zwei getrennte reale Folgen
+A=XY und B=YX liefern je die letzten drei vollständigen Produkte,
+ältestes zuerst, zusammen x0 bis x5. C=XZ und T=YZ sind zwei reguläre
+Messrichtungen für Folgen. Beide verwenden dieselbe Operation. Vor dem
+Detailzugriff die verfügbaren Quellen ablesen, nach vollständigem
+Kontakt das Produkt aus Erst- und Zweitzeichen mit allen signierten
+Produkten zweier verschiedener verfügbarer Quellen vergleichen.
+Nur den eindeutigen Rest speichern. Quellen sind Rohplätze und bereits
+gültige ältere Verweise, nie das eigene Ergebnis. Keine Liste der
+geprüften Welten im Lerner. Richtungsrollen und Rangfolge bleiben Vorgaben.
+
+Äußere Gesetze für vier Beispiele (i,j,k)=(0,1,2),(0,2,1),(1,3,0),(2,3,1).
+C liefert σ xi xj. T liefert τσ xi xj xk. σ und τ unabhängig ±1.
+C wird an früheren Eingängen gemessen. Vor T werden sämtliche Rohplätze
+neu gefüllt, kein aktuelles C geliefert. Der erste Verweis berechnet
+h(x)=σ xi xj intern neu. Kein gespeicherter C-Messwert ersetzt h.
+Der zweite Vergleich lässt alle 21 Paare aus sieben Quellen in beiden
+Polaritäten zu. Er soll (Verweis C,k,τ) finden. Die ersten beiden
+Welten haben sogar identische T-Funktion bei gleicher Gesamtpolarität.
+Aus Endtreffern allein ist ihr unterschiedlicher Aufbau unbestimmbar.
+
+3. Kleine trennende Matrix und Messweg
+D besteht aus dem positiven Sechser und den sechs einzelnen Negationen.
+Für C und T verwende D in zueinander umgekehrter Zeilenordnung,
+jeweils einmal mit f=+ und einmal mit f=−
+in getrennten Durchgängen gleicher Reihenfolge. C zuerst, dann T,
+ohne Wechselkennung oder Löschen. Am Suchort wie in 26 je Quelle
+(−x,−1), je Folge (f,f mal Außenprodukt), Phasenwahl auf −1 während
+der Suche (Adresse −1 am Ort 1, +1 am Ort 3 für das zweite Zeichen −1).
+Damit genau ein Vollbeleg je Vektor und Richtung bei konstantem Gesetz.
+Auch XZ muss bei leerem Detail den regulären Feldschritt durchlaufen.
+Die bisherige Vollständigkeitsprüfung für XZ als Quelle in 26 wäre
+auf seine neue Rolle als Folge umzustellen. Der Sensor bleibt gleich.
+Keine Negativbestätigung aus Null. Bei frühem Einzelrest weiter auf
+derselben Suchadresse messen, bis sieben Vollbelege je Richtung
+vorliegen (explizite lokale Mindestzahl für diese Probe). T ohne
+gültige Basis offen lassen. Reihenfolge der A/B-Kontakte unter Erhalt
+der jeweiligen Altersordnung variieren. Vier Leerstellen rotieren,
+nach jeder Folge ein A-Füllkontakt wie in 26, vor Auslese überschrieben.
+Keine Zeilennummer im Lerner. Quellen-Erstzeichen verraten bei Kenntnis
+des Angebots x, die Sichtselektion begünstigt den Erwerb. Deshalb nur
+volle Produkte speichern und vor jedem Zugriff die Quellen sichern.
+
+Beweis. Relativ zum Grundvektor kippt jede Produktfunktion genau bei
+den Einzelnegationen ihrer beteiligten Plätze. Bei C identifiziert dies
+das Paar, der Grundwert die Polarität. Bei T kippt ein Rohpaar zweimal,
+h mal ein Endpunkt einmal, h mal ein anderer Platz dreimal. Die dritte
+Kippstelle neben i,j bestimmt k eindeutig. Ohne T-Beleg sind beide τ
+bei identischer Geschichte möglich. Ohne Variation von k können andere
+konstante Plätze k ersetzen. Intern darf man h auswerten, vorhandene
+Belege umordnen und Alternativen ausschließen. Kein solcher Schritt
+liefert eine zusätzliche Bestätigung. Sieben sind hinreichend, kein
+Minimalitätsanspruch.
+
+4. Unbekannte Kombinationen und Eingriffe
+Teste alle 16 Belegungen von x0..3 mit x4=x5=−1. Damit ist
+jeder Testvektor in beiden Erwerbsfolgen ungesehen. Auch die Negation
+als Abkürzung prüfen. Nur fünf der 16 haben ein Gegenstück in D.
+Je Test beide f auf isolierten Kopien, Prognose vor dem Detail.
+Die reguläre Adresse (2−Ort) f τ h xk trifft rechnerisch 32/32.
+Für jedes f und jede Festlegung beliebiger zwei Rohplätze bleibt
+mindestens ein beteiligtes Zeichen frei. Eine beliebige feste Tabelle
+dieser zwei Plätze, h allein und jedes einzelne Rohpaar treffen 16/32
+bei erzwungener Wahl. Eine exakte Sechsertabelle bleibt 32-mal offen.
+Mehrere gemeinsam ausgewertete Paare sind dadurch nicht ausgeschlossen.
+Ein direktes signiertes Dreifachprodukt, eine Bibliothek aller 20
+Tripel beider Vorzeichen oder eine Tabelle der Kippstellen erreichen
+ebenfalls 32/32. Eine Tabelle kann die Lösung sogar ohne C aus D ablesen.
+Bei festem x4,x5 ist auch die Testverteilung eingeschränkt.
+
+Vor jeder T-Auslese die konkrete Abhängigkeit protokollieren.
+Auf Kopien ohne Neubildung C sperren oder entfernen ergibt 32 offene
+Entscheidungen. Nur für die passive Wirkprüfung bei festgehaltenem
+Kind die Polarität von C invertieren ergibt 0/32, einen Endpunkt
+durch den unbeteiligten freien Platz aus 0..3 ersetzen ergibt 16/32.
+Eine unabhängig gespeicherte Direktform bleibt jeweils bei 32/32.
+Nur tatsächlicher Zugriff auf die erste Kante und diese Eingriffe
+belegen die technische Nutzung. Eine Direktform mit nachgebauter
+Sperre bleibt verhaltensgleich. Bei regulärer Änderung zuerst Kind
+sperren, dessen Belege verwerfen und erst nach gültiger Basis neu
+belegen. Keine Wiederbelebung über dieselbe Speicheradresse. Bei
+fehlender aktueller Quelle nur diese Auslese offen lassen. Ein
+unbemerkter Wechsel von C ohne neue C-Messung bleibt möglich.
+Ein T-Widerspruch lokalisiert den Fehler nicht sicher. Bei verdeckten
+Wechseln kann auch ein eindeutiger gemischter Rest falsch sein.
+
+5. Begrenzter Vorschlag, keine Freigabe
+Zwei feste Ränge verhindern Zyklen, nur ein Kind, keine Rekursion.
+Je Ort 12 Rohbits, ein wiederverwendeter Puffer 8×7 Bit inklusive
+Folge, 3 Füllbits, 1 Puffereigentümer, zwei Verweise je 6 Adressbits,
+Polarität und Gültigkeit ergeben 88 persistente logische Bits.
+Bei Richtungswechsel unfertige Evidenz im gemeinsamen Puffer verlieren,
+daher keine Zusage für beliebige Verschränkung. Je Vollbeleg höchstens
+42×7 Zeichenvergleiche, je Auslese zwei Produkte plus Vorzeichen.
+Keine Aktualisierung aus eigener Prognose oder durch interne Wiederholung.
+
+Sparsame Auswahl je Ort vier obige Tripel, dazu der Reihe nach
+(σ,τ)=(+,+),(−,−),(+,−),(−,+). D für beide Richtungen. Acht Präfixe
+insgesamt mit je 28 Erwerbszeilen und 32 isolierten Enden, höchstens
+36 Kontakte pro Zeile einschließlich Ausrichtung und Füllung, zusammen
+17.280 Kontakte bzw. 51.840 Integrationen. Je Ort 128 erwartete
+feste Treffer. Nur die Auswertung der Eingriffe erfolgt passiv.
+Vorab Sichtfolge, Ortswahl insbesondere für XZ, Kandidaten und
+Kopiergleichheit prüfen. Bei Leck, fehlendem Pflichtbeleg, falschem
+Ort, Budget- oder Integritätsbruch abbrechen. Keine Ausführung erfolgt.

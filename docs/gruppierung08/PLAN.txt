@@ -1,0 +1,20 @@
+DEC-GRUPPIERUNG-08-EINMAL | eedc54af-48f3-46b9-8ba3-e4a3f74a061b
+Nur Referenz GRUPPIERUNG08_ENTSCHEIDUNG, GRUPPIERUNG07 Abschnitt 4.
+Beide Orte, ijk als 000,001,011,012,010. a,b je ±. Zeitform 0
+0123 bzw. 1 2301 mit zusätzlichem T(l,+) und acht Leerstellen.
+80 Geschichten, zwei versiegelte Endkopien je Geschichte. 4+2.
+Aktiv nur 48 Bit aus vollständigen Produkten, getrennte direkte
+Kanten und temporäre Schließung, keine Anfangswerte im Lerner.
+Je Ort vor Ende 40 korrekte ij und jk, kein ik. Erste drei Welten
+je 16 feste Treffer, letzte zwei je 16 Enthaltungen bei identischer
+Vorgeschichte, insgesamt 16 Ersatz. Keine falsche feste Antwort.
+Nur entscheidbare Fälle zusätzlich mit 000 doppelt, 64 gegen 32
+bei jüngstem A bzw. Trennung. Passive Einzelkanten jeweils allein,
+06, direkte Tabelle, Schließung und Wahrheitstabelle. Keine fiktiven
+Feldtreffer. Ausfälle und Fehlorte mitzählen.
+Maximal 35040 Integrationen, ein Worker und Thread, 85 intern von
+90 s, 256 MiB Spitze, 8 MiB inkl. 1 Reserve. Messpunkte je Integration,
+Zweig und Abschluss, Zwischenräume und Auslauf unsicher. Bei Leck,
+Zusatzmessung, Vertrags-, Zuordnungs-, Kopier-, Integritäts- oder
+Grenzfehler, nicht endlich, negativ oder Rest über 1e-12 Abbruch
+ohne Ersatz. Keine Nachziehung.

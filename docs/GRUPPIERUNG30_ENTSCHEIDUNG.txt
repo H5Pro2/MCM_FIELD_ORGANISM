@@ -1,0 +1,63 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-30-EINMAL
+Workflow ba42fb63-d2ea-44c9-b9e3-eb2b22f38dcc
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | letzte Runde
+
+Einmalige Buchung workspace/docs/gruppierung30 von 0 auf 16777216
+Byte einschließlich temporärer Dateien und 2 MiB Abschlussreserve
+für Messungen, Paarvergleiche und getrennte Abschlusswerte. Kein
+Vorverbrauch oder frühere Buchung für 30 gefunden. Frei 230462128128
+Byte, vor Start und Schreibblöcken prüfen. Nur referenzieren.
+28 verbraucht trotz Abbruch, alle Originale unverändert erhalten.
+29 rein analytisch. Isolierter Forschungscode im bisherigen Rahmen.
+
+Einmalige neue Gegenprobe nach GRUPPIERUNG29.txt Abschnitte 1–4.
+Ziel ist die Notwendigkeit früherer Information bei identischem
+T-Erwerb. Die Direktform aus 28 konnte dort noch allein lösen.
+Gleiche Obergrenzen wie 28, getrennte Freigabe. 15480 Kontakte
+mit 4+2, geplant 46440, höchstens 51840 Integrationen. Bei gleicher
+Größe benötigte 28 rund 47 s bis zum Abbruch in der Auswertung.
+120 s ab Prozessstart, intern 115 s, 256 MiB Prozessspitze, ein
+serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Maximal 88 persistente logische Zusatzbits je Ort.
+
+Vor Verbrauch Plan, Matrix, Sichtfolgen und Sollketten unabhängig
+skalar prüfen, vor und nach JSON-Rücklesen typgleich einschließlich
+letzter Angebotspaare. Manipuliertes Zeichen muss Paarprüfung
+verletzen. Vorab Quellhashes sichern, exklusive Verbrauchsmarke
+vor erster Integration. Kein Start bei Vorverbrauch, unklarer
+Zuordnung, Prüfabweichung, mehrdeutigem Kind oder Zusatzmessbedarf.
+Messende mit Verbrauch, Prozessspitze, Minimum, Bilanzrest und
+Blockhashes vor Auswertung separat sichern. Regulären Abschluss
+einschließlich Ressourcen und Integrität gesondert dokumentieren.
+
+Beide Orte, P und Q jeweils mit beiden Tau. Acht Präfixe, je
+14 C- und 14 T-Angebote, sieben reale Vollbelege je Rang.
+Aktiv nur Paaroperation wie 28. Keine Belege aus Null, eigener
+Prognose oder Test. Je Präfix 16 neue Vektoren mit beiden Erstzeichen
+aus versiegelten Einzelkopien vor den sechs Quellen. Kein Rückfluss.
+Keine Welt-, Plan-, Fallindex- oder Prüfzugriffe. C wirkt bei T nur
+über den instrumentierten Abruf aus frischen Quellen. Keine aktuelle
+C-Messung vor T. Vor zweitem Zugriff tatsächliche Adresse sichern.
+
+P und Q je Ort und Tau vollständig paaren gemäß Abschnitt 3.
+Gleicher zugänglicher T-Erwerbsstrom einschließlich h, im Test
+gleiche äußere Eingaben bis zur Wahl. T-Kontrolle strikt auf
+T-Rohdaten beschränken. Keine Gleichheit ganzer Felder behaupten.
+Primär je Ort vier korrekte Ketten, 56 Vollbelege aus 112 Angeboten,
+64 gegensätzliche Adresspaare und 128/128 feste reale Endtreffer,
+sämtlich auch unter Negation neu. Alle Kontrollen aus Abschnitt 4
+passiv separat bilanzieren. Zwei T-Tripel, 128 offen bei Konsens,
+64 Treffer bei festem Gleichstand. Einbitwahl und gemeinsame Tabelle
+je 128. Basisentzug 128 offen, Gegentausch bei fixiertem Kind 128
+falsch. Reguläre Invalidierung und Wiederbelegung ohne neue Evidenz
+getrennt prüfen. Keine passiven Resultate als Feldtreffer zählen.
+
+Bei Leck, ungleichem zugänglichem Erwerb, Fehlort, Pflichtlücke,
+Zusatzmessung, Vertrags-, Kopier-, Integritäts- oder Grenzfehler,
+nicht endlichem Wert, negativer Ressource oder Bilanzrest über
+1e-12 abbrechen und Teilstände bewahren. Keine Aussonderung,
+Nachziehung, Wiederholung, Übernahme oder Anschlussserie.
+Fachliche Abweichungen berichten. Aussage nur für die gepaarten
+Welten. Keine Folgerung auf notwendige Speicherform, autonome
+Entstehung der Operation oder allgemeine Feldüberlegenheit.

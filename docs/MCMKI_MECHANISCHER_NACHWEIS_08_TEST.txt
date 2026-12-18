@@ -1,0 +1,23 @@
+DEC-MECHANISCHERNACHWEIS-08 | e6cdedea-1d3a-4bca-9a75-058c2e04303c
+Einmaliger Vergleich tests.test_research_fast_ring, Exit 0, 6,434 s.
+Build in data/generated/ring08 mit VS18 x64 vcvars64.bat und
+cl /nologo /O2 /fp:strict /LD /MD ../../../mcm_field_organism/research_ring.c /link /OUT:ring.dll
+SHA256 ring.dll C667EDAEBCCBE273F95F7E238A80B67C67D486A11B337DD42BA2E40D9B25AE9D
+OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=1, Python -B -m unittest -fv
+Zwei Richtungen je 56 Gelegenheiten, 224 Kontakte je Pfad, RK4 256.
+Aufbau 0,5173 ms, Laden und Binden 27,272 ms, PeakWorkingSet 35307520 Byte.
+Referenz 6,1066393 s, Kandidat 0,2278204 s, Verhältnis 26,8046.
+Absolutmaxima
+Aktivierung                  6,939e-18
+gerichtet und refraktär      6,777e-21
+frei                         0
+positiver Zufluss und Netto  6,353e-22
+integrierter Nettofluss      2,118e-22
+Bilanzrest beider Pfade      6,471e-17
+Phasen, Adressen, Werte, Treffer und Vorzeichen der Fokusdifferenz exakt.
+Kleinster nichtverschwindender Fokusabstand 6,76792470925e-14.
+Keine vollständige Auslöschung sämtlicher Zuflüsse zwischen Hinweisende
+und Detailende gezählt. Keine Garantie für beliebige spätere Grenzfälle.
+Projektion 3 x 2,03411 ms plus 0,15031 ms für Einzelkontrollen aus 07.
+32/256/1088 Verläufe je 320 Gelegenheiten ca. 1,07/8,54/36,28 Minuten.
+Ohne Serienverwaltung, Statistik und dauerhafte Ausgabe. Keine Pilotserie.

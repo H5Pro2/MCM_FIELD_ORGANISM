@@ -1,0 +1,144 @@
+DEC-MERKMALSVERKNUEPFUNG-03 | 85df57b9-bb59-4eb5-b305-ae142b2b3c7a
+Analytische Gegenprobe, keine neue Feldrechnung. Ergebnis für den
+Vierknotenring in reeller Arithmetik. Die Ausführung bleibt offen.
+
+1. Konkurrenz und Zulassung
+Quellen relativ zu workspace: docs/MERKMAL01.txt II, MERKMAL02_PLAN.txt,
+merkmal02/README.txt und rows.jsonl, mcm_field_organism/research_merkmal02.py
+(joint, free, predict), research_shared19.py (system, advance, integrate),
+research_change.focus, research_detail_loop.prepare und research_ring.c.
+SHA256 der alten Zeilen gegen complete.json geprüft. 336 positive g,
+Minimum .13726584, größter leitender Übertrag .06299688, kleinstes
+gleichzeitiges g minus Übertrag .07672056. Diese Werte gelten nur für 02.
+
+Ein Kontakt T=.5, b=exp(-.15), c=exp(-.1), alpha=1-exp(-.2).
+Je Ort L=L+ + L-, D=L+ - L-, U lokal refraktär. Kante e mit beiden
+Richtungen Q_e und gemeinsamem R_e. F_i=1-L_i-U_i-Σ_e(Q_e+R_e)/2
+über inzidente Kanten. Paarangebot P_i=alpha F_i nur bei zwei gültigen
+Nichtnullwerten am gewählten i, sonst 0. p=sign(x)sign(y). Kantenangebot
+O_e=alpha(w_ij+w_ji) min(F_i,F_j), w wie 01 aus |delta| und |x+y|.
+Zulassung a_i=min(1,F_i/(P_i+Σ O_e/2)), bei Nullbedarf 1.
+g_i=a_i P_i, G_e=min(a_i,a_j) O_e. G proportional zu w aufteilen.
+L'=bL+g, D'=bD+pg, U'=cU+(1-b)L. Entsprechend Q'=bQ+G,
+R'=cR+(1-b)Q. F'=F-g+(1-c)U-Σ[G-(1-c)R]/2. Alles aus Vorbestand.
+Hinweise altern ebenfalls, passive Zwillinge verbrauchen keine Feldzeit.
+
+Nach Ereignissen zu Kontaktenden t_l ist D(t)=b^(t-t0) D0 +
+Σ p_l g_l b^(t-t_l). Eine jüngste Gegenprobe kippt die bisherige
+Orientierung s genau bei g_neu > b^k s D_alt, Gleichheit enthält sich.
+Für dauerhafte Gegenbeiträge ist der erste m mit
+Σ_{l=1..m} g_l b^(t_m-t_l) > b^(t_m-t0) |D0| entscheidend,
+sofern es keine Zwischenbestätigung gibt. Sonst volle vorzeichenbehaftete
+Summe. Ohne Zulassung keine Korrekturgarantie. Spätere Ruhe skaliert
+beide Anteile gleich, kann aber die technisch auflösbare Reserve kosten.
+
+Gleiche g, n gleichgerichtete Vorgänger ab leer, Abstand k auch zum
+Widerspruch. Alt/neu = r(1-r^n)/(1-r), r=b^k.
+k   r         Grenzwert  erste ausreichende Vorgängerzahl
+2   .740818   2.858296   2 (1.289630)
+4   .548812   1.216369   3 (1.015305, geringe Reserve)
+8   .301194    .431013   keine
+Unregelmäßig bei zwei Vorgängern, Abstände chronologisch 4,2 ergeben
+b²+b⁶=1.14739, umgekehrt 2,4 nur b⁴+b⁶=.95538. Das sind
+Vergleichswerte, kein Schluss über g bei dichter Belegung.
+
+2. Regulärer Zugang und frequenzgleiche Gegenprobe
+Nur A mit +.1 wie 02. Eigene Phasen F, S_B, F, S_D. Bei bevorzugtem
+B erhält man F-B, S_B, F-B, S_D, dann wieder F-B. Für D zyklisch
+verschoben. Zwischen Details liegen zwei Kontakte, über die Fremdsuche
+vier, bei ausschließlicher passender Suche acht. 4,2 und 2,4 sind damit
+möglich. Ein Ortsbesuch mit Doppelnull, einem fehlenden oder einem
+nullwertigen Teil bildet kein Paar. Eingestreute andere Hinweise kosten
+Zeit und besitzen eigene Phasen. Keine erzwungene Fokusadresse.
+
+Einheit 1/256. U+=(1,1), U-=(3,-1), Summe beide +2. Mit vorangestelltem
+Minus beide Werte negieren, dadurch bleibt die Relation erhalten.
+Zwei Geschichten s=+ oder -, gewünschte aktuelle Relation s. Gleiche
+letzte vollständige Beobachtung U_e mit e=+ oder - in beiden Geschichten.
+Prüfe für jedes e beide sichtbaren x=±1 gegen sign(y)=s sign(x).
+Vollständige Liste ab erster passender Suche für j=B oder D, davor
+nur Doppelnull. Alle nicht genannten Gelegenheiten überall Doppelnull.
+Index   Phase         tatsächlich am Ziel angeboten
+0       S_j           U_{-s}
+1       F             -U_{-s}
+2..30   regulär       Doppelnull (29 Gelegenheiten)
+31      F             U_s
+32      S_j           -U_s
+33      F             U_e
+34      S_anderer     Doppelnull
+35      F             Prüfzweige vor y, getrennt für beide x
+
+Die beiden älteren Blöcke sind nur vertauscht. Ganze Paare, Einzelwerte,
+gemeinsame und marginale Häufigkeiten, letzter Wert, letzte Relation,
+Zeitplan und sämtliche Summen je Zeitpunkt stimmen zwischen Geschichten
+überein. Anders als bei II aus 01 werden sogar dieselben Paare gezählt.
+Beide Endrelationen zusätzlich global vorzeicheninvertiert spiegelbar.
+Bei e=-s ist die letzte Beobachtung Ausnahme, bei e=s Bestätigung.
+Eine beliebige Funktion des ungeordneten Histogramms plus letztem Paar
+kann die beiden Sollwerte bei identischem x nicht trennen. Ein jüngeres
+Zeitfenster oder das vorletzte Paar könnte es. Daher nur Nachweis gegen
+letztes Paar und Gesamtzählung, kein allgemeiner Gedächtnisnachweis.
+Die Amplitude 3 ist ein möglicher Einzelreizhinweis im Training. Als
+Gegenkontrolle D unterbrechen, schnelle Aktivierung angleichen, keine
+zeitlich geordneten Rohwerte als zusätzliche Eingabe. Die Sollrelation
+bezeichnet den jüngeren Block, nicht eine zeitunabhängige Mehrheitsregel.
+
+3. Warum die Adressen und Gewinne tragfähig sind
+Die erste Suche legt bei positivem A-Gefälle q_Aj an. Nirgendwo sonst
+gibt es räumlichen Erwerb. Alle weiteren positiven q zeigen zum Ziel.
+Das Gefälle lässt sich trotz Restaktivierung eng begrenzen. Ohne gerichtete
+Kanten ist die Differenz real minus passiv im Hinweis die Antwort auf
+.1 e_A bei M=Adjazenz-3I. A minus C ist .1(1-exp(-1.5))/3 > .02589,
+A minus j die halbe Summe dieses Werts und .1(1-exp(-2.5))/5 > .02212.
+Alle Komponenten nichtnegativ. Für RK4 dieselbe Rechnung mit exp(-λT)
+ersetzt durch (1-z+z²/2-z³/6+z⁴/24)^256, z=λ/512, λ=3,5.
+
+Konservative Störschranke: bis einschließlich zweiter Gegenbestätigung
+höchstens sechs Nichtnullsummen. Unter |delta|<.1 kostet jede Richtung
+höchstens alpha*.1*2/256, daher über beide Quellen Σq<.00171.
+Für zwei Lösungen mit gleichem q ist der gerichtete Zusatz in Maximumsnorm
+höchstens 2Σq mal ihre Differenz (positive und negative Rampen zusammen
+sind pro Argument 1-Lipschitz). Selbst mit 4Σq als Schranke und
+Stufendifferenz <.1 bleibt die Zusatzrate <.000684. Das lineare RK4-
+Schrittpolynom ist nichtnegativ und zeilensummenkontraktiv (in Potenzen
+der Adjazenz um -3h entwickelt). Jede Stufenstörung wirkt zusammen mit
+Faktor höchstens h exp(5h), h=1/512, da ||M||∞=5. Somit bis T höchstens
+.000346 Abweichung vom linearen delta. Die lineare Antwort bleibt unter
+.051, auch die Zwischenstufen bleiben mit h(.1+5*.052+.000684)<.001
+Zusatz unter .1. Dies schließt die Schranke induktiv ab Start q=0.
+Damit |delta_A|>|delta_C|, nur A erwirbt, A hat positives Gefälle zu j.
+q_Aj bleibt im endlichen Nullzwischenraum positiv. Konkurrenzscore null,
+F wählt j auch gespiegelt. Kleinste reale Scorelücke vor allem bei 31
+protokollieren, keine numerische Toleranz als Gleichstand einführen.
+
+Der Knotenbedarf bleibt unter F_i (P<=alpha F_i und Kantenangebote
+wie oben mit Faktor F_i), somit a_i=1. Nach n Schritten beansprucht
+eine leitende Einheit noch H(n)=b^n+(1-b)(c^n-b^n)/(c-b) einschließlich
+Refraktäranteil. Vor 31 ist der jüngste frühe Beitrag 59 Schritte alt,
+H(59)<.00834. Beide frühen Paarlasten zusammen <.00303, alle räumlichen
+Halblasten selbst ohne Erholung <.00086. Früheres |D| vor 31 <.000053.
+Für die drei neuen Erwerbe gilt daher sicher
+g1>=.995 alpha, g2>=.812 alpha, g3>=.630 alpha, jeweils <=alpha.
+Nach dem einzelnen Widerspruch sD33 >=
+alpha(.995 b⁴+.812 b²-1)-.000053 > .026. Das übersteht auch die
+anschließende Fremdsuche. Der ältere Block allein kann das nicht erklären.
+Umgekehrt sD33 <= alpha(b⁴+b²-.630)+.000053 < .120.
+Eigenständiger Wechselzweig ab 35 mit vollständigem U_{-s} statt Probe:
+g4>=.45 alpha > .0815, b⁴*.120 < .066. Damit korrigiert die zweite
+zugelassene Gegenbestätigung sicher. Die erste unterscheidet Ausnahme
+und dauerhaften Wechsel nicht. Bis zum folgenden Zugriff nur Alterung.
+Diese Zahl gilt nur hier. Bei langer Pause oder schwächerem Altbestand
+kann eine genügen. Engere Ressourcen können die Korrektur verzögern.
+
+4. Kleinste Entscheidung
+Die drei letzten Erwerbe sind der entscheidende Kern, die zwei frühen
+dienen der Häufigkeitskontrolle. Für eine gesonderte deterministische
+Prüfung je zwei s, e und Orte, beide x aus identischem Vorzustand,
+Abzweig bei 35 für Gegenbestätigung und erneute Probe bei 36 (S_j).
+Vollständige 4+2, verdeckten Wert erst nach Festlegung öffnen, fehlend
+und vertauscht prüfen. Erforderlich sind eigene richtige Adressen,
+protokollierte g, Vorlasten, sD33>0 und sD35<0 im Wechselzweig,
+beide korrekten Vorzeichen vor und nach Wechsel, ausbleibende Umkehr
+bei gesperrtem D und erhaltene Bilanz. Keine Ratenänderung. Nicht geprüft
+sind reale Rundungsreserven, Robustheit auf anderen Folgen, Statistik
+oder praktischer Nutzen der Inhaltsvorhersage für die nächste Auswahl.

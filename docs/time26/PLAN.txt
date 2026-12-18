@@ -1,0 +1,17 @@
+DEC-MECHANISCHERNACHWEIS-26 84231a91-d6fa-4905-be07-c432abf86330
+Explorativ vor Sekundärrechnung definiert. Keine neuen Bestätigungstests.
+Alle 320 Ereignisse für Episoden, Vorlauf und erste Adressdifferenz.
+Treffer und Ausfallbuchungen wie 25 nur n>=64. C-Alter ab Wechsel inkl.,
+vor erstem Wechsel separat. Erste passende Fokusadresse zur Präferenz
+(auch zufällig passend), stabil bei zweiter in Folge, Suche überspringen.
+Verlust erste falsche Fokuswahl danach. Wechsel und Ende begrenzen Beobachtung,
+ohne Folgefokus kein Verlusttest. Zeit in eigenen C, bis Alter 4/8/16
+nur Abschnitte mit voller Reichweite, daneben alle einschließlich Zensur.
+Z gegen Basis vor Wahl nach jemals beidseits stabil, beidseits mindestens
+einmal richtig oder Rest. Ereignisgewichtete Deskription ohne Inferenz.
+Ausfälle pro Hinweis in eigener Folge, Serie bei direktem Ausfallnachbarn
+links oder rechts, sonst isoliert im beobachteten Fenster. Nächster eigener
+Fokus auch über Wechsel hinweg, Wechsel markieren. Mehrfachbezüge möglich.
+Erste Differenz pro Verlauf ab Kaltstart, nur zeitlich frühere Buchungen.
+Alle Richtungsdifferenzen bevorzugt minus anderer Ort. q nach Detail,
+Scores vor Detail. Keine Simulation.

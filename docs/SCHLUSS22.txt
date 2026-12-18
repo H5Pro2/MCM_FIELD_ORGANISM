@@ -1,0 +1,122 @@
+DEC-SCHLUSSFOLGERUNGEN-22 | 3caa7358-e1e8-4a1e-8f8c-185c676dae89
+Analytische Erweiterung von SCHLUSS21. Keine Ausführung.
+
+1. Drei echte Vertauschungen
+L=2,4,5, Anfangslage r=0..L−1, unbekanntes konstantes b=0,1.
+XZ-Produktbit ist das erste Bit der zuletzt vollendeten Gruppe XOR b.
+Bei n sichtbaren Pulsen Abstand d=L−1+((n+r) mod L). An Position
+0 der folgenden Zeilen steht der jüngste Puls. Fenster also zeitlich
+umgekehrt anbieten. Füllpulse 010… jeweils 1 bis 6 vor den Fenstern.
+Gleicher Endstrom E=011001011 oder dessen Komplement für alle Welten.
+n      A          B          C          D
+10     010011011  010011010  000011111  010011011
+21     101100110  100110110  101100110  101100110
+33     001011000  001011000  001011000  001011000
+46     110100101  100101101  100100111  110101100
+60     011101011  011101011  001101111  011101011
+75     E          E          E          E
+
+Skalare Kontrolle durch Lesen des jeweiligen d je Zeile, b=0.
+L r   A      B      C      D      d75 E
+2 0   11111  10101  01100  11111   2  1
+2 1   00001  00001  00001  00001   1  1
+4 0   10101  11111  10101  10111   6  0
+4 1   00110  00110  10110  00110   3  0
+4 2   01011  01011  01011  01011   4  0
+4 3   11000  11000  11001  11000   5  1
+5 0   10000  10010  10000  10010   4  0
+5 1   11011  11011  11011  11011   5  1
+5 2   01100  01100  11111  01100   6  0
+5 3   10111  10111  10111  10101   7  1
+5 4   10001  01001  10001  10001   8  1
+Jede Spalte enthält elf verschiedene Werte und kein Komplementpaar.
+Daher auch ohne b-Kennung volle Identifikation aus fünf Vollpaaren.
+Für b=1 die fünf Produkte und E-Ziel invertieren. Ein Wechsel des
+Endfensters invertiert nur das Ziel. Die Trennung gilt schon bei b=0.
+
+Jeweils beide Ströme mit beiden angegebenen (L,r) kreuzen:
+A/B mit (2,0),(4,0) tauschen 11111 und 10101.
+A/C mit (2,0),(5,2) tauschen 11111 und 01100.
+A/D mit (4,0),(5,3) tauschen 10101 und 10111.
+Beispiel A(2,0,0) und B(4,0,0) lesen beide 11111, Ziel 1 bzw. 0.
+A(5,2,0) und C(2,0,0) lesen beide 01100, Ziel 0 bzw. 1.
+A(4,0,0) und D(5,3,0) lesen beide 10101, Ziel 0 bzw. 1.
+Im letzten Paar unterscheiden sich nur zwei frühere Pulse bei n=46.
+Die fünf Produktwerte, erfolgreiche Suchhälften, Zeiten, X-Zeichen
+und das gesamte Endfenster sind paarweise identisch. Bei gleichem
+Strom fordert die andere Lage wiederum das Gegenziel. Kein globaler
+Zeichenwechsel und keine Kennung des Stroms genügt.
+
+2. Abkürzungen und stärkste Erklärung
+Bei gleicher Gewichtung je Kreuzung feste Diagnosetabelle selbst
+mit Endfenster, Vorzeichen und Zeit höchstens 1/2. Gleiches gilt
+für Wechsel, Teilbarkeit und gleitendes Endfenster mit Produkten.
+Alle Diagnoseabstände sind größer als fünf. Reine Pulsregeln ohne
+Produkte scheitern auch an beiden b. Ein einzelner fester Abstand
+d an allen fünf Diagnosepunkten, selbst kombiniert mit Signatur
+und ganzem Ende, sieht bei A/C Unterschiede nur für d aus
+{1,2,6,7}, bei A/D nur {5,8}. Folglich mindestens eine Kreuzung
+blind, höchstens 5/6 insgesamt. Das betrifft auch letztes Produkt
+XOR Änderung eines festen Abstandsbits. Ein kontinuierlich über
+alle Kontakte gespeichertes gleitendes Fenster mit Historie hat
+diese Beschränkung nicht.
+
+Stärkste einfache Gegenerklärung: schon bei n=46 unterscheiden die
+Bits an d=1,5,7 die vier Ströme (A 100, B 010, C 001, D 110,
+jeweils direkt aus der Zeile zu prüfen). Damit genügen Stromtabelle,
+fünf Produkte und Endvariante für die feste Matrix. Auch ein
+Register aller 22 vorgegebenen Kandidaten mit zyklischer Rotation
+und Streichung bei realem Widerspruch genügt ohne gelernte Grenzen.
+Es findet passende Länge, Phase und Polarität innerhalb einer engen
+Familie. Keine Entdeckung allgemeiner Segmentierungsregeln. Der
+direkte XZ-Abruf prüft einen gehaltenen Einzelwert. Weder Bindung
+mehrerer Merkmale über getrennte Kontakte noch indirekter YZ-Transfer
+oder selbst erworbene Inhaltsstruktur sind damit nachgewiesen.
+
+3. Informationsgrenzen auf A, je zwei Welten
+Ohne n=10 und Rest 1111 bleiben (2,0,0),(5,0,1), E-Ziel beide 1.
+Ohne n=60 und Präfix 1000 bleiben (5,0,0),(5,4,0), Ziel 0/1.
+Ohne n=10 und Rest 1011 bleiben (4,2,0),(5,1,0), Ziel 0/1.
+Ohne alle fünf bleiben alle 22, etwa (2,0,0),(4,1,0) als äußere
+Gegenwelten mit Ziel 1/0. Alle offenen Zielpaare erfordern mindestens
+eine tatsächlich gelesene unterscheidende Relation für die Zielwahl.
+Bei 22 Möglichkeiten reicht ein Bit nicht für volle Identifikation.
+Kein Widerspruch aus fehlendem Detail. Frühere Basis unverändert
+lassen. Bei gleicher Zielrichtung trotz offener Struktur nur abrufen.
+Sonst enthalten und Ersatz getrennt zählen. Leere Menge sperren.
+
+4. Begrenzte Option
+Pro Ort 3×2×2×2=24 gewichtete Kerngeschichten und acht Lückenfälle.
+Jeweils beide E und beide X aus versiegelten Kopien. Identische
+A-Fälle nur einmal rechnen, (2,0) und (4,0) je b doppelt gewichtet.
+Also 20 eindeutige Kerngeschichten plus acht Lücken je Ort, insgesamt
+56 echte Geschichten mit 224 Endangeboten. Keine unabhängigen
+Wiederholungen aus Gewichten ableiten. Gemeinsames Zeitschema für
+alle Fälle, alternativ vollständig gekreuzte zweite Zeitform.
+Je Puls ein oder zwei neutrale Kontakte alternierend, 16 zusätzlich
+nach 7 und 39, zweite Form vertauscht kurze Abstände und verschiebt
+beide langen Pausen auf 12 und 47. Identische Zeiten innerhalb
+der Vergleichspaare, keine Gruppengrenze als Steuersignal. Unveränderte
+Altersrotation über Pausen. Nach jedem Diagnosefenster nächste
+Suchphase j mit X positiv, vier Kontakte später negativ, bei Lücke
+beide zweiten Werte leer. Sonst übrige Details leer. Endfokus
+nächste gerade Phase. Doppelangebote begünstigen Vollmessung.
+Nur zweiter Slot wählbar, 4+2, keine erzwungene Ortswahl.
+
+Je Ort bei erreichtem Fokus 80/80 reale Kerntreffer (gewichtet
+96/96 gegen höchstens 48 Signatur bzw. 80 fester Abstand), acht
+weitere feste Treffer bei offener Länge, 24 Enthaltungen mit zwölf
+Ersatztreffern. Ungewichtet kann eine optimale Signaturtabelle wegen
+der entfernten Duplikate bis zu 48/80 erreichen (obere Schranke).
+124 vollständige Diagnosen je Ort aus 280 Zugriffspaaren (100+24
+für die sechs einfachen Lückenfälle und null bei Totalausfall).
+Vollständige Identifikation spätestens Puls 60 im Kern. Alle Angebote
+inklusive Fehlorten, falsche Festlegung, Restmengen und Erhalt
+getrennt prüfen. Kontrollen passiv vor Zugriff am selben Ort.
+35 logische Bits je Ort wie 21. Höchstens 300 Kontakte je Ende,
+201600 Integrationen ohne Kopiervorteil, linear nach 20 rund 200 s
+und 5,7 MB. Vorschlag 360 s, 256 MiB Peak, 16 MiB inkl. 2 Reserve,
+seriell. Zwei Zeitformen verdoppeln maximal Integrationen, Zeit und
+Belegbedarf. Abbruch ohne Ersatz bei Leck, Zusatzmessung, Kopier-,
+Budget-, Integritätsfehler, nicht endlich, negativ oder Rest >1e-12.
+Keine Implementierung, Integration, Ziehung oder Buchung.

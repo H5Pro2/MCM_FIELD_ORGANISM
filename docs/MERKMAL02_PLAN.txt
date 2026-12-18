@@ -1,0 +1,47 @@
+DEC-MERKMALSVERKNUEPFUNG-02-EINMAL b3b9e202-5b7d-4bc5-9a3e-c3e605a27ea5
+Vorab. MERKMAL01 II in Einheiten 1/256. P=(-1,-1),(1,1),(-3,3),
+N=(-3,1),(-1,3),(1,-1), negative Indizes negieren beide Werte.
+O=1,2,3,-3,-2,-1 und rückwärts, Stress 1,2,3,-1,-2,-3.
+Jeweils ohne und mit gemeinsamem Nachlauf ++,+-,-+,-- oder umgekehrt.
+Separat unabhängig faktoriell alle vier Paare in dieser Reihenfolge,
+danach in eigenen Zweigen zusätzlich (+,0) oder (+,fehlend), ferner
+Kaltstart. Keine Zufallsziehung. Ziel j=1,3. Identischer Hinweis A=.1,
+Suchzugriff n=j+4k, sonst gemessene Doppelnull, eigene reguläre Wahl.
+Je n Hinweis, passive Nebenrechnung, Detail, je Kontakt T=.5. Passive
+Rechnung kostet eine Integration ohne physikalische Zusatzzeit. Bis zur
+nächsten Paardetailbuchung acht Kontakte, b^8=exp(-1.2)=.301194.
+Ältere gleich große Beiträge zusammen höchstens .4311 des neuen.
+Tatsächlich g=alpha mal freie Vorressource mal lokale Zulassung prüfen,
+alpha=1-exp(-.2). Bei g>b^8 L_alt dominiert jüngstes Paar sogar über
+alle älteren zusammen. Vor Abruf sieben Kontakte nach letztem Detail.
+Unveränderte Summenreferenz und gemeinsamer lokaler Erwerb. Alle Arme
+ab leerem Zustand, keine zusammengesetzten Fremdbestände. Drei Skalare
+je Ort, volle lokale Last, halbe Kantenlasten, ein gemeinsamer Nenner
+je Ort vor Umsatz. Hinweis ohne Neuerwerb, gleiche natürliche Alterung.
+Vorzeichen aus sichtbarem x und L+ minus L- vor y, keine Rückführung.
+Beide x=±1 sowie Null bei nächster Zielsuche aus identischem Zustand.
+Testzugriffe als reine Lesezweige 4+2, verdecktes y ±1 oder fehlend
+(4+1), keine Fortschreibung des Prüfkontakts. Bindung unterbrechen,
+schnellen Vektor für Auslesekontrolle angleichen. Summenmechanik ohne
+Inhaltsausgang enthält sich, P/N Summenzustände exakt abgleichen.
+Letztes Paar, letzte y, marginale Vorzeichenhäufigkeit und Phasenuhr
+(links +, rechts -) getrennt. Unbekannte Amplitude 2 als Transferprobe
+ohne festgelegte richtige Antwort. Keine erzwungene Zuversicht.
+Erfolg nur vollständige Umkehr P/N für beide x und Orientierungen,
+Standard, Stress und beide Nachläufe getrennt, über letztes Paar hinaus.
+Keine Ortsnutzenaussage. 22 Geschichten je Ort und Arm, je 170 Paartermine.
+2 Arme * [2*170*4*3 + 22*(1+3)*3 + 2*22*2] = 8864 Integrationen.
+Messpunkte nach jeder Integration, seriell ein Thread, 178 s intern,
+180 s maximal, 256 MiB Peak, keine Garantie zwischen Messpunkten.
+Exklusivmarker vor setup, keine Wiederholung. Abbruch bei Vertragsbruch,
+unzulässigem Zugriff, negativer Ressource, nicht endlich, Bilanzfehler
+über 1e-12 oder Grenzverletzung. Fehlprognosen sind Ergebnisse.
+Statischer Abgleich vor Verbrauch. contact(t,0) liefert vier Grundwerte,
+cue.state ohne Detail altert Kanten regulär, passiver Zwilling einmal
+verbraucht. Detail über receive mit zwei Slots, bei fehlendem y nur x
+über fast_loop.advance, dessen temporäre Ressourcen nicht übernommen.
+joint ersetzt ausschließlich Ressourcen aus Vorzustand, Raten RATES
+und gemeinsamer Bedarf je Knoten. Nur Summe als Antrieb. Geprüft werden
+exakte Summenpfade P/N im Referenzarm, im Paararm Gleichheit protokolliert
+(Rundung der Lasten möglich). Auslese nach Hinweis vor Detail, keine
+schnelle Eingangsgröße im Prädiktor. Geprüfte DLL c667edaebccbe273f95f7e238a80b67c67d486a11b337dd42ba2e40d9b25ae9d.

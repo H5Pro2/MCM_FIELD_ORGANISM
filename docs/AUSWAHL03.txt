@@ -1,0 +1,156 @@
+DEC-AUSWAHL-03 | d3582b0a-3caf-405e-b042-640c50709737
+Analytische Vorhersage, keine Integration. Bezug AUSWAHL02 und
+MCMKI_ERFAHRUNGSAUSWAHL_20261217, Zielbild E/F.
+
+1. Numerischer Zugang
+tests/test_research_directed_detail.py:24–37 startet den Viererring
+mit leeren Kanten. tests/test_research_detail_loop.py:12–39 verwendet
+bereits die beiden Anregungsorte 0 und 2. Nur diese Geometrie und die
+dortigen Kontakte übernehmen. Die ältere Wahl nach positive_in ist
+kein Befund für focus aus mcm_field_organism/research_change.py:12–23.
+Der auf 0 festgelegte Versuchsgenerator in tests/research_gruppierung30.py
+ist enger als prepare in research_detail_loop.py:18–48. Letzteres nimmt
+genau einen nichtleeren der vier Basiswerte und zählt seine Phase lokal.
+Beide Quellen haben Nachbarn 1,3. Phase 1 sucht 1, Phase 3 sucht 3,
+Phase 0 und 2 verwenden hier den Differenzfokus aus AUSWAHL02.
+
+Die eigene Wahl ist als plan.selected und als betroffener Ort in
+receive und joint wirksam. Die Messung liefert die Summe am gewählten
+Ort, joint erhält zusätzlich beide Zahlen. Die getrennte zweite Adresse
+bleibt im Aufrufer. Sie ist im Feld kein gespeicherter Handlungsverlauf.
+Sensor wie tests/research_merkmal08.py:46–56. Durchgehend die vorhandene
+Phasenadresse d=(−,−,+,+) verwenden, keine inhaltliche Adressregel.
+Für joint durchgehend die zwei Messwerte unverändert verwenden, wie
+beim vollständigen Zahlenpaar in tests/research_merkmal20.py:28–59.
+Keine Verzweigung nach path, kein H, kein Auslesen signierter Hilfssummen.
+Die lokale Gesamtbelegung und Erholung bleiben erhalten. Die Zahlen
+0,2 sind reale Positionen der Anregung, keine beigefügten Namen.
+
+2. Vier Geschichten als kleinste gekreuzte Probe dieses Plans
+Außenregel vorab festlegen. Jede Quelle hat einen beständigen Ort,
+an dem auf den Suchkontakten beide Detailzeichen gleich ausfallen.
+Am anderen sind sie entgegengesetzt. Bei der späteren Gelegenheit
+liegt nur am Ort mit Gleichheit ein volles Angebot. P ordnet 0→1,
+2→3 zu, Q umgekehrt. Die Fortsetzung verwendet weder Gewichte noch
+Fokuswerte. Sie prüft die Annahme, dass früherer gleichsinniger
+Kontrast künftige Ergiebigkeit vorhersagt. Gleiche bisherige Treffer
+allein enthalten diese Annahme nicht.
+
+Takte ab null. Jeweils Hinweis 0,1 (Dezimalkomma) an genau einer
+Position, sonst null. Je Takt vier Basiswerte und zwei Detailzugriffe.
+Zeichenpaare in Einheiten 1/256. Leer bedeutet an beiden Orten (0,0).
+G=(−,−), U=(+,−). Beide liefern bei den Suchphasen den zweiten Wert,
+denn die Adresse für y ist (2−j)y. G bindet über Kontrast, U hat
+Summe null. Am jeweils anderen Ort ist kein Detail.
+Takt      0  1  2  3  4  5  6  7  8  9
+Quelle    0  2  0  2  0  2  0  2  0  0
+Phase     0  0  1  1  2  2  3  3  0  1
+Angebot   –  –  1  1  –  –  3  3  –  1
+P         –  –  G  U  –  –  U  G  –  U
+Q         –  –  U  G  –  –  G  U  –  U
+
+Takt 10 in je eigenem durchlaufendem Strom entweder Quelle 0
+(Phase 2, d=+) oder 2 (Phase 0, d=−). Je Quellenpaar P/Q identischer
+Hinweis und gleicher Zeitplan. Zielort j nach Außenregel, erstes Zeichen
++, zweites (2−j)d. Erst nach der Ortswahl zugänglich. Kein Rücksetzen
+innerhalb der Folge. Takte 8,9 und der letzte volle Wert sind gleich,
+ebenso alle bisherigen Einzelhäufigkeiten sogar je angebotenem Ort.
+Eine abweichende innere Ortswahl beim leeren Takt 8 ist möglich und
+muss protokolliert werden. Takt 9 garantiert denselben jüngsten Zugriff.
+Die ungleichen Gesamtbesuche 3:2 entstehen erst durch den identischen
+Suffix. Vorher je Ort einmal G und U. Spiegelkontrolle mit vertauschten
+Quellen und entsprechend neu berechneten Phasen vorsehen.
+
+3. Warum die aktuelle Anregung die Konkurrenz drehen kann
+research_shared19.py:75–94,118–187 berechnet Δ gegen den passiven
+Zwilling. Bei null gerichteten Gewichten ist die Differenzantwort
+am angeregten Knoten s größer als an den Nachbarn und dem gegenüber-
+liegenden o. Für die symmetrische Ringmatrix mit Einheitsrate gilt
+bei positiver Anregung a für Δs−Δo die Gleichung z'=a−3z, z(0)=0
+(die beiden Nachbareingänge heben sich auf). Ebenso bleibt der Abstand
+zum direkten Nachbarn positiv. Mit Abstand u=Δs−Δj und v=Δj−Δo
+gilt u'=a−4u+v, v'=u−4v. Frühere Aktivierungen fallen im linearen
+Differenzvergleich bis auf Rundung heraus.
+
+research_merkmal02.py:27–Ende bildet am gemessenen j für s→j
+w=|x+y| max(0,(|Δs|−|Δo|)/2). Bei U oder leer ist w null.
+Bei G wird die Quelle mit größerer Antwort bevorzugt. Für jeden
+Ort gibt es genau ein G. Daher entstehen unter erhaltener Ordnung
+nur die beiden zur Außenregel passenden gerichteten Zuwächse.
+Der erste erfolgt ohne frühere gerichtete Bindung. Der zweite
+betrifft das disjunkte Paar. Freie Kapazität begrenzt den Zuwachs,
+volle U binden ebenfalls lokal, erzeugen aber kein Kantenangebot.
+Abbau verschiebt Bestand in Refraktärmasse, Erholung macht Kapazität
+frei. Weder Prozess dreht eine Richtung. Mit B=exp(−0,15) je
+Halbschritt bleiben vor Takt 10 vom frühesten Zuwachs bei 2 noch
+B^14≈0,122, vom spätesten bei 7 noch B^4≈0,549.
+
+Größenkontrolle ohne Feldlauf. Bei a=0,1 und Dauer 0,5 ist z≈0,0259.
+Bei leerer Kante und freier Kapazität eins ergibt das für G etwa
+(1−exp(−0,2))·(2/256)·z/2≈1,83e−5. Selbst die grobe Schranke mit
+|Δ|≤0,1 ergibt pro Zuwachs unter 1,42e−4. Solche Raten sind klein
+gegenüber der Einheitsrate. Für die kontinuierliche gerichtete
+Flussmatrix mit höchstens zwei solchen Kanten ist der zusätzliche
+Betrag je Zeile unter 4·1,42e−4. Über 0,5 bei Antworten bis 0,1
+ergibt das per Variation der Konstanten gegen die kontraktive
+Grundmatrix unter 3e−5 Störung je Komponente. Damit bleibt die
+Ordnung plausibel stabil. Das ist keine Fehlerschranke des konkreten
+RK4-Kerns. Im Lauf Δ und tatsächliche Abstände mitprüfen.
+
+Am Ende erhält j den positiven Beitrag q(s→j)(Δs−Δj) bei Rate eins.
+Die Gegenkante vom gegenüberliegenden o liefert wegen Δo<ΔNachbar
+null. Prognose P wählt 1 bzw. 3, Q wählt 3 bzw. 1. Somit kann sogar
+die ältere schwächere Kante gewinnen. Die Hypothese scheitert, wenn
+die Differenzen ihre Ordnung verlieren oder die zugehörige Richtung
+nicht erhalten bleibt. Bei gleichem Score gewinnt 1. Vorab Abstand
+≤1e−12 als numerisch ungeklärt ausweisen, auch wenn der Code strikt
+entscheidet. Keine Gleichstände aussortieren.
+
+4. Trennwirkung und Grenze
+Alle vier vollständigen Pfade je Verfahren kosten 44 Kontakte bzw.
+132 Integrationen einschließlich der leeren Takte. Erwartet 20 volle
+Suchdetails, 20 leere Gelegenheiten und vier richtige Fokusdetails,
+also 24/44 zweite Treffer bzw. 24/24 bei nichtleeren Angeboten.
+Ortsfixierung nur in freien Phasen, unabhängiger Wechsel, jüngster
+Vollort und häufigster Ort erzielen 20+2=22/44 bei gleicher Suche.
+Für einen Nachhall je Ort mit einheitlichem positivem exponentiellem
+Abbau und additiven Detailkontrasten ist die Rangfolge je Geschichte
+vor beiden Endhinweisen gleich. Auch er erzielt 22/44, ebenso ein
+bloßer Vergleich der beiden Kantengrößen ohne aktuellen Hinweis.
+Diese Vergleiche sind analytisch. Abweichende Handlungen brauchen
+eigene Folgezustände. Keine zusätzlichen Speicher im aktiven Pfad.
+
+Eine wichtige Abkürzung bleibt. Hier verrät bereits das Erstzeichen G/U.
+Auch die letzte G-Position plus Wissen um die bijektive Zuordnung und
+den Takt genügt für beide Antworten. Ein nach Quelle getrennter
+Nachhall oder ein Bit mit dieser Vorgabe kann ebenfalls 24 erreichen.
+Der Ring erzeugt durch örtliche Konkurrenz verschiedene Nachwirkungen
+auf vorhandenen Kanten. Die Beziehung zwischen Hinweis und Detail wird
+innerhalb desselben Kontakts geschrieben. Eine spätere Wiederanregung
+nutzt sie. Das beweist weder frei entstandene Zeitabstände noch eine
+Verknüpfung zweier beliebig getrennter früherer Kontakte. Gegenfall
+bei vertauschter Fortsetzungsregel und identischer Vergangenheit
+liefert dieselbe Wahl ohne sicheren Nutzen. Zur stärkeren Prüfung
+Quellenordnung variieren, die bijektive Kopplung lösen und gleiche
+Erstzeichen mit wechselnder tatsächlicher Sicht separat kontrollieren.
+
+5. Kausalkontrolle vor dem letzten Hinweis
+Auf versiegelter Kopie beide Kanten 0–1 und 0–3 jeweils intern
+forward/reverse tauschen, unabhängig von der Welt. Die Endpunktsummen
+und Refraktärbestände bleiben gleich. Δ neu berechnen. Für Quelle 0
+fehlt dann der positive Eingang, der Beitrag von 2 bleibt bei
+erhaltener Ordnung null. Erwartet Gleichstand, Wahl 1 in beiden
+Welten, also ein Trefferverlust in Q. Für Quelle 2 bleibt die
+richtige Wahl erhalten. Rücktausch vor Integration muss den
+Ausgangszustand liefern. Kopien sind abhängige Kontrollen. Wahl
+bei nicht erhaltener Δ-Ordnung separat erklären. Zusätzlich kalte
+Kantenkontrolle nur bei gesonderter Ressourcenbilanz.
+
+Vier Hauptpfade und vier Vergleichsverfahren je vier Pfade ergeben
+660 Integrationen, vier Tausch- und vier Rücktauschenden weitere 24.
+Vorschlag maximal 684 Integrationen, ein serieller Worker, 30 s,
+256 MiB und 2 MiB Belege. Keine Buchung. Vorab planmäßige Sicht,
+Phasen, Kopien und unabhängige Außenregel prüfen. Bei Leck, Fehlort
+der Pflichtmessung, Zusatzmessung, Kopierfehler, negativer Ressource,
+nicht endlichen Werten, Bilanzrest über 1e−12 oder Grenzverletzung
+abbrechen. Fachliche Fehlwahlen vollständig zählen. Keine Ausführung.

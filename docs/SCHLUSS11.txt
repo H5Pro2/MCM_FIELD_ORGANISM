@@ -1,0 +1,174 @@
+DEC-SCHLUSSFOLGERUNGEN-11 | 9c428c4c-c7b8-41f6-8425-06604dc7aea3
+17.12.2026 | Analytische Entscheidung. Versuch 10 bleibt zurückgestellt.
+Bezug SCHLUSS08, schluss09/README, SCHLUSS10. Dort reichten bei
+vorgegebener Zerlegung zwei erworbene Vorzeichen. Hier soll auch
+die Wahl der relevanten Positionen und Wechselwirkungen offen sein.
+
+1. Hypothesenraum und beobachtbare Entscheidung
+Fünf binäre Auslenkungen x1..x5 desselben Grundrezeptors, L=0,H=1,
+neutral kein Bit. Eins in einer Relation bedeutet negatives Produkt.
+Alle folgenden Polynome über GF(2), + bedeutet XOR. F steht für XY,
+G für XZ, R=F+G für YZ. Extern X=±1, Y=X(-1)^F, Z=X(-1)^G.
+Erlaubte Regeln je Pfad sind ALLE Polynome vom Grad höchstens zwei,
+einschließlich Konstante, fünf Haupttermen und zehn Zweierprodukten.
+Somit 16 unbekannte Bits pro Pfad, 2^32 Regelpaare. Weder ein Selektor
+noch die richtigen Positionen noch die Zahl aktiver Terme sind bekannt.
+Die Beschränkung auf stationäre deterministische quadratische Regeln,
+die Gruppierung von fünf Pulsen, Bitcodierung und die Paritätsrechnung
+sind starke Vorgaben. Kein Beleg für ihre selbstständige Entdeckung.
+
+Konkrete kleine Familienprobe, nur der äußeren Quelle bekannt
+U: F=a+x1+x2 x3       V: F=a+x1+x3 x4
+beide G=b+x2+x5, alle vier (a,b). In U ist x4 irrelevant, in V
+ändert sich auch die Wechselwirkung. X1 und X5 sichern unabhängige
+faire Teilparitäten im vollständigen Würfel. Für R verrät kein einzelnes
+Bit die Antwort. In Teilmengen können Häufigkeiten abweichen. Deshalb
+auch a,b, reale erste Zeichen und Muster vollständig kreuzen. Kein
+Verfahrenseingang aus Familie, Lage im Ablauf oder Sollwert.
+
+2. Eindeutigkeit, Mehrdeutigkeit und echter Gegenbeleg
+Erwerbswörter sind genau die 16 Mengen S von Einspositionen mit
+|S|≤2. Die übrigen 16 mit |S|≥3 sind bis zum jeweiligen ersten Test
+vollständig zurückgehalten. Kein YZ/ZY im Erwerb. Alle Abrufe einzeln
+aus demselben vorherigen Zustand, keine Testantwort fließt in weitere
+Prüfungen. Für jedes wirklich vollständige Teilpaar entsteht eine
+Gleichung aus der Merkmalszeile (1,x_i,x_i x_j) und dem gemessenen
+Produktbit. Vorab nur reale Zeilen. Eine Zielzeile ist eindeutig,
+wenn sie im Spann der vorhandenen Zeilen liegt. Sonst existiert eine
+Änderung im Kern mit Zielwert 1, also zwei verträgliche Fortsetzungen.
+Bei getrennten Pfaden muss die Zeile in beiden Räumen liegen, weil
+die Regeln unabhängig variieren dürfen. Widerspruch 0=1 sperrt den
+Schluss. Keine Vorhersage als Messgleichung verwenden.
+
+Mit vollständigen 16 Zeilen pro Pfad ist die Lösung eindeutig.
+Konstante f(leer), linear i gleich f(i)+f(leer), quadratisch ij
+gleich f(ij)+f(i)+f(j)+f(leer). Dies zeigt Rang 16 und liefert die
+einfachste Spezialrechnung für diese Basis. Auch andere Reihenfolgen
+funktionieren. 16 unabhängige Gleichungen je Pfad sind für die ganze
+Regelfamilie nötig, nicht für jedes einzelne Ziel. Ein Wort mit drei
+Einsen benötigt nur die sieben übrigen Ecken seines Dreierwürfels.
+Dessen siebte gemessene Teilrelation kann die letzte freie Richtung
+beseitigen. Die fünfte Position hält im Transfer eine volle Zweierfläche
+für den Produkttest frei. Bei vier Positionen und Erwerb aller Wörter
+bis Gewicht zwei bleiben nur fünf affin unabhängige Testpunkte, auf
+denen sogar eine affine Regel jedes Labelmuster darstellen könnte.
+
+Unvollständiger Stand zuerst G vollständig, F ohne {2,3} und {3,4}.
+Diese beiden Angebote ganz auslassen, auch kein adressselektiver
+Fehlversuch dort. U und V erzeugen für gleiche a,b bis dahin exakt
+dieselben Eingaben, Entscheidungen, Nullantworten und Feldzustände.
+Im quadratischen Raum fehlen bei F genau zwei Koeffizienten.
+Eindeutig falls x2 x3=x3 x4=0. Unter den 16 neuen Wörtern sind das
+fünf mit x3=0 und {1,3,5}. Zehn offene, davon sechs mit x3=1 und
+genau einem von x2,x4, dazu mindestens einem von x1,x5. Hier fordern
+U und V entgegengesetzte Antworten. Beispiel {1,2,3} bei a=b=0
+ergibt F=0 bzw. 1, G=1, R=1 bzw. 0. Bei identischem sichtbarem Y
+bzw. Z vor Zugriff ist kein Verfahren in beiden richtig. Die anderen
+vier offenen Wörter enthalten 2,3,4. U und V stimmen dort überein,
+aber etwa F=a+x1 ist ebenfalls verträglich und verlangt das Gegenteil.
+Unsicherheit hängt am zugelassenen Regelraum, nicht an einer aus der
+Testfamilie gelesenen Priorwahrscheinlichkeit.
+
+Eine echte weitere XY-Messung auf {2,3} trennt U,V und löst {1,2,3}.
+Sie löst nicht alle zehn im allgemeinen Raum. Nach dieser Messung
+bleiben sieben neue Wörter mit x3 x4=1 offen (drei andere Positionen
+nicht sämtlich null). Nach zusätzlichem XY auf {3,4} keines mehr.
+Für ein einzelnes Ziel mit beiden Produkten 1 genügt alternativ XY
+auf {2,3,4} zur Bestimmung der Summe, ohne Einzelkoeffizienten zu lösen.
+Dann ist dieses Wort kein ungesehener Test mehr. Der Entscheider kann
+keine Paarangebote erzeugen. Bei geeignetem Angebot reguläre Suche
+oder eine der beiden zulässigen zweiten Adressen. Jeder neue Kontakt
+kostet seine normale Gelegenheit. Nur gemessene Nichtnullpaare zählen.
+Ein Nullwert kann bei sicher bekannter Verfügbarkeit informativ sein,
+bleibt hier wegen möglicher Maskierung ohne Buchung. Fehlende Pulse
+verhindern sichere Segmentierung, daher keine stillschweigende Ergänzung.
+Bei verdecktem relevantem Bit nur schließen, wenn alle kompatiblen
+Vervollständigungen übereinstimmen. Ohne verlässliche Rahmung kann ein
+fehlender Puls alle nachfolgenden Gruppen verschieben.
+
+3. Unterschiede und stärkste einfache Erklärungen
+Nach Vollerwerb reproduziert die Tabelle bekannte Wörter. Für neue
+fehlt jeder Schlüssel. Bei leerem Inhalt Phasenersatz und Enthaltung.
+Die quadratische Auslese trifft ideal 16/16 neue je fester Bedingung.
+Jedes feste Vorzeichenprodukt ist affin in Bits. Auf der Testfläche
+x1=x4=x5=1 bleiben x2,x3 frei und R in U enthält deren Produkt.
+Für V setze x1=x2=x5=1 und variiere x3,x4. In beiden Fällen ungerade
+Zahl negativer Ziele, jede affine Funktion hat gerade Parität. Also
+höchstens 15/16, selbst nach optimaler Anpassung. Das gilt auch bei
+vollständigem Training nur für feste affine Vorhersagen ohne weitere
+wortabhängige Ersatzwahl. Für den engeren Vergleich gegen eine
+hinterlegte Selektorform aus 10 mit c,d,e,f an Positionen 1..4 und
+zwei erworbenen Koeffizienten fehlt x5. Fünf Paare neuer Wörter mit
+gleichem Viererpräfix und wechselndem x5 verlangen Gegenteiliges,
+also höchstens 11/16. Für einen faireren Vergleich auch alle 120
+geordneten Belegungen von vier verschiedenen Positionen passiv prüfen.
+Keine Regel ohne x1 oder x5 kann perfekt sein. Eine beliebige passend
+vorgegebene Auswahl der übrigen Terme kann dagegen exakt sein.
+
+Stärkste Abkürzung: Für U,V genügen a,b und ein einziges gelerntes
+Strukturbit aus einer der beiden trennenden Messungen. Als zusätzliche
+Kontrolle beide Kandidaten bis dahin gleich behandeln, bei Uneinigkeit
+enthalten. Sie kann sogar mehr frühe Ziele festlegen, weil sie die
+engere Familie kennt. Auch die obige direkte Differenzrechnung auf
+der Basis benötigt keine allgemeine Rangsuche. Ein Erfolg belegt
+Übertragung innerhalb vorgegebener Strukturannahmen. Er belegt weder
+eine einzigartige Rechenmechanik noch autonome Entdeckung der Zeitbasis.
+Ohne Strukturannahme lässt sich jedes ungesehene Wort einzeln ändern,
+ohne auch nur einen Erwerbskontakt zu ändern.
+
+4. Begrenzte Sichtung, kein Startauftrag
+12 Kontakte je Block, neutral .1, fünf Auslenkungen .075/.125 an
+P=(0,1,3,5,6) oder Q=(0,2,3,4,6). Beginn leer, danach ausschließlich
+Pulse zählen. Alle anderen Detailplätze XY beidseitig maskiert.
+Erwerb je Wort und Kante zwei Blöcke mit X=+ und -, Formen P,Q.
+Nutzplatz 8+j, j=1,3. Wie 09 trifft die feste Suchadresse das negative
+zweite Zeichen genau einmal. Keine erzwungene Fokuswahl. G dann F,
+je aufsteigend nach Gewicht und lexikographisch, beide fehlenden
+F-Wörter zuletzt. Die Probe setzt vollständige äußere Abdeckung
+bewusst voraus. Rein zeitliche Regeln allein haben bei gleich gekreuzten
+Testwörtern und a,b keinen Schlüssel. Eine positionsweise memorierte
+Erwerbsreihenfolge bleibt als Erklärung, deshalb kompletter Vergleich
+der Vorzeilen ohne Übergabe von Uhr, Rang oder Blocknummer.
+
+Vier aktive Arme je eigene Historie. Tabelle, Produkt der ersten beiden
+Pegel mit Koeffizienten wie 09, bedingte Regel 10 mit Positionen 1..4,
+quadratischer Gleichungsspeicher. Bei 10 je letztes gemessenes Produkt
+geteilt durch bekannten Strukturterm (in Zeichen Multiplikation).
+Passiv alle Produktregeln, Selektorpermutationen, enger Zweiregelvergleich,
+Frischstart und letzte Teilpaare. Keine richtige Auswahl aus Testlabels.
+Jede Prüfung vor zweitem Zugriff festlegen, echter Treffer nur bei
+gemessenem zweitem Wert. Bei Unklarheit Phase wie 09.
+Ab 60 Erwerbsblöcken zwei getrennte Prüfungen {1,3,5} und {1,2,3}.
+Danach nur vom unangetasteten Präfix die vier restlichen Erwerbsblöcke.
+Nach 64 Blöcken bekannte Kontrollen leer und {2,3} sowie alle 16 neuen
+Wörter separat. Je Testwort u=± und YZ/ZY. Um Umfang zu begrenzen
+bei u+ YZ und u- ZY P, sonst Q, jeweils Fokusplatz 10. Das koppelt
+die Form an deren Kombination, nicht an die Zielparität. Keine isolierte
+Schätzung der Lückenwirkung. Kein vollständiger Test aller zehn offenen
+Fälle nötig: alle 16 vorherigen Spannentscheidungen zusätzlich passiv
+aufzeichnen, drei Stände 14,15,16 F-Zeilen, Sollabdeckung 6,9,16.
+Vorgegebene Mustererkennung ist keine selbst gelernte Segmentierung.
+
+2 Orte × 2 Strukturen × 4 a,b = 16 Präfixe je Arm. Je 64+20×4=144
+Blöcke inklusive Verzweigungen. 4×16×144×12=110592 Gelegenheiten,
+331776 Integrationen. Nach 09 rund 338 s und 10.4 MB, Vorschlag 600 s,
+256 MiB und 32 MiB, seriell. Tabelle 64 ternäre Zellen je Ort,
+Produkt und feste Selektorregel je zwei ternäre Koeffizienten.
+Zeilenbasis höchstens 2×16×17=544 Bit je Ort bei festen Pivotplätzen
+(Nullzeile leer), alternativ auf diesem Panel 32 Ergebnisbits plus
+32 Gültigkeitsbits und feste Differenzformel. Pulsregister und Füllstand
+extra. Kein zusätzlicher Rezeptor oder kostenloser Feldbestand.
+
+Primär alle 64 neuen Angebote pro Präfix einschließlich Fehlorten.
+Ideal 64 Treffer, Tabelle 32, feste affine höchstens 60, feste
+Selektorbelegung 1..4 höchstens 44 bei vollständiger Ortserreichbarkeit.
+Bekannte 8/8 für Tabelle und Gleichungsspeicher separat. Vorher
+eindeutiges Beispiel 4/4, offenes vier Enthaltungen und zwei zufallsfreie
+Ersatztreffer über u und Leserichtung. Erfolg nur bei realem Mehrertrag
+gegen alle drei aktiven Kontrollen in beiden Orten und Strukturen,
+erhaltener Wiedererkennung, richtiger Unsicherheitsanzeige und Trennung
+auch auf gemeinsamen Zielorten. Adress- und Ortswirkung trennen.
+Kein Anspruch auf tatsächlich erreichte Ortswahl vor Feldprüfung.
+Abbruch ohne Ersatz bei Informationsleck, Zusatzkontakt, Kopier-,
+Integritäts-, Zuordnungs- oder Budgetfehler, nicht endlich, negativ
+oder Bilanzrest >1e-12. Nur Analyse, keine Implementierung oder Serie.

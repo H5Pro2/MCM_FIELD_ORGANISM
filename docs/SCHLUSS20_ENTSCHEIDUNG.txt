@@ -1,0 +1,36 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-20-EINMAL
+Workflow 843e7730-f4b5-4e83-95fd-efc3a3954a52
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS19.txt Abschnitte 3 bis 5
+
+Einmalige Buchung für workspace/docs/schluss20 von 0 auf 16777216 Byte
+einschließlich temporärer Dateien und 2 MiB Abschlussreserve. Kein früherer
+Eintrag oder Verbrauch für 20 in den Abschnittsbelegen gefunden. Frei
+229076508672 Byte. Vor Start und vor Schreibblöcken prüfen. Nur referenzieren.
+14 bleibt verbraucht (211968 Integrationen, 420 s, 256 MiB, 24 MiB).
+
+Isolierte deterministische Funktionsprüfung bei bekannter Länge fünf.
+Zwei neue Erwerbspräfixe mit je 768 Kontakten. Je Ort 16 vollständige
+Starts, je 16 ohne p bzw. q, 8 Störungen und 4 stabile Pausen. Je Geschichte
+bis zu 240 Kontakte inklusive Endabruf plus ein isolierter zweiter Endabruf
+mit umgekehrtem Y aus identischem Vorzustand. Ein aktiver Phasenfilter,
+240 Endangebote, maximal 30456 Kontakte bzw. 91368 Integrationen.
+Aus 14 rund 93 s und 2,7 MB. Reserve für Kopien, Kontrollen und Rücklese.
+240 s ab Prozessstart, intern 235 s, 256 MiB Spitze, ein serieller Worker
+und Rechenthread. Messpunkte nach jeder Integration, je Zweig und bis
+Abschluss. Zwischenpunkte und Prozessauslauf bleiben unsicher.
+
+Vor Start Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke sichern.
+Bei Vorverbrauch oder unklarer Zuordnung kein Start. Bei Informationsleck,
+Zusatzmessung, Kopier-, Integritäts-, Vertrags-, Zuordnungs- oder Grenzfehler,
+nicht endlichem Wert, negativer Ressource oder Bilanzrest über 1e-12
+ohne Ersatz abbrechen. Teilstände bewahren. Fachliche Fehlschläge mitzählen.
+
+Primär je Ort 32/32 echte Kerntreffer mit korrekter Phase und Vorhersage,
+höchstens 16/32 je Einzelkontrolle auf gleicher Vorgeschichte. Fehlorte
+im Nenner. Bei Auslassung je Typ und Ort 32 Enthaltungen mit zwei möglichen
+Lagen, Ersatztreffer separat. Störungen 16/16 und stabile Pause 8/8 je Ort
+getrennt prüfen. Keine falsche feste Endantwort bei vollständiger Diagnose,
+kein Phasenreset bei Pause, Basis unverändert. Kein Verrechnen der Teilziele.
+Gemeinsame XOR-Regel und explizite Kandidaten als gleichwertige Erklärungen
+ausweisen. Keine freie Segmentierung, statistische Verallgemeinerung,
+Nachziehung, Architekturübernahme oder automatische Fortsetzung.

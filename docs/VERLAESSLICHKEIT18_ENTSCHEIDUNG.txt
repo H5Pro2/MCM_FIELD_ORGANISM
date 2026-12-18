@@ -1,0 +1,58 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-18-EINMAL
+Workflow 813f6d3b-3b09-4a0c-85ac-d5f7405d1999
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+16 verbraucht, 17 analytisch. Für 18 keine Buchung, Umsetzung oder
+Ausführung gefunden. Einmalige Buchung workspace/docs/verlaesslichkeit18
+von 0 auf 4194304 Byte inklusive temporärer Dateien und 1 MiB
+Abschlussreserve. Nur referenzieren. Frei 228370395136 Byte, vor Start
+und Schreibblöcken prüfen. 16 benötigte 412706 Byte und 1,199 s für
+127 Kontakte. Proportional hier 1,47 MB und 4,3 s mit Reserve für
+Prüfprotokolle. Nur tests/research_verlaesslichkeit18.py und obiger
+Belegordner. Gemeinsame Module und alte Belege bleiben unverändert.
+
+Einmal Regel M nach VERLAESSLICHKEIT17.txt Abschnitte 2–6.
+A/B jeweils mit S,D,X,O ab frischem Anfang 0–54 ohne Präfixteilung
+oder Reset. X und O erforderlich für verdeckte Ausnahme und offene
+Prüfung. Keine externe Umkehr. 4+2, Phase, Differenzfokus unverändert.
+Nur eigener Vollfund vergleicht vor Schreiben mit erhaltenem Wert.
+Bereitbit nach voller Suche, keine zusätzliche Prüfung durch Leere
+ohne Bereitschaft. Laufende Richtung über volle Suche 49 erhalten.
+Kein Takt, Ziel, Ausfall, Welt oder fremder Beleg im Lernpfad.
+
+Prüfe C=−3 bzw. +1 aus je drei Abschlüssen, direkte 1 bei 42 und
+gleiche unmittelbare Leere 46. Pro Vorgeschichte identische zugängliche
+Präfixe bis vor Detailmessung 50 prüfen. Vorab bestimmtes Urteil bei
+46 separat von Prüfrichtung und tatsächlicher Wahl protokollieren.
+Primär bei 50 A hält 1, B prüft 3. Bei BD direkte Nutzung bei 54
+von nachgeholter Prüfung AD unterscheiden. AO offen. Je Pfad Funde
+gemäß 17 Abschnitt 5, insgesamt 170/440 einschließlich Erwerb.
+Bei 50 H/C=3/3, C/N=3/8, bei 54 H/C=3/7, C/N=7/8, binäre Grenzen
+3/8 bis 4/8. Such-, Erst-, Folgefunde und offene Fälle ausweisen.
+Keine Deutung der Leere als Gegenbeleg. Andere Regeln nur analytisch.
+
+Nur BD auf vollständigen Kopien. Nach Detailmessung 46 unmittelbar
+VOR Ableitung der Prüfrichtung und des Angebots allein C gegen den
+erworbenen AS-Wert tauschen. Auf zweiter Kopie sofort vor Ableitung
+zurücktauschen. Je 46–50. Späte Kopie nur 50, vor Wahl nur C ändern,
+gespeicherte Prüfrichtung und Kanten erhalten. Erwartet 1 leer, 3 voll,
+3 voll. Rücktausch exakt prüfen. Später Eingriff allein trennt
+Richtungsspeicher und Kantenwirkung nicht. Vollständige Ausgangsgleichheit,
+Rohwerte, Bereitbit, Vormerkung, Zellwerte, C, Angebote, Zulassung,
+Ressourcen, gerichtete Bestände, Delta, Gradienten, Scores und Margen
+sichern. Bedingungen aus 17 Abschnitt 4 prüfen. Abweichungen erhalten,
+bei fehlender Voraussetzung keine Kausalaussage oder Ersatzeingriffe.
+Keine allgemeine Überlegenheit oder Notwendigkeit des Zählers ableiten.
+
+Neue Obergrenze ab null 440 + 11 = 451 Kontakte, 1353 Integrationen.
+Wie 16 maximal 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Pfad und bis Abschluss. Zwischenräume und Prozessauslauf ungesichert.
+Vorab ohne Integration Zuordnung, Verbrauch, Matrix, Phasen, Sensor,
+Updates, Eingriffszeitpunkte, Kopien und JSON prüfen. Bei Unklarheit
+oder Vorprüffehler kein Start. Quellhashes und exklusive Verbrauchsmarke
+vor erster Integration. Messende vor Auswertung sichern. Bei Leck,
+Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-, Integritäts-
+oder Grenzfehler, negativer Ressource, nicht endlichen Werten oder
+Bilanzrest über 1e−12 abbrechen und Teilstände bewahren. Keine
+Wiederholung, Nachholung, Nachjustierung oder Architekturübernahme.

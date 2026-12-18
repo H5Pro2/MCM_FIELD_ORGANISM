@@ -1,0 +1,18 @@
+DEC-GRUPPIERUNG-10-EINMAL | 7a8d7e45-52d0-47ad-a8ca-027514bc3ffb
+Nur Referenz GRUPPIERUNG10_ENTSCHEIDUNG, GRUPPIERUNG09 Abschnitte 2,3,5.
+Beide Orte, Varianten 1–6, a,b unabhängig ±, 48 Geschichten.
+i,j,k,l sind Muster 0,1,2,3. Lücke A(k) x=+ und y=0, keine
+Wiederholung, echter Schreibwert −a nur in der Umwelt. 22 Suchen
+je Geschichte, zwei Endzeichen isoliert. 4+2. Aktiv 68 logische
+Bit je Ort. ij nach zweitem vollem T, Entscheidung vor Zugriff.
+Je Ort 16 richtige feste Treffer, 32 offen, 16 Ersatz, keine falsche
+Festlegung. Paare 3/4 und 5/6 bis zur Endwahl identisch. Passiv 07
+gesperrt, 08 Originalauslese (falsche Bindung bei 6 erwartet),
+Vergleichstabelle, letzte Abweichung und 15 vollständige Modelle.
+Keine passiven Feldtreffer. Fehlorte und fehlende Paare mitzählen.
+Max 12960 Integrationen, 55 intern von 60 s, ein Worker und Thread,
+256 MiB Spitze, 8 MiB inkl. 1 Reserve. Messpunkte je Integration,
+Zweig und Ende, Zwischenräume und Auslauf unsicher. Bei Leck,
+Zusatzmessung, Vertrags-, Zuordnungs-, Kopier-, Integritäts- oder
+Grenzfehler, nicht endlich, negativ oder Rest über 1e-12 Abbruch
+ohne Ersatz. Keine Nachziehung.

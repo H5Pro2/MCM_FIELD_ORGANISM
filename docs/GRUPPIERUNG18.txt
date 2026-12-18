@@ -1,0 +1,170 @@
+DEC-GRUPPIERUNG-18 | e21c5cd7-43ab-4291-be38-bc3c403a7696
+Analytische Gegenrechnung. Keine neuen Messungen.
+
+1. Tatsächlicher Zugriff
+research_merkmal08.sensor und research_gruppierung17.run, forecast.
+Vier Grundmessungen, am gewählten Ort i genau zwei Details. Nach
+Adresse 0 und Erstzeichen x≠0 trifft d=(2−i)xt das vorhandene
+zweite Zeichen xt für Produkt t. Nur d=±1 ist frei. Ort im geraden
+Fokus folgt Feldvergleich, ungerade Suchphase legt Ort und im
+bisherigen Verfahren Adresse fest. Die neue Wahl unten betrifft
+nur die Softwareentscheidung am geraden Fokus. Kein Zugriff auf
+andere Rollen, Zeiten, Orte oder beide Vorzeichen. Bei Fehlort,
+fehlendem x oder fehlendem Vergleich kein Relevanzbeleg. Der
+Generator liefert weiter Rollen und Quellen. In 17 waren je Ort
+33 volle T aus 33 Suchdoppeln erzwungen. Auch die korrigierten
+12/20 der exakten Erinnerung (veraltetes y in W) sind keine
+Ertragsprognose für einzelne Fokuskontakte.
+
+Bei sicher vorhandenem zweiten Zeichen und gesichertem Ort ergibt
+auch Null das Gegenprodukt logisch. Dann trennt jede Adresse dieselbe
+binäre Aufteilung vollständig. Kein Informationsvorteil einer Wahl.
+Eine solche Schlussfolgerung ist kein gemessenes Paar. Wie in 09
+sei im Folgenden die Anwesenheit unabhängig mit q=0,8 modelliert,
+x fair unabhängig, Ort korrekt. Alle Erträge bedingt darauf, dass
+der Fokus das Angebot erreicht. Bei unbekannter Ortsquote keine
+Hochrechnung auf Feldkontakte. Fehlort mit x=0 separat zählen.
+
+Für eine vor Zugriff gewählte Produktseite mit Masse p ist die
+Vollquote qp. Null hat Wahrscheinlichkeit 1−qp und lässt auf der
+gewählten Seite p(1−q)/(1−qp) Restmasse, bei p=1/2 also 1/6.
+Bei unbekanntem Ausfallmodell keine feste Quote. Nur volle Paare
+schneiden die Menge wie 16. Kein Ausschluss aus Null, keine
+Bestätigung durch eigene Wahl. Dass eine Adresse versucht wurde,
+darf die nächste Aktion steuern.
+
+2. Zwei mögliche Achsen
+Nach realem x+ aus 16 (hier x als dortiges Tripel, Erstzeichen
+nachfolgend f) sind alte Achse a und Alternative b möglich.
+Wechselanteil w, sonst Ausnahme. Annahmen wie 16, danach stationär.
+Bei erneutem Konflikt trifft Festhalten mit q(1−w), Gegenprüfung
+mit qw, phasenfester Ersatz mit q/2 bei fairem f. Jede volle
+Messung klärt. Bei Einstimmigkeit ist das Produkt bekannt, eine
+Gegenadresse verschenkt q ohne Erkenntnis. Ein unbemerkter Wechsel
+vor dem ersten Widerspruch bleibt problematisch. Bei ständigem
+Festhalten, tatsächlichem Wechsel und nur trennenden Angeboten
+kommt gerade der erste Gegenbeleg nie an. Das gilt auch für eine
+Regel, die erst nach einem vollen Widerspruch aktiv wird. Die
+folgende Rechnung setzt den Verdacht voraus. Er kann durch eine
+reguläre einzelne Suche mit Chance q/2 entstehen. Keine Garantie.
+
+Bei nur einem Konflikt und m späteren getrennten Endproben ohne
+Rückfluss, voller Endsicht und fairem Ersatz bei offenem Konflikt
+ist der Ertrag h + m(1+h)/2 für Klärungschance h. Der Gewinn
+gegen Festhalten durch Gegenprüfung beträgt q(2w−1)(1+m/2).
+Davon unmittelbar q(2w−1), später mq(2w−1)/2. Bei w=1/2
+kein Vorteil. Die Treffermaximierung ist hier bereits optimal
+für den Zugang zu einem vollen Paar. Kein besonderes Planen nötig.
+
+3. Gleich häufiger Vergleich ohne garantierte Paare
+Zwei einzelne Fokusgelegenheiten mit frischen Quellen, eine
+Einstimmigkeit U und ein Konflikt K, Reihenfolge balanciert.
+Genau eine Gegenadresse relativ zu a im vorab gezählten Vergleich.
+Gezielt nur bei noch offener Uneinigkeit K gegen a prüfen, sonst
+Konsens nutzen. Nach Klärung an K ist U ohnehin gleich. Unabhängig
+den ersten oder zweiten Platz je zur Hälfte vorab wählen, unabhängig
+von Inhalt und Welt. Dies sind gewichtete Pläne, keine Ziehung.
+Beide Pläne schalten genau einmal, gemessen relativ zur alten Achse.
+Keine Information über die kommende Reihenfolge erforderlich.
+Phasenersatz hier an beiden Stellen, Vergleich mit Ersatz nur bei
+Konflikt zusätzlich. m=2, Enden wie oben, keine Lernrückwirkung.
+
+Verfahren                sofort U+K        h         später    Gesamt bei w=1/2
+Festhalten               q(2−w)           q(1−w)    1+h       2,6
+Phase überall            q                q/2       1+h       2,2
+Unabhängig einmal        q                q/2       1+h       2,2
+Phase nur Konflikt       1,5q             q/2       1+h       2,6
+Gezielt oder Tabelle     q(1+w)           qw        1+h       2,6
+
+Gezielt minus unabhängig sofort qw und später q(w−1/2), gesamt
+q(2w−1/2). Positiv ab w>1/4. Bei fairen Welten kommt der ganze
+Vorteil aus U. Kein späterer Mehrertrag gegenüber konfliktgebundener
+Phase bei fairen Welten. Bei w=3/4 dagegen sofort +0,6 und später
++0,2 gegenüber unabhängig, gegenüber Festhalten je +0,4. Bei w=0
+kostet gezielt gegen Festhalten zweimal 0,8. Ungeklärt bleibt
+1−h, feste Fehlumschaltungen null unter den Annahmen. Die gewählte
+Gegenadresse ist eine Probe, keine feste Behauptung. Bei h>0
+liegt die Klärung bedingt auf Erfolg im Mittel an Platz 1,5 für
+gezielt, fest und balancierte Phase. Unabhängige Pläne ebenfalls
+bei symmetrischer Platzwahl. Ein dauerhaft gleichbleibender Konflikt
+mit unbekannter Welt ist kein erneutes Ziehen der Welt pro Kontakt.
+
+4. Mehrere echte Konflikte ohne Zeitmarke
+Alternativ bei jedem offenen Konflikt die zuletzt versuchte Achse
+wechseln, Start b. Bei Einigkeit Eintrag unverändert lassen. Nach
+Volltreffer nur die erworbene Achse nutzen. Kein Zwang zur zweiten
+Gelegenheit. Nach 2k Konflikten Rest (1−q)^k, nach 2k+1 Rest
+(1−q)^k(1−wq). Mittlere Dauer 2/q−w, also 2 bei w=1/2.
+Unabhängige faire Adressen oder Phase bei unabhängigen f benötigen
+2/q=2,5. Festhalten bleibt mit Anteil w für immer offen, bloßes
+Gegenprüfen mit 1−w. Für bei jeder Gelegenheit exakt gleiche
+Randhäufigkeiten beide Startseiten halb gewichten. Dann ebenfalls
+Mittel 2 und nach zwei Konflikten 0,2 offen gegen 0,36 unabhängig.
+Dieser Gewinn stammt aus negativer Abhängigkeit der Versuche.
+Unter den noch offenen Fällen können die realisierten Wahlzahlen
+abweichen. Ein unabhängiger vorab alternierender Plan auf denselben
+Konfliktplätzen ist gleichwertig. Eine Tabelle aus Maske und nächster
+Achse genügt. Die Achsen nach Index ordnen, ein Bit pro Ort zu
+23 Bit für die nächste Seite, kein alter Index nötig bei balanciertem
+Start. Für gezielten Start gegen die alte Achse deren Index beim
+Öffnen in dieses Bit übersetzen. Keine zusätzlichen Rezeptoren.
+
+Zwei Konflikte, jeweils nach Erfolg weiter bestätigte Achse wählen.
+Mit balanciertem Start bei q=0,8 ist der erste Ertrag 0,4, der
+zweite 0,4q+0,4=0,72 (bereits geklärt plus erstmals erfolgreich).
+Unabhängig 0,4 und 0,4q+0,6×0,4=0,56. Später bei zwei isolierten
+Enden 1,8 gegen 1,64. Gesamt 2,92 gegen 2,60. Erste falsche
+Adressversuche und Ausfälle kosten reale Treffer, keine falschen
+Festlegungen. Gleich häufige unabhängige Auswahl unter den offenen
+Fällen bedeutet hier je Seite die Hälfte bei symmetrischen Welten,
+nicht gleiche Anzahl offener Fälle. Bei teilweisem Zugang zählt die
+Dauer in erreichten Konflikten. Bei unabhängiger Zugangsrate r pro
+Kontakt mittlere Kontaktzahl geteilt durch r, bei r=0 unbegrenzt.
+
+5. Drei Achsen
+Nach Gegenbeleg mit zwei passenden Alternativen bleibt die alte
+Achse wegen möglicher Ausnahme ebenfalls offen. Jede informative
+binäre Zeile isoliert eine Achse gegen zwei. Bei Gleichverteilung
+liefert Wahl der Einzelachse q/3 sofortige vollständige Klärung,
+Wahl der Zweierseite null sofortige vollständige Klärung, aber 2q/3
+Treffer mit verbleibendem Paar. Null lässt alle drei möglich.
+Die mittlere Zahl sicher ausgeschlossener Achsen ist beidseits
+2q/3. Information aus Treffer oder Null ist H₂(qp)−p H₂(q)
+Bit, bei Einzelwahl 0,596, bei Doppelmehrheit 0,516. Dieser
+Unterschied nutzt ein bekanntes Ausfallmodell. Für Vollbelege allein
+sind die Kriterien sofortige Eindeutigkeit und Ertrag verschieden.
+
+Bei späterer Abfrage einer anderen Einzelachse führt jeder Treffer
+der ersten Einzelwahl zu Eindeutigkeit, die Zweierseite bleibt
+gespalten. Pro späterem isoliertem Abruf daher q/6 Vorteil gegenüber
+Mehrheitswahl bei halbem Ersatz, sofort q/3 Verlust. Erst über zwei
+solche Abrufe lohnt sich die Einzelwahl. Bei gleicher wiederholter
+Abfrage reicht die Zweierseite dagegen zur sicheren Vorhersage.
+Ohne künftige Aufgabenkenntnis und Verteilung kein eindeutiges
+Optimum. Die Adresse wählt nie die Aufteilung selbst.
+
+6. Begrenzter Vorschlag wegen unterschiedlicher Vollbelegdichte
+Nur Abschnitt 4, zwei getrennte Einzelkonflikte ohne Suchdoppel.
+Je Ort ein sauberer Erwerb wie 17 und ein einzelnes reguläres
+Suchangebot mit tatsächlich trennendem Gegenbeleg als bedingter
+Startzustand. Dieses günstige Angebot explizit vorgegeben. Danach
+zwei Welten × vier vorab festgelegte Seitenfolgen aa,ab,ba,bb
+× vier Anwesenheitsmuster 00,01,10,11. Gewichte 1,4,4,16 von 25
+für die Muster. Alternierend ab,ba je halb, unabhängig alle vier
+je Viertel, feste Seiten separat. Nach Treffer immer erworbene
+Achse. Keine Übermittlung des Musters. Gleiche Quellen, faire
+Endzeichen getrennt, zwei Enden je Pfad. Tatsächliche Feldfortsetzung
+je Pfad, keine passive Gleichsetzung auseinanderlaufender Ortswahl.
+Fehlorte und Ausfälle getrennt erfassen. Mehrfachgewichtung und
+Kopien nicht als unabhängige Wiederholungen zählen. 64 Pfade,
+128 Endangebote. 19 Quellsuchen plus nächster gerader Fokus je
+Konflikt, maximal 78 Kontakte einschließlich Ausrichtung. Je Ort
+4×84+80 Präfixkontakte, dann je Pfad höchstens 2×78+80.
+Obergrenze 3×(832+64×236)=47808 Integrationen. Planwert 120 s
+seriell, 256 MiB, 16 MiB inkl. Reserve. Vorab Erstzeichen der
+beiden Prüfungen über die Welten gleich halten, keine Null als
+Gegenwert buchen. Abbruch bei Leck, Pflichtlücke außerhalb Plan,
+Kopier-, Integritäts- oder Grenzfehler. Nur Vorschlag. Die Probe
+trennt unabhängige von aufeinander abgestimmten Adressen, keine
+allgemeine Überlegenheit der Unsicherheitssteuerung gegenüber
+einem einfachen Wechselplan.

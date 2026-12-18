@@ -1,0 +1,68 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-06-EINMAL
+Workflow 1dc4657b-89ae-4857-9c86-e532f5f8fe73
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige Prüfung nach AUSWAHL05.txt Abschnitte 2–5. In 04 blieb
+getrennter Kontrastnachhall gleichwertig. Jetzt soll eine frühere
+kontrastfreie Vollmessung spätere Kantenzuwächse verändern, obwohl
+dieser Nachhall bis zur Endwahl dieselben Kontraste erhält.
+04 verbraucht (684 Integrationen, 30 s, 256 MiB, 2 MiB), 05 analytisch.
+Keine frühere Buchung oder Ausführung für 06 gefunden. Einmalige
+Buchung workspace/docs/auswahl06 von 0 auf 2097152 Byte einschließlich
+temporärer Dateien und 256 KiB Abschlussreserve für Zustandskopien,
+Messpfade und Bilanz. Nur referenzieren. Frei 231173767168 Byte,
+vor Start und Schreibblöcken prüfen. Isolierter Forschungscode im
+bisherigen Rahmen. Keine Umbuchung.
+
+Zwei Geschichten P und Q gemäß Tabelle 05. Ziel am Ende unabhängig
+vom Feld nach weniger vollen Außenangeboten vor Takt 8, P3 und Q1.
+Quelle 0, Hinweis 0,2 bei 5, sonst 0,1. Kein Marker, path, H oder
+Zusatzlerner im Feld. Vier Verfahren mit eigenen Folgezuständen,
+unveränderter 4+2-Zugang und Phasenadresse wie 04. Differenzfokus,
+getrennter Kontrastnachhall aus 04, additiver Vollmessnachhall
+mit B² und Wahl des größeren Werts, lokale Alternative aus 05
+ohne Zugriff auf Kanten oder Feldressourcen für ihre Entscheidung.
+Diese führt eigene p,r je Ort mit Abbau und Erholung je Halbschritt,
+gewichtet den Kontrastzuwachs mit Hinweisstärke und zuvor freiem
+Anteil, bucht danach die lokale Paarlast. Nachhall je Kontakt B².
+Gleichstand jeweils Ort 1. Speicher und Präzision offenlegen.
+
+Erwartet je Verfahren sechs volle Suchen und zehn leere Kontakte.
+Feld und lokale Alternative 8/18, beide einfachen Nachhalle 7/18.
+Vollzähler mit Wahl des selteneren Ortes, Erstzeichen und Takt,
+inverse Wahl, gespiegelt verschobene Suche und gleiche Hinweisstärken
+nur analytisch als Grenzen ausweisen. Keine weiteren Integrationen.
+
+Primär muss U vor G ohne gerichteten Zuwachs lokale Last bewirken.
+Kontrastverlauf prüfen. Für beide G freie Anteile, begrenzende Seite,
+Delta, Zuwachs, Alterung, Scores und Endwahl vor Detailzugriff
+sowie tatsächliche Treffer protokollieren. Originalenden P3 und Q1
+mit Betrag des Scoreabstands über 1e-12. Näherungen aus 05 sind
+keine exakten Sollwerte. Jede Abweichung vom Wirkungsweg berichten.
+
+Auf je drei isolierten Feldkopien nach 3 nur p, nur r, beide zwischen
+1 und 3 tauschen. Takte 4 bis 8 vollständig fortsetzen. Erwartete
+Endorte in dieser Reihenfolge P 1/1/1 und Q 3/1/3. In Q r-Tausch
+als unveränderte Kontrolle. Separat vor 8 nur p und r gemeinsam
+tauschen bei festen Kanten, erwartet unveränderte Wahl. Weitere
+Kopie vor 8 mit beiden an 0 liegenden Kanten intern umgekehrt,
+erwartet Gleichstand mit Wahl 1. Stets übrigen Zustand unverändert
+lassen, Gesamtmittel und lokale Kapazität samt freiem Rest prüfen.
+Kopien getrennt zählen. Keine robusten Aussagen bei Abstand bis
+einschließlich 1e-12. Keine Behauptung einer gelernten Zuordnungsregel
+oder Überlegenheit gegenüber Ermüdung und Vollzähler.
+
+Neue Grenzen für 06 ab null. 72 Hauptkontakte und 30+4 Kopienkontakte,
+maximal 106 Kontakte und 318 Integrationen. 04 brauchte 1,785 s bei
+mehr Kontakten. 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vorab ohne Integration Plan, Phasen, Sicht, Außenregel, Kopierweg
+und JSON-Rücklesen prüfen. Quellhashes und exklusive Verbrauchsmarke
+vor erster Integration sichern. Kein Start bei unklarer Zuordnung,
+Vorverbrauch oder Vorprüffehler. Messende vor Auswertung sichern.
+Bei Fehlort einer Pflichtsuche, Leck, Zusatzmessung, Kopier-, Vertrags-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen
+Werten oder Bilanzrest über 1e-12 abbrechen und Teilstände bewahren.
+Freie Fehlwahlen zählen. Keine Nachziehung, Wiederholung, Übernahme
+oder automatische Anschlussserie.

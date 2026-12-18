@@ -1,0 +1,64 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-24-EINMAL
+Workflow 2c0debdd-4f46-4226-b1c2-3a7285b3b5c7
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG23
+
+Einmalige Buchung workspace/docs/gruppierung24 von 0 auf 16777216
+Byte einschließlich temporärer Dateien und 2 MiB Abschlussreserve
+für Zustandsbelege und 512 Testzweige. Kein früherer Eintrag oder
+Verbrauch für 24 gefunden. Frei 230499995648 Byte, vor Start und
+Schreibblöcken prüfen. Nur referenzieren. 22 verbraucht (81024
+Integrationen, 180 s, 256 MiB, 8 MiB). 23 nur analytisch.
+Isolierter Forschungscode im bisherigen Rahmen. Keine Umbuchung.
+
+Einmal die kleine Matrix aus 23 Abschnitt 6. Beide Orte, A alt mit
+C neu bzw. B neu mit C alt, beide Polaritäten, beide Erwerbsordnungen.
+16 Präfixe, je 32 getrennte Testfortsetzungen aus versiegelten Kopien
+und zwei isolierte erste Endzeichen. Keine Rückwirkung. Sensor 4+2.
+
+Änderung gegenüber 23: Damit beide T-Vorzeichen tatsächlich in die
+Bildung eingehen, im Erwerb f gleich negativem Produktwert von A neu
+setzen, für alle Welten gleich. Dieser Platz ist in beiden geprüften
+Paaren unbeteiligt. Zweitzeichen f mal t. Sichtbar bei t=A neu.
+Auf dem geraden Sechserwürfel teilt diese Dreierparität die 32 Zeilen
+hälftig. Negation vertauscht sichtbar und unsichtbar, erhält aber
+jede Paarfunktion. Daher bleiben alle falschen Paarrelationen zum
+wahren Paar auf den 16 sichtbaren Zeilen balanciert. Beide T-Zeichen
+je achtmal voll. Vor Start durch Generatorprüfung bestätigen. Die
+Kopplung von f an A neu als Abkürzung ausweisen. Keine Übernahme
+der Nachbarhäufigkeitsaussage ohne Nachrechnung. Test f unabhängig
+gespiegelt. Zwei verschiedene Testquellordnungen über alle Welten
+gleich verteilen, innerhalb jeder Rolle alt vor neu.
+
+Aktiv nur das Spurenverzeichnis aus 23 Abschnitt 3, 137 persistente
+logische Zusatzbits je Ort. Keine vorbereiteten Paarregister, keine
+Paarliste als Suchbeschränkung, alle sechs Plätze gleich behandeln.
+Keine Kenntnis von Plan, Welt, Zeilen, Parität, Erwerbsende oder
+Sichtregel. Nur Vollpaare, kein Update aus Null oder eigener Prognose.
+Leeren Verweis, Zahl der Möglichkeiten, erste eindeutige Bildung,
+Endpunkte und Polarität nach jedem vollen T sowie genutzte Adressen
+vor dem zweiten Endzugriff belegen. Kein Neubilden beim Testabruf.
+
+Primär je Ort acht korrekte Verweise und 512/512 feste Endtreffer.
+Passiv auf Zustandskopien dieselbe Auslese aufrufen: Verweis sperren
+ohne Wiederbildung ergibt 512 offene und 256 Ersatztreffer, Polarität
+umkehren kippt alle 512 Adressen, einen festen Endpunkt gegen dritten
+Platz tauschen ergibt 256 richtige und 256 falsche. Unveränderte
+Kontrollkopie muss die aktive Wahl reproduzieren. Kein Rückfluss.
+Einfache Paarbibliothek, Tabelle, Einzelspur, festes Paar, Position,
+reine Gleichheit oder Opposition der sichtbaren Spuren ohne T,
+exakte und invertierte Erinnerung getrennt auf Teilmatrix auswerten.
+Keine passiven Felderträge. Nur technische Anlage und Nutzung eines
+Verweises innerhalb vorgegebener Operationen. Keine Aussage über
+freie Merkmalsbildung, notwendige Speicherform oder Feldüberlegenheit.
+
+Maximal 33792 Kontakte, 101376 Integrationen. Nach 22 rund 103 s
+erwartet. 210 s ab Prozessstart, intern 205 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vor Lauf Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke
+sichern. Bei unklarer Zuordnung oder Vorverbrauch kein Start.
+Bei Leck, Fehlort, Pflichtlücke, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlichen Werten, negativer
+Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände
+bewahren. Fachliche Abweichungen berichten. Keine Nachziehung,
+Architekturübernahme oder Anschlussserie.

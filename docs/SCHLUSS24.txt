@@ -1,0 +1,124 @@
+DEC-SCHLUSSFOLGERUNGEN-24 | cfdffdfa-ad9d-4212-8ab0-bccf2cc3f1e7
+Analytische Gegenprobe zum ersten indirekten Abruf
+
+1. Welche Annahme wird geprüft?
+SCHLUSS21/22 und schluss23 README, analysis (je Ort 80/80, gewichtet
+96 wie die Dreibit-Tabelle) betreffen direkten XZ-Abruf. Wie in
+SCHLUSS11 und schluss12 README sei Y=X(−1)^F, Z=X(−1)^G, also
+YZ-Bit R=F XOR G zum selben Zeitpunkt. Nie YZ im Erwerb. Neue enge
+Gegenprobe: G liest das erste, F das letzte Bit der jeweils letzten
+abgeschlossenen Gruppe, mit getrennten unbekannten Polaritäten b,a.
+Gleiches Bit auf beiden Pfaden würde bei gleicher Lage die gesamte
+Zeitinformation auslöschen. Hier sind die Lesepositionen verschieden.
+
+Für XZ alle 22 Möglichkeiten aus 21. Für XY ausdrücklich nur zwei
+mögliche Takte, Länge 2 oder 4 mit r=0, und beide a. Die beiden
+Takte dürfen unabhängig kombiniert werden. Diese Einschränkung ist
+Vorwissen, kein Resultat. Im balancierten Test auch XZ auf diese
+beiden tatsächlichen Takte beschränkt, ohne Hinweis an die Auslese.
+Schreibe u=0 für XZ-Länge 2, u=1 für 4, v entsprechend für XY.
+Gemeinsame Fälle v=u, abweichende v=1−u. Über alle vier Zellen sind
+u und v unabhängig. Auch zwei unabhängige Prozesse können zufällig
+gleich laufen. Gleiche Lagen beweisen keine gemeinsame Ursache.
+
+2. Nachrechenbarer Messstrom
+Bis Puls 60 exakt A oder B aus SCHLUSS22, fünf XZ-Doppelangebote
+bei 10,21,33,46,60. Signaturen für b=0 in A bei u=0,1 jeweils
+11111,10101, in B vertauscht. Für b=1 komplementieren. Über alle
+22 XZ-Möglichkeiten eindeutig bei Kenntnis der tatsächlich gesehenen
+Pulse. Danach nur die folgenden direkten XY-Angebote und ein
+einziger terminaler YZ-Kontakt. Abstand 0 ist jüngster sichtbarer
+Puls. Nicht spezifizierte neue Pulse Nullbits (0,075, keine Pause).
+64: Beide Takte Alter 0. Bit d0=0. XY-Vollpaar liefert a.
+74: Alter 0 bzw. 2. d0=c, d2=1 XOR c. XY liefert h=a XOR c XOR v.
+95: Alter 1 bzw. 3. d1=f, d3=1 XOR f, d2=0, d6=t.
+Damit F=a XOR f XOR v, G=b XOR (t AND u).
+R=a XOR b XOR f XOR v XOR (t AND u).
+c,f,t frei gekreuzt. Im Lückenzweig bei 74 beide zweiten Werte
+fehlend, gleiche erste Zeichen, Zeiten und Pulse wie im Vollzweig.
+Pausen wie 22 erste Form, über 60 hinaus alternierend fortsetzen.
+Kein Lage-, Strom- oder Wechselkennzeichen. An jedem Doppelangebot
+zuerst X=+, dann X=− vier Kontakte später in Suchphase j. Ohne
+Puls dazwischen liegt bei Sicht genau ein negatives zweites Zeichen
+am Suchslot. Die erfolgreiche Hälfte kodiert nur das echte Produkt.
+Sonst neutraler Detailinhalt. Erstes Y am Endfokus unabhängig ±,
+äußerlich X so realisieren, dass dieses Y in allen Welten gleich ist.
+Keine freie Musterwahl, kein weiterer Zugriff außerhalb 4+2.
+
+3. Informationsgrenze
+Nach 64 sind bei gleichem u,a,b alle bisherigen Erfahrungen für
+v=0 und v=1 identisch, einschließlich gewählter Adressen, Aktivierung
+und Ressourcen bei gleicher Vorgeschichte. Auch ein ausgefallenes
+zweites Detail bei 74 ändert das nicht. Am Ende unterscheiden sich
+die beiden R immer. Beispiel A, u=a=b=f=t=0 verlangt Z=Y für v=0
+und Z=−Y für v=1. Kein zusätzlicher XZ-Kontakt kann v trennen.
+Ein vollständiges XY-Paar an 74 ist notwendig im Sinne mindestens
+eines trennenden Bits und hinreichend. Ein gleiches Bit an beiden
+Abständen wäre wertlos. Eine Null bei möglichem Ausfall zählt nie.
+Bei unbeschränkten XY-Phasen genügt dieser Kontakt im Allgemeinen
+nicht. Bei Wiederholung gleich informativer Pulse bleibt die
+Zeitzuordnung ggf. dauerhaft offen.
+
+Umgekehrt kippt bei festem v und t=1 ein Wechsel von u die richtige
+Adresse. A,u=0 gegen B,u=1 liefert dabei dieselben fünf XZ-Produkte,
+identisches XY und Endfenster. Beide a und b einzeln kippen R.
+Bei t=0 bleibt G konstant bis auf b, die v-Zuordnung entscheidet.
+Im gemeinsamen Fall t=1 heben sich die Lagebeiträge auf, bei t=0
+bleibt u wirksam. Diese Teilaufhebung ausdrücklich separat werten.
+Bei t=1 im unabhängigen Modell bleibt die relative Zuordnung v XOR u
+entscheidend. Ein Weglassen aller XY- bzw. XZ-Erfahrungen lässt
+anhand a bzw. b zwei ununterscheidbare Gegenziele. Speziell ohne
+Anker 64, aber mit h, bleiben a und v gekoppelt. Dann ist F dennoch
+eindeutig. Zielgewissheit und Taktgewissheit getrennt protokollieren.
+
+4. Bilanz und stärkste Kontrolle
+Pro Ort 2 Ströme × 2 u × 2 v × 2 a × 2 b × 2 c =64 Vorgeschichten
+je Sichtzweig, je 2 f × 2 t × 2 Y =512 Endangebote. Alle Zahlen
+bedingt auf erreichten Fokus und vorgesehene Sicht. Unbedingte
+Feldquoten unbekannt. Angaben je Zweig als richtige/falsche feste
+Entscheidungen/Enthaltungen, bei Enthaltung zusätzlich Ersatztreffer
+durch phasenfesten Slot über beide Y.
+                                          voll            Lücke
+Getrennte Kandidaten mit Konsens          512/0/0         0/0/512 (+256)
+Gemeinsam erzwungen, Konflikt sperrt      256/0/256 (+128) 256/256/0
+Gemeinsam erzwungen, h ignoriert          256/256/0       256/256/0
+Letztes XY mal letztes XZ                 256/256/0       256/256/0
+23 direkt als YZ ohne XY                  256/256/0       256/256/0
+Dreibit-Auslese für u,b plus h,c,f,t      512/0/0         0/0/512 (+256)
+Gemeinsamer Zwang löst in der Lücke alle 256 gleichen Takte und
+verfehlt alle 256 abweichenden. Der beobachtbare Nettovorteil dort
+ist null. Bei Konflikt sperren, niemals dessen Antwort als Beleg
+benutzen. Die Zeile 23 direkt meint eine feste Ausgabe aus XZ und
+Pulsstrom ohne a, auch bei unbekannter Endvariante, balanciert über a.
+Reine Paarerinnerung ohne Pulse scheitert an f. Ohne Strominformation
+ist u trotz Signatur balanciert, bei t=1 höchstens die Hälfte richtig,
+bei t=0 mit h,c,f,b vollständig lösbar (384/512 im Vollzweig).
+
+Stärkste Abkürzung: b aus erstem XZ-Bit XOR 1, u aus zweitem
+XZ-Bit XOR 1 XOR b XOR Strombit (A=0,B=1, am Puls 46 Abstand 1
+in A 1 und B 0). F=h XOR c XOR f. Damit direkt R ohne XY-Taktspeicher
+oder explizite gemeinsame Segmentierung. Diese Rechnung ist noch
+einfacher als die erweiterte Dreibit-Tabelle. Die zusätzliche
+XY-Evidenz ermöglicht den Treffer, ein eigenständiger Vorteil
+ungeprüfter Übertragung ist ausgeschlossen.
+
+5. Begrenzte Option nur für den messbaren Unterschied
+Kein Versuch zur unentscheidbaren gemeinsamen Ursache. Für die
+Entscheidungswirkung der einen XY-Beobachtung genügt die obige
+symmetrische Kreuzung. Je Ort 16 Präfixe bis 64 (Strom,u,a,b),
+je zwei c und zwei v im Vollzweig, im Lückenzweig je c nur eine
+identische Vorgeschichte bis unmittelbar vor dem YZ-Wert für beide v.
+Unterschiedliche reale Endwerte aus getrennten Kopien. Je Ort
+512+512 Endangebote, zusammen 2048. Nur getrennter Filter aktiv,
+Kontrollen passiv. 35 Bits wie 21 plus vier XY-Möglichkeiten,
+Alterrotation mitbenutzen bzw. Modulo-4-Zähler zusätzlich zwei Bit.
+Bis 64 höchstens 64×3+32+6×8=272 Kontakte, bis 74 zusätzlich 38,
+bis 95 je f,t zusätzlich 65 einschließlich erster Endmessung.
+Pro Ort konservativ 16×272 + 96×38 + 64×4×66 + 32×4×68
+=33600 Kontakte, beide Orte höchstens 201600 Integrationen.
+Linear nach 23 etwa 200 s, 3,4 MB, Vorschlag seriell 360 s,
+256 MiB Peak, 16 MiB inkl. 2 Reserve. Vorab alle Fälle, Fehlorte,
+Ersatz, falsche Sicherheit und offene Takte getrennt ausweisen.
+Abbruch ohne Ersatz bei Leck, Zusatzmessung, Kopier-, Budget- oder
+Integritätsfehler, nicht endlich, negativ oder Rest über 1e-12.
+Kein Nachweis freier Gruppierung. Keine Ausführung oder Buchung.

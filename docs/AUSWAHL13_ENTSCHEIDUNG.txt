@@ -1,0 +1,78 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-13-EINMAL
+Workflow c912d631-c9d4-4496-8ec6-67eb3b679440
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte Prüfung gemäß AUSWAHL12.txt. In 11 ersetzte der
+Zusatz die freie Wahl. Jetzt dürfen allein gerichtete Bestände und
+Differenzantwort die freie Wahl bestimmen. 11 verbraucht (714
+Integrationen, 30 s, 256 MiB, 2 MiB), 12 analytisch. Keine Buchung
+oder Ausführung für 13 gefunden. Einmalige Buchung workspace/docs/auswahl13
+von 0 auf 4194304 Byte einschließlich temporärer Dateien und 512 KiB
+Abschlussreserve. Mehr als doppelte Kontaktzahl und getrennte Protokolle
+für Angebote, Zulassung und Eingriffe gegenüber 11. Nur referenzieren.
+Frei 228392251392 Byte, vor Start und Schreibblöcken prüfen.
+
+Isolierter Forschungscode. Pro Arm vier eigene durchlaufende Pfade
+A+, B+, A−, B− exakt nach 12 Abschnitt 4, Takte 0–49. Unveränderter
+Arm 09 und neuer Arm nach Abschnitt 2. Gamma 1/2, Schwelle 0,15,
+Eta 3/4, Kappa 1e-5. Gewichte in Schritten 1/16, Rundung auf nächsten
+Wert, bei halbem Schritt zur geraden Ganzzahl in Sechzehnteln.
+15 logische Zusatzbits am Knoten, physische Speicherkosten offen.
+Erst nach vollem Fund bei zwei gültigen alten Spuren Gewichte ändern,
+dann Spuren mit aktuellem Basiswert fortschreiben und neues Angebot
+für den nächsten Kontakt bilden. Auch bei Leere Spuren fortschreiben,
+keine Bestätigung aus Leere. Zusatzangebot vor gemeinsamer Zulassung,
+je Ende halbe Last, keine doppelte Buchung. Numerischer 4+2-Zugang.
+Keine Welt-, Zeitplan-, Soll- oder Gegenortinformation im Entscheider.
+Keine Änderung von focus, Suchphasen, Adressen oder gemeinsamen Modulen.
+
+Primär alle zwölf freien Wahlen bei 16,32,48 gemäß Sollorten aus 12
+mit robustem Abstand über 1e-12 und realem Zweittreffer prüfen.
+Ersten Vollbeleg je Abschnitt, Quelle der Bestätigung, Aktualisierung,
+Zuwachs und tatsächliche spätere Nutzung bei 48 einzeln nachweisen.
+Je Pfad Gesamtverlauf auswerten. Erwartung 09 insgesamt 96/200.
+Mehrertrag nur bei tatsächlich höherer Gesamtzahl einschließlich
+Lernfehlern behaupten. Keine Gleichsetzung mit 61/78 aus 11.
+Spuren alt/neu, Koeffizienten, beide Angebotsanteile, Zulassung,
+Kanten, freie und gebundene Mittel, Delta, Gradienten, Scores, Abstand,
+Ort, Phase, Details und Treffer sichern. Exakte Gleichstände und
+Abstände bis 1e-12 separat berichten. Keine Fälle aussortieren.
+
+Eingriffe nur neuer Arm, unabhängige Kopien pro Hauptpfad.
+Ab vor 37 zweimal 37–38 fortsetzen, bei 37 nach möglichem Update
+vor Eintrag Koeffizienten tauschen bzw. sofort zurücktauschen.
+Angebotsrichtung soll kippen, Wahlwechsel bei 38 offen. Rücktausch
+muss Original reproduzieren. Vor 48 für einen Kontakt nur Koeffizienten
+tauschen ohne vorzeitiges Schreiben, Wahl unverändert. Separat vor
+48 nur beide Quellkanten intern umkehren, Delta neu bestimmen,
+erwartet Gleichstand und Ort 1. Übrige Zustände und Bilanzen prüfen.
+
+Zwei getrennte Zusatzkontrollen, ohne Verrechnung mit Hauptpfaden.
+Beide Arme nach 49 ohne Reset mit ++−−+−−+++−− bei 50–61 fortsetzen,
+Spiegel vollständig invertieren. Letztes Gesetz beibehalten, Ziel aus
+den beiden vorigen Reizen auch über die Grenze hinweg. Gleichheit und
+Konflikt getrennt ausweisen, insbesondere erste Gleichheit vor Beleg,
+Gewichtssumme und Differenz sowie spätere Nutzung. Keine vorgegebene
+Trefferquote. Nur neuer Arm zusätzlich je Kopie 46–48 mit beidseits
+leerem Angebot allein bei 46. Kein Gewichtswechsel bei 46. Folgefund
+47 und reale Wahl 48 getrennt prüfen. Paritätsbit, bekannte Polarität
+und sofortiger Regelwechsel nach Fehlschlag nur skalar auf gleichen
+Informationen prüfen, ohne fremde Folgebelege als eigene zu zählen.
+Keine Aussage über freie Verzögerung, neue Topologie oder allgemeine
+Überlegenheit. Zeitspuren und Einzelfundannahme bleiben vorgegeben.
+
+Neue Grenzen für 13 ab null. 400 Hauptkontakte, 16+8 Eingriffskontakte,
+96 Fortsetzungen und 12 Ausfallkontakte, maximal 532 Kontakte und
+1596 Integrationen. 11 brauchte 1,590 s für 238 Kontakte. 30 s ab
+Prozessstart, intern 25 s, 256 MiB Prozessspitze, ein serieller Worker
+und Rechenthread. Kontrolle nach jeder Integration, je Zweig und bis
+Abschluss. Zwischenräume und Auslauf unsicher. Vorab ohne Integration
+Phasen, Sicht, Ziele, Rundung, Kopien und JSON-Rücklesen prüfen.
+Kein Start bei unklarer Zuordnung, Vorverbrauch oder Vorprüffehler.
+Quellhashes und exklusive Verbrauchsmarke vor erster Integration.
+Messende vor Auswertung sichern. Bei Leck, unplanmäßiger Pflichtlücke,
+Zusatzmessung, unzulässigem Update, Kopier-, Vertrags-, Integritäts-
+oder Grenzfehler, negativer Ressource, nicht endlichen Werten oder
+Bilanzrest über 1e-12 abbrechen und Teilstände bewahren. Geplante
+Suchlücken und freie Fehlwahlen zählen. Keine Nachjustierung,
+Wiederholung, Nachziehung, Übernahme oder automatische Anschlussserie.

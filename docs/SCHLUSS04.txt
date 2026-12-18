@@ -1,0 +1,149 @@
+DEC-SCHLUSSFOLGERUNGEN-04 | 4e6be2c0-5a79-4c4d-8e93-524934e167ff
+17.12.2026 | Analyse und Entscheidungsvorschlag, keine Ausführung
+Grundlagen SCHLUSS01/02, schluss03/{PLAN,README,analysis.json,rows.gz,
+blocks.json}, tests/research_schluss03.py generate,choose,record,verify,
+research_merkmal20.hint/decide. Alle 144 Blockhashes lesend geprüft.
+
+1. Verteilung unter den drei stationären Gesetzen
+Fester Zielort j=1 oder 3. Pro Viererzyklus genau eine Suche dort,
+Phase 1 mit d=-1 oder 3 mit d=+1. In beiden Fällen zweites Zeichen -1,
+geprüfte Parität q=(2-j)du=-u bei erstem Zeichen u. YZ wie ZY.
+X fair und unabhängig macht u auch bedingt auf R=YZ fair. Daher trifft
+die Suche beide Paritäten bei gegebener Wahrheit gleich wahrscheinlich
+im Sinne P(Treffer|R,beide sichtbar)=1/2. Kein Zugriff auf die andere
+Adresse. Angebot 1/3, Maskenüberleben .9 und .75, somit je Zielsuche
+h=.1125 für vollständigen Erfolg, sonst Beitrag 0 (auch direkte Angebote).
+Alle übrigen Kontakte ändern die Suchsumme nicht. Vor k stehen genau
+n=# {0≤l<k mit l mod 4=j} solche Plätze zur Verfügung.
+
+Richte die Summe auf die optimale Parität aus, in A ab, B -ab, N
+willkürlich ab. Einzelbeiträge +1,0,-1 mit hp,1-h,h(1-p) für
+p=1,.6,.5. M~Bin(n,h), K|M~Bin(M,p), S=2K-M. Exakt rekursiv ab
+D0(0)=1 ist Dn(s)=hp Dprev(s-1)+(1-h)Dprev(s)+h(1-p)Dprev(s+1).
+Deterministische Summation, jeweils positiv / null / negativ
+             n=16 nach 64                  n=80 nach 320
+A       .851853 .148147 0             .999929 .000071 0
+B       .443551 .310712 .245737       .667814 .112991 .219195
+N       .340673 .318654 .340673       .432855 .134290 .432855
+N hat keine bessere Richtung. Endwerte sind keine laufenden Erfolgsraten.
+Im Mittel 9 Erfolge bis Ende, auch gegenläufige Erfolge können sich
+aufheben. Bei Null entscheidet die aktuelle Verkettung V, evtl. leer.
+P(richtig orientiert)=P(S>0)+P(S=0,V richtig), analog falsch,
+Enthaltung P(S=0,V leer), jeweils bei sichtbarem ersten Zeichen.
+Keine unabhängige Multiplikation mit marginalem V. Obige Verteilung
+gilt vor Selektion auf Fokus am Ziel. Für einen festen Suchplatz am
+Ziel ist die aktuelle Szene unabhängig. Im Fokus kann die Ortswahl
+auf frühere Werte reagieren. Für unselektierte B-Endstände liegt die
+richtige Richtung mit Rückfall zwischen .66781 und .78081. Selbst die
+optimale Orientierung prognostiziert in B nur zu .6 richtig. Bei
+falscher Orientierung .4, Enthaltung Verlust .5. Nur Fokus setzt ein
+Vorzeichen in eine Wahl um, bei vorhandenem u beträgt die Differenz
+der erwarteten Treffer zwischen beiden Richtungen .75×.2=.15.
+
+Bedingungen sind zeitlich frische Szenen, phasenunabhängige Angebote,
+symmetrische Sichtbarkeit und konstante Geometrie. Eigene Fokusrückwirkung
+beeinflusst die fest getaktete Suchprobe hier nicht. Gegenfall bei
+P(R=+)=.6, P(u=+)=.9 unabhängig von R und zweitem Wert R u.
+Suche trifft + proportional .06, - proportional .36. Trotz unabhängiger
+Wahl kippt die Summe falsch. Auch selektiver Ausfall, Phasenkopplung,
+Ortswechsel oder überholte Bestätigungen nach Umkehr brechen die
+Übertragung. Eine feste physische Adresse testet keine zweite Hardware.
+
+2. B aus 03, acht Folgen, deskriptiv
+572 sichtbare indirekte Fälle. Zeilen Verkettung, Spalten Suche,
+jeweils richtig/falsch/leer gegen unmaskierte Wahrheit
+141 107 0
+120 158 0
+ 14  13 19
+120 Fehler vermieden, 107 neu aus richtigen und 13 aus leeren.
+Beide 278 Fehler. Abdeckung 526 auf 553, bedingte Fehler 278/526
+auf 278/553. Verlust (278+23)/572 auf (278+9.5)/572 allein durch
+weniger Enthaltungen im Zähler. 102 Nullstände der Suchsumme mit
+Rückfall 43 richtig, 40 falsch, 19 leer.
+
+145 unterschiedliche Adressen, 58 Gewinne, 51 Verluste, 36 beide
+ohne Treffer. Netto +56 bei falsch zu richtig, -49 umgekehrt,
++2 und -2 bei vorher leer. 240 statt 233 von 855. Davon abzugrenzen
+ist die erwartete Differenz je Entscheidung aus dem bekannten B-Gesetz
+nur für externe Diagnose. 77-mal bessere und 68-mal schlechtere
+Adresse relativ zur stationären Mehrheit, Summe der bedingten
+Erwartungsdifferenzen +1.35. Realisierter Rest +5.65 ist vereinbar
+mit Szenenschwankung, kein stabiler Leistungseffekt daraus ableitbar.
+Keine Konditionierung auf die gesamte künftige Entscheidungsfolge.
+Differenzen nach j=1,3 und a,b lexikographisch - vor +
+-1,-1,+3,+2 / +8,-1,-6,+3. Nur vier positive Folgen.
+109 verschiedene zweite YZ-Antworten, 1927 verschiedene Vorbindungs-
+vektoren unter 2560 Gelegenheiten, keine andere Ortswahl. Alle
+indirekten Prognosen und Adressen der Suchregel auf Basishistorie
+stimmen mit dem eigenen Sucharm überein. Hier kein zusätzlicher Netto-
+beitrag durch auseinanderlaufende Geschichten. Keine allgemeine Garantie.
+
+3. Unsicherheit und Kontrolle der Erfahrungsmenge
+Für eine lokal verwendbare Schätzung K nun Zahl positiver realer
+Suchprodukte, M alle vollständigen Suchprodukte. Bei obigen Annahmen
+ist K/M Schätzer für P(R=+), nicht für Trefferchance. Bei M=0 keine
+Evidenz, extern .5 markieren. Für feste M exaktes zweiseitiges
+Binomialintervall durch Inversion beider Randwahrscheinlichkeiten
+bei .025, Rand 0 bzw. 1 einschließen. Selbst 9 von 9 ergeben unten
+nur .025^(1/9)=.664. Für wiederholtes Ablesen simultan je M=1..80
+.025/80 je Seite, gültig auch bei adaptiv gewähltem Abruf unter iid.
+Keine Umweltparameter nötig. Kein Umschalten nach Intervall. Brier
+gegen .5, fünf feste Kalibrierklassen wie 03 und M getrennt ausweisen.
+Unsicherheit eines Parameters ersetzt keine Kalibrierungsprüfung.
+
+Mengenkontrolle passiv auf jeder link-Historie vor jedem sichtbaren
+indirekten Zugriff. Aus H bisherigen vollständigen YZ-Erfolgen mit
+G positiven genau M bisherige Sucherfolge als Stichprobengröße setzen.
+Über alle gleich großen Teilmengen mitteln, Zahl positiver hypergeometrisch
+P(g)=C(G,g)C(H-G,M-g)/C(H,M). Mehrheit mit identischem Rückfall, auch
+M=0. Erwarteten Verlust und unmittelbaren Treffer extern ausrechnen,
+Suche auf derselben Historie dagegenstellen. Keine Ziehung, keine
+zusätzlichen Messungen. Kontrolliert Anzahl und Historie, nicht Alter
+oder Selektionsursache vollständig. Kein eigener geschlossener Ertrag.
+Gleiche Suchhäufigkeit in allen Armen. Adressbilanz bleibt ausgeschieden.
+
+4. Unabhängiger Vorschlag
+Neue Domäne SCH-FOLLOW04-v1, unabhängiger Schlüssel Welt,j,a,b,n,
+sonst exakt Generator 03 inklusive sechs Richtungen, keine alten Folgen.
+Je Folge 320 ab leerem Zustand, 4+2, vier eigene Arme link,last,major,
+search exakt wie 03. Nur tatsächliche vollständige YZ/ZY, Gleichstand
+oder leer zurück auf link, bei dessen Enthaltung Phasenadresse.
+Keine Auswahl nach Erfolg. B primär, A Konsistenz und N Negativkontrolle
+deskriptiv. Paarung nur innerhalb der Folge. Keine Zwischenentscheidungen.
+
+Drei primäre B-Kontraste search minus je Kontrolle, je Folge Differenz
+indirekter Trefferquoten über alle Angebote einschließlich Ausfällen,
+bei null Angeboten beide 0, gesondert melden. Acht gleich gewichtete
+Schichten j×a×b. Mittel der acht Differenzmittel, SE²=Summe(s_h²/n_h)/64.
+Zweiseitig Bonferroni 5% über drei, t-Quantil 1-.05/6 mit Welch-Freiheit
+(Summe v)^2/Summe(v²/(n_h-1)), v=s_h²/n_h. Näherung für unabhängige
+Verläufe, bei SE=0 oder <10 nichtnull Differenzen offen. Richtung nur
+bei Ausschluss null. Praktische Schwelle ±1 Prozentpunkt entspricht
+rund einem zweiten Detail je 107 Angebote. Vorteil nur ganz oberhalb,
+Nachteil ganz unterhalb, äquivalent ganz innerhalb, sonst praktisch offen.
+Vertiefung als allgemeiner Mehrertrag nur bei praktischem Vorteil gegen
+alle drei. Sonst Einzelbefunde und Grenzen. Sekundär pro Welt wie 03
+Fehler absolut und unter Prognosen, Enthaltung, Abdeckung, Halbverlust,
+direkter und gesamter Ertrag, frühe/späte Phase, Orte, Richtungen,
+Suchzahl und Rückfall. Keine Zusammenrechnung oder weitere Haupttests.
+
+Planungsziel Halbbreite 1 Punkt, keine Garantie für grenznahe Effekte.
+Gepaarte B-Streuung aus acht 03-Verläufen ungeschichtet gegen link,
+last,major 3.84/1.75/4.41 Punkte. Unsichere Pilotgröße. Planwert 5,
+Faktor ca. 2.44 bei gleichmäßigen Varianzen, konservativ 2.50 geplant.
+Kleinste durch acht teilbare Größe bei diesem Ansatz 160 (20/Schicht).
+Bei SD 3/5/7 Halbbreite .59/.99/1.38 Punkte. Starke Heterogenität
+kann t erhöhen. A,N je 32 (4/Schicht, Funktionskontrollen). 224 Folgen,
+896 Arme, 286720 Gelegenheiten, 860160 Integrationen. Nach 03
+116.16 s und 4042657 Byte ×896/120 etwa 867 s und 30.2 MB.
+Vorschlag 1500 s intern 1490, Peak 256 MiB (03 46.7 MB), 64 MiB
+inkl. 4 MiB Reserve, seriell ein Thread, blockweise. Zusatz je Ort
+0/1/2/2 Byte logischer Zustand, für M weitere 2 Byte diagnostisch.
+Günstiger B80 A16 N16, 448 Arme, 143360 Gelegenheiten, 430080
+Integrationen, ca. 434 s, 15.1 MB, 800 s und 32 MiB bei gleichem
+RAM. Halbbreite ca. 1.40 Punkte bei SD 5, nur gröbere Sichtung.
+Vorab Buchung, Schlüssel, Quellhashes und exklusive Marke erforderlich.
+Kontrolle nach Integration, Arm und Abschluss, Platz vor Schreibblock,
+Zwischenräume offen. Abbruch ohne Ersatz bei Grenz-, Zugriffs-,
+Integritäts-, Zuordnungsfehlern, nicht endlich, negativ oder Bilanzrest
+über 1e-12. Nur Planung. Keine neue Ziehung, Integration oder Übernahme.

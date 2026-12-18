@@ -1,0 +1,102 @@
+Wie schätzt das Feld die Verlässlichkeit seiner Erfahrungen selbst ein?
+Nutzerentscheidung vom 18.12.2026 | Vorbereitung vor manuellem Start
+
+Der Nutzer hat diesen Schwerpunkt für bis zu 30 neue Runden bestätigt
+und startet den Workflow selbst. Erst der zugeordnete neue Start eröffnet
+den Abschnitt. Diese Notiz löst keine Zustellung und keinen Versuch aus.
+Der vorige Abschnitt AUSWAHL ist mit 30/30 abgeschlossen.
+
+Ergänzende Nutzerentscheidung vom 18.12.2026
+Die 30 Runden möglichst vollständig nutzen, solange aussagekräftige
+Fragen zur Verlässlichkeit offen sind. Die Projektleitung wählt nach
+jedem Befund selbst den nächsten Schritt mit dem größten erwarteten
+Erkenntnisgewinn. Wie in den letzten Läufen eigenständig fortfahren
+und dem Nutzer am Ende die Gesamtbilanz zur Besprechung vorlegen.
+Die Prüfungen nach je drei Ergebnissen dienen der internen Kursprüfung.
+Nur bei einer tatsächlich vorbehaltenen Entscheidung vorzeitig nachfragen.
+
+Ein einzelner positiver Versuch beantwortet die Leitfrage noch nicht.
+Bei einem belastbaren Teilergebnis vorrangig prüfen, ob die Einschätzung
+auch bei neuen Verläufen trägt, ob eigene Messentscheidungen Fehler
+verdecken und ob der Vorteil nach allen Prüfkosten bestehen bleibt.
+Bei Gleichstand mit einer einfachen Regel deren Erklärung untersuchen
+und eine offene Teilfrage mit unterscheidbaren Vorhersagen bevorzugen.
+Vor einem frühen Abschluss begründen, welche Grenzen geklärt sind
+und warum die verbleibenden Runden keinen weiteren Erkenntnisgewinn
+innerhalb der Leitfrage versprechen. Die Obergrenze bleibt verbindlich.
+
+Ausgangspunkt
+MCMKI_ERFAHRUNGSAUSWAHL_BILANZ_20261218.txt, AUSWAHL28.txt,
+auswahl29/README.txt, analysis.json und complete.json im selben
+Unterordner sowie AUSWAHL30.txt. Zur Abgrenzung der älteren Fragestellung
+siehe MCMKI_ERFAHRUNGSGEWICHTUNG_UND_VERLAESSLICHKEIT_20261214.txt.
+
+In 29 brachte die Übertragung 672 statt 664 Treffer bei 3088 Kontakten.
+24 gerettete Treffer standen 16 anfänglichen Fehlern gegenüber.
+Die einfachere Ankertabelle mit Konfliktprüfung war passiv gleichwertig.
+Bei überraschender Änderung derselben Gruppe ergab die Gegenrechnung
+in 30 dagegen 658 statt 688. Die Grenze 4/19 gilt nur für die dort
+gewählte Mischung. Sie ist weder Messwert noch Vorgabe für den Lerner.
+
+Leitfrage
+Welche vor der Wahl verfügbaren eigenen Beobachtungen sagen voraus,
+ob eine frühere Beziehung bei der nächsten neuen Kombination weiterhin
+hilft? Wann lohnt es sich, sie zu nutzen, erneut zu prüfen oder die
+Entscheidung offen zu lassen? Belegqualität, aktuelle Passung und
+künftige Gültigkeit getrennt behandeln. Eine früher zutreffende
+Beobachtung kann für die nächste Wahl unzuverlässig sein.
+
+Erster Schritt nach zugeordnetem Start | DEC-VERLAESSLICHKEIT-01
+Nur analytisch. Prüfe die Hypothese, dass frühere, später tatsächlich
+überprüfte Vorhersagen derselben Gruppe über den letzten bestätigten
+Wert und seine Aktualität hinaus die nächste Übertragung vorhersagen.
+Entwirf den kleinsten Vergleich zweier fortlaufender Vorgeschichten
+mit gleichem aktuellem Angebot, gleichem letzten Anker, vergleichbarer
+Messgelegenheit und unterschiedlichen früheren Bestätigungen oder
+Widersprüchen. Halte die spätere Prüfung vom Erwerb getrennt. Benenne
+den frühesten trennenden Hinweis, seinen lokalen Speicherort und die
+daraus vor der Wahl folgende unterschiedliche Erwartung. Ein Gegenfall
+mit identischer zugänglicher Geschichte und gegensätzlichen Folgen
+soll die Grenze zeigen. Bei fehlender Information präzise begründen,
+welche Beobachtung fehlt. Keine sichere Prognose eines unbemerkbaren
+Wechsels verlangen.
+
+Vergleiche bei gleichem 4+2-Zugang mit letzter Bestätigung, einfacher
+Trefferhäufigkeit, Ankertabelle mit Konfliktprüfung und Einzelzellen.
+Prüfe, ob die eigene Messwahl die beobachtete Trefferquote verzerrt.
+Fehlender Zugriff, fehlendes Angebot und echter Gegenbeleg bleiben
+getrennt. Ein leerer Zugriff oder eine eigene Vorhersage darf keine
+Beziehung bestätigen. Weder Weltkennung, Zeitplan, Gruppengüte,
+Wechselrate, Sollwert noch ungemessene Gegenseite sind Eingänge.
+Phasen, Reihenfolge, Prüfwechsel und gemeinsame Vorgeschichten als
+alternative Erklärungen kontrollieren.
+
+Abschluss des ersten Schritts in docs/VERLAESSLICHKEIT01.txt.
+Erwartet werden eine prüfbare Vorhersage, einfachste Gegenregel und
+kleinste trennende Gegenprobe oder ein belegter Informationsausschluss.
+Keine Implementierung, Feldintegration oder Budgetbuchung.
+
+Bewertung im weiteren Verlauf
+Vorhersagen vor der Messung festhalten. Prüfen, ob höhere Zuversicht
+bei neuen Fällen tatsächlich häufiger bestätigt wird. Ungeklärte Fälle
+und Abdeckung offen ausweisen. Bei Wahrscheinlichkeiten zusätzlich
+den mittleren quadratischen Vorhersagefehler gegen einfache Regeln
+vergleichen. Getrennt davon reale Detailtreffer über den gesamten
+Verlauf einschließlich Lernfehlern, Prüfkosten, verpassten Chancen
+und Anpassung nach Wechseln bilanzieren. Vergleiche mit anderer Wahl
+benötigen eigene Folgezustände. Passive Rechnungen kennzeichnen.
+Gedächtnis, Rechenaufwand und vorgegebenes Wissen offenlegen.
+Für einen Feldbeitrag muss eine gezielte Änderung der erworbenen
+Einschätzung bei sonst gleichem Ausgang eine spätere Wahl verändern.
+Die Wahl eines konkreten Verfahrens bleibt Forschungsgegenstand.
+
+Organisation und Ende
+Jeweils ein offener Entwicklungsauftrag über den Workflow. Prüfung
+nach je drei Ergebnissen. Vor Einmalläufen Zuordnung, Verbrauch,
+Budgets, Vergleich und Abbruchbedingungen gesondert prüfen und
+dokumentieren. Frühere Versuche bleiben verbraucht. Keine automatische
+Übernahme. Der neue Laufzähler begrenzt den Umfang auf höchstens
+30 Zustellungen. Keine Füllrunden. Bei klarer Antwort, fehlendem
+sinnvollem Anschluss, erforderlicher Nutzerentscheidung oder spätestens
+am Laufende Bilanz mit Belegen, Aufwand, Grenzen und Empfehlung ziehen.
+Menschliche Rückmeldung abwarten. Keine automatische Folgeserie.

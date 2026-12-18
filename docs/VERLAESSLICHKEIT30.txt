@@ -1,0 +1,169 @@
+DEC-VERLAESSLICHKEIT-30 | 8ca8ad7b-f4b6-4d2b-bcf7-438eca13fb90
+Abschluss der Verlässlichkeitsprüfung
+
+1  Befund
+In jeder der acht wechselnden Bedingungen gewinnt V gegenüber W
+zwischen 0,041 und 1,090 erwartete Funde. In keiner davon führt V
+gegen beide Fenster. Bei drei Wechseln gewinnt 4 gegen V im Mittel
+0,79333 Funde. Die selbst ausgelöste Abschwächung ist ein Kompromiss
+bei unsicherer Beständigkeit. Sie identifiziert weder den Wechsel
+noch das Alter, ab dem ein einzelner Beleg wertlos wird.
+
+2  Analytischer Vertrag wie 26 und 28
+Jeder Buchstabe steht für 36 Blöcke. S,D,F haben Grundrichtungswechsel h
+und Ausnahme e von (0,0.2), (0.25,0.05), (0,0.5). Fortlaufend ohne
+Reset, auch am Übergang. Nur der Auswerter kennt die Buchstaben.
+Startmasse je 1/2 auf a=0,1 (Grundrichtung verschieden von d), w=0,
+Speicher leer. Je Block a mit Wahrscheinlichkeit h kippen zu x.
+A-Fehler f=x mit Wahrscheinlichkeit 1-e, sonst 1-x. Folgezustand
+a'=x XOR (w f), w'=f(1-w). Gleiche Zustände samt Regelspeicher
+zusammenfassen. Alle Zweige gewichtet, keine Stichprobe. Numerische
+Massenkontrolle am Ende je Rechnung auf 1 innerhalb 1e-10.
+Ein erster Rechenansatz brach wegen fehlerhafter Fensterindizierung
+ab. Korrigiert wurde die Darstellung als führende Eins plus die
+jüngsten höchstens k Bits. Die Referenzwerte für S,D,F und Wechsel
+bei 72 stimmen auf die ausgewiesene Rundung mit 28 überein.
+
+Vor Warnwahl q=(r+1)/(r+b+2) aus richtigen und falschen Urteilen.
+Gegenwahl I nur bei w=1 und r<b. Erstwahl richtig bei f=I.
+Erst der eigene passende Vollfund bewertet das ursprüngliche d mit
+Y=1-f. Nur gewarnt buchen. W zählt alles, 4 und 8 behalten die
+jüngsten k Urteile. V merkt f ungleich I bei Warnabschluss. Bei zwei
+solchen Warnfehlern in Folge nach Aufnahme r und b getrennt abwärts
+halbieren und Spur löschen. Richtige Warnwahl löscht die Spur,
+ungewarnte Abschlüsse lassen sie stehen. Keine Zeitinformation.
+
+3  Erwartete eigene Wahrnehmungsbilanz
+T = 434 Suchfunde + Erstfund + 144 Abschlüsse + richtige Erstwahlen
+bei 1735 Kontakten. Direkte Nutzungen T-579, späte Klärungen 723-T.
+EV = verlorene Funde in 1–72 gegenüber 363, Restverlust 723-T-EV.
+Alle Erwerbskosten in T enthalten. Beide Gelegenheiten vorausgesetzt,
+144/144 geklärt, null offen. N erwartete Warnabschlüsse. B mittleres
+(q-Y)² unter Warnungen. K mittleres (q-E[Y|q])² mit Poolung exakt
+gleicher q je Zeile, gewichtet nach Warnmasse. FA zählt Übergänge
+durch Buchung von der aktuell günstigen zur ungünstigen Warnhandlung
+(S folgen, D gegenwählen), auch am Segmentende. Der Umweltwechsel
+selbst zählt nicht. F hat keine günstige Seite.
+L je Wechsel erster Block ab 1 mit über 50 Prozent der gewarnten
+Masse auf neuer günstiger Seite, - bis Segmentende nicht erreicht.
+1 kann bloß verbliebene alte Präferenz sein. Kein individueller
+Nachweis, kein Erfordernis dauerhaften Verbleibs.
+
+Welt R T         EV       N        B       K       FA     L
+SSSS W 685.13368 19.45453 27.57029 0.23338 0.01474 1.1715 .
+SSSS 4 685.66057 19.11018 27.57029 0.23905 0.02989 1.6823 .
+SSSS 8 685.39035 19.31340 27.57029 0.23699 0.02554 1.3599 .
+SSSS V 685.37905 19.32030 27.57029 0.23217 0.01718 1.1630 .
+DDDD W 678.11648 23.13935 32.14492 0.23680 0.01501 0.9231 .
+DDDD 4 675.36791 24.01692 32.14492 0.25040 0.02860 3.1641 .
+DDDD 8 676.76373 23.42954 32.14492 0.24314 0.02134 1.9451 .
+DDDD V 677.61394 23.33023 32.14492 0.24084 0.01905 1.3096 .
+FFFF W 651.00000 36.00000 47.77778 0.26163 0.01163    --   .
+FFFF 4 651.00000 36.00000 47.77778 0.27732 0.02732    --   .
+FFFF 8 651.00000 36.00000 47.77778 0.27057 0.02057    --   .
+FFFF V 651.00000 36.00000 47.77778 0.27129 0.02129    --   .
+SDDD W 677.34771 22.58080 31.09253 0.25582 0.02250 1.4961 38
+SDDD 4 677.14034 22.24369 31.09253 0.25589 0.02093 2.9279 21
+SDDD 8 677.64102 22.50175 31.09253 0.25351 0.02158 1.9797 28
+SDDD V 677.50012 22.57948 31.09253 0.25695 0.02216 1.7213 36
+DSSS W 680.95199 22.52931 28.61874 0.25736 0.02386 1.0975 38
+DSSS 4 682.96691 21.79991 28.61874 0.24706 0.01942 1.6679 7
+DSSS 8 682.51675 22.11112 28.61874 0.24933 0.02162 1.1170 17
+DSSS V 681.95457 22.28834 28.61874 0.25184 0.01849 1.1754 22
+SSDD W 678.39907 19.45453 29.91297 0.26357 0.02634 1.3494 71
+SSDD 4 679.82470 19.11018 29.91297 0.25307 0.01523 2.4222 21
+SSDD 8 679.77029 19.31340 29.91297 0.25373 0.01784 1.6569 29
+SSDD V 679.00559 19.32030 29.91297 0.26240 0.02305 1.5282 47
+DDSS W 678.42906 23.13935 29.79829 0.26360 0.02586 1.0250 -
+DDSS 4 680.27458 24.01692 29.79829 0.25042 0.01386 2.1689 7
+DDSS 8 680.27714 23.42954 29.79829 0.25099 0.01417 1.4024 17
+DDSS V 679.51891 23.33023 29.79829 0.25940 0.01798 1.3112 31
+SSSD W 681.27420 19.45453 28.73342 0.25707 0.02277 1.2009 -
+SSSD 4 682.51844 19.11018 28.73342 0.24983 0.01817 1.9224 21
+SSSD 8 682.07563 19.31340 28.73342 0.25206 0.01867 1.4020 29
+SSSD V 681.62215 19.32030 28.73342 0.25839 0.02281 1.2553 -
+DDDS W 677.77721 23.13935 30.97785 0.25547 0.02168 0.9284 -
+DDDS 4 677.58555 24.01692 30.97785 0.25347 0.01665 2.6703 7
+DDDS 8 678.09752 23.42954 30.97785 0.25181 0.01386 1.6897 17
+DDDS V 677.94374 23.33023 30.97785 0.25764 0.01864 1.2894 -
+SDSD W 678.14523 22.58080 29.90902 0.26412 0.02020 1.4914 -/1/35
+SDSD 4 678.91211 22.24369 29.90902 0.26583 0.02065 2.1779 21/7/21
+SDSD 8 678.07444 22.50175 29.90902 0.27181 0.02542 1.5901 28/16/29
+SDSD V 678.18600 22.57948 29.90902 0.27017 0.02305 1.6573 36/8/31
+DSDS W 678.18521 22.52931 29.79434 0.26404 0.02018 1.1630 -/1/-
+DSDS 4 679.35589 21.79991 29.79434 0.26336 0.01859 1.9191 7/21/7
+DSDS 8 678.46550 22.11112 29.79434 0.27025 0.02358 1.2698 17/29/16
+DSDS V 678.49535 22.28834 29.79434 0.26852 0.02102 1.3879 22/24/16
+
+V erreicht nach spätem Wechsel die Mehrheit in beiden Richtungen
+nicht mehr. Dennoch gewinnt V gegenüber W über die ganze Geschichte.
+Bei DDDS stammen bis 108 bereits Nachteile aus der D-Phase. Bei SSSD
+enthält der Vorsprung auch den S-Erwerb. Die Endsumme allein misst
+keine Anpassungszeit. In F bleibt jeder Handlungsertrag gleich und
+die neutrale Schätzung 1/2 erreicht B=0,25. Jede Abweichung kostet
+dort genau den Kalibrierfehler.
+
+4  Gewichtungen
+Jeweils gleiche Startanteile S und D, Anteil p mit dem angegebenen
+Wechselmuster, sonst beständig. Lineare Mischung der T-Werte.
+Intervalle für den höchsten Ertrag von V unter den vier Regeln
+(einschließlich Gleichstände an den ungerundeten Grenzen).
+
+Wechsel       V vor W ab    V bis     danach zunächst
+36              0,18211    0,54404    8
+72              0,13165    0,35519    8
+108             0,33328    0,58009    8
+36/72/108       0,42292    0,55320    4
+
+Herleitung für jeden Konkurrenten J mit g=T(V)-T(J) im jeweiligen
+Richtungspaar. V gewinnt bei (1-p)g_beständig+p g_Wechsel > 0.
+Für W,4,8 sind die beständigen Differenzen -0,12859, +0,98226,
++0,41945. Bei drei Wechseln +0,17546, -0,79333, +0,07070.
+Kein gemeinsames bestes p-Intervall für alle vier Muster. Beliebige
+Außengewichte erfordern die gewichtete Zeilendifferenz. Gegen W
+bleibt der Vorteil bei jeder Mischung nur der Wechselzeilen positiv.
+Reines D bevorzugt W, reines S das Viererfenster. F verdünnt
+Ertragsunterschiede. B nach Warnmasse mischen, K erst nach erneuter
+Poolung der q-Gruppen berechnen. Ertragsgrenzen gelten nicht für K.
+
+5  Trennung
+Äußere Folge 11001011010 ab d=0. Je ungerader Block erzeugt eine
+Warnung. Die geraden Abschlüsse liefern Y=00101. V durchläuft
+(r,b,Spur) = (0,1,1),(0,2,0),(1,2,1),(1,3,0),(2,3,1).
+Keine Halbierung. Das Fenster 0101 gibt q=1/2, V wie W 3/7.
+Nach elf Blöcken sechs äußere Änderungen, Direktort 1, d=w=1.
+Bei 146 erwartet V Ort 1 und 4 Ort 3. Schluss 0 gibt V zwei
+statt einem Fund, Schluss 1 kehrt dies um. Das ist allein durch
+festes Vergessen bei 4 erklärbar. Bei Y=10101 ist derselbe Suffix
+0101 mit V=(3,2,0) erreichbar, also folgt V jetzt d. Diese Paarung
+vergleicht relative Entscheidungen, die d-Werte unterscheiden sich.
+
+Stärkere Kontrolle mit Y=10100 (Außenpräfix 10110100110).
+Nach vier Urteilen V=(2,2,1), fünfte Wahl folgt d und ist falsch.
+Aus (2,3) wird (1,1). V folgt bei nächster Warnung d, 4 mit 0100
+und W mit (2,3) wählen dagegen. Ohne gespeicherten Widerspruch
+würde V ebenfalls gegenwählen. Die Reihenfolge und die bewerteten
+eigenen Wahlen tragen hier zur Trennung bei. Die Regel bleibt ein
+einfacher deterministischer Zähler mit fester Auslösebedingung.
+Eine Tabelle derselben Zustandsübergänge wäre exakt gleichwertig.
+
+6  Reichweite
+Zusätzlich je Schlüssel W 14 Bit, V 15 einschließlich Spur bei
+höchstens 72 Warnabschlüssen, 4 und 8 je 5 und 9 Bit mit Füllstand.
+Gemeinsame Zelle, d,w ausgenommen. Ein weiteres Bit nur falls die
+Erstwahl nicht bis Abschluss rekonstruierbar bleibt.
+
+Originale verlaesslichkeit27/analysis.json und README.txt belegen
+Zählereinfluss bei gleichem letzten Warnurteil (40/39 und 37/38).
+verlaesslichkeit29/paths.json und analysis.json belegen für V den
+Weg von der Spur über Halbierung zur Ortswahl mit exaktem Rücktausch,
+aber Handlungsgleichheit mit 4 und je 107/302 für alle drei Regeln.
+Die neuen Trennfolgen und 44 Modellbilanzen sind analytische
+Vorhersagen bei realisierter Vormerkung. 26 zeigt den Erwerb einer
+nützlichen Warnquote bei langfristig beständiger Mischung. Eigene
+Abschlüsse belegen die vergangene Gültigkeit. Ein Ausfall allein
+verrät weder die Gegenseite noch die aktuelle Gültigkeit. Gleiche
+Vorgeschichte erlaubt beide nächsten Ziele. Ohne zusätzliche
+Beobachtung bleibt auch die Unterscheidung zwischen Ausnahmeserie
+und dauerhafter Änderung unsicher. Keine Feldkontakte, Integrationen,
+Budgetänderung, Architekturübernahme oder Folgeserie in Runde 30.

@@ -1,0 +1,12 @@
+DEC-GRUPPIERUNG-22-EINMAL | 0b048c17-cc42-4748-a0dd-bc42f9d1d0b8
+Nur Referenz GRUPPIERUNG22_ENTSCHEIDUNG. Vier Folgen je Ort,
+acht Geschichten ohne Reset. 4+2, 33 Bit. Erwartet 3,2,1,3,3,1
+Fokustreffer in S,A,W,N,M,R. L vom geöffneten W, identisch bis
+Wahl drei. L vierte Probe bestätigt P. Nur Vollpaar ändert Zellen.
+Tabelle, letztes Paar, Gesamtsumme, Festhalten und Regel 20 bedingt.
+Maximal 81024 Integrationen, ein Worker und Rechenthread. 175 intern
+von 180 s, 256 MiB Spitze, 8 MiB inkl. 1 Reserve, Kontrolle je
+Integration, Zweig und Abschluss. Auslauf und Zwischenräume unsicher.
+Bei Leck, Fehlort, unerwarteter Pflichtlücke, Zusatzmessung, Vertrags-,
+Kopier-, Integritäts- oder Grenzfehler, nicht endlich, negativ oder
+Rest über 1e-12 Abbruch ohne Ersatz. Teilstände bewahren. Keine Nachziehung.

@@ -1,0 +1,14 @@
+DEC-AUSWAHL-13-EINMAL | 465e4f1a-78a9-4e8e-b1e3-3148e6de640b
+Buchung und Stopps gemäß ../AUSWAHL13_ENTSCHEIDUNG.txt.
+Gamma 1/2, Eta 3/4, Kappa 1e-5, Schwelle 0,15, Rundung halb gerade.
+Arm 09 erwartet 96/200. Neuer Arm an 16/32/48 Ap Bm 131, Bp Am 313
+mit Abstand über 1e-12 und Zweittreffern. 37 Angebot umgekehrt,
+Rücktausch identisch, 48 später Tausch Wahl gleich, Kantenumkehr
+Gleichstand 1. Leere 46 keine Bestätigung. Fortsetzung offen.
+400+24+96+12 Kontakte, 1596 Integrationen, 4+2. 25 s intern,
+30 s einschließlich Prozessstart, 256 MiB Spitze, 4 MiB inkl.
+512 KiB Reserve, seriell. Kontrolle je Integration und Zweig bis
+Abschluss, Zwischenräume und Auslauf unsicher. Abbruch bei Leck,
+Pflichtlücke, Zusatzmessung, Update-, Kopie-, Vertrags-, Integritäts-
+oder Grenzfehler, negativer Ressource, nicht endlichen Werten oder
+Rest über 1e-12. Exakt null und nahe getrennt. Keine Wiederholung.

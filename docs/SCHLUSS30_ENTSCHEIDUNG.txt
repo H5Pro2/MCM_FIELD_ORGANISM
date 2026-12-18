@@ -1,0 +1,52 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-30-EINMAL
+Workflow eb56a9ff-bdf0-4f67-b7ff-97b76b26b830
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | letzte Runde | SCHLUSS29
+
+Einmalige Buchung für workspace/docs/schluss30 von 0 auf 8388608 Byte
+einschließlich temporärer Dateien und 1 MiB Abschlussreserve. Kein
+Eintrag oder Verbrauch für 30 in den Abschnittsbelegen gefunden.
+Frei 228796944384 Byte. Vor Start und Schreibblöcken prüfen. Nur
+referenzieren. 28 verbraucht (Grenzen 13920 Integrationen, 90 s,
+256 MiB, 8 MiB). Keine Umbuchung. Isolierter Test im Codebudget.
+
+Ziel ist die Messwahl nach gemeinsam erworbener Beziehung bei
+ausgeglichenen Einzelübergängen. Einmal SCHLUSS29 Abschnitt 4.
+Alle Verfahren gleicher isolierter Rezeptor wie 28, 4+2, nur ein
+signierter Slot nach X. Keine Welt-, C-, Masken-, Reihenfolge- oder
+Zielinformation als Entscheidungshilfe. Stufen aus gemessenen Pulsen.
+Vier Gesetze vorgegeben, nur eigene vollständige direkte Paare für
+den Erwerb, kein YZ-Training. Keine Kopplung über Episodengrenzen.
+Bei fehlender Eindeutigkeit nur Konsens, bei Widerspruch offen.
+Wahl vor Zugriff sichern. Beide Pfadkopien und Endzeichen isolieren.
+Je Regel nur gewählten Zweig zählen, blind hälftig mischen.
+
+Je Ort 64 Wahlen, 128 Endangebote je Regel. Primär je 32 direkte
+Treffer, 32/32 Pfadwahl bei Nutzen und blinder Mischung, 64 richtige
+feste Schlüsse, 64 Enthaltungen mit 32 Ersatztreffern bei Nutzen,
+keine falsche feste Prognose. 96 spätere Treffer gegenüber je 80
+bei festen Präferenzen, blind und Einzelvariabilität mit gemeinsamer
+Folgeauslese. Tabelle 28 mit dokumentiertem Konflikt und neutraler
+Bindung, reine YZ-Erinnerung und einfache Paritätstabelle getrennt
+ausweisen. Gleichstand mit Paritätstabelle erwartet. Fehlorte und
+fehlende Trainingspaare mitzählen. Nach einer vollständigen Episode
+passiv beide Pfade offen nachweisen. Einzelverteilungen je Präfix prüfen.
+
+Passive Gegenrechnung nur an gespeicherten vollständigen Messwerten:
+Bei A ungleich B innerhalb jedes gleichen AB die beiden G-Werte
+tauschen, F unverändert. Einzelhäufigkeiten bleiben gleich, das
+passende Gesetz wechselt den Pfad bei gleichem c. Keine neue Messung,
+kein Rückfluss, kein fiktiver Feldertrag. Feste Trainingsreihenfolge
+als mögliche Abkürzung offenlegen. Kein Nachweis freier Segmentierung,
+allgemeiner Planung oder spezifischen Feldvorteils.
+
+8 Präfixe, 128 Situationen, 256 Fortsetzungen, 512 Enden. Maximal
+8×320 + 256×12 = 5632 Kontakte, 16896 Integrationen. Nach 28 rund
+20 s. Mit Reserve für Kopien, Start und Rücklese 90 s ab Prozessstart,
+intern 85 s, 256 MiB Prozessspitze. Ein serieller Worker und Rechenthread.
+Kontrolle nach jeder Integration, je Zweig und bis Abschluss. Zwischenpunkte
+und Prozessauslauf bleiben unsicher. Vor Lauf Plan, Matrix, Quellhashes
+und exklusive Verbrauchsmarke sichern. Bei unklarer Zuordnung oder
+Vorverbrauch kein Start. Bei Leck, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlichem Wert, negativer Ressource
+oder Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände bewahren.
+Keine Nachziehung, Übernahme, Verlängerung oder Anschlussserie.

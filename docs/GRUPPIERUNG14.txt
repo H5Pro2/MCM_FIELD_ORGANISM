@@ -1,0 +1,147 @@
+DEC-GRUPPIERUNG-14 | b0c2cac7-5e86-42b2-bbcf-97b740e9d500
+Analytische Gegenprobe. Alle Zahlen sind Sollwerte.
+
+1. Drei konkurrierende Erfahrungen
+GRUPPIERUNG11 und gruppierung12/README zeigen die Gewichtung an zwei
+entgegengesetzten Inhalten. In GRUPPIERUNG13 genügt deshalb der letzte
+Inhalt mit den aktuellen Verläufen. Für zwei verschiedene ältere
+Treffer bei gleichem jüngstem Eintrag sind drei A minimal.
+
+Wie in 11 laufend die letzten zwei vollständigen B=YX und C=XZ
+speichern. V(b,c,h) bezeichnet B(bh), B(h), C(ch), C(h), also
+gemessene Paarprodukte mit Übergängen b,c. Je A=XY Inhalt und beide
+Übergänge aufnehmen, die letzten drei A behalten. Am T=YZ bilden
+n der jüngste Inhalt, p der Inhalt des einzigen A mit passendem
+B-Übergang, q entsprechend für C das Tripel z=(n,p,q). Das ist eine
+vorgegebene Vergleichsoperation. Je Verlauf entspricht sie der Summe
+der Inhalte mal Gleichheitsindikator bei genau einem Treffer.
+Bei Mehrfachtreffer oder Lücke hier konservativ sperren. Keine
+Übergabe eines Treffers oder einer Zeilennummer. Additiv wie in 11
+w ← w + t z nur nach vollem gemessenem T mit Produkt t. Vorher
+Vorzeichen von w·z, bei null offen. Äußere stabile Welten t=n,p,q.
+
+Für aktuellen Verlauf (u,v) seien die drei A wie folgt erzeugt
+  V(u,−v,h) A(p)       V(−u,v,h) A(q)       V(−u,−v,h) A(n)
+  danach V(u,v,h) T.
+Die ersten beiden Einheiten in beiden Reihenfolgen zulassen. Das
+sind Beschreibungen des Angebots. Die Auslese kennt nur ihren
+laufenden Speicher. Keine Löschung an T. Drei neue A verdrängen
+die alten. Jede Richtung und jeder Pegel ist regulär messbar.
+Die eindeutigen Einzelübereinstimmungen sind eine günstige Vorgabe.
+
+Beispiel u=v=+, jüngstes A=(−−,+), aktuell ++. Alte Einträge
+(+−,+),(−+,−) verlangen in B-Welt + und in C-Welt −. Nur den
+ersten Inhalt auf − ändern kippt ausschließlich die B-Antwort.
+Stattdessen bei gleichbleibender Inhaltsfolge +,− nur die alten
+Verläufe tauschen kippt beide älteren Antworten. Gleiches Präfix,
+gleiche jüngste Erfahrung, gleicher aktueller Eingang einschließlich
+erstem T-Zeichen, jeweils entgegengesetzte zweite Adresse. Umgekehrt
+wählt bei unveränderter neuer Folge allein der Wechsel der erworbenen
+B- gegen C-Relevanz einen anderen älteren Eintrag. Gleiche Inhalte
+verdecken diesen Wechsel. Rang und Vorzeichen getrennt auswerten.
+
+2. Vollständige kleine Kreuzung
+Erwerb h=+, (u,v)=(+,−), zuerst B-passendes A, z nacheinander
++++, +−−, −+−, −−+. Je Spalte und t zwei beider Zeichen. Reihenfolge
+für alle Welten gleich, Umkehrung ergibt dieselbe Summe 4e_d durch
+Orthogonalität. Die zwei mittleren Antworten unterscheiden alle
+drei Welten. Eine reicht allgemein nicht. Ohne vorgegebene Familie
+kann ein anderes Gesetz alle Erwerbsantworten teilen und neue ändern.
+
+Test h=−, (u,v) entweder ++ oder −−, beide alten Reihenfolgen,
+alle acht unabhängig gekreuzten n,p,q. 32 Fortsetzungen pro Präfix.
+Damit wechseln auch bei gleicher älterer Inhaltsfolge die Zuordnungen.
+Bei festem Verlauf und Reihenfolge kommen alle acht Inhaltsfolgen
+gleich oft vor. Vor dem jeweils ersten und zweiten alten A vier
+bzw. acht zusätzliche Leerstellen, vier weitere nach jüngstem A bei −−, B/C
+innerhalb V blockweise vertauscht gegenüber Erwerb. Pausen verraten
+so den Verlauf, aber weder Gesetz noch Inhalt noch Rang der passenden
+älteren Erfahrung. Für jedes Vergleichspaar dieselben Abstände.
+Kein fixes Alter genügt. Die Endpegel und aktuellen Verlaufspaare
+sind im Erwerb als Abfrage neu kombiniert. Abstrakte Tripel hingegen
+sind zur Hälfte bekannt und zur Hälfte invertiert. Hier wird die
+Bildung dieser Tripel geprüft, keine erneute Trennung von Inversion.
+
+3. Bilanz über 96 Produkte je Ort vor Spiegelung des ersten Zeichens
+                                         richtig falsch offen
+Erworbene Gewichtung                         96     0     0
+Feste Nähe, festes B oder C jeweils          64    32     0
+Fester älterer Rang jeweils                  64    32     0
+Nur jüngstes A und aktueller Verlauf max.    64    32     0
+Diagnose und alle Inhalte ohne alte Verläufe 80    16     0
+Mehrheit der drei Inhalte                    72    24     0
+Exakte Erinnerung an neue Rohgeschichte       0     0    96
+Exakte Tripelerinnerung nach Zuordnung       48     0    48
+Hamming-Nächster unter A, jüngster bei Patt  64    32     0
+Diagnoseindex plus passende Inhaltsauslese   96     0     0
+
+Begründung. Unabhängige Spalten stimmen zur Hälfte überein. Selbst
+mit bekannter Welt fehlen ohne ältere Inhalte in beiden Verlaufswelten
+je 16 Treffer. Ohne deren Verläufe sind die Zuordnungen für die 16
+Fälle p≠q je Verlaufswelt balanciert, also je acht Fehler. Alte A
+haben Hamming-Abstand eins, jüngstes zwei. Ein fester älterer Rang
+trifft in der Hälfte der beiden Verlaufswelten den gesuchten Eintrag,
+sonst zur Hälfte dessen Inhalt. Das ergibt je 24 plus 16 in Nähe,
+also 64/96 für festen älteren Rang und für den jüngsten der beiden
+nächsten A. Für eine Wahl nur nach Inhalt ohne Rang gilt die jeweilige
+eigene Ausleseregel.
+
+Bei B gegen C wechseln 32/32 Eintragswahlen und 16/32 Produkte.
+Unter den 16 mit p≠q widerspricht jeweils genau einer der beiden
+älteren Inhalte n. Über beide Verlaufswelten zusammen sind 32/64
+ältere Zielwerte gegensätzlich zum jüngsten. Ein einzelnes Bit über
+die Erwerbswelt reicht höchstens für 80/96, da zwei Spalten an 16
+Stellen differieren. Ohne trennende Erfahrung erlaubt Familienkonsens
+24 feste richtige und 72 offene, reine Nullgewichte 96 offene.
+Bei unbekanntem erforderlichem älteren Inhalt vereinbaren beide
+Vorzeichen dieselben übrigen Messungen. Fehlende A als ungültigen
+Platz führen, fehlende B/C im betroffenen Verlauf markieren. Bei
+unbemerktem Verlust keine Garantie. Ein leeres zweites T-Zeichen
+erzeugt kein Update. Bei Erwerbslücken nur festlegen, wenn sämtliche
+mit vollen Belegen vereinbaren Spalten belegt und einig sind, bei
+Widerspruch sperren. Der reine Score garantiert das allgemein nicht.
+
+Auf bereits gebildeten z löst auch die Mehrheit der nächsten
+Erwerbstripel alle 96 Fälle (exakt oder zwei von drei Nachbarn).
+Ebenso exakte plus invertierte Erinnerung. Die Summe t_i(z_i·z)
+ist algebraisch genau die Gewichtung. Nächstenmehrheit und
+Diagnoseindex sind andere Rechenwege mit gleichem Ergebnis auf
+dieser Matrix. Ein noch einfacherer Speicher hält nach Diagnose
+für die relevante Achse den letzten Inhalt je Übergangszeichen.
+Da der passende Treffer einzigartig ist, genügt diese Tabelle.
+Sogar der Vergleich nur eines alten Verlaufs mit der Abfrage genügt
+bei bekannter Zweieralternative. Der Nachweis erfordert historische
+Information, keine individuelle Speicherform oder freie Gruppenbildung.
+
+4. Aufwand und Grenzen
+Vier ternäre Pegel 8 Bit, drei A zu je 4 Bit inklusive Gültigkeit,
+drei Vierbitzähler und drei Kompatibilitätsbits ergeben 35 logische
+Bits je Ort bis zum Endzugriff. Für die eingeschränkte Testfamilie
+müssen bei bekanntem B-Gesetz vor der Abfrage beide alten B-Werte
+als Inhalte nach Zeichen unterscheidbar bleiben, sofern die Abfrage
+noch nicht aus dem jüngsten Verlauf bekannt ist. Hier verrät dieser
+bereits den Gegenverlauf. Vor dem jüngsten A sind bei u=v und
+bekannter Konstruktion beide Abfragen bei identischen alten Mustern
+möglich. Vier unabhängige Inhaltsbelegungen erfordern dann mindestens
+zwei Bits. Die Pausen dürfen für diese Untergrenze keinen Hinweis
+liefern, deshalb in der Gegenprobe einheitlich vier und acht
+Leerstellen für beide Verläufe, stattdessen vier weitere Leerstellen
+erst nach dem jüngsten A bei −−. So bleiben die alten Präfixe
+vergleichbar. Keine Behauptung minimaler 35 Bit.
+
+Vorschlag wie 12 mit unverändertem 4+2-Zugang. Je Quelle zweites
+Zeichen −, erstes negatives Produkt. Je Erwerbs-T zwei Suchangebote
+mit gegensätzlichen Erstzeichen und stabilem Produkt, ein voller
+Beleg. Erstzeichen und Erfolgshälfte können Inhalte verraten.
+Zwei Orte mal drei Gesetze, sechs Präfixe zu 84 Suchen (80 voll),
+je 32 versiegelte Fortsetzungen mit 19 vollen Suchen und je zwei
+isolierten Endzeichen. Adresse (2−Ort) mal erstes Zeichen mal
+Prognose am geraden Fokus. Keine Rückwirkung. Je Ort 192 feste
+Treffer erwartet, darunter 64 ältere Konflikte mit n. Ersatz bei
+Enthaltung phasenfest separat halb so viele Treffer wie offene
+gespiegelte Angebote. Passive Kontrollen vor Zugriff. Bei höchstens
+vier Kontakten je Suche konservativ 6×(336+32×94)×3=60192
+Integrationen. Planrahmen 120 s seriell, 256 MiB, 16 MiB inklusive
+2 MiB Reserve. Abbruch bei Leck, Fehlort, Pflichtlücke, Zusatzmessung,
+Kopier-, Integritäts- oder Limitfehler, nicht endlichen Werten,
+negativer Ressource oder Rest über 1e−12. Keine Ausführung oder Buchung.

@@ -1,0 +1,183 @@
+DEC-AUSWAHL-23 | 6341917e-dcbe-4ab0-9292-ac6885f9a7db
+Veränderbare Gruppierung nach gemessenen Folgen. Analytischer Vorschlag.
+
+1. Was sich gegenüber 21 ändert
+AUSWAHL18 zeigt den Verlust des Betrags in der Summe. Nach AUSWAHL20
+und auswahl21/README.txt wurden 230/1332 statt 192 erreicht, aber die
+Klassen waren vorgegeben. AUSWAHL22 trennt bestätigte Bindung und
+vorläufige Prüfung. Hier wird der Betrag vor der Summenbildung allein
+auf Gleichheit mit früheren Beträgen geprüft. Die Gruppierung hängt
+von beobachteten Folgen ab. Ein gemeinsamer Eintrag ist ein Vorschlag
+für die Realisierung, kein Befund über das unveränderte Feld.
+
+2. Verdeckte Außenregel und gleicher Zugang
+Basis 0,1 an 0, sonst null. Wie 20 am angebotenen Ort j das Paar
+(−y,y)/256 mit y=(2−j)d m, Richtung d gemäß Phase, sonst Nullen.
+Ein Suchfund an 1 trägt einen Betrag aus 2,3,4,5. Zur Darstellung
+heißen diese a,b,c,d' in dieser Reihenfolge. Jede gemeinsame Permutation
+der vier Beträge lässt die Rechnung unverändert. Auch als zweites
+Zeichen werden dieselben Beträge verwendet. Der Sensor erhält weder
+Rollen noch Gruppennamen. Freie Angebote haben m=1, + bedeutet Ort 1,
+− Ort 3. Es gibt keine Rückmeldung vom nicht besuchten Ort.
+
+Außen zählt das geordnete Paar der letzten zwei vollen Suchereignisse.
+Die erste Stelle bezeichnet den zu gruppierenden Wert, die zweite
+eine Bedingung. Das ist vorgegebenes zeitliches Vorwissen. Eine
+Vertauschung der Stellen kann die Aufgabe ändern. Aus der Reihenfolge
+allein lässt sich die Zugehörigkeit nicht ablesen.
+
+Welt I hat die Zeilen a,c mit Folge + unter a und b,d' mit Folge −.
+Welt II hat a,d' mit + und b,c mit −. Unter b ist die Folge im
+Grundfall jeweils umgekehrt. Im Kontrollfall ist sie jeweils gleich.
+Die Außenregel ist vor der Wahl festgelegt. Zusammen vier Welten.
+Weder Gleichheit noch Umkehr zwischen den Spalten geht in die Regel
+des Lerners ein. Vor allem darf sie bei b beide Ergebnisse frei lernen.
+
+Acht fortlaufende Abschnitte mit Versatz 24k, k=0 bis 7. Nur die
+Außenkonstruktion verwendet diese Zählung. Suche bei 1 und 5, freie
+Angebote bei F und F+2 am selben Ziel. Alle anderen Orte und Zeiten
+leer. Keine Rücksetzung zwischen den Abschnitten.
+k                 0     1     2     3     4     5     6     7
+Suchpaar         aa    ba    ca   d'a    ab    bb    cb   d'b
+F                14    18    18    14    18    14    14    18
+I Umkehr          +     −     +     −     −     +     −     +
+II Umkehr         +     −     −     +     −     +     +     −
+I gleich          +     −     +     −     +     −     +     −
+II gleich         +     −     −     +     +     −     −     +
+Ende bei 188 einschließlich. Rohfolge der Suchwerte punktgleich,
+freie Angebote in jeder Welt viermal je Ziel mit je zwei Chancen.
+F und F+2 haben für beide F dieselben Phasen. Die Unterschiede liegen
+in der gemeinsamen Folge von Paar und Ergebnis. Vor dem ersten Test
+sind in I und II derselben Spaltenvariante sogar die beiden jüngsten
+Erwerbspaare samt Zielen gleich. Die einzelnen Rohhäufigkeiten sind
+auch bei den unten prognostizierten eigenen Messungen gleich. Eine
+punktgleich identische gesamte Messgeschichte wäre für unterschiedliche
+erworbene Zustände unmöglich. Kein Anspruch auf identische Rohfolgen
+der bereits unterschiedlichen früheren freien Vollfunde.
+
+3. Entstehung, Auswahl und Schreiben
+Bei jedem vollen Suchfund das Zweierfenster um genau ein Ereignis
+weiterschieben. Kein Leertakt verbraucht eine Stelle. Auch das Paar
+über die Abschnittsgrenze ist möglich. Es erhält hier keinen Vollfund.
+Bei voller freier Wahrnehmung den tatsächlich gewählten Ort in der
+Einzelzelle des aktuellen Paars festhalten. Kein Eintrag aus einer
+Vorhersage, aus dem bloßen Ausbleiben oder aus einem anderen Mitglied.
+
+Konkrete sparsame Regel für diese Konstruktion. Die erste Bedingung
+mit einer vollständigen direkten Beobachtung wird Vergleichsspalte.
+Für jedes dort tatsächlich belegte Zeichen eine Verknüpfung zum
+ersten Vertreter mit derselben beobachteten Seite anlegen. Bei neuer
+Seite neuen Vertreter bilden. Unbelegte Zeilen bleiben einzeln offen.
+Die Spalte a entsteht hier durch den ersten Vollfund. Die Reihenfolge
+bestimmt also die Vergleichsbasis, aber weder Partner noch Richtung
+der späteren Folge. Mit nur einer gemeinsamen Beobachtung ist die
+Bindung ausdrücklich vorläufig. Erster Zusammenschluss bei k=2,
+zweiter bei k=3. Bei k=4 und 5 wird unter b jeweils aus einer
+Vollmessung ein gemeinsamer Inhalt der entsprechenden Gruppe geschrieben.
+Eine offene eigene Zelle darf diesen Inhalt lesen. Die beiden direkten
+Testzellen bleiben bis zur jeweiligen eigenen Vollmessung offen.
+Bei k=6 wird erstmals vorhergesagt, was für c unter b gilt.
+
+Revision. Bei gegensätzlichen direkten Belegen innerhalb derselben
+Gruppe die gemeinsame Nutzung sofort sperren. Für die zwei Spalten
+genügt, je Vergleichsseite die Menge ihrer direkt beobachteten
+b-Ergebnisse neu zu bestimmen. Bei beiden Vorzeichen nur noch einzeln
+lesen. Bei korrigiertem a-Beleg die Zeile aus der alten Gruppe lösen,
+ihre frühere b-Zelle vorsorglich entwerten und über die neue Seite
+wieder anbinden. Gemeinsame Inhalte aus den verbliebenen direkten
+Belegen neu bilden. Bei geändertem eigenem b-Beleg ersetzt dieser
+die alte direkte Zelle. Erst bei widerspruchsfreier Restmenge wieder
+teilen. Eine leere Restmenge gibt keine Vorhersage. Beispiel I Umkehr
+nach k=5 mit entgegen der Annahme positiv gemessenem cb. Dann bleiben
+ab negativ und cb positiv getrennt. Ein späteres negatives ca löst c
+von a und erlaubt die Zuordnung zu b mit dessen positivem bb.
+Ein einzelner Messfehler kann so fälschlich trennen. Widerspruch
+identifiziert allein weder den Verursacher noch einen Weltwechsel.
+
+4. Wirkung ohne Zusatzentscheidung
+Nach voller Suche Prüfbit null. Grundrichtung aus eigener Zelle,
+sonst gemeinsamem Inhalt, sonst +. Bei freier Leere Prüfbit kippen,
+bei freier Vollmessung nach Aktualisierung null. Leere Suche hält.
+Bei Prüfbit eins die vorläufige Richtung invertieren. Nach jedem
+Kontakt wie 21 nur 1e−5 auf die entsprechende gerichtete Kante
+anbieten, bei noch unvollständigem Fenster ist + die Anfangsvermutung.
+Unveränderte Zulassung, Erholung und Differenzfokus. Die vorläufige
+Inversion ist ein programmierter Suchmechanismus.
+
+Zwischen zweiter Suche und F liegen 9 oder 13 Schritte. Für r=exp(−0,3)
+ist der Vorsprung in Einheiten des Angebots vor F in Grundrichtung
+mindestens (1+r)(1−r²) mal (1+r⁴) plus r⁸ minus r⁹/(1−r)
+bei 9, bei 13 entsprechend mit zusätzlichem r⁸ in der Klammer und
+Rest r¹²−r¹³/(1−r). Beide größer als 0,60. Die beiden Angebote nach
+Fehlwahl überstimmen die Altlast, denn selbst r²/(1−r) wäre zu grob,
+aber r² mal dieselben Ausdrücke mit positivem statt negativem letzten
+Restterm bleibt unter 1+r. Bei Treffer bleibt die Richtung erhalten.
+Bedingungen wie 21 prüfen, Zulassung eins, min G>0,01, relative
+Spreizung <0,01. Dann maximale Verzerrung unter 0,039. Keine Garantie
+für andere Phasen oder bei isoliertem Ausfall.
+
+5. Ertrag, Kosten und einfachere Erklärungen
+Je 189 Kontakte, 16 Suchfunde, 16 freie Chancen, 157 beidseits leer.
+Bei den ersten sechs Paaren jeweils + als Erstvermutung, drei erste
+und sechs zweite Treffer. Drei Lernverluste. Beide neuen Paare treffen
+je zweimal. Soll 29/189, insgesamt 116/756. Drei positive Erstfunde
+im Erwerb bedeuten je zwei Messungen, drei negative nur die zweite.
+Mit den Tests also acht positive und fünf negative Vollfunde,
+insgesamt 13. Die Messhäufigkeiten pro Phase stimmen über die
+Welten überein. Ausfall vor einem negativen Erstbeleg kann die
+Vergleichsbasis unvollständig lassen. Keine Nachtragung aus Leere.
+
+Einzelzellen ohne Übertrag und mit derselben Prüfung erreichen
+28/189, da bei den Tests genau eine erste Wahl fehlt. Eine reine
+Einzelwertregel, die nur die Seite unter a wiederholt oder negiert,
+trifft über die vier Welten nur die Hälfte der ersten Tests. Die
+festen Klassen von 21 ordnen stets dieselben Beträge zusammen. Auch
+eine günstigere feste Paarpartition mit getrenntem b-Inhalt kann
+beide Weltgruppierungen nicht zugleich darstellen. Dies ist keine
+exakte Simulation des gesamten alten Feldpfads. Ein nach dem ersten
+Test ergänzter Schluss auf das Gegenziel kann den zweiten retten.
+Darum ist allein die erste Wahl bei cb der unbeeinflusste Transfer.
+
+Bei vier bekannten Symbolen zwei ternäre Zellen je Zeile mit zwei
+Bits je Zelle, zwei ternäre gemeinsame b-Inhalte mit je zusätzlichem
+Sperrzustand in denselben zwei Bits, Vergleichs- und zweite Spalten-ID
+je drei Bits einschließlich leer, zwei Fensterplätze je drei Bits
+und ein Prüfbit ergeben 33 logische Bits. Die Vergleichsseite selbst
+adressiert den gemeinsamen Inhalt. Keine zusätzliche Partnerliste.
+Bei dritter unterschiedlicher Bedingung ist diese Kapazität erschöpft.
+Eine Einzelpaartabelle mit gleicher Verwaltung spart vier Bits,
+eine volle 4×4-Tabelle braucht 32 Zellbits plus Fenster und Prüfung.
+Neubildung durch Durchsicht von vier Zeilen pro Vollfund. Eine
+Bibliothek aller drei Zweierpartitionen mit Auswahlmaske genügt
+bei bekanntem Gleichgewicht. Noch einfacher kann eine Tabelle die
+a-Seite von c mit den Ankern vergleichen und deren b-Wert unmittelbar
+lesen. Auch ein globales Gleich-/Umkehrbit aus aa und ab plus ca
+genügt hier. Diese Abkürzungen nutzen Erfahrung. Das Verhalten beweist
+weder eine besondere Speicherform noch die Notwendigkeit gemeinsamer
+Schreibstellen. Die Strukturannahme gleicher Fortsetzung ist nötig.
+Ohne sie kann allein cb bei sonst identischem Erwerb umgedreht werden.
+
+6. Begrenzte Gegenprobe
+Für die erste Trennung nur bis einschließlich 158 (k=6, F=14).
+I und II Umkehr mit je 159 Kontakten ergeben 318 Kontakte, 954
+Integrationen. Erwartet Wahl 3 und 1. Für Ausschluss bloßer Negation
+beide Gleichwelten hinzunehmen, dann 636 Kontakte, 1908 Integrationen,
+zusätzliche Wahlen 1 und 3. Mit 14 Suchfunden und neun freien
+Erwerbstreffern je Pfad insgesamt 96/636 bei vier richtigen Wahlen.
+Die Einzelzellen erreichen 94/636. Identische 94 sind auch
+mit fixer Erstwahl 1 möglich. Maßgeblich sind deshalb die vier
+gepaarten Einzelentscheidungen und der Mehrertrag. Bei Vergleich
+mit Einzelzellen vorab deren erste Wahl und direkte Zellbelegung
+prüfen. Für Gesamtertrag beider Tests die längere Bilanz aus 5 nutzen.
+
+Kausalkontrolle in I Umkehr vor dem Angebot bei 157 nur den Leseverweis
+von c auf die andere Gruppe umlenken. Vorherige Eingänge, Prüfbit,
+eigene offene cb-Zelle und Kanten erhalten. Der letzte Beitrag ändert
+sich um zwei Einheiten, der alte Vorsprung liegt nach obiger oberer
+Schranke unter zwei. Erwartet Wahl 1 statt 3. Sofortiger Rücktausch
+muss reproduzieren, später Eingriff vor 158 die Wahl erhalten. Zwei
+Kopien 157–158 und einmal 158 kosten fünf Kontakte zusätzlich.
+Quellzugehörigkeit, direkte Belege und gemeinsame Schreibzugriffe
+getrennt sichern. Falls die Klasse nur aus der Sollwelt rekonstruiert
+wird, ist kein technischer Nachweis erbracht. Keine Ausführung,
+Implementierung, Budgetbuchung oder Übernahme.

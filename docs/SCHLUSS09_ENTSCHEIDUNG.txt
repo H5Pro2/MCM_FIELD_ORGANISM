@@ -1,0 +1,39 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-09-EINMAL
+Workflow 0edc8088-5bd6-42f5-8af5-75216dd37b2e
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS08.txt Abschnitt 4
+
+Einmalige Buchung für workspace/docs/schluss09 von 0 auf 33554432 Byte
+einschließlich temporärer Dateien und 2 MiB Abschlussreserve. Kein früherer
+Eintrag oder Verbrauch für 09 in den Projektbelegen gefunden. Frei
+229103079424 Byte. Vor Start und vor Schreibblöcken prüfen. Nur referenzieren.
+05 bleibt verbraucht (860160 Integrationen, 1500 s, 256 MiB, 64 MiB).
+
+Isolierte deterministische Sichtung. XY zuerst, Muster vorwärts, erstes
+X positiv, Prüfplatz 4. Zwei Orte mal vier (a,b) mal vier Rotationen
+mal zwei erste Prüfzeichen mal zwei Leserichtungen = 128 je Arm.
+Sechs Arme wie in 08. Je Arm nur acht verschiedene Erwerbspräfixe
+(j,a,b) zu 128 Kontakten. Vor Verzweigung Identität aller Eingaben
+und vollständigen Zustände sichern. Unabhängige Kopien einschließlich
+Phase, Feld, Gedächtnis und Spurerkennung. Keine Teilung zwischen Armen.
+Je Fortsetzung vier reguläre Prüfblöcke und zwei getrennte Störblöcke
+aus dem Erwerbszustand. 6 × (8 × 128 + 128 × 48) × 3 = 129024
+Integrationen. Keine zusätzlichen Läufe. Präfixe einmal protokollieren,
+Verweise und Rücklese prüfen. Keine unabhängigen Stichproben unterstellen.
+
+Aus 05 ca. 127 s bei gleicher Integrationsrate. 360 s ab Prozessstart,
+intern 350 s, 256 MiB Prozessspitze, ein serieller Worker und Rechenthread.
+Reserve für Zustandskopien, Prüfdaten und Rücklese. Messpunkte nach jeder
+Integration, je Zweig und bis Abschluss. Zwischenzeiten und Auslauf unsicher.
+Vor Beginn Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke sichern.
+Bei Vorverbrauch oder unklarer Zuordnung kein Start. Bei Informationsleck,
+Zusatzmessung, Kopier-, Integritäts-, Vertrags- oder Grenzfehler, nicht
+endlichen Werten, negativer Ressource oder Bilanzrest über 1e-12 ohne
+Ersatz abbrechen. Teilstände bewahren. Fachliche Fehlschläge mitzählen.
+
+Primär je Spiegelung alle 64 ersten regulären Prüfangebote. Erfolg nur
+bei strikt mehr realen zweiten Treffern der spurgetrennten Teilpaare
+gegenüber jeder der drei Kontrollen Frischstart, letzte kontextfreie
+Teilpaare und verzögerte Spur, mit bestätigtem Informationsweg. Fehlorte
+und fehlender Erwerb bleiben im Nenner. Störungen separat. Keine Aussage
+über autonome Musterentdeckung, Robustheit gegen andere Reihenfolgen oder
+Überlegenheit der Feldmechanik. Keine Architekturübernahme oder Nachziehung.

@@ -1,0 +1,100 @@
+DEC-SCHLUSSFOLGERUNGEN-16 | 339f1866-bd1e-47e6-b7af-d5780b20bec9
+Entscheidung: Zweig beenden. Kein Leistungsversuch nach SCHLUSS15.
+
+1. Lesende Nachzählung, Blockhashes geprüft
+docs/schluss12 und schluss14 rows.gz gegen blocks.json, nur quad in
+12. Nur Angebote mit erstem Sollzeichen, keine neutralen Füllkontakte.
+Beide Erwerbe je 1024 direkte Suchangebote, 1024 am Ziel, beide
+Zeichen vorhanden, 512 Vollpaare. Bei 300 falschen festen direkten
+Prognosen trotzdem 200 Treffer. Die X-Polaritäten sind paarweise
+vorgegeben. 12 indirekt 1280/1280 Fokus am Ziel, 1248 Treffer
+(einschließlich früher Tests). 14 indirekt 3072/3072 am Ziel und
+getroffen. Direkte Diagnose 1792/1792 Suche am Ziel, 1760 beide
+verfügbar, 992 gelesen, darunter 544/732 trotz falscher Prognose.
+Laut analysis und Protokoll 224/224 Gegenzeichen am ersten Suchslot,
+32 Lücken. Wort 1234 und alter zweiter Wert positiv garantieren den
+negativen Gegenwert. Danach komplementäre Angebote. Kein direkter
+Fokusversuch auf diesen Mustern. Keine iid-Schätzung daraus.
+
+docs/merkmal21/index.jsonl und blocks.gz, W, link, 288 Folgen,
+komprimierte und offene SHA256 geprüft. Alle Pfade mit X, beide
+Richtungen. S ungerades k, F gerade, früh vor k64. Spalten Angebote,
+Ort richtig, erstes gelesen, beide dort verfügbar, Vollpaar gelesen,
+davon getrennt Gelegenheit/Gelesen bei falscher fester Prognose
+und Gelegenheit/Gelesen bei echtem Gegenbeleg (Vororientierung
+entgegen ab[e], verfügbares Produkt entspricht ab[e]).
+S früh  6155  3084  2783  2077  1008   505/228   376/160
+F früh  6224  5983  5397  4015  2709   927/0     695/0
+S spät 24412 12160 10953  8136  4067  2570/1280 1952/957
+F spät 24637 24637 22225 16715 11770  4940/0    3714/0
+Alle 241 Fokusfehlorte bei j=3 (15155/15396), j=1 15465/15465.
+Spät Suche 4067/8136 Sloterfolge, Fokus trotz perfektem Ort bei
+falscher Festlegung kein Gegenbeleg. Das stützt die Adresssperre
+und passt zu merkmal22. Erste Sicht hier rund 90 statt 80 Prozent,
+zweite rund 75 Prozent. Zeit, Vorzustand und Spiegelung sind relevant.
+Keine unabhängigen Fünfpulswörter in 21, keine frei verteilten
+Suchphasen in 12/14. Insbesondere weder q=0,75 noch konstante
+bedingte Ortsquoten oder unabhängige Lücken nach Konflikt belegt.
+Kein Rückschluss auf link aus der Polynomreferenz. Der negative
+Warnbefund merkmal25 bleibt abgeschlossen.
+
+2. Unbedingte Modellrechnung, 128 Angebote einschließlich Wartezeit
+Nur unter SCHLUSS15, festes q, unabhängige Phasen und Ausfälle.
+s=0,009375, a=1−s, d=0,0375q, R(p,n)=(1−(1−p)^n)/p.
+Prüffenster nach Erstbeleg t nur bis t=127. Wechselgewicht
+w_t=s a^(t−1), Summe A=0,697672. Bei Ausnahme am ersten direkten
+Angebot v_t=8s 2^(−t), Summe V praktisch 0,075. Stabil null.
+L und B prüfen im Mittel A d/0,75 bzw. V d/0,75 bzw. null.
+Bei q=0,75 also 0,026163 / 0,002813 / 0 je Verlauf. Von 64+16+16
+Verläufen 1,674+0,045+0=1,719 je Arm, davon nur 1,256 erfolgreiche
+Wechselprüfungen. Rund 18,3 Prozent Chance ganz ohne Wechselprüfung
+bei unabhängigen Fortsetzungen unter diesen Modellannahmen.
+
+Erwartete zweite Treffer inklusive Ersatz bei fehlendem erstem
+Zeichen. Ideal je Angebot J=0,09375+0,3375q (Suche am Ziel mal
+halbe Adresse, Fokus bei erstem Ausfall ebenfalls halbe Adresse).
+Wechsel vor Erstbeleg Verlust 3d, danach offen 2d, geklärt null.
+Referenzverlust D(n)=3d R(s,n)+2d[R(s,n)−n a^(n−1)] aus null
+bzw. genau einem Sucherfolg. Bis Ende 33,77 Prozent geklärt.
+Ausnahmeverlust 8d(1−2^−128) plus Summe v_t d R(s+d,128−t).
+L/B-Zuschläge je t mit n=127−t nach dem Prüffenster gemäß 15:
+Wechsel w_t mal d+2d²R(s,n) bzw. d²R(s,n) (Gewicht auf ganzen Term).
+Ausnahme v_t mal −d−d²R(s+d,n) bzw. −d−d²R(s+d,n)/2.
+Stabil keine Änderung. B nutzt den Konfliktzeitpunkt.
+
+Völlig unabhängiger Termin I bei Angebot 1, faire Kante und positives
+erstes Zeichen. Um exakt gleichen erwarteten Aufwand zu vergleichen,
+analytische Mischung mit Verzicht, Anteil A im Wechsel, V bei Ausnahme,
+0 stabil. Nur externe Standardisierung, kein Weltwissen im Entscheider.
+Unverdünnt stets 0,0375 Prüfungen bei q=0,75. Wechsel darunter 1/4
+sensitiv, sofort −d/2, mit Wahrscheinlichkeit d/4 früher Gegenbeleg.
+Zuschlag vor Verdünnung −d/2+(d/4)[D(127)−2d R(s,127)].
+Bei Ausnahme ist jedes direkte Erstangebot invertiert, Zuschlag
+d−d²R(s+d,127), stabil −d. Ein einziger weltblinder Mischanteil
+für gleichen Gesamtaufwand wäre (64A+16V)/96, mit Kosten auch stabil.
+
+Je Verlauf       reguläre Suche+alt       L        B     I standardisiert
+Wechsel                36,06918       36,14521 36,09738 36,07947
+Einzelausnahme         44,11921       44,11553 44,11631 44,11975
+Stabil                 44,40000       44,40000 44,40000 44,40000
+Nur rund 4,87 zusätzliche Wechsel-Treffer gegen alt über 8192
+Angebote, rund 3,06 gegen B. Selbst q=1 ergibt höchstens 2,233
+Wechselprüfungen und +0,12646 Treffer je Wechselverlauf gegen alt
+(8,10 über 64). Obergrenze für diese Einfensterregel im Modell,
+da d und d² positiv eingehen. Keine Schranke für veränderte
+Feldgeschichten oder andere Regeln. Wenige wirksame Entscheidungen
+und fehlende empirische Übertragbarkeit rechtfertigen den Stopp.
+
+3. Wichtigere offene Fähigkeit
+Die Spur in research_schluss14.track sammelt genau fünf von 0,1
+abweichende Pulse vom passenden Start an. Das setzt Gruppierung
+voraus. Ein fehlender oder zusätzlicher Puls kann alle Folgegruppen
+verschieben. Vorrangig analytisch prüfen, wann sich Zugehörigkeit
+und erneute Synchronisation aus beobachteten Übergängen und späteren
+realen Paaren ergeben. Gegenprobe mit gleichem Pulsstrom, mehreren
+möglichen Grenzen, variablen Pausen und ausgelassenem Puls. Erst
+wenn konkurrierende Segmentierungen unterschiedliche erreichbare
+Paarwerte vorhersagen, kann ein realer Kontakt sie trennen. Sonst
+Mehrdeutigkeit erhalten. Gegen einfaches Zählen, Pausenregel und
+gleitendes Fenster prüfen. Keine Kennung oder verdeckte Neustartmarke.
+Keine Ausführung, Integration, Ziehung oder Buchung.

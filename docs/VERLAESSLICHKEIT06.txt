@@ -1,0 +1,149 @@
+DEC-VERLAESSLICHKEIT-06 | cb6cd17f-fb69-4b79-bdd6-68ff90c1631c
+Selektive Beobachtung und die Bedeutung einer Wiederholung
+
+1  Vergleich und Messgrundlage
+Beobachtet in verlaesslichkeit04/1_A.json, abgeglichen mit analysis.json
+und 04/README (Verzeichnis verlaesslichkeit04). Bis einschließlich 144
+35 Funde. Bei 158 Wahl 3 leer, 160 Wahl 1 voll, 174 Wahl 1 leer,
+176 Wahl 3 voll. Kumuliert 37,38,40,41. Danach 190,192,206,208 an 3
+voll, bei 222 und 224 an 1 voll, insgesamt 53. Das ist der reguläre
+Fall mit Schlussziel 1. Alle Änderungen unten sind analytisch.
+
+Wie 02 und 04 vier Basiswerte (0,1 an 0, sonst null), zwei Details
+am gewählten j, (−y,y)/256 mit y=(2−j) mal Phasenrichtung mal Betrag.
+Suchfunde 16k+1 und +5 an 1, Zeichen a bis h als 2 bis 9. Paare
+aa ba ca da ea fa ga ha ab bb bb cb cb db, freie Angebote Betrag 1
+bei +14 und +16, sonst null. Ziele erste acht 1, ab 3, danach
+folgende Varianten. Alle Möglichkeiten vorab außen festlegen.
+Keine Zeit- oder Ausfallangabe an den Lerner. Vorhersagen bedingt auf
+dieselbe mechanische Umsetzung wie 04 (volle Zulassung, min G>0,01,
+relative Spreizung <0,01, eindeutige Marge >1e−12, nach Leere zwei
+Gegenangebote bis zur Zweitwahl). Eigene fortlaufende Bestände je
+Pfad. Keine Gleichsetzung alter Kanten. Urteil vor Erstwahl sichern.
+
+2  Ein fehlender Zugang
+Außenangebote an 158 und 160, Strich bedeutet beidseitig leer.
+                        158 160   Funde bis 160  174 176  bis 176
+B regulär                 1   1          38       0   1      41
+F Fehlwahl ohne Nachzug   1   –          37       1   1      41
+O ganz ohne Angebot       –   –          37       1   1      41
+T erfolgreicher Zugriff   3   –          38       1   1      42
+174 und 176 zeigen Trefferbits bei Ziel 3. T wählt nach Vollfund
+bei 160 weiter 3, dort leer. B,F,O wählen 3 und dann 1. Nur B
+schließt bei 160 den Anker mit Gegenbeleg 0 ab. Bei 161 verwirft
+die neue Suche in F,O die offene Vormerkung ohne Wertung. Auch
+derselbe Schlüssel kann eine neue Prüfung beginnen. Bei 174 liest
+B direkt 1 und korrigiert bei 176 auf 3 ohne neue Übergangswertung.
+F,O erwerben erst bei 174 die Bestätigung 1. T hat diese bereits
+bei 158 erworben. Der Verlust F gegen B ist damit ausgeglichen.
+
+F und O erzeugen bei gleicher Wahl exakt dieselben Details und
+Folgezustände. Auch ein Angebot nur an 3 bei 160 statt Leere wäre
+bei Wahl 1 unerreichbar. Aus Leere folgt weder Ziel noch Ursache.
+T und F unterscheiden sich bei 158 durch einen realen eigenen Fund.
+T gegen F variiert die Umwelt. Für isolierte Selektion bei identischer
+Umwelt dienen unten die zwei verschiedenen Regeln am selben db.
+
+Bei cb stets Ziel 3. Alle treffen bei 190 und 192, dann direkt bei
+206 und 208. Vor db haben alle denselben Tabelleninhalt, L=1 und
+denselben letzten Prüfabschluss 190. B hat 01 und R=−1, F,O,T
+haben 11 und R=+1. Takt 222 ist die erste bestimmte Erwartung.
+B erwartet Widerlegung, F,O,T Bestätigung. R beeinflusst nur das
+gerichtete Angebot von 1e−5. Die Ortswahl bleibt beim Differenzfokus.
+
+3  Kleinste lokale Kontrolle
+Ein zusätzliches dauerhaftes Bit U je Gruppe, anfangs 0. Ein bloßer
+Schlüsselwechsel eignet sich nicht als Auslöser. Das Fenster bb
+bleibt bei 145,149,161 und 165 gleich, obwohl bei 161 in F,O eine
+ungeklärte Vormerkung verworfen wird.
+
+Daher für die eigentliche Gegenregel statt Schlüsselwechsel das
+vorhandene Prüfbit und die tatsächlich erlebten freien Zugriffe
+betrachten. Bei 145→149 liegen zwei leere freie Zugriffe 146,148,
+bei 149→161 sechs (150,152,154,156,158,160). Beide enden mit
+Prüfbit 0. Auch ein einfacher Test auf mindestens eine Leere scheitert.
+Eine lokal realisierbare Operationalisierung ohne Uhr ist ein Zähler
+freier leerer Zugriffe zur offenen Vormerkung, gesättigt bei drei,
+zurückgesetzt bei voller Suche oder Abschluss. Bei Verwerfen mit
+mindestens drei solchen Zugriffen U dauerhaft setzen. Drei ist die
+kleinste trennende Schwelle dieser Zählerfamilie. Zwei laufende Bits
+zusätzlich zum Gruppenbit, bei zwei Gruppen vier Zusatzbits insgesamt.
+Ein einzelnes laufendes Zusatzbit neben dem Prüfbit reicht bei
+identischen Paaren freier Leerzugriffe ohne weitere Eingänge nicht.
+Die Abbildung eines Bits pro Paar ist konstant, Identität oder
+Negation. Erste und dritte Anwendung liefern jeweils dasselbe.
+Die Schwelle ist vorgegeben und verwechselt lange leere Vorläufe mit
+entgangenen Chancen. Sie erkennt keinen objektiven Angebotsausfall.
+
+Regel U aktualisiert R und L unverändert. Bei gesetztem U und sonst
+bestimmtem Urteil enthält sie sich und nimmt die Grundrichtung 1
+statt Übertragung. Bei R=0 bleibt die alte Ersatzhandlung 3. Direkte
+Zellen und Prüfwechsel unverändert. U ist ein konservativer Warnhinweis,
+kein negativer Beleg. Für die isolierte Wahl genügt ein Gruppenbit.
+In F,O wird es bei 161 gesetzt. Bis 221 identische Handlungen beider
+Regeln innerhalb jeder Variante. Bei T und B keine Warnung. Auch in
+B ist die Leere 158 durch 160 geklärt. Bei 174 in F,O bleibt R vor
+Abschluss null. Bei 190 ebenfalls noch null. Vor 222 nur U in F
+löschen und sofort zurücksetzen als analytische Kontrolle. Für eine
+geänderte Wahl muss die Löschung schon vor den db-Angeboten gelten,
+etwa ab der vollen Suche 213. Bei erhaltenen Kanten unmittelbar vor
+222 kann U allein die Wahl nicht mehr ändern.
+
+4  Vollständige Kosten
+Bis 221 je 28 Suchfunde, 16 erste Spalte, ein ab, zwei bb-Funde
+(T drei), vier cb-Funde. Somit 51 bzw. 52. Ziel d bei 222 und 224
+jeweils gleich. Je Zelle kumuliert bis 222 / bis 224.
+Pfad    Regel   Wahl 222   d=1      d=3
+B       beide      1       52/53    51/52
+F,O     R          3       51/52    52/53
+F,O     U          1       52/53    51/52
+T       beide      3       52/53    53/54
+Bei 224 trifft jede Regel, nach Erstfehler durch Prüfwechsel.
+Die Ersatzwahl in F,O ist kein bestimmtes Urteil. Über die acht
+gleich gewichteten Fälle je Regel 422/1800 Funde (B 105, F 105,
+O 105, T 107). U gewinnt nur bei höherem Anteil von d=1 unter
+den gewarnten Fällen. Keine Information im Warnbit erzwingt das.
+
+5  Selektionskontrolle und Grenzen
+Für die engste Kontrolle bei 222 abschneiden oder 224 in beiden
+Zielvarianten leer lassen. Im letzteren Fall alle Werte bis 222
+unverändert bis 224. In F ist die bestimmte R-Prognose 1 in beiden
+Welten gleich. Nur bei d=3 wird sie geprüft und bestätigt. Bei d=1
+verschwindet genau die falsche Prognose aus der Abschlussstatistik.
+U findet stattdessen nur d=1 und kann den Anker widerlegen. Die
+eigene Enthaltung zählt dabei nicht als richtige Güteprognose.
+Bei Abbruch 222 bleibt die Fehlwahl offen, ein späteres Verwerfen
+ist kein Abschluss. Ein ganz leeres db liefert beiden keine Evidenz.
+Mit beiden Chancen liegt die Qualität von R am db über die beiden
+Ziele bei 1/2, bei nur einer Chance unter Abschlüssen bei 1/1.
+Die reale Trefferzahl in F über beide Ziele fällt von 105 auf 103
+bei je 450 Kontakten. Dasselbe gilt für U. Die Grundprognose ist
+von der gerichteten Erwartung und vom tatsächlichen Zugriff zu trennen.
+
+Für N vorab bestimmte Erwartungen, C davon überprüft und H richtig
+ist H/C nur die bedingte Quote. Bei C=0 undefiniert. Für eine binäre
+Fortsetzung aller N gilt scharf H/N bis (H+N−C)/N, sofern keine
+weitere Information vorliegt. In F bei einer Chance also 1/2 bis 1.
+Bei N=0 wie U in F bleibt die Quote undefiniert. Gibt es tatsächlich
+kein Ziel, ist die binäre Güte dort undefiniert. Grenzen beziehen
+sich dann auf denkbare Vervollständigungen, separat Deckung C/N
+und reale Funde ausweisen. Für die Grundprognosen ab jeweils letzter
+Suchmessung vor den freien Testchancen ergeben sich in F mit beiden
+db-Chancen vier Vormerkungen (158,174,190,222), drei Abschlüsse,
+zwei plus [d=3] Bestätigungen. Bei B drei Abschlüsse aus drei,
+eine plus [d=3] Bestätigungen. T drei aus drei, zwei plus [d=3].
+O beobachtbar wie F. Vorläufige Suchfenster separat protokollieren,
+einschließlich der erneuten bb-Vormerkung 161 vor 165 in F,O.
+Die Auswertung kennt die Fensterlage, das Feld nur seine Messungen.
+
+6  Begrenzung
+Kleinste Trennung der beiden Regeln in F mit gekreuztem Ziel bis
+222 erfordert vier eigenständige Pfade, 892 Kontakte, 2676
+Integrationen. Für vollständige Kosten bis 224 mit beiden Chancen
+900 und 2700. Alle vier Kontrollen mal zwei Ziele mal zwei Regeln
+bis 224 ohne Teilung 3600 und 10800. Die Selektion bis 222 ist
+bereits im Präfix ablesbar. Kein eigener Lauf für diesen Ausschnitt.
+Identische Beobachtungen in F und O schließen eine autonome Diagnose
+des Ausfallgrunds aus. Lokal erkennbar sind ausbleibende Klärung und
+echter Widerspruch. Die Überlegenheit einer Ersatzrichtung folgt
+daraus nicht. Ausschließlich analytisch, keine Ausführung oder Buchung.

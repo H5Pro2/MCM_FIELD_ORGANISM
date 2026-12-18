@@ -1,0 +1,57 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-07-EINMAL
+Workflow 1b629f95-8d1a-4578-b860-27b7e32eb349
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+04 verbraucht, 05 und 06 analytisch. Für 07 keine Umsetzung, Buchung
+oder Ausführung gefunden. Einmalige Buchung workspace/docs/verlaesslichkeit07
+von 0 auf 8388608 Byte einschließlich temporärer Dateien und 1 MiB
+Abschlussreserve. Nur referenzieren. Frei 228375347200 Byte, vor Start
+und Schreibblöcken prüfen. 04 brauchte 7029402 Byte und 8,477 s für
+2123 Kontakte. Hier proportional ca. 3 MB und 3,6 s mit Reserve für
+zusätzliche Fensterprotokolle. Nur tests/research_verlaesslichkeit07.py
+und obiger Belegordner. Gemeinsame Module und alte Belege unverändert.
+
+Ziel ist die Messung der durch eigene Ortswahl verzerrten Prüfquote.
+Exakt VERLAESSLICHKEIT06.txt Fall F, R und U jeweils mit db-Ziel 1
+und 3 bei 222 und 224. Vier eigene Pfade 0–224, je frisch beginnend,
+fortlaufend ohne Reset oder fremde Folgebelege. Bei 158 Ziel 1, bei
+160 beidseits leer. B,O,T nur analytisch. U als Gegenwahl zur Prüfung
+des Belegzugangs, kein Optimierungsversuch. 4+2, Phase, Differenzfokus,
+Zulassung und R wie 04. U gemäß 06 Abschnitt 3 mit lokalem gesättigtem
+Leerzähler und Warnbit je Gruppe. Keine Takt-, Ziel-, Welt-, Ausfall-
+oder Gegenseiteninformation im Lerner. Vor Messung Grundprognose,
+bestimmtes Urteil oder Enthaltung, Ersatzwahl und tatsächliche Wahl
+getrennt sichern. Nur erster passender freier Vollfund bewertet eine
+Vormerkung. Leere und Verwerfen liefern keine Evidenz.
+
+Prüfe identische Handlungen bis 221, offene bb-Prüfung bei 160,
+Verwerfen bei 161, getrennte Vormerkungen auch bei gleichem Schlüssel,
+neuen Abschluss 174 und Bestätigung 190. Vor 222 L=1, R=+1, U warnt.
+R wählt 3, U enthält sich und wählt 1. Bei gleichem Ziel prüfen beide
+damit unterschiedliche Seiten. Abweichungen und Gleichstände erhalten.
+Primär über beide Ziele je Verfahren dieselben zwei Verläufe zuerst
+bis einschließlich 222 auswerten (446 Kontakte), dann bis 224 (450).
+Erwartet 103 bzw. 105 Funde je Verfahren. Kein separater Ausfalllauf
+bei 224. Auswertung bei 222 ist ein Beobachtungsende, kein gemessener
+Ausfall bei 224. Keine unabhängigen Wiederholungen daraus ableiten.
+Für die bestimmte db-Prognose R bei 222 H/C=1/1, C/N=1/2, mögliche
+Güte 1/2 bis 1. Bei 224 H/C=1/2, C/N=2/2. U bei db N=0, Güte
+undefiniert. Zusätzlich alle Grundprognosen, vorläufige Fenster,
+Ersatzhandlungen, offene Fälle und reale Funde je Pfad aufschlüsseln.
+Außen bekannte Richtigkeit nur separat. Rohwerte, Zeitpunkte, L,R,U,
+Leerzähler, Prüfbit, Zellen, Angebote, Altlast, Ressourcen, Zulassung,
+Kanten, Delta, Gradienten, Scores und Wahl sichern. Mechanische
+Bedingungen aus 06 Abschnitt 1 prüfen. Keine allgemeine Güteaussage.
+
+Neue Obergrenze ab null 900 Kontakte, 2700 Integrationen. Wie 04
+30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze, ein serieller
+Worker und Rechenthread. Kontrolle nach jeder Integration, je Pfad und
+bis Abschluss. Zwischenräume und Prozessauslauf ungesichert. Vorab ohne
+Integration Zuordnung, Vorverbrauch, Matrix, Phasen, Sensor, Updates,
+Auswertung und JSON prüfen. Bei Unklarheit oder Vorprüffehler kein Start.
+Quellhashes und exklusive Verbrauchsmarke vor erster Integration.
+Messende vor Auswertung sichern. Bei Leck, Zusatzmessung, unzulässigem
+Update, Vertrags-, Integritäts- oder Grenzfehler, negativer Ressource,
+nicht endlichen Werten oder Bilanzrest über 1e−12 abbrechen und
+Teilstände bewahren. Keine Nachjustierung, Wiederholung, Nachziehung
+oder Architekturübernahme.

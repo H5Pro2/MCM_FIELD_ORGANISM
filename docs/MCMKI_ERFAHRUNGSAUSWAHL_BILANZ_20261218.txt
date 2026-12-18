@@ -1,0 +1,86 @@
+Erfahrungsauswahl | Abschluss am 18.12.2026 | 30 von 30 Zustellungen
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+Abschlussauftrag e8d6bedc-b686-4c77-945b-6794176bee94
+
+Wie entscheidet das Feld, welche Erfahrungen es verknüpft?
+
+In den isolierten Erweiterungen bestimmten eigene vollständige Messungen,
+welche Werte das System gemeinsam nutzte. Zeigten verschiedene Werte
+unter einer ersten Bedingung dieselbe Folge, konnte eine Beobachtung
+unter einer zweiten Bedingung auch für ein anderes Gruppenmitglied
+die Ortswahl ändern. Ein widersprechender Fund sperrte die gemeinsame
+Nutzung in der betroffenen Gruppe. Die andere blieb wirksam.
+
+Vorgegeben waren unter anderem die letzten zwei vollen Suchereignisse
+als Fenster, die erste belegte Vergleichsbedingung, die Gleichheitsregel,
+der Vorrang eigener Belege, die Sperre, die Standardseite und die
+Prüfwechsel. Der Lerner erzeugte konkrete Zuordnungen innerhalb dieses
+Rahmens. Ob eine Gruppe morgen noch verlässlich ist, lernte er nicht.
+
+Belegkette bei unverändert vier Basis- und zwei Detailabfragen
+
+01–09  Die Richtungsnamen aus dem Generator waren im Sensor nicht
+       verfügbar. Kanten und lokale Ressourcen beeinflussten die
+       spätere Wahl. Restaktivierung brachte 11 statt 10 Treffer
+       bei 36 Kontakten, erzeugte aber auch falsche Verbindungen.
+10–17  In 11 entschied ein Zusatzmechanismus. In 13 veränderten
+       erworbene Gewichte die Kanten und damit den unveränderten
+       Fokus. 128 statt 96 Treffer bei 200 Kontakten. In 15 blieb
+       eine unabhängige Beziehung erhalten. In 17 eröffnete lokale
+       Abschwächung einen Erstfund, dessen späterer Entzug einen
+       Treffer kostete. Einfache Alternativen blieben konkurrenzfähig.
+18–22  Getrennte Messwerte vor der Summenbildung zu erhalten brachte
+       in 19 16/16 statt 8/16 richtige Endwahlen. In 21 gelangen
+       230 statt 192 Treffer bei 1332 Kontakten. Zeitverschiebung
+       und Messausfall zeigten die Abhängigkeit vom Prüfwechsel.
+23–27  In 24 änderte der isolierte Gruppenverweis die erste Wahl
+       bei einer neuen Kombination. In 27 änderten Überbrückung der
+       Sperre und Entzug der intakten Verbindung jeweils eine andere
+       Wahl. 276/1288 wie Einzelzellen, acht mehr als bei globaler
+       Auflösung oder festem Anker. Sämtliche Mehrtreffer gegenüber
+       Einzelzellen waren durch frühere Fehlübertragungen aufgezehrt.
+28–30  Drei neue Kombinationen je Verlauf ermöglichten die Bilanz
+       −16, −8, 0, +8 gegenüber Einzelzellen. Von 3088 Kontakten je
+       Verfahren waren 2320 beidseits leer. Bei 192 Erstchancen
+       traf die Gruppierung 96-mal, Einzelzellen 88-mal, feste Anker
+       72-mal. Hinzu kamen jeweils 384 Suchfunde und 192 zweite Treffer.
+       Die Verfahren erreichten damit 672, 664 und 648 Treffer.
+
+Einordnung
+
+Die intakte Gruppe rettete 24 Treffer gegenüber Einzelzellen, nach
+16 anfänglichen Fehlern blieben acht oder 0,259 Prozentpunkte.
+Die Sperre half gegenüber dem festen Anker. Eine passive Ankertabelle
+prüfte direkte Belege bei Bedarf und reproduzierte in 3088/3088 Fällen
+Grundwert und Angebot mit 37 statt 41 logischen Bits. Dafür durchsucht
+sie bis zu sechs Zeilen. Eine Laufzeitüberlegenheit wurde nicht geprüft.
+
+Acht der 16 konstruierten Pfade gewannen, sechs blieben gleich, zwei
+verloren. Gemeinsame Vorgeschichten sind keine unabhängigen Wiederholungen.
+Für diese Pfade ist H die Zahl der drei Testfälle in der intakten
+Gruppe. Der gewichtete Gewinn je Pfad ist E[H]−1. Bei unerwartetem
+Wechsel dieser Gruppe vor den Tests ergibt die reine Gegenrechnung
+658 statt 688. Nur für die Mischung dieser beiden gleichgewichteten
+Szenarien verschwindet der Gewinn bei 4/19 Wechselanteil. Eine reale
+Wechselhäufigkeit lässt sich daraus nicht ableiten.
+
+Aufwand und Belege
+
+12 isolierte Einmalläufe, 14 106 berechnete Kontakte einschließlich
+Kontrollen, 42 318 Integrationen, zusammen 62,680 s gemeldete
+Prozesslaufzeit einschließlich Starts. Auswertung der README.txt
+in auswahl04, 06, 09, 11, 13, 15, 17, 19, 21, 24, 27 und 29.
+Die Summe umfasst weder die gesamte Workflowdauer noch die analytische
+Arbeit. Ressourcen wurden an Messpunkten kontrolliert. Zwischenräume
+und Prozessauslauf sind nicht lückenlos erfasst.
+
+Leitfrage in MCMKI_ERFAHRUNGSAUSWAHL_20261217.txt. Für den Abschluss
+siehe AUSWAHL28.txt, auswahl29/README.txt, auswahl29/analysis.json,
+auswahl29/complete.json und AUSWAHL30.txt.
+
+Empfehlung zur menschlichen Entscheidung
+
+Welche vor der Wahl messbaren Hinweise lassen erkennen, ob eine
+Übertragung noch verlässlich ist? Bei identischer Vorgeschichte lässt
+sich eine unangekündigte Änderung vor dem ersten Gegenbeleg nicht
+sicher erkennen. Keine Architekturübernahme oder Anschlussfreigabe.

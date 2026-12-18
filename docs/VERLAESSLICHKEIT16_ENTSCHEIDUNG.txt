@@ -1,0 +1,57 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-16-EINMAL
+Workflow 648dcd00-de68-4c08-8a2d-f67f6d212a14
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+10 verbraucht, 11–15 analytisch. Für 16 keine Buchung, Umsetzung
+oder Ausführung gefunden. Einmalige Buchung workspace/docs/verlaesslichkeit16
+von 0 auf 2097152 Byte inklusive temporärer Dateien und 512 KiB
+Abschlussreserve. Nur referenzieren. Frei 228371673088 Byte, vor Start
+und Schreibblöcken prüfen. 10 benötigte 4846865 Byte und 6,232 s für
+1425 Kontakte. Hier proportional ca. 432 kB plus feste Startkosten,
+acht Pfadprotokolle und fünf Kontrollkopien. Nur isoliert in
+tests/research_verlaesslichkeit16.py und obigem Belegordner.
+
+Einmal VERLAESSLICHKEIT15.txt Abschnitte 2–6. Acht frische vollständige
+Pfade ohne Präfixteilung, je Takt 0–14. Ziele bei 6/10/14 in S 333,
+D 311, X 313, O 3–3. Jeweils G und N mit identischer Außenfolge.
+Nach Suchmessung 5 vor Angebot vollständige Zustandsgleichheit prüfen.
+Nur bei G dieses eine Angebot extern invertieren. Keine Wahl erzwingen,
+kein Modus im Lerner. Danach identische Regel, eigene Messwege.
+4+2, Phase, Prüfbit, dynamische erste Spalte, Direktvorrang, Angebot
+1e−5 und Differenzfokus wie 15. Keine Welt-, Zeit-, Ziel-, Gegenort-
+oder Kontrollinformationen im Lerner. Leere ist kein Gegenbeleg.
+
+Primär spätere Wirkung bei 10 und 14 je Folge getrennt. Erwartet
+G 333, N 111, Funde S 7/4, D 5/6, X 6/5, O 6/4. Je 60 Kontakte
+24 gegen 19 inklusive Suche. Sofort +4, später −1 und +2. Keine
+Verallgemeinerung über diese Gewichtung, kein erworbener Prüfplan.
+Fester Wechsel und einfache Erinnerung nur analytisch vergleichen.
+
+Nur S/G auf vollständigen Kopien. Nach Messung 9 vor Angebot aa
+öffnen, Spaltenadresse und unabhängige Verweise erhalten. Keine
+Markierung voraussetzen. Getrennt sofort zurücktauschen. Je 9–10,
+erwartet 1 leer und 3 voll. Später Entzug vor 10 mit erhaltenen
+Kanten erwartet 3. Separat vor 10 direkte 3 erhalten, nur Richtung
+03/30 bei zuvor leerer Rückrichtung tauschen, auf weiterer Kopie
+doppelt tauschen. Erwartet 1 und 3. Lokale Summen, Refraktärbestand
+und positiven Beitrag 01 prüfen. Rücktausch muss Original reproduzieren.
+Kontrollen außerhalb des Ertrags. Vorab ohne Integration alle fünf
+Eingriffsbedingungen auch für leere Zeiger und offene Zelle prüfen.
+Ausgangsgleichheit, Rohdaten, Lese- und Schreibwege, Angebote, Zulassung,
+Ressourcen, gerichtete Bestände, Delta, Gradienten, beide Produkte,
+Scores und Margen sichern. Voraussetzungen aus 15 Abschnitt 4 prüfen.
+Abweichungen erhalten. Keine Kausalaussage bei fehlender Voraussetzung,
+keine Ersatzeingriffe. Keine Nachholung von 10.
+
+Neue Obergrenze ab null 120 + 7 = 127 Kontakte, 381 Integrationen.
+Wie 10 maximal 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Pfad und bis Abschluss. Zwischenräume und Prozessauslauf ungesichert.
+Vorab ohne Integration Zuordnung, Verbrauch, Matrix, Phasen, Sensor,
+Updates, Kopien und JSON prüfen. Bei Unklarheit oder Vorprüffehler
+kein Start. Quellhashes und exklusive Verbrauchsmarke vor erster
+Integration. Messende vor Auswertung sichern. Bei Leck, Zusatzmessung,
+unzulässigem Update, Vertrags-, Kopier-, Integritäts- oder Grenzfehler,
+negativer Ressource, nicht endlichen Werten oder Bilanzrest über 1e−12
+abbrechen und Teilstände bewahren. Keine Wiederholung, Nachjustierung,
+Nachziehung, Änderung gemeinsamer Module, Altbelege oder Architekturübernahme.

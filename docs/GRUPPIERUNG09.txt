@@ -1,0 +1,148 @@
+DEC-GRUPPIERUNG-09 | 71f613c3-f732-43ff-8726-54a9f2c49603
+Analytische Rechnung, keine neuen Feldmessungen
+
+1. Informationsweg
+GRUPPIERUNG07 Abschnitte 1–2 unverändert. Je Gelegenheit volle B,C
+für ein gleichverteiltes Muster, dann unabhängig A oder T je halb,
+A fair frisch. Bei festem Suchort je vier Kontakte pro Angebot und
+im Mittel zwei zusätzliche Leerkontakte, also 14 Kontakte. Sensor
+4+2, erstes Zeichen x fair sichtbar, zweites mit Wahrscheinlichkeit
+0,8 vorhanden. Nur negatives zweites Zeichen zugänglich, Vollquote
+s=0,4 unabhängig vom Produkt. A schreibt auch bei verfehlter Messung.
+Stabile Gruppen, beliebige unbekannte Anfangswerte. gruppierung08/
+README und analysis.json belegen 48 feste und 32 offene je Ort unter
+gezieltem Angebot. Keine Übertragung der Quote auf diesen Strom.
+
+Bei Null ist die Likelihood für Produkt x gleich 1 und für −x
+gleich 0,2. Bei fairem frischem A also 5/6 gegen 1/6, bei T hängen
+die Gewichte von der Vorgeschichte ab. Beide bleiben möglich.
+Ein Null-T liefert keinen sicheren Ausschluss. Ein Null-A macht
+den aktuellen Wert jeder möglicherweise beschriebenen Gruppe
+unbekannt, bis eine spätere Messung ihn bestimmt. Es enthält weiterhin
+die Information über Schreiber und Zeitpunkt. Ein folgendes volles
+A desselben Musters überschreibt die Lücke. Kein erfundener Wert.
+
+2. Lokale Regel über mehrere Schreiber
+Für jedes Muster i kommen als eigene Gruppe acht Teilmengen S mit
+i in S infrage. Pro S nur vier Zustände erforderlich, ausgeschlossen,
+unbekannt, + oder −. Anfang unbekannt. Jedes A(j) setzt bei j in S
+den noch möglichen Wert auf gemessenes Produkt oder unbekannt.
+Volles T(i) streicht widersprechende S und setzt überlebende auf
+das gemessene Zeichen. Kein Eintrag einer Prognose. Vor Zugriff nur
+bei gemeinsamem bekannten Wert antworten. Alle S enthalten j bedeutet
+Bindung, keines enthält j bedeutet Trennung. Leere Menge ist Konflikt.
+32 lokale Zellen zu zwei Bit und vier Bit für B,C, 68 logische Bit
+je Ort ohne Feld, Zugriff und temporäre Rechnung. Das gibt mögliche
+Gruppen vor, keine vollständigen Aufteilungen. Es ist eine einfache
+lokale Tabelle, kein Nachweis entstehender Verknüpfungsregeln.
+
+Jede wahre Klasse bleibt durch Induktion enthalten. Als passive
+Obergrenze 15 Partitionen mit je unbekanntem Anfang je Klasse
+fortschreiben, T dort auch über andere Mitglieder berücksichtigen.
+Das entspricht 2+7×4+6×8+16=94 vollständig initialisierten Welten
+vor der ersten Messung. Bei Null-A beide Vorzeichen zulassen.
+Kompakt 15 Gültigkeiten und 37 ternäre Klassenwerte (1+14+18+4),
+89 Bit plus Kontext. Die lokale Tabelle verpasst ohne Schließung
+z.B. die Übertragung ij und jk auf ik aus 08. Für vier Muster
+lassen sich rein strukturell unvereinbare lokale Gruppen durch
+Prüfung der übrigen disjunkten Abdeckung verwerfen. Dazu müssten
+auch die T-Belege aller Mitglieder je gemeinsamer Gruppe gelten.
+Keine solche Vollständigkeit für die 68-Bit-Regel behauptet.
+
+3. Trennende Beispiele, i,j,k verschieden
+T(i,+), A(j,−), A(k,+), T(i,−) erzwingt ij gemeinsam und ik getrennt.
+Nur j konnte das Minus erzeugen, k hätte es wieder gelöscht.
+Bei A(j,+), A(k,−) und T(i,+) nach gleichem Start ist ik getrennt,
+ij offen. Schon A(k,−), T(i,+) allein trennt ik. Die einfache
+Tabelle des letzten vollen Schreibers seit dem letzten A-Angebot
+erkennt diese Trennung mit zwei Indexbits und zwei Wertbits sowie
+zwölf Kantenbits und vier Kontextbits, insgesamt 20. Bei Null-A
+den Wert löschen. Sie belegt keine Bindung. Noch einfacher kann
+man rückwärts alle unmittelbar vor T liegenden gegensätzlichen
+Schreiber ausschließen bis zum ersten passenden oder unbekannten
+Wert. Wiederholungen eines bereits ausgeschlossenen Musters dürfen
+übersprungen werden. Für den ersten Zeugen genügt die Sonderregel
+einziger möglicher Wechsel plus Ausschluss des letzten Schreibers.
+
+Gegenfall T(i,+), A(j,−), A(k,−), T(i,−). ij|k und ik|j erklären
+dieselben Messungen, ebenso ijk. Nach A(j,+) verlangt T(i) im
+ersten Fall +, im zweiten −. Erst ein solches volles T trennt diese
+beiden Fälle. Bei A(k,?) statt des zweiten Minus ebenfalls offen.
+research_gruppierung08.update löscht bei zweitem fremdem Schreiber
+den Ausgang, run ignoriert Null-A. Im letzten Lückenfall würde
+08 irrtümlich ij bestätigen, wenn allein k verbunden ist. 07 sperrt
+den Vergleich bei Lücken und vermeidet diesen Fehler. Ein unbekanntes
+A vor einem späteren sicher gegensätzlichen letzten A verhindert
+dessen Ausschluss durch abweichendes T dagegen nicht.
+
+4. Größenordnung je bestimmtem ungeordnetem Paar
+07 zählt für unmittelbar benachbarte Dreier 1/4000 je Gelegenheit,
+12000 Gelegenheiten im Mittel nur für disjunkte Dreier. Das ist
+keine mittlere Wartezeit der gleitenden Regel. Für die streng bei
+jedem unvollständigen A sperrende 07-Variante ist folgende stationäre
+Rate genauer. Vor einem vollen T(i) rückwärts nur A oder volle T(i)
+beachten (Masse 0,55). Zuerst muss volles A(j) kommen (0,05/0,55),
+davor beliebig viele weitere volle A(j), dann volles A(i) oder T(i)
+(0,10/(0,55−0,05)). Hälfte gegensätzlich. Beide Richtungen zusammen
+0,10×0,05/0,55×0,10/0,50×1/2 = 1/1100 je Gelegenheit.
+Selbst wenn ältere verfehlte A(j) nach erneutem vollem A(j)
+überschrieben sein dürfen, ist die entsprechende Rate höchstens
+0,10×0,05/0,55×0,10/0,425×1/2 = 0,00106952.
+Diese Zählung betrifft direkte Vergleiche ohne schon bekannte
+Trennungen. Aus leerem Start bis n höchstens n mal Rate für die
+Chance eines ersten solchen Belegs (Vereinigungsgrenze). Bei 128
+also höchstens 13,70 Prozent. Kein Kehrwert als Erstwartezeit.
+
+Bei tatsächlich getrenntem Paar genügt ein abweichendes T nach
+letztem A. Vom leeren Start auf das nächste A warten, dann bis
+zum nächsten A oder ersten vollen T des jeweils anderen Musters.
+Ein A ist mit Wahrscheinlichkeit 1/2 auf dem Paar, voll mit 0,4,
+gegenteilig mit 1/2 unabhängig vom bisherigen fremden Wert. Das
+passende T schlägt das nächste A mit 0,05/0,55. Erfolgswahrscheinlichkeit
+je A-Intervall 1/110. Da die Länge erfolgloser Intervalle bedingt
+verzerrt ist, über das erste Folgeereignis rechnen. Für ein geeignetes A
+(Masse 0,1) kostet der Schritt 1/0,55, sonst bis zum nächsten A
+2. Damit ab dem ersten A (0,1/0,55+0,9×2)×110=218, insgesamt 220
+Gelegenheiten bzw. rund 3080 Außenkontakte. Die fremde Klasse
+bleibt bis zum nächsten A stabil. Die lokale Tabelle kann früher
+trennen. Wiederholte T desselben Intervalls zählen nur einmal.
+Stationär 1/220 neue solche Intervalle je Gelegenheit. Gegenüber
+der oberen Dreierquote mehr als vierfache Belegdichte bei Trennung.
+
+Noch konservativer disjunkte Zweier A,T mit passender Orientierung
+und Gegenzeichen haben p=2×(0,05)²/2=0,0025. Nach 64 Zweiern
+mindestens 1−0,9975^64=14,80 Prozent Trennchance. Aus der
+Vereinigungsgrenze für 07 folgt dort ein strikter Abstand. Für
+Bindungen entfällt dieser Vorteil. Die zusätzliche Viererfolge
+oben mit beliebigem Start A oder T bei i, j gebunden, k getrennt
+(fest), umgekehrten Zeichen zugelassen, hat je Orientierung
+0,10×0,05³/4=1/320000. Sie belegt zusätzliche Information, aber
+allein keine praktisch schnelle vollständige Gruppierung.
+
+5. Ertrag und Gegenprobe
+Im Suchstrom selbst erwartete 2,4 volle zweite Werte pro Gelegenheit
+für alle Regeln, keine Wahlwirkung bei festem Suchslot. Für ein
+anschließendes sichtbares Konfliktende nach A(i,b), A(j,−b)
+bringt jede zusätzlich sichere Entscheidung gegenüber balanciertem
+Ersatz im Mittel 0,5 Treffer, bei unabhängiger Sicht 0,8 noch 0,4.
+Der reine Dichtevergleich ist kein gemessener Feldgewinn. Insbesondere
+können weitere Kanten das Ziel schon indirekt festlegen.
+
+Kleine gezielte Gegenprobe nur zur Wirkung der Mehrfachschreiber.
+T(i,a), A(j,−a), A(k,c), T(i,r). Vier Varianten
+ij|k mit c=a,r=−a, i|j|k mit c=−a,r=a,
+ij|k und ik|j jeweils mit c=−a,r=−a.
+Die zweite Variante schließt beide Schreiber aus. Danach A(i,b),
+A(j,−b), Fokus T(i). Die ersten zwei Varianten entscheiden −b und
+b, die letzten zwei bleiben trotz verschiedener Ziele offen.
+Je Ort vier Varianten × zwei a × zwei b, je zwei isolierte erste
+Endzeichen. Ideal 16 feste richtige, 16 offen mit acht Ersatz,
+07/08 ohne weitere Schließung alle offen mit 16 Ersatz. Eine
+einfache Tabelle dieser Vergleichsfolge ist gleichwertig. Beide
+Orte, 32 Geschichten. Für diesen Funktionsvergleich ausdrücklich
+günstige Suche wie 08, keine Schätzung der Zufallsrate daraus.
+Sieben Kontextpaare, vier A, zwei T-Doppel, 22 Suchen, maximal
+90 Kontakte je Geschichte inkl. Enden, 8640 Integrationen. Nach
+08 rund neun Sekunden linear, Vorschlag 60 s seriell, 256 MiB,
+8 MiB inkl. Reserve. Erste Zeichen und erfolgreiche Hälfte als
+Abkürzungen ausweisen. Keine Durchführung oder Buchung.

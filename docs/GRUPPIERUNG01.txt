@@ -1,0 +1,116 @@
+DEC-GRUPPIERUNG-01 | b40f28c0-74d3-4ee4-99a1-6ea23c06cda5
+Analytische Informationsgrenze. Keine neue Messung.
+
+1. Was Runde 30 schon ordnete
+MCMKI_ERFAHRUNGSGRUPPIERUNG_20261217 und Abschnittsbilanz
+MCMKI_SCHLUSSFOLGERUNGEN_BILANZ_20261217. SCHLUSS29 und
+schluss30/README belegen den Wert richtig verbundener Daten in
+einer engen Familie. 96 statt 80 von 128 je Ort, Parität ebenfalls
+96. Die passive G-Vertauschung setzt die Zeilenzuordnung bereits voraus.
+
+../tests/research_schluss30.py, training, hint, pulse, learn, run,
+choose, tail und execute. Das erste gemessene Grundsignal .075 leert
+now und setzt früh, .125 setzt spät, .1 lässt die Stufe bestehen.
+Der äußere Pfadname bestimmt die Kante, der gewählte Ort den Speicher.
+Vier vollständige Produkte an diesem Ort ergeben automatisch eine
+Zeile. Das ist eine vorgegebene Bindung. Maskierte Werte erzeugen
+keine Gleichung. Ohne pulse wäre stage beim ersten Erwerb undefiniert.
+
+Selbst bei neutralisierten Pegeln bleiben XY vor XZ je Stufe,
+Füllkontakte bis zur Suchphase j, dann X positiv und vier Kontakte
+später negativ bei gleichem Produkt, dazwischen drei Leerstellen.
+Danach wieder Abstand vier zur nächsten positiven Darbietung im
+eingeschwungenen Training. Die Pause allein trennt hier die Stufen
+nicht. Bei SCHLUSS17 waren zwei neutrale Kontakte bereits verräterisch.
+Startlage, Zählen der Wiederholungen und die lexikographische Folge
+ABF liefern dagegen feste Positionen. G der ersten und dritten
+Episode reicht zur Pfadwahl. Die erfolgreiche Hälfte kann über
+die bekannte Suchadresse das Produkt verraten, auch wenn sie keine
+eigene Grenzmarke ist.
+
+k zählt äußere Kontakte, tick=10k, Detail bei tick+5. Drei Integrationen
+je Kontakt sind keine drei Erfahrungen. Phase k mod 4 erzwingt
+ungerade Ort 1 bzw. 3, gerade entscheiden die beiden Feldwerte.
+Adressfolge −,−,+,+, räumliche Spiegelung und passgenaues Angebot
+sichern pro Doppelangebot einen Treffer. Am Konkurrenzkontakt
+kennzeichnet das geänderte Slotformat Y/Z die Wahl, am Ende der
+Pfad YZ den Abruf. Früher Puls, Leerkontakt, Wahl, später Puls,
+Ende in fester Folge. blank je Präfix, Kopien je Fall, Pfad und
+Endzeichen verhindern Überlagerung. Die Kopie ist kein gemessener
+Hinweis, beseitigt aber die Aufgabe, Altinhalt selbst abzugrenzen.
+Feldnachwirkung kann Ort und Erinnerung beeinflussen. Sie fügt bei
+gleichem Anfang und gleichem Eingang keine unabhängige Evidenz hinzu.
+
+2. Kleine Gegenströme ohne Grenzsignal
+Gesucht ist zunächst nur die Wahl eines früheren Belegs für ein
+späteres Detail. Direkter XZ-Test, noch keine YZ-Verkettung.
+Annahme für einen lesbaren Informationszeugen ist das isolierte
+signierte Slotformat aus 28/30 bei ALLEN Erwerbskontakten, also
+eine Ausdehnung seines Einsatzes. Vier neutrale Grundwerte, X und
+genau ein selbst gewähltes Y oder Z, kein Blick auf den anderen
+Slot. Erster Wert X ist ein wiederkehrendes binäres Merkmal, keine
+eindeutige Identität. Beim eigentlichen XZ-Fokus gilt die alte
+Vorzeichenadresse. Diese Änderung des Zugangs ist wesentlich.
+Bei striktem altem Sensor gilt die Rechnung nur für wirklich
+vollständige Paare. Ein Nullzugriff ersetzt keinen Gegenwert.
+
+Y(x,a) bezeichnet gelesenes X=x und XY-Produkt a, Z(x,b) analog
+XZ. Rohdetail jeweils x mal Produkt. Als zwei mögliche Beschreibungen
+eines fortlaufenden Stroms N = jüngstes Y-Produkt, W = jüngstes
+Y-Produkt mit gleichem X. Kein Rücksetzen. Der sichtbare Verlauf
+bei gleichem Ort vor der letzten zweiten Messung lautet
+Y(+,+) Y(−,−) Z(+,u) Y(+,−) Y(−,+) Z(+,v) Y(−,+) Y(+,−) Z(−,?)
+N ergibt (u,v)=(−,+), W ergibt (+,−). Beide Z-Rohdetails je einmal
+positiv und negativ, alle Y-Rohwerte und ersten Werte identisch.
+Zwei verschiedene Diagnosezeichen sind für diese Balance minimal.
+Beim bislang ungesehenen ersten Z-Merkmal X=− verlangt N Produkt −,
+also Rohdetail +, W Produkt +, also Rohdetail −. Das jüngste
+passende Y ist zwei Y zurück. Adresse jeweils (2−Ort) mal Rohdetail.
+Die Notation beschreibt tatsächlich erreichte Kontakte in Zeitfolge.
+Die Regel prüft jedes gelesene Z gegen den laufenden Y-Speicher,
+ohne Dreierblöcke zu bilden. Kein Signal kündigt den späteren Test an.
+Beide Diagnosefolgen lassen sich in der Reihenfolge vertauschen,
+da jeweils beide Y-Werte frisch vorliegen. Zusätzlich unabhängig
+beide letzten Y-Produkte invertieren. Dann wechseln die Testziele
+ohne Änderung der Diagnose. Über alle acht Varianten tragen weder
+u noch v noch deren Reihenfolge allein Information über das Ziel.
+
+3. Grenzen
+Ein einziger realer Z-Erfolg bei widerstreitenden Prognosen trennt
+N und W unter angenommener Stationarität und Fehlerfreiheit.
+Zur Auswertung alle noch vereinbaren Erklärungen vor Zugriff
+festhalten, nur nach voller Messung streichen. Einfache Gewichtung
+nach bisherigen Fehlern ist gleichwertig. Nähe wählt N, feste
+Wiederkehr W. Jede feste Position oder Funktion nur des gemeinsamen
+Endfensters trifft je Gegenpaar höchstens einmal. Durch beliebig
+viele nicht informative Kontakte mit gleichen Werten in beiden
+Welten vor der Testfolge kann jede beschränkte Rohhistorie gleich
+gemacht werden. Die Kontakte müssen den Zustand weiterentwickeln.
+Ein Fenster über den gesamten Erwerb kann die Auswahl nachbilden.
+Für X=− fehlt jede XZ-Erinnerung, für X=+ ist sie ausgeglichen.
+Auf der Grundfolge genügt eine Tabelle vom ersten u auf die Wahl.
+Auch über alle Varianten reicht das eine Vergleichsbit, ob u dem
+unmittelbar vorher gemessenen Y-Produkt entspricht. Es wählt den
+letzten oder vorletzten Y-Wert beim Test. Kein Vorteil gegenüber
+expliziter Kandidatenauswahl oder einer vollständigen Verlaufstabelle.
+
+Fehlen sämtliche trennenden Z-Werte durch Ausfall beider möglicher
+Adressen, sind Eingänge, Adressen und Folgezustände bei gleicher
+Politik induktiv identisch. Die beiden Zielzeichen bleiben entgegen-
+gesetzt. Bei gleichen Gewichten höchstens 1/2 Treffer, keine sichere
+Festlegung. Ein sichtbarer trennender Paarwert ist das kleinste
+zusätzliche Bit bei bekanntem X. Stimmen beide Bezugsprodukte
+überein, ist das Ziel trotz offener Zuordnung fest. Bei falschem
+Ort, übersehener relevanter Y-Änderung oder ungesicherter Stabilität
+gilt die Garantie nicht. Bedingt auf erreichten Ort und sichtbares
+Endpaar zwei von zwei statt eines von zwei möglichen zweiten
+Treffern. Keine empirische Orts- oder Verfügbarkeitsquote.
+
+schluss20/README prüft Synchronisation bei Länge fünf,
+schluss23/README Auswahl aus 22 vorgegebenen Möglichkeiten.
+Hier fehlen feste Länge und Anfangsphase. Erworben werden kann
+die Gültigkeit einer Bezugsregel. Welche Verbindungen überhaupt
+in Betracht kommen, ist noch vorgegeben. Echte offene Gruppierung
+würde auch Bildung, Übertragung und Auflösung solcher Beziehungen
+aus Folgen erfordern. Freiheit betrifft diesen Spielraum. Die
+Konstruktion belegt weder dessen Entstehung im Feld noch Emergenz.

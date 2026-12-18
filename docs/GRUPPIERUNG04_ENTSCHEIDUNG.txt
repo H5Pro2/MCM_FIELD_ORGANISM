@@ -1,0 +1,52 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-04-EINMAL
+Workflow 67177e47-8068-461e-a453-bda906fb4670
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG03 Abschnitt 5
+
+Einmalige Buchung für workspace/docs/gruppierung04 von 0 auf 8388608
+Byte einschließlich temporärer Dateien und 1 MiB Abschlussreserve.
+Kein Eintrag oder Verbrauch für 04 in den Abschnittsbelegen gefunden.
+Frei 230543339520 Byte. Vor Start und Schreibblöcken prüfen. Nur
+referenzieren. SCHLUSSFOLGERUNGEN-30 bleibt verbraucht (Grenzen 16896
+Integrationen, 90 s, 256 MiB, 8 MiB). Keine Umbuchung. Isolierter
+Forschungscode im bestehenden Rahmen. Keine Architekturänderung.
+
+Einmal die deterministische Matrix aus GRUPPIERUNG03. Ziel ist der
+tatsächliche Abruf eines älteren Werts trotz neuerer widersprechender
+Messung derselben Richtung. Unveränderter Sensor 4+2, keine signierten
+Wahlslots. Sieben Zweiteilungen zu Beginn offen, vier wahre Varianten.
+Nur aus vollständig gemessenen Paaren und zugänglicher Richtung lernen.
+Keine externen Kontextmarken, Fallnummern, Phasen- oder Reihenfolgehilfe
+zur Zuordnung. Kein Reset im Strom. Vor Zugriff Vorhersagen sichern.
+Je Ort 32 Geschichten, je zwei getrennte q-Fortsetzungen und je zwei
+isolierte Endzeichen. Keine Rückwirkung der Kopien, keine unabhängigen
+Wiederholungen. Nur Konsensfilter aktiv. Kontrollen passiv auf derselben
+Vorgeschichte, einschließlich einfacher erworbener Kontexttabelle,
+letztem und vorletztem A, letzter T-Antwort und T-Erinnerung je Muster.
+
+Primär je Ort 128/128 echte feste Endtreffer ohne Ersatz, keine falsche
+Festlegung, darunter alle 32 Konflikte mit älterer Zielklasse. Jüngstes
+und vorletztes A je 96, beide einfachen T-Regeln je 64 erwartet.
+Für den Filter aus 02 keine solche Quote unterstellen. Gleichstand der
+Kontexttabelle erwartet. Fehlorte und fehlende Paare mitzählen. Rang,
+Klassenfolge, q, tatsächliche Treffer und Ersatz getrennt ausweisen.
+Je expandierter Geschichte 35 nichtleere Suchkontakte über beide
+Fortsetzungen zusammen, davon 32 Vollpaare bei geplanter Sicht.
+Passiv beide Erfolgshinweise des betreffenden T-Doppels aus der
+Auslese entfernen. Je Ort 64 offene Konflikte und 64 eindeutige
+Gleichstände erwartet. Separat den letzten wirksamen älteren A-Beleg
+als unvollständig behandeln, bei älterer Zielklasse offen. Keine
+behauptete Ununterscheidbarkeit des gesamten Feldes aus Ausblendung
+einzelner Auslesewerte. Erster Zeichencode, feste Rollen und günstige
+Suche begrenzen die Aussage. Keine fiktiven Felderträge.
+
+Maximal 64×156=9984 Kontakte, 29952 Integrationen. Nach schluss30
+rund 36 s. Mit Reserve für Kopien, Start und Rücklese 90 s ab
+Prozessstart, intern 85 s, 256 MiB Prozessspitze, ein serieller Worker
+und Rechenthread. Kontrolle nach jeder Integration, je Zweig und bis
+Abschluss. Zwischenpunkte und Prozessauslauf bleiben unsicher.
+Vor Lauf Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke sichern.
+Bei unklarer Zuordnung oder Vorverbrauch kein Start. Bei Leck,
+Zusatzmessung, Vertrags-, Kopier-, Integritäts- oder Grenzfehler,
+nicht endlichem Wert, negativer Ressource oder Bilanzrest über 1e-12
+ohne Ersatz abbrechen. Teilstände bewahren. Fachliche Abweichungen
+auswerten. Keine Nachziehung, Übernahme oder automatische Anschlussserie.

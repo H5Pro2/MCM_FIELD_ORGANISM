@@ -1,0 +1,11 @@
+DEC-AUSWAHL-09-EINMAL | 6fe6e059-0c8e-4d91-9d6f-144651f0fc19
+Buchung und sämtliche Stopps gemäß ../AUSWAHL09_ENTSCHEIDUNG.txt.
+07 P0 P2 Q0 Q2 Ziele 3113. Bestand 3131 (10/36), Gamma 1/2
+3133 (11/36), früh 3331, Rücktausch und spät wie jeweiliges Original.
+04 1331 (24/44), 06 31 (8/18) ausschließlich erweitert.
+254 Kontakte, 762 Integrationen, 4+2. 25 s intern, 30 s ab Start,
+256 MiB Spitze, 2 MiB mit 256 KiB Reserve. Seriell. Kontrolle nach
+Integrationen und Zweigen, Auslauf unsicher. Abbruch bei Vertrags-,
+Kopie-, Integritäts-, Grenzfehler, Leck, Pflichtlücke, Zusatzmessung,
+negativen Ressourcen, nicht endlichen Werten oder Rest über 1e-12.
+Exakt null und nahe bis 1e-12 getrennt. Keine Wiederholung.

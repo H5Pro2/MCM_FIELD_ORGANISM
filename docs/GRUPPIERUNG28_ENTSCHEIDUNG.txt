@@ -1,0 +1,61 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-28-EINMAL
+Workflow 331ca26d-486b-49bd-9507-41ef76ba2ade
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG27
+
+Einmalige Buchung workspace/docs/gruppierung28 von 0 auf 16777216
+Byte inklusive temporärer Dateien und 2 MiB Abschlussreserve für
+Messpfade, Zugriffsprotokolle und Eingriffe. Keine frühere Buchung
+oder Ausführung für 28 gefunden. Frei 230462132224 Byte, vor Start
+und Schreibblöcken prüfen. Nur referenzieren. 26 verbraucht (80280
+Integrationen, 150 s, 256 MiB, 16 MiB). 27 nur analytisch.
+Isolierter Forschungscode im bisherigen Rahmen. Keine Umbuchung.
+
+Einmal die kleine Matrix aus 27 Abschnitt 5. Beide Orte, je vier
+Tripel mit den dort genannten Vorzeichenpaaren. Acht Präfixe je
+28 Erwerbszeilen. Je 16 neue Testvektoren mit beiden Erstzeichen
+aus versiegelten Kopien, kein Rückfluss. Gleiche Quellpläne über
+Welten. Sensor 4+2 unverändert. C=XZ jetzt Folgemessung, planmäßige
+Leerwerte regulär integrieren. Bei A und B je drei frische Werte.
+Vor Start Sichtplan und eindeutige Sollverweise skalar prüfen.
+
+Aktiv nur die allgemeine Paaroperation aus 27, zwei Ränge, höchstens
+88 persistente logische Zusatzbits je Ort. Kein Zugriff auf Plan,
+Welt, Zeilenindex, Prüfprotokoll oder fertige Tripel. Keine Zyklen.
+Je sieben vollständige reale Belege für C und T. Weder Null noch
+Prognose oder interne Berechnung als Beleg. Kein aktuelles C vor T.
+Bei jedem T die Auslese des tatsächlich erworbenen ersten Verweises
+aus frischen Rohwerten instrumentieren, nicht nachträglich aus Soll
+rekonstruieren. Vorwerte, Endpunkte, Vorzeichen, Zwischenwert,
+Kandidaten, Füllstand, Freigaben und Adresse vor Zweitzugriff sichern.
+
+Primär je Ort vier korrekte Verweisketten und 128/128 feste echte
+Endtreffer. Erste zwei Welten trotz gleicher T-Funktion getrennt auf
+unterschiedliche interne Verweise prüfen. Ergebnisse der elf je
+Präfix auch durch Negation ungesehenen Vektoren gesondert ausweisen.
+Auf isolierten Kopien gleiche Auslese ohne Neubildung: C sperren
+ergibt 128 offen, Polarität bei absichtlich fixiertem Kind invertieren
+kippt 128 Adressen, Austausch eines Endpunkts gegen freien unbeteiligten
+Platz ergibt 64 Fehler. Unabhängige Direktform allein aus gemessenen
+T-Daten lernen, unverändert 128 richtige bei diesen Eingriffen prüfen.
+Auch Einzelspur, Rohpaar, h allein, exakte und invertierte Erinnerung
+und Diagnosetabelle ausweisen. Keine passiven Felderträge.
+
+Getrennte skalare Zustandsprüfung auf Kopien mit normalem Sperrpfad:
+Bei Entzug oder Änderung der Basis abhängigen Verweis und alte
+abhängige Evidenz sofort ungültig machen. Auch bei Wiederbelegung
+derselben Adresse ohne neue T-Belege keine Antwort. Fehlende aktuelle
+Quelle allein sperrt nur den Abruf. Keine simulierte Änderung als
+gemessenen Umweltwechsel ausgeben. Keine Behauptung autonomer
+Entstehung der Operation, freier Rangbildung oder Feldüberlegenheit.
+
+Maximal 17280 Kontakte, 51840 Integrationen. Nach 26 rund 52 s
+erwartet. 120 s ab Prozessstart, intern 115 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vor Lauf Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke
+sichern. Bei unklarer Zuordnung oder Vorverbrauch kein Start.
+Bei Leck, Fehlort, Pflichtlücke, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlichen Werten, negativer
+Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände
+bewahren. Fachliche Abweichungen berichten. Keine Nachziehung,
+Übernahme oder Anschlussserie.

@@ -1,0 +1,151 @@
+DEC-AUSWAHL-26 | ce0ce147-5ea4-432f-9135-9ca5e7bd379d
+Selektive Sperre und Erhalt einer zweiten Vorhersage
+
+1. Trennbedingung
+In auswahl24/README.txt endet die Negativkontrolle mit der Sperre.
+AUSWAHL25 zeigt zwei Hindernisse. Belegte Zellen haben Vorrang und
+die intakte Gruppe lieferte ohnehin den Standard +. Deshalb jetzt
+zwei Gruppen mit ursprünglichem b-Wert −. Die eine erhält zusätzlich
+einen echten + Fund. Für beide bleibt je eine b-Zelle offen. Bei
+Standard + sind zwei negative Anker für die gleichzeitige Trennung
+zwingend. Ein positiv spiegelnder Anker würde in seiner Gruppe mit
+dem Standard zusammenfallen. Die Kreuzung der Richtungen erfolgt
+deshalb über beide Vergleichsseiten und beide physischen Testwerte.
+Keine zusätzliche Spiegelserie ohne Trennwirkung.
+
+2. Neuer durchgehender Strom
+AUSWAHL23 mit fünf gleich behandelten Beträgen a,b,c,d,e = 2 bis 6.
+Basis 0,1 an 0, sonst null. Am angebotenen Ort j Paar (−y,y)/256
+mit y=(2−j) mal Phasenrichtung mal Betrag. Freier Betrag 1. Sonst
+beide Werte null. + entspricht Ort 1, − Ort 3. Suche an 1 bei
+16k+1 und 16k+5 in der angegebenen Reihenfolge. Freie Chancen am
+selben Ziel bei 16k+14 und 16k+16. Anfang 0, Ende 160. Die nächste
+Suche folgt einen Takt nach der zweiten Chance. Keine Abschnittsgrenze
+im Lerner, kein zusätzliches Signal. Auch überlappende Zweierfenster
+werden gelesen. Nur reale freie Vollfunde schreiben direkte Zellen.
+
+k                 0   1   2   3   4   5   6   7     8    9
+Suchpaar         aa  ba  ca  da  ea  ab  bb  cb    db   eb
+Außenfolge        +   −   C   D  −D   −   −   +     Z   −Z
+Bei umgekehrter Testfolge die letzten beiden Paare samt Zielen
+vertauschen. C und D unabhängig ±. Z ist + bei C=D, sonst −.
+Das ist die vorab bestimmte Welt mit breiterer Änderung. Außen
+bleibt der alte Anker direkt negativ. Die weiteren Mitglieder der
+von c bezeichneten Gruppe folgen positiv, die andere Gruppe negativ.
+Vier Belegungen, je beide Testfolgen. Die acht Pfade sind die kleinste
+volle Kreuzung dieser drei binären Faktoren. Je Pfad ein leerer Start.
+
+C D   gesperrt   intakt   Orte db eb   Orte bei eb zuerst
++ +      +          −        1  3              3  1
++ −      +          −        3  1              1  3
+− +      −          +        3  1              1  3
+− −      −          +        1  3              3  1
+
+Das erste Testziel ist bei festem C, festem D oder fester Reihenfolge
+jeweils ausgeglichen. Der gleiche physische Testwert benötigt beide
+Richtungen. Weder konstante Seite noch stets gleiche oder negierte
+Vergleichsseite noch feste Priorität einer Gruppe löst alle Fälle.
+Auch pauschale Negation der beiden Anker würde zweimal 1 wählen.
+Die zweite Chance und die zweite Testzeile sind keine unabhängigen
+Erstnachweise. Das Gegenteil der ersten richtigen Testseite reicht
+bereits für die zweite Zeile. Deshalb 142 gesondert bewerten.
+
+3. Lokale Regeln und Informationszugang
+Online-Spalten, Gruppenbildung, Vorrang, Prüfbit, gerichtetes Angebot
+1e−5 und unveränderter Differenzfokus gemäß 23. Erste Spalte durch
+direkten Vollfund erwerben. Kein Zugriff auf C,D,Z,k oder Termine.
+Beide Anker werden unter b erst im zweiten Zugriff an 96 bzw. 112
+direkt negativ gemessen. Bei 126 verfehlen die übertragenden Regeln
+cb an 3. Keine Sperre. Erst 128 misst Ort 1 den Widerspruch.
+Selektiv unterbindet danach die gemeinsame Nutzung nur für das
+widersprüchliche Vorzeichen. Global fällt bei irgendeinem Konflikt
+jede gemeinsame Nutzung aus. Unverändert hält bei offener Zelle
+den ersten direkt belegten Anker der zugehörigen Gruppe fest.
+Direkte Zellen haben auch dort Vorrang. Ein Überschreiben mit dem
+jüngsten Gruppenwert wäre eine andere Vergleichsregel.
+
+Auf offener Zelle liefern selektiv, global und unverändert in der
+Reihenfolge Konfliktgruppe, intakte Gruppe die Orte (1,3), (1,1)
+und (3,3). Einzelzellen liefern (1,1), hatten aber schon bei 126
+richtig 1 gewählt. Eine Ankertabelle mit Durchsicht der direkt
+belegten Gruppenmitglieder und Verzicht bei Widerspruch reproduziert
+die selektive Regel. Ohne Prüfung reproduziert der erste Anker das
+Festhalten. Auch jüngster Anker je Gruppe ergibt hier (1,3), weil
+cb zuletzt positiv war. Sogar Gleichheit der gemessenen Zeichen von
+c und der Testzeile genügt als programmierte Abkürzung. Keine
+allgemeine Überlegenheit über solche Regeln.
+
+Vor jeder ersten Chance neun Schritte ab zweiter Suche. In Einheiten
+des Angebots mit r=exp(−0,3) ist der gerichtete Vorsprung wie in 23
+(1+r)(1−r²)(1+r⁴)+r⁸ ± höchstens r⁹/(1−r), also zwischen 0,85
+und 1,38. Nach Leere kippt das Prüfbit. Zwei Gegenangebote überwiegen,
+da 1+r > 1,38 r². Nach Treffer trägt die eigene Zelle. Das gilt bei
+voller Zulassung, min G>0,01, relativer Spreizung <0,01. Mögliche
+Verzerrung unter 0,039. Keine Garantie bei anderer Angebotsphase.
+
+4. Gesamtrechnung einschließlich Fehlschlägen
+Je 161 Kontakte, 20 Suchfunde, 20 freie Chancen, 121 Leerstellen.
+n=2 für C+, n=3 für C− ist die Zahl negativer Vergleichswerte.
+Diese n Erstfehler und die zwei negativen b-Anker kosten alle Arme.
+Übertrag kostet bei cb einen weiteren Treffer. Zahlen je Pfad und
+über alle acht Pfade einschließlich aller Leerstellen.
+
+Regel                       Fehler cb   Fehler Tests   Treffer    Summe/1288
+Selektiv, geprüfter Anker       1            0          37−n         276
+Global                          1            1          36−n         268
+Fest, erster Anker              1            1          36−n         268
+Einzelzellen                    0            1          37−n         276
+
+Bei 142 selektiv 8/8, alle drei anderen 4/8. Bei 144 alle 8/8.
+Bei 158 und 160 dieselben Zahlen. Strikter Gewinn gegenüber global
+und fest in jedem Pfad, Gleichstand mit Einzelzellen nach Lernkosten.
+Zehn ternäre direkte Zellen in 20 Bits, zwei Spalten-IDs und Fenster
+je sechs Bits, Prüfbit eins. 33 Bits für Einzelzellen oder Ankertabelle
+mit Neuberechnung aus bis zu fünf Zeilen. Zwei gemeinsame Vierzustands-
+einträge zusätzlich ergeben 37 Bits für selektiv und global. Für den
+ersten Anker reicht hier der erste belegte Vertreter in fester Zeilen-
+reihenfolge, weil a und b zuerst erworben werden. Allgemein muss die
+zeitliche Erstbelegung gespeichert werden. Zwei ternäre Ankerwerte
+passen ebenfalls in vier Bits. Kein physischer Speicherwert.
+
+5. Ausnahme und Messlücke getrennt, keine zusätzliche Serie
+Für denselben Präfix bis 128 in der lokalen Ausnahme nur cb positiv,
+beide offenen Ziele negativ. Selektiv verliert eine erste Testwahl,
+global zwei, fest keine, Einzelzellen zwei. Damit je 36−n, 35−n,
+37−n und 36−n. Erst die offene Messung der betroffenen Gruppe trennt
+diese Welt von der breiteren Änderung. Ein Konflikt garantiert keine
+Richtung. Auch eine dauerhafte Änderung ist endlich nicht bewiesen.
+
+Isolierter Ausfall bei 128 in der breiteren Welt, 126 unverändert.
+Übertragende Regeln erhalten bei cb keinen Vollbeleg. Das positive
+Ziel bei 126 war am gewählten Ort 3 unsichtbar. Keine Sperre, beide
+Anker bleiben negativ. Zwei verlorene cb-Chancen und ein Testfehler,
+also 35−n Treffer bei allen drei. Bei Einzelzellen war 126 schon
+ein Vollfund, 128 fehlt und ein Testfehler bleibt, also 36−n.
+Nun 39 statt 40 äußerlich erreichbare Funde. Fehlen beide Angebote,
+erreichen auch Einzelzellen 35−n. Weder Fehlzugriff noch Ausfall darf
+als positiver Gegenbeleg dienen. In allen Varianten tatsächliche
+eigene Sichtfolgen verwenden.
+
+6. Isolierter Wirkungsnachweis als Vorschlag
+Nur C+,D+, db zuerst. Bei 141 nach leerer Suche für diesen einen
+Lesezugriff die Sperre durch den erhaltenen direkten Anker ab=−
+überbrücken. Erwartet bei 142 Ort 3 statt 1. Separat aus dem
+unveränderten Hauptpfad bei 157 nur den intakten gemeinsamen Zugriff
+für eb entziehen. Erwartet 158 Ort 1 statt 3. Beide direkten Zellen
+sind jeweils offen. Der letzte Beitrag ändert den Vorsprung um zwei,
+mehr als die obere Schranke. Jeweils sofortiger Rücktausch vor dem
+Schreiben muss exakt reproduzieren. Erst vor der Wahl bei erhaltenen
+Kanten bleibt die ursprüngliche Entscheidung bestehen. Pro Stelle
+zweimal zwei und einmal ein Kontakt. Eingriffe verändern weder
+direkte Evidenz noch Prüfbit noch andere Verweise vor dem Schreiben.
+Gleiche Ausgangsbestände, tatsächlichen Leseweg, Zulassung und
+Fokusmarge sichern. Bei unklarer Marge keine Kausalaussage.
+
+Vier eigenständige Hauptarme ergeben 5152 Kontakte plus zehn Kopien-
+kontakte, insgesamt 5162 Kontakte und 15486 Integrationen als
+rechnerischer Umfang. Ankertabellen durch Gleichwertigkeit abgedeckt.
+Bei Bedarf genügt für den rein mechanischen Vergleich ein einziger
+Pfad pro Arm plus Eingriffe, 654 Kontakte, dann ohne Kreuzungsschutz.
+Keine Laufzeitfreigabe abgeleitet. Keine Implementierung, Integration,
+Wiederholung, Buchung oder Übernahme.

@@ -1,0 +1,143 @@
+DEC-VERLAESSLICHKEIT-08 | bbaaca31-2bd2-4abb-be58-1e6370745f2e
+Wann lohnt sich eine Gegenprüfung?
+
+1  Beobachtbarer Ausgangspunkt
+verlaesslichkeit07/README.txt, analysis.json und R1,R3,U1,U3.json
+belegen je Regel 103/446 bis 222 und 105/450 bis 224. Der zweite
+Zugriff klärt beide db-Fälle. Für den langfristigen Informationsgewinn
+ist deshalb entscheidend, ob der ausgelassene Fund später ohnehin
+erreichbar ist. Eine bessere Quote unter abgeschlossenen Prüfungen
+allein trägt die Entscheidung nicht (05 und 06).
+
+Bis 213 gilt Fall F. Drei ungeklärte bb-Vormerkungen, davon eine
+mit sechs leeren freien Zugriffen, danach echte Bestätigungen 174
+und 190, L=1, R=+1. Keine gemessene Widerlegung vor db. Leere ist
+kein Widerspruch. Der Betrag eins beruht hier auf nur einem Übergang.
+Ab 213 wirkte die Warnung in 07 schon auf Angebote. Bei 214,216,218,
+220 standen 3131 gegen 1313, jeweils leer. Vor 222 waren die Kanten
+01/03 in Einheiten 1e−5 etwa 1,349/2,510 gegen 2,461/1,397.
+Die folgenden Welten sind vor 222 innerhalb einer Regel identisch.
+Zwischen Regeln sind die Bestände ausdrücklich verschieden.
+
+2  Kleinste Fortsetzung für zwei spätere Nutzungen
+Nur analytische Außenfolge. F bis einschließlich 221, db bei 222,
+224 leer. Zweimal wieder db mit Suchwerten 5,3 an 1 bei 225,229
+und 241,245. Je eine freie Chance 238 und 254. Sonst alles leer.
+Wie 07 vier Basiswerte mit 0,1 an 0, zwei Details am gewählten j
+als (−y,y)/256, y=(2−j) mal Phasenrichtung mal Betrag, frei Betrag 1.
+Kein Fensterstartsignal, keine externen Seitenangaben im Lerner.
+Zielorte bei 222,238,254 ausschließlich beim Auswerter
+S stabil             333
+D dauerhafte Änderung 111
+X lokale Ausnahme    133
+O Ausfall            –33
+D bedeutet hier Beständigkeit am geprüften Schlüssel bis zum Ende.
+Eine gruppenweite Änderung ist daraus nicht identifizierbar.
+D und X sind selbst nach einem Fund 222 noch nicht unterscheidbar.
+
+3  Lokale Regeln
+Alle behalten Prüfbit, Phasen, direkten Vorrang, Konfliktsperre und
+Differenzfokus. Jede Richtungsänderung betrifft nur das Angebot
+1e−5. Bedingt auf volle Zulassung, min G>0,01, relative Spreizung
+unter 0,01, Marge über 1e−12 und die Erstwahlbedingung aus 03.
+Bei Folgesuchen entsteht zunächst bd, dann db. Die letzte volle
+Suche setzt das Prüfbit zurück. Zwischenfenster bd hat keine belegte
+Spalte. Bei offenem db und ausbleibendem Vollfund entsteht deshalb
+eine neue Prüfung. Jede Regel erhält nur ihre eigenen Belege.
+
+R wie 07. A überträgt immer den konfliktfreien Anker. U wie 07,
+dauerhafte Warnung mit Enthaltung und Grundrichtung bei bestimmtem R.
+Fester Wechsel W startet bei der ersten bestimmten neuen Prognose
+mit Nutzung und wechselt bei jeder weiteren bestimmten Vormerkung
+zwischen Nutzung und Gegenprüfung. Ein Wechselbit, kein Taktsignal.
+Bis db sind alle Urteile offen. Direkte Zellen überstimmen W.
+
+E nutzt den Leerzähler und das Warnbit aus 06. Bei Warnung und
+|R|=1 für eine offene Übertragung die von R bevorzugte Richtung
+einmal umkehren, indem das Vorzeichen des Angebots vor dem Prüfbit
+invertiert wird. Die ursprüngliche Erwartung vorher festhalten.
+Kein Festlegen eines Gegenorts. Bei stärkerer Beständigkeit nutzen,
+bei R=0 wie R verfahren. Bei Abschluss oder Verwerfen einer solchen
+Prüfung die Warnung verbrauchen, dieselbe Leere dabei nicht erneut
+als Warnung buchen. Sonst Warnbildung wie U. Die Bedingung lässt
+sich vor dem Update aus alter Vormerkung, Warnung und R rekonstruieren.
+Somit kein Zusatzbit gegenüber U, gegenüber R zwei Zählerbits und
+ein Warnbit je Gruppe, zusammen vier bei zwei Gruppen. Das ist eine
+kleine hinreichende Regel, keine allgemeine Minimalitätsbehauptung.
+Die Richtungsumkehr bei schwacher Evidenz ist vorgegeben. Erworben
+sind der Auslöser, die Richtung und nach Vollfund der konkrete Wert.
+
+Ein Gegenfund in D oder X setzt L=0,R=0, schreibt db direkt auf 1
+und sperrt wegen der übrigen 3 die gemeinsame Übertragung. Bei 238
+und 254 stammt die Nutzung aus der direkten Zelle. Weder R=0 noch
+die Sperre allein sagt 1 voraus. Bei Leere bleiben L,R und Zelle
+unangetastet. Ein direkter Fehlzugriff allein korrigiert nichts.
+Das erklärt den Schaden in X. Diese Konstruktion prüft erneute
+Nutzung desselben Schlüssels. Für eine erlernte neue Gruppenrichtung
+auf fremden Schlüsseln liefert sie keinen Nachweis.
+
+4  Eigene Pfade und Kosten
+Je Feld stehen drei Erstwahlen, Gesamtfunde bis 254 und abgeschlossene
+Grundprüfungen / neu eröffnete db-Prüfungen. Direkte Wiederholungen
+zählen als Funde, nie nochmals als Prüfung.
+                 S           D           X           O
+R und A        333 58 1/1  333 55 0/3  333 57 1/2  333 57 1/2
+U              111 55 0/3  111 58 1/1  111 56 1/1  111 55 0/3
+W              333 58 1/1  311 57 1/2  313 56 1/3  313 56 1/3
+E              133 57 1/2  111 58 1/1  111 56 1/1  133 57 1/2
+
+Kontrolle der Basis je 255 Kontakte. 28 Suchfunde und 23 freie bis
+221, danach vier weitere Suchfunde. Die 23 enthalten 16 erste Spalte,
+einen Anker, zwei bb und vier cb. Dazu kommen null bis drei Treffer
+der obigen Zielreihe. In allen Armen vor db zwei von vier Hauptprüfungen
+abgeschlossen, zusätzlich zwei verworfene Vorfenster. Bei E sind die
+beiden bestimmten db-Erwartungen in S und O jeweils nur einmal
+geprüft, in D und X die einzige widerlegt. U enthält sich bei allen
+db-Prüfungen. Für R in D bleiben alle drei offen. Bei H richtigen
+von C abgeschlossenen unter N bestimmten bleibt die binäre Güte in
+[H/N,(H+N−C)/N], bei N=0 undefiniert. Ein ganz fehlendes Ziel hat
+keinen beobachtbaren Wahrheitswert. Keine Ersetzung durch ein Nullbit.
+
+Gleich gewichtet R=A 227, U 224, W 227, E 228 von jeweils 1020.
+E minus R zerfällt in unmittelbar und später
+S −1 und 0, D +1 und +2, X +1 und −2, O 0 und 0.
+In D übersteigen die zwei späteren Funde den einen möglichen
+entgangenen Ersttreffer. Bei gleicher anfänglicher Fehlchance in S
+und Trefferchance in D ist der Sofortsaldo null, der spätere positiv.
+Gleichgewicht aller vier ergibt jedoch später netto null, der eine
+Mehrfund stammt dann allein aus der Erstwahl. Ein bestätigter
+Gegenfund kann in X trotz richtiger Korrektur des Einzelereignisses
+die Gesamtbilanz verschlechtern.
+
+Für bedingte Gewichte s,d,x,o auf genau diesen Ausgangszustand
+ist E besser als R genau bei 3d>s+x. Der spätere Beitrag allein
+ist 2(d−x), die Sofortbilanz d+x−s. Beispiel s=0,50, d=0,30,
+x=0,10, o=0,10 ergibt −0,10 sofort und +0,40 später, netto +0,30.
+Gegen W beträgt der Vorteil d−s+o. Gewichte sind Annahmen des
+Auswerters. Innerhalb der vier Welten gibt es vor 222 kein lokales
+Merkmal, das ihre Mischung bestimmt. Um die Schwelle selbst zu
+schätzen, wären frühere vergleichbare, auch nach Gegenfunden erneut
+überprüfte Verläufe und Beobachtungszugang bei beiden Wahlrichtungen
+nötig. Ohne Annahme der Übertragbarkeit bleiben selbst diese unzureichend.
+Eine feste einmalige Umkehr beim ersten bestimmten Urteil im ganzen
+Pfad erklärt E hier ebenfalls. Der Nutzen der Warnbedingung allein
+ist nicht identifiziert.
+
+5  Trennende Kontrolle und Aufwand
+Primär D gegen X. Vor 222 E und R wie oben, E in beiden bei 222
+Vollfund 1. In D zwei spätere Direktfunde, in X zwei Fehlzugriffe.
+Vier vollständige Pfade kosten 1020 Kontakte und 3060 Integrationen.
+Für den isolierten Nutzungsnachweis in E/D nach dem Vollfund 222
+bis zum Fenster bd bei 225 unverändert fortfahren. Dann auf einer
+Kopie nur den neu geschriebenen direkten db-Wert entfernen,
+Gruppenpool konsistent aus den übrigen Zellen neu ableiten. L,R,
+Warnung, bisherige Kanten und alle übrigen Zellen erhalten. Wegen
+R=0 greift beim nächsten db wieder der konfliktfreie Anker 3.
+Erwartet 238 und 254 jeweils 3 leer statt 1 voll. Das ist ein
+Entzug des gesamten neuen Zellbelegs einschließlich seiner abgeleiteten
+Sperre. Rücktausch vor Fortsetzung muss das Original wiederherstellen.
+Je Kopie 226 bis 254, zusammen zusätzlich 58 Kontakte, 174 Integrationen.
+Alle vier Welten mit fünf eigenen Regeln und beiden Kopien maximal
+5158 Kontakte und 15474 Integrationen. Kein Lauf beantragt oder
+ausgeführt. Bei abweichenden Erstwahlen, Zulassungen oder unklaren
+Margen die analytische Bilanz nicht als Messbefund übernehmen.

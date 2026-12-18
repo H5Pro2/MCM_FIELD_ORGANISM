@@ -1,0 +1,13 @@
+{
+ "status": "complete",
+ "resources": [
+  2559.696847300045,
+  50696192
+ ],
+ "count": 1088,
+ "hashes": {
+  "consumed.json": "ab48d07b4b18aae4ae164dff20dda1c1aef887a8ee3728bde5113183ba4af2a0",
+  "rows.jsonl": "da78bcf2bd0c78c723476c68f5004dd1bcc3fcfffbace075ff3ec53e25c0d48b",
+  "analysis.json": "fcd8595d1216f5b9e2d65040e968f7a9094b55fae6b533b20af1e1b1367e2313"
+ }
+}

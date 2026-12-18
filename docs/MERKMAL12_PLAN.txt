@@ -1,0 +1,54 @@
+DEC-MERKMALSVERKNUEPFUNG-12-EINMAL | 8f517cd9-2440-4a9d-8be2-7ada5a16361b
+Vor Entwicklung und Ziehung. Relative Konkurrenz kann das Fehlerrisiko
+über einfache Größen hinaus erklären. C=2min(L+,L-)/L=1-|D|/L liefert
+keine neue Information bei bekanntem L und |D|. Nur externe Diagnose.
+
+Entwicklung ausschließlich Feld aus 10, vier Hauptzellen gemeinsam,
+keine Nullkontrolle, k64..319. Nur x und äußeres y vorhanden, p ungleich
+null, auch ungelesene Fehler und Suchphasen. Beobachtungsweise gleiches
+Gewicht beim Fit. Keine Umweltlabels als Merkmale. Je Messort vor zweitem
+Zugriff aus before und eigener vollständiger Vergangenheit. E wie 09
+mit B² pro Gelegenheit, letzte gemessene Relation, Zeit seit deren Empfang.
+Feste Merkmale d=|D|/A, e=|E|, h=log(Abstand in Gelegenheiten), m=1
+bei Widerspruch der Feldrelation zur letzten Relation. A=1-exp(-.2).
+1 historische Fehlerquote. 2 d,d²,h,h². 3 e,e²,m,h,h².
+4 Vereinigung. 5 zusätzlich C,C². Gleicher Interzept und logistische
+Regression mit quadratischer Strafe 0.5*Summe Koeffizient² ohne Interzept
+auf summierter negativer Loglikelihood für 2..5. Einfache Krümmung
+erlaubt, keine Suche, keine Interaktion, keine Bedingungsmerkmale.
+Newton ab null bis max Schritt <1e-9, höchstens 40. Parameter vor Test
+unveränderlich sichern. Leere Belegung gesondert, keine Ersatzeingaben.
+
+Prüfung. Genau vier Zellen 00,01,10,11, j=1,3 und s=±1 je 16 neue
+Folgen n=0..15. SHA256 wie events 09, ausschließlich Domäne ersetzt
+durch MV12-20261217-8f517cd9. Unabhängige Labels für x, 0/5% Wechsel
+vor jeder Gelegenheit, 10% Abweichung, 0/25% Verlust y. 64 Erwerb und
+256 Wertung fortlaufend. Je Geschichte einmal run(field) gemäß 09/10.
+Vier Grundkontakte, zwei echte Detailwerte, eigene Suche und Wahl.
+Nur gezogene Umwelt zur externen Bewertung nach Commit, kein Rückfluss.
+Fehlendes x durch falschen Ort, y-Ausfall, fehlende Belegung und
+Enthaltung mit x separat zählen (Überlappung). Kein auswertbarer Fall
+in einem Verlauf sperrt primäre Entscheidung, keine Ersetzung.
+
+Einziger bestätigender Vergleich mittlerer Brier 4 minus 5 je Verlauf,
+dann gleiches Mittel über 16 Schichten. SE=sqrt(sum(s_h²/16))/16.
+Zweiseitig 95%, konservativ t15=2.13145, keine weiteren Haupttests.
+Untergrenze >0 statistischer Gewinn, >.001 praktisch gesichert.
+.001 entspricht im ideal kalibrierten Fall etwa 3.16 Prozentpunkten
+RMS-Risikodifferenz bzw. vier Fällen mit .25 verbessertem quadratischem
+Verlust je 1000 Prognosen. Kleinere Effekte rechtfertigen hier keine
+neue aktive Steuerung. Obergrenze <.001 schließt diesen Mindestgewinn
+aus, sonst offen. SE null offen. Übertragung des gemeinsamen Modells je
+Zelle deskriptiv. Kalibrierung pro festem Zehntel, Prognosemittel und
+Fehleranteil, keine Nachkalibrierung. Fehler nach L/A und |D|/A <.25,
+.25 bis <1, ab 1, C ab .5, Abständen 2,4,6,8,>8 Kontakte wie 11.
+
+Statischer Vertrag. Historischer Strom und SHA256, getrennte Programme
+über Aufrufmodus. run ruft emit nach x vor y, zweiter Aufruf bestätigt
+ausschließlich tatsächliche Werte. Keine Rückgabe der Diagnose an run.
+c.inspect nach Hinweis und Detail, guard passiv und je Verlauf. Vorher
+Quellhashes, Parameter, Schlüssel und exklusive Marke. 256*320*3=245760
+Integrationen. Entwicklung 175/180 s, Prüfung 595/600 s, Peak 256 MiB,
+ein Worker und Rechenthread. Messpunkte ohne Garantie dazwischen. Bei
+Grenz-, Zuordnungs-, Integritäts-, Kontaktfehler, nichtendlich, negativ
+oder Bilanzrest über 1e-12 Abbruch, keine Ersatzausführung.

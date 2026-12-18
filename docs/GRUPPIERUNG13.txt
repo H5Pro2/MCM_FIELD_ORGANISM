@@ -1,0 +1,144 @@
+DEC-GRUPPIERUNG-13 | af0fc3d1-ca92-4804-8cee-5712436c3f2c
+Analytische Sollwerte vor dem zweiten Endzugriff. Keine Ausführung.
+
+1. Drei Eigenschaften aus GRUPPIERUNG11
+In gruppierung12/analysis.json und README erreicht die Umkehrerinnerung
+je Ort ebenfalls 24/24. Deshalb jeweils x und −x gemeinsam aussparen.
+Für Gesetz d ist das gemessene T-Produkt t=z_d. Über alle acht Zeilen
+verschwinden Kreuzsummen, beide ausgelassenen äußeren Produkte sind
+xxᵀ. Also w=Σ tz=(8I−2xxᵀ)e_d, w_d=6, w_j=−2x_j x_d für j≠d.
+xᵀw=(8−6)x_d. Scores für Nähe, B, C in dieser Reihenfolge
+
+x        +++       ++−       +−+       +−−
+Score   2 2 2     2 2 −2    2 −2 2    2 −2 −2
+
+Bei −x alle Scores negiert. Jede Erwerbsspalte und t je 3+/3−,
+Reihenfolge beliebig bei vollständigen Updates ohne Sättigung.
+Über vier Auslassungen mal drei Gesetze mal zwei Zeichenrichtungen
+24/24 richtig, davon 18 Konflikte. Jedes feste Merkmal 12/24,
+Mehrheit 18/24, letztes t 12/24. Exakt und invertiert je 24 offen.
+Unter drei nächsten Hamming-Nachbarn kippt genau einer das wirksame
+Zeichen. Einer nach gesetzesunabhängiger Bindungsregel gibt 16/24,
+deren Mehrheitsvotum 24/24. Auch zwei Erwerbszeilen mit verschiedenen
+Minderheitspositionen identifizieren d anhand der beiden t eindeutig.
+
+Ein Bit genügt sogar mit einheitlicher Auslese. Speichere nach Erwerb
+b=−1 genau bei w_1=2, sonst +1. Für d=1 ist w_1=6, sonst
+w_1=−2x_1 x_d. Somit b z_1=z_d für beide Tests. Das beschränkt den
+übertragenen Zustand, nicht den Aufwand seiner Berechnung.
+Zwei verschiedene Paare ±x,±y gleichzeitig auszusparen gibt bei x
+2x_d−2(xᵀy)y_d. Da xᵀy=±1, sind zwei von drei Scores null, der
+dritte ist 4x_d. Auch ungleiches positives Wiederholen der zwei
+verbliebenen Richtungen hilft nicht für alle Gesetze. Zwei ihrer
+Merkmalsspalten sind gleich oder entgegengesetzt. Ihre Gewichte als
+Vektoren für die beiden Gesetze stehen im selben Verhältnis, das
+an beiden fehlenden Richtungen umgekehrt ist. Bei gleichen Spalten
+ist sogar der Erwerb ununterscheidbar.
+
+2. Eine weitere lokal messbare Veränderung
+Für die gemeinsame Prüfung aller Gesetze bei gleicher Summenregel
+ein zusätzliches Verlaufszeichen D aus dem vorigen B-Übergang.
+Wie in 11 B=YX, C=XZ, A=XY, T=YZ. V(b,c,r,h) besteht aus
+B(hrb), B(hb), B(h), C(hc), C(h). Die zwei jüngsten B-Produkte
+ergeben multipliziert b, die zwei davor im überlappenden Paar r,
+die C-Produkte c. Keine neue Sensorart. Ein zusätzlicher regulärer
+B-Kontakt pro V. Für z=(n,p,q,s) folgt fortlaufend
+
+V(−,−,−,h) A(−n) V(+,+,+,h) A(n) V(np,nq,ns,h) T(t).
+
+Jedes A speichert seinen gemessenen Inhalt samt b,c,r. Für die
+beiden letzten A je Eigenschaft Inhalt mal Rang oder Gleichheitszeichen
+zum aktuellen Verlauf summieren und halbieren wie in 11. Das ergibt
+genau z, auch bei vertauschter Reihenfolge der B- und C-Blöcke.
+Keine Zeilenmarke, Löschung oder Übergabe von z. h im Erwerb +,
+im Test −. Damit wechseln auch die konkreten Endpegel.
+
+Erwerb alle acht Vierer mit Produkt +, Test alle acht mit Produkt −.
+Die Negation erhält die Parität. Testvertreter sind −+++, +−++,
+++−+, +++− und ihre Gegenstücke. Jeweils ein anderes Merkmal steht
+allein gegen die übrigen. Alle vier Gesetze t=z_d getrennt prüfen,
+D dabei gleichberechtigt. Jedes Merkmal und jedes t je 4+/4− in
+beiden Mengen. Jedes Spaltenpaar zeigt jede Kombination zweimal,
+denn bei zwei festen Zeichen bleiben zwei Ergänzungen. Somit 8I,
+w=8e_d, Testscore ±8. Auch die ursprünglichen drei Gesetze allein
+erreichen 24/24. Die vierte Dimension erweitert die Vergleichsbildung,
+die vierte Welt prüft, ob auch diese neue Eigenschaft nutzbar ist.
+Die drei alten Koordinaten einzeln als Tripel kommen jetzt vollständig
+im Erwerb vor. Neu ist nur die Viererkombination samt Pegelwechsel.
+
+3. Bilanz je Reihenfolge und Ort vor Spiegelung des ersten Endzeichens
+                                     richtig    falsch    offen
+Gewichtung / beste Erwerbsspalte         32         0        0
+Feste Einzelspalte / letztes t           16        16        0
+Mehrheit der vier Testzeichen            24         8        0
+Beste Auslese eines Erfahrungsbits       26         6        0
+Exakt / invertiert / Nullgewichte         0         0       32
+Ein nächster Nachbar, feste Bindung      24         8        0
+Mehrheit aller nächsten Nachbarn         32         0        0
+Zwei Diagnosezeichen mit Tabelle         32         0        0
+
+Vier Antwortspalten unterscheiden sich paarweise an vier Stellen.
+Ein Bit teilt die Welten bestenfalls 2+2 oder 1+3. Im ersten Fall
+kosten beide Paare je vier Fehler. Im zweiten kostet die Mehrheit
+des Dreierblocks sechs Fehler, je zwei pro darin isolierter Position.
+Erreichbar durch Erkennen einer einzelnen Welt. Ohne Erfahrung sind
+alle acht Formen offen, falls Sicherheit verlangt wird. Bei drei
+Gesetzen allein höchstens 20/24 mit einem Bit. Schranken gelten für
+den gesamten ausgelesenen Erfahrungszustand, einschließlich indirekter
+Spuren. Ein separat gespeicherter Feldzustand darf kein Zusatzkanal sein.
+
+Die Zeilen ++−− und +−+− liefern die vier verschiedenen Zweibitcodes
+der Spalten. Schon diese kleine Tabelle genügt. Die vier Nachbarn
+in Abstand eins stimmen dreimal richtig. Allgemein ist w·z genau
+Σ_i t_i (4−2 Abstand(z_i,z)), also selbst eine Ähnlichkeitssumme.
+Eine Erinnerung nur an das alte Tripel sieht für D im Erwerb das
+Produkt der ersten drei Zeichen, im Test das Gegenteil. Sie erreicht
+24/32 bei direkter Wiedergabe. Die lokale Tabelle 10 sieht beim
+neuen Endmuster beide A dort, zuletzt n, also 16/32 wie Nähe.
+Die feste Folge alter und neuer Verläufe erlaubt sogar direkt n
+mal eines der Zeichen 1,b,c,r am Abruf. Ein gelernter Zweibitindex
+mit dieser Auslese braucht keine Suche nach älteren A. Keine
+eigenständige Entstehung der Vergleichsoperation nachgewiesen.
+
+4. Grenzen und sparsame Prüfung
+Wie in der Nutzerpräzisierung zählt die Änderung bei identischem
+neuem Eingang. Teststrom samt erstem T-Zeichen je Form konstant
+über Gesetze. Nur frühere reale T ändern w. Ohne trennende T können
+zwei Spalten identisch erscheinen und später widersprechen. Etwa
+bei ausschließlich ++++ und −−−− bleiben alle vier offen. Auch
+voller Erwerb trennt z_d nicht von z_d mal Viererparität. Außerhalb
+der stationären Spaltenfamilie ist daher keine Garantie möglich.
+Vorgegeben bleiben Rollen, Erinnerungstiefe, Produkte, zeitlicher
+Rang, Vergleich, Angebotsfolge und additive Änderung. Erworben
+wird die wirksame Spalte. Geänderte Gewichte bei festem Testzustand
+auf eine andere Spalte versetzt ändern genau vier von acht Antworten.
+
+Nur die Viererprobe bietet beide Trennungen zugleich. Vorschlag
+je Ort vier Gesetze, je einmal lexikographisch und rückwärts
+(− vor +), dieselbe Reihenfolge über Gesetze. Die Summen sind
+identisch, letztes t wechselt. Zusätzlich passive Tabelle nach
+Zeileninhalt statt Position prüfen. Reihenfolge allein verrät
+kein Gesetz. Beide Orte ergeben 16 Präfixe, je acht versiegelte
+Fortsetzungen und zwei getrennte erste Endzeichen, 256 Endangebote.
+Je Ort Soll 128 feste echte Treffer gegen höchstens 104 mit einem
+Bit, 96 Mehrheit und 64 feste Nähe. Bei 128 Enthaltungen wären
+64 phasenfeste Ersatztreffer separat zu zählen. Keine unabhängigen
+Wiederholungen. Passive Kontrollen vor Zugriff, kein Rückfluss.
+
+4+2 wie 12, Quellen zweites Zeichen −, erstes gleich negativem
+Produkt. Je Erwerbs-T zwei Suchangebote mit erstem + und − und
+stabilem Produkt, nur ein vollständiges Paar zählt. Erstzeichen
+und Erfolgshälfte bleiben mögliche Abkürzungen. Kein Lernen aus
+Null, fehlendem Paar oder Prognose. Zieladresse am geraden Fokus
+(2−Ort) mal erstes Zeichen mal vorhergesagtes Produkt. Je Präfix
+8×19=152 Suchen, 144 voll. Test je 17 volle Suchen, C vor B,
+gleiche 4 und 8 Leerstellen vor den A. Mit höchstens vier Kontakten
+je Suche und zwei Endkontakten je Zweig höchstens
+16×(608+8×82)=20224 Kontakte, 60672 Integrationen bei drei je
+Kontakt. Fünf ternäre Pegel 10 Bit, zwei A je fünf einschließlich
+Gültigkeit, vier Zähler −8 bis +8 je fünf, zusammen 40 logische
+Bits je Ort bis zum Endzugriff. Planwert 120 s seriell, 256 MiB,
+16 MiB einschließlich 2 MiB Reserve, keine Buchung. Abbruch ohne
+Nachziehung bei Leck, Fehlort, fehlendem Pflichtpaar, Zusatzmessung,
+Kopier- oder Integritätsfehler, nicht endlichen Werten, negativer
+Ressource, Rest über 1e−12 oder Limitverletzung. Keine Feldprüfung.

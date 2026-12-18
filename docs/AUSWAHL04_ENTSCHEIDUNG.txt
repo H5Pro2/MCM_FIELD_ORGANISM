@@ -1,0 +1,59 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-04-EINMAL
+Auftrag 74b1503e-c109-42cb-b84a-e66ba177a673
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Zweck ist der kausale Beitrag gerichteter Bestände zur Ortswahl
+ohne vom Generator übergebene Richtungsnamen. Prüfbasis AUSWAHL03.txt
+Abschnitte 2–5. 01–03 nur analytisch. Keine Buchung oder Ausführung
+für 04 gefunden. Einmalige Buchung workspace/docs/auswahl04 von 0 auf
+2097152 Byte einschließlich temporärer Dateien und 256 KiB Reserve
+für Abschluss und Fehlerbericht. Frei 231152713728 Byte, vor Start und
+Schreibblöcken prüfen. Nur referenzieren. Isolierter Forschungscode
+im bestehenden Rahmen. Keine Umbuchung aus früheren Versuchen.
+
+Die Tabelle aus 03 ist verbindlich. Präzisierung der Außenregel
+vor Start wegen des Widerspruchs bei Takt 9. Nur die Suchkontakte
+2,3,6,7 bilden die Zuordnung P oder Q ab. Takt 9 ist ein gemeinsames
+U-Angebot, in P eine Ausnahme für Quelle 0 an Ort 1. Regulär messen,
+verarbeiten und zählen. Kein Ausnahmemarker für die Verfahren.
+Ziel bei 10 allein gemäß vorab fixierter P/Q-Zuordnung und Quelle.
+Keine Behauptung durchgehend fehlerfreier Kopplung.
+
+Vier durchlaufende Geschichten je Verfahren. Nur numerischer 4+2-Zugang,
+prepare, Differenzfokus, joint mit beiden Werten, bestehende Phasenadresse.
+Kein path, H, signierter Zusatzspeicher oder Zugriff auf Soll, Taktindex,
+Welten oder Protokoll im Feld. Vier Kontrollen mit eigenen Folgezuständen
+und gleicher Suche. In freien Phasen fester Ort 1, unabhängiger Wechsel
+ab 1, additiver Nachhall je Ort und derselbe getrennt je Hinweisort.
+Nachhall je Kontakt mit B², danach gemessenen Absolutbetrag der Summe
+addieren, Gleichstand 1. Speicher und Präzision je Verfahren ausweisen.
+Erstzeichen allein, Takt allein, letzter G-Ort mit Bijektionswissen,
+jüngster Vollort und Quellenspiegelung mit neu berechneten Phasen nur
+skalar kontrollieren. Keine zusätzlichen Feldpfade oder Treffer.
+
+Primär 20 volle Suchdetails, 20 leere Kontakte, vier richtige Endorte
+mit realem Zweittreffer und Abstand über 1e-12, zusammen 24/44.
+Erwartung der ersten drei Kontrollen 22/44, getrennt nach Hinweis 24/44.
+Vor Takt 10 je Hauptpfad auf Kopie beide Kanten 0–1 und 0–3 intern
+umkehren. Endpunktsummen, freie Ressourcen und übrigen Zustand prüfen.
+Auf separater Kopie vor Integration zurücktauschen. Jeweils Delta neu
+berechnen. Quelle 0 nach Tausch erwarteter Gleichstand mit Wahl 1,
+Verlust nur in Q. Quelle 2 unverändert richtig. Rücktausch reproduziert
+Original. Exakte Gleichstände, kleine Abstände und Vorzeichen getrennt
+ausweisen. Keine Wertung numerisch ungeklärter Abstände als robuste Wahl.
+Kopien separat bilanzieren. Keine Aussage über freie Verknüpfung
+zeitlich getrennter Kontakte oder Überlegenheit gegenüber lokalem Nachhall.
+
+Neue Grenzen für 04 ab null. 5 × 4 × 11 plus 8 Kopienenden, höchstens
+228 Kontakte und 684 Integrationen. Wegen kleiner Matrix und Prüfaufwand
+30 s einschließlich Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Pfad und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vorab Plan, Sicht, Phasen, Außenregel, Kopierweg und JSON-Rücklesen
+ohne Integration prüfen. Quellhashes und exklusive Verbrauchsmarke vor
+Start sichern. Bei unklarer Zuordnung, Vorverbrauch oder Vorprüffehler
+kein Start. Messende vor Auswertung sichern. Bei Leck, Fehlort einer
+Pflichtsuche, Zusatzmessung, Kopier-, Vertrags-, Integritäts- oder
+Grenzfehler, negativer Ressource, nicht endlichen Werten oder Bilanzrest
+über 1e-12 abbrechen, Teilstände erhalten. Freie Fehlwahlen zählen.
+Keine Nachziehung, Wiederholung, Übernahme oder Anschlussserie.

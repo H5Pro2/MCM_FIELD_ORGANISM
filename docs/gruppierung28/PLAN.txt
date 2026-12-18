@@ -1,0 +1,19 @@
+DEC-GRUPPIERUNG-28-EINMAL | 3fffdb2e-f298-4665-9a58-f4d1457fd8bd
+Nur Referenz GRUPPIERUNG28_ENTSCHEIDUNG. Vorab skalar bestätigt
+je Ort 01+ mit 26+, 02− mit 16−, 13+ mit 06−, 23− mit 16+.
+6 bezeichnet den intern ausgelesenen C-Verweis. D für C und
+umgekehrt für T, f erst positiv dann negativ. Sieben sichtbare
+Belege je Rang aus 14. Alle Sollpositionen vor Verbrauch in matrix.json.
+Test sofort nach letzter frischer Quelle auf gerader Fokusphase.
+128 feste Treffer je Ort, davon 88 auch unter Negation neu.
+Entzug 128 offen, Flip 128 und Tausch 64 falsche Adressen.
+Direktform und Diagnose 128 richtig, Einzelspur, Paar, h je 64,
+exakt 0 und Inversion 40 belegt. Normaler Basiswechsel löscht Kind
+und Evidenz. Ohne Quelle nur Abrufsperre.
+15480 Kontakte 4+2, 46440 von 51840 Integrationen, 88 Bits je Ort.
+Ein Worker und Rechenthread. 115 intern von 120 s inklusive Start,
+256 MiB Spitze, 16 MiB inklusive 2 Reserve. Messpunkte je Integration,
+Zweig und Abschluss. Auslauf und Zwischenräume unsicher.
+Bei Leck, Fehlort, Pflichtlücke, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlich, negativ oder Rest über
+1e-12 Abbruch ohne Ersatz. Teilstände bewahren. Keine Nachziehung.

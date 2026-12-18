@@ -1,0 +1,3 @@
+DEC-VERLAESSLICHKEIT-20-EINMAL gemäß VERLAESSLICHKEIT20_ENTSCHEIDUNG und 19.
+Drei getrennte Bäume M E L, 64 Wörter je Verfahren, 1078 Kontakte je Baum. M 111101 früh/zurück/spät 1/3/3. F 30, P 31,100448/30,731808/30,9. 
+3245 Kontakte, 9735 Integrationen, 25 s intern, 30 s extern, 256 MiB Spitze, 24 MiB inklusive 3 MiB Reserve. Abbruch gemäß Entscheidung, Bilanzgrenze 1e-12. Keine Wiederholung.

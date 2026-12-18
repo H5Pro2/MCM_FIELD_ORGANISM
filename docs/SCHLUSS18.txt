@@ -1,0 +1,169 @@
+DEC-SCHLUSSFOLGERUNGEN-18 | 7bc256cc-50c9-496a-a5de-c4432e454831
+Analytische Trennung bei bekannter Länge fünf. Keine Ausführung.
+
+1. Zeuge und Gegenkreuzung
+SCHLUSS17 Abschnitt 2, dieselbe Halteregel, U oder V, erworbene
+a,b. Produktbits unten um b bereinigt, am Ziel um a XOR b.
+z1..z9 letzte gemessene Auslenkungen in zeitlicher Folge, neutral
+0,1 zählt nicht. Für Lage r ist das Alter des letzten Abschlusses
+i=(n+r) mod 5. G=z(6−i) XOR z(9−i). n nur externe Notation.
+Die fünf Spalten sind durch Einsetzen prüfbar.
+Pulszahl   Fenster     Produkt für r=0 1 2 3 4
+10 A       000011010       G         1 0 0 1 1
+10 B       000010001       G         1 1 0 0 1
+21         000001011       G         1 0 1 0 0
+33         000000100       G         0 0 0 0 1
+46         100000000       R         0 0 0 1 0
+R=F XOR G, nur bei Alter vier ist die erste Eins im letzten Wort.
+Die Fenster sind disjunkt. Vor jedem Fenster 1,2,3,4 weitere Pulse
+in dieser Reihenfolge, etwa alternierend 01 ab 0. Zweiter Verlauf
+stattdessen 1,7,3,4 Füllpulse und umgekehrte Füllzeichen. Dadurch
+verschieben sich n ab zweiter Zeile um fünf, die Spalten bleiben.
+Zusätzlich echte Zeitabstände unabhängig von Auslenkungsinhalten
+variieren. Jede Zeile wird erst nach realer Messung ausgewertet.
+
+                         beobachtet GGG       Ziel R
+A Lage 3, B Lage 1             100             1,0
+A Lage 1, B Lage 3             000             0,1
+Je Zeile gleiche sichtbare Produktfolge, gleiche Zeiten, X-Werte,
+Detailadressen bei Suche und Antworten, gleiche letzten beiden
+Diagnosefenster und identisches Endfenster. Nur frühere Pulse
+unterscheiden die Fälle. Umgekehrt sind bei gleichem A bzw. B
+beide Ziele möglich. Weder Pulsinhalt allein noch letzte Produkte,
+Produktwechsel, letzte Diagnosen ohne erste Pulszuordnung oder
+deren gemeinsame Tabelle mit Endfenster lösen die Kreuzung.
+Das erste Pulsfenster zusammen mit dem ersten Produkt reicht
+allerdings bei Beschränkung auf diese zwei Lagen. Das ist eine
+stärkere Abkürzung als die aus 17. Sie ist keine allgemeine
+Phasenbestimmung. Bei unbeschränkten fünf Lagen sind die Codes
+in A 110,000,010,100,101 und in B 110,100,010,000,101.
+Nach 100 sind drei, dann zwei, dann eine Lage möglich (jeweils
+nach dem entsprechenden Präfix). Nach 000 zwei, dann eine, dann
+eine. Bei fehlender erster Messung bleiben nach 00 die Lagen
+1 und 3 mit entgegengesetztem Ziel. Ein einziges vollständiges
+Paar an einem Fenster, an dem diese beiden G unterscheiden,
+ist dann notwendig und hinreichend. Bei beliebig vielen gleichen
+G-Werten über beide Kandidaten keine endliche Garantie.
+
+2. Start, Störung und Pause
+Unbekannter Start als Transfer der zuvor tatsächlich erworbenen
+Inhaltsbasis in einen neuen Strom mit allen fünf Lagen offen.
+Keine Ausrichtung am ersten Puls. Bei fortlaufender bekannter
+Lage nach dem regulären Erwerb von 14 (320 Pulse) zwei weitere
+sichtbare Pulse, dann zehn sichtbare Pulse mit letztem Neuner
+000011000. Ein einzelner zusätzlicher äußerer, ungelesener Puls
+vor diesen neun (Verlust) oder ein überzählig gelesener Puls
+unter den ersten drei der zwölf (Zusatz) führt von nominal 2 zu
+3 bzw. 1. Für Verlust wird ein äußerer Puls als neutral gemessen,
+für Zusatz ein neutraler Kontakt als Puls. Die sichtbaren Zeiten
+und Werte in beiden Welten identisch anlegen. Beispielsweise
+sichtbare Pulse auf jeder zweiten Gelegenheit, Verlust im ersten
+Zwischenraum, Zusatz statt des zweiten sichtbaren echten Pulses.
+In der stabilen Welt dieselben sichtbaren Pulse ohne Fehler.
+Eine lange Stille an derselben Stelle in allen drei Welten, kein
+Reset. Somit keine verräterische Pause. Die neun sauberen Pulse
+garantieren hier nur extern die Gültigkeit aller Fenster.
+
+Unmittelbar nach diesen zwölf Pulsen XZ. G-Spalten relativ zu
+nominal 2 und Verschiebungen wie oben sind 11011 (Alter r).
+Also gleicher echter Widerspruch bei Verlust und Zusatz, 0 bei
+stabiler Pause. Die zehn letzten Pulse ändern die Lage modulo
+fünf nicht. Danach ohne Neustart die Tabelle ab n=0. Bei realem
+Konflikt die Inhaltsbasis sperren, alle fünf Phasen neu erwägen,
+Konfliktfenster vorsichtshalber nicht zur Eingrenzung verwenden.
+Neun neue Pulse bis zur ersten zulässigen Diagnose abwarten.
+Kein Zugriff auf Position, Störart oder Ende des Fehlers.
+Der unbekannte Start erhält denselben zwölfpulsigen Vorlauf mit
+unbekanntem anfänglichem Versatz ±1 und dasselbe XZ-Angebot.
+Dort schließt G=1 Lage 2 aus, weshalb 000 bereits nach dem ersten
+weiteren Paar eindeutig ist. Bei 100 bleiben drei, zwei, eine.
+Bei Altphase 2 ohne Fehler bleiben sämtliche realen Paare passend.
+Bei fehlendem Konfliktpaar ist die Änderung möglicherweise erst
+später sichtbar. Fallen zusätzlich alle Diagnosen aus, bleiben
+Pause und Fehler bei dieser identischen Spur ununterscheidbar.
+Ein unverändert sicherer Zähler kann dann falsch liegen. Solche
+Fehler separat zählen. Bei unbekannter Stördauer kann auch ein
+späteres Fenster beschädigt sein. Keine universelle Erholungsgarantie.
+
+3. Zugriff und Schutz
+Nur echte Produkte bei richtiger Ortswahl und beiden Werten ungleich
+null eliminieren inkompatible Kandidaten. Bei fremdem Ort dortige
+Basis getrennt halten. Alte Gleichungen während der Zuordnung nur
+lesen. Keine neue Buchung in dieser Transferprüfung. Leere Menge
+als Konflikt, Dissens als Enthaltung mit regulärer Ersatzadresse,
+Konsens als zulässige Vorhersage. Keine Wahl durch Testkennungen.
+Einfachster Mechanismus ist exakt die explizite Kandidatenfilterung.
+9 Fensterbits, 4 Füllstand, 3 Phase, 5 Maske und 1 Sperre je Strom,
+zusätzlich zur alten Basis (544 Bit). Sperre und Füllstand schützen
+die ersten neun Pulse nach Konflikt. Keine neue Inhaltskante.
+
+Suche bei Phase j=1 oder 3 trifft den jeweiligen Zielort, liest
+dort den negativen zweiten Wert. Jeder Diagnosepunkt einschließlich
+Vorlauf erhält zwei XZ-Angebote mit komplementärem X vier Kontakte
+auseinander ohne neuen Puls. Dadurch genau ein Vollpaar bei
+gleichbleibendem verfügbarem Ziel, unabhängig von b. Die andere
+Null liefert keine Gleichung. In Lücken beide zweiten Werte
+ausblenden. Dies ist absichtlich günstige äußere Erreichbarkeit,
+keine aktive Anforderung. Bei einem einzelnen fairen X und freier
+gleichverteilter Phase nur 1/8 je Punkt über Suche vor Ausfällen.
+Erste eindeutige Lage bei Konflikt und vollständiger Diagnose
+nach 21 oder 33 weiteren Pulsen (zweite Zeitform 26 oder 38),
+bei unbekanntem Start nach 10 oder 33 bzw. 38. Die erfolgreiche
+Hälfte jedes Doppelangebots bestimmt den genauen Kontakt.
+Vor jedem Detail einschließlich erster und zweiter Hälfte getrennt
+protokollieren. Kein Warten auf vorgegebene Blockenden.
+
+4. Begrenzte Funktionsmatrix als Option
+8 Erwerbspräfixe j×a×b mit U fest wie 14. Je Präfix A/B × beide
+Zeitformen × r=1,3 × vier Bedingungen (unbekannter Start, Störung,
+Störung ohne erste Tabellenmessung, Störung ohne alle XZ-Messungen
+im Transfer) × zwei erste Y-Zeichen am terminalen YZ-Fokus.
+Zusätzlich stabile Pause statt der letzten Bedingung in einer
+eigenen fünften Bedingung mit r=2, nur einmal je A/B, Zeit und Y.
+Damit 8×2×2×(2×4+1)×2=576 Fortsetzungen, davon je 64 Verlust
+und Zusatz unter jeder Störbedingung. Keine künstliche Verdopplung
+der stabilen Fälle. Unbekannter Transfer und fortlaufende Störung
+als getrennte Initialisierungen, bei Störung niemals Phasenreset
+am Kopierpunkt. Alle aus versiegelten eigenen Präfixkopien.
+
+Zeitplan nur für den äußeren Anbieter. Zwischen sichtbaren Pulsen
+abwechselnd ein und zwei neutrale Kontakte, zweite Form umgekehrt.
+Eine zusätzliche Pause von 16 Kontakten nach Puls drei und nach
+Puls acht des Tabellenteils auch ohne Diagnose, in allen Welten.
+Nach jedem Diagnosefenster nächster strikt folgender Suchplatz j,
+dann j vier Kontakte später, danach normale Zwischenpause.
+Endangebot nächster gerader Fokus, Phasen 0 und 2 über Zeitform
+vorgeben. Alle anderen Detailstellen beidseitig leer. Weder Pausen
+noch Angebote unterscheiden innerhalb der Kreuzung r=1 von 3.
+Sie verraten diagnostische Gelegenheiten und können die Lage modulo
+fünf einschränken, wenn die Matrix als Vorwissen dient. Daher keine
+Behauptung über freie Segmentierung. Keine Zeitinformation als
+Entscheidungsmerkmal. Kontrollauslesen passiv am selben Endort:
+laufendes Zählen, letzte fünf, Pause ab zwei neutralen Kontakten,
+Produktwechsel, letzte Produkte, explizite Kandidaten, zusätzlich
+erste A/B-Unterscheidung plus erstes Produkt als enge Kontrolle.
+
+Bei erreichtem Fokus 128/128 Endtreffer je vollständiger Kreuzung
+(Start und Störung getrennt) gegen höchstens 64 bei den Verfahren
+ohne frühere Inhaltsbindung. Für feste Zähler gilt dies bei gleicher
+Initialisierung innerhalb jedes Vergleichspaares. Fehlorte mitzählen,
+zusätzlich gemeinsame Zielorte berichten. Die enge Kontrolle kann
+128 erreichen. Bei fehlender erster Tabellenmessung 128 Enthaltungen
+und 64 Ersatztreffer bei gleicher Ortswahl. Ohne alle Belege nominal
+2, daher 64 richtige und 64 falsche feste Antworten bei Störung.
+Stabile Pause 64/64 ohne Umschaltung. Sämtliche direkten Treffer,
+Ortsfehler, offene Fälle, erste eindeutige Phase, falsche Sicherheit
+und bitgleiche alte Basis gesondert prüfen. Maximal 63 sichtbare
+Pulse ×3 Kontakte +32 Pause +4×8 Diagnoseaufschub +4 Fokus <320.
+Ein aktiver Arm, 3×(8×768+576×320)=571392 Integrationen maximal.
+Nach 14 linear etwa 580 s, 16,6 MB bei ähnlicher Protokollierung.
+Vorschlag seriell 900 s, 256 MiB Spitze, 40 MiB inklusive 4 Reserve,
+komprimiert je Zweig. Abbruch ohne Ersatz bei Leck, Zusatzmessung,
+Kopier-, Budget-, Integritätsfehler, nicht endlich, negativ oder
+Rest über 1e-12. Keine Buchung oder Ausführung.
+
+Entscheidung: Die Produktbit-Tabelle aus 17 ist widerlegt. Eine
+kleine gemeinsame Tabelle aus früherem Pulsinhalt und Produkt bleibt
+ausreichend für die Endentscheidung dieser Matrix. Die Kandidaten
+erklären auch die ablesbare Restunsicherheit. Keine eigenständige
+Feldüberlegenheit, kein Nachweis unbekannter Gruppenlänge.

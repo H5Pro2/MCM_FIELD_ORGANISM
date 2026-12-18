@@ -1,0 +1,140 @@
+DEC-GRUPPIERUNG-11 | 66145b75-c5af-457b-b146-184d7ab5fe90
+Übertragung eines erworbenen Vergleichskriteriums. Nur Herleitung.
+
+1. Konstruktion
+MCMKI_ERFAHRUNGSGRUPPIERUNG_20261217, Nutzerpräzisierung und
+Prüfvorschlag. In GRUPPIERUNG01 genügte ein Vergleichsbit. In 02
+wurden Quellen ausgewählt. Die 68 Bit aus 09 und gruppierung10/
+README nutzen jeweils die letzten Pegel als Muster. Hier bleiben
+diese Pegel innerhalb des Erwerbs immer gleich, während ihr Verlauf
+wechselt. Der Speicher muss vor dem zweiten Zugriff reagieren.
+
+B=YX, C=XZ, A=XY, T=YZ wie bisher. Alle Zeichen bezeichnen gemessene
+Produkte. Pro B und C laufend die zwei jüngsten vollständigen Werte
+behalten. Ihr Produkt ist + bei Wiederholung und − bei Wechsel.
+Jedes A legt seinen Inhalt und beide aktuellen Verlaufszeichen ab.
+Nur die zwei jüngsten A zählen. Bei T vergleiche jeden dieser
+Einträge mit dem aktuellen Verlauf. Keine Löschung an T, kein
+Blockindex, keine Übergabe eines Merkmalsvektors von außen.
+
+Drei Eigenschaften eines Eintrags sind Rang (neu +, alt −),
+Übereinstimmung mit B-Verlauf und Übereinstimmung mit C-Verlauf
+(je + für gleich, − für verschieden). Für jede Eigenschaft d
+bilde z_d als halbe Summe von Inhalt mal Eigenschaft über beide A.
+Bei fehlenden erforderlichen Daten keine feste Antwort. Ein gemeinsamer
+Lernschritt für alle d nach vollständig gelesenem T-Produkt t ist
+w_d ← w_d + t z_d, anfangs null. Vor Zugriff Vorzeichen von w·z,
+bei null offen. Nur in der unten geprüften deterministischen Familie
+ist der Endschluss nach vollem Erwerb garantiert. Ein positives
+Skalarprodukt ist allgemein keine Sicherheit. Für unvollständiges
+Training zusätzlich nur festlegen, wenn alle bislang fehlerfreien
+Einzelmerkmale dieselbe Richtung liefern, bei leerer Menge sperren.
+Dieser optionale Schutz setzt die enge Familie ausdrücklich voraus.
+
+2. Nachrechenbare Ströme
+Notation V(d,e,h) steht für vier Kontakte B(dh), B(h), C(eh), C(h).
+Sie erzeugen Verlauf d,e und Endpegel h,h. Die B- und C-Paare
+dürfen ihre Reihenfolge tauschen. Für jede Zeile (n,p,q) erzeuge
+V(−,−,h), A(−n), V(+,+,h), A(n), V(np,nq,h), T(t).
+Dann ist z=(n,p,q). Jeder Vergleich hat genau einen passenden
+Eintrag. Das ist eine Angebotsannahme. Die drei äußeren Gesetze
+liefern jeweils t=n, p oder q. Der Lerner erhält nur die Messungen.
+Weder den Namen des Gesetzes noch die Zeile braucht die Auslese.
+Leerzeiten zwischen Kontakten können wechseln. Alle Rollen laufen
+weiter. Zwei frische A verdrängen ältere Einträge, auch ohne Reset.
+
+Erwerb h=+                         Test h=−
++ + +                              − − −
++ − −                              − + +
+− + −                              + − +
+− − +                              + + −
+Alle drei Welten sehen dieselben B,C,A und je zwei positive und
+negative T. Die drei Spalten des Erwerbs sind orthogonal, daher
+w nach vier vollen T genau 4 mal der zutreffende Einheitsvektor.
+Die erste Zeile ist absichtlich nicht trennend. Zwei gezielt
+verschiedene binäre Antworten (etwa Zeilen 2,3) unterscheiden drei
+Gesetze, eine kann es nicht. Vier sind minimal für drei balancierte
+orthogonale Vorzeichenspalten. Der Erwerb kann gemeinsam umgeordnet
+werden, die Summe bleibt gleich.
+
+Alle Testtripel sind zurückgehalten. Sämtliche Einträge haben neue
+Endpegel bei denselben abstrakten Vergleichen. Die Rohfolgen der
+beiden B- bzw. C-Werte pro Eintrag waren mit diesem Endpegel nie
+Erwerbseingang. Innerhalb jedes Testfalls bis zum zweiten T-Zugriff
+gleiche neue Messangebote über die Welten. Die früheren T unterscheiden
+die Zustände. Binäre Zeichen selbst sind nicht neu. Der Transfer
+betrifft Kombination und Pegelwechsel. In Zeile 2 widersprechen
+beide Wiederkehren der Nähe, in 3 und 4 jeweils eine. In Zeile 1
+ist die Zielentscheidung auch ohne bekannte Bindung eindeutig.
+
+3. Bilanz über zwölf gleich gewichtete Testfälle vor Endspiegelung
+Gewichtung 12/12 richtig. Feste Nähe, festes B oder festes C je
+8/12 (vier im eigenen Gesetz plus zweimal zwei). Fehlende Erfahrung
+mit reinem Nullscore 12 offen und sechs erwartete Ersatztreffer bei
+balanciertem erstem Zeichen. Mit Familienkonsens drei fest richtig,
+neun offen. Ohne Kenntnis der Vorgeschichte erreicht die Mehrheit
+der drei Spalten 9/12. Letztes T als konstantes Produkt je Welt
+6/12. Exakte T-Erinnerung für den Endkontext −,− bleibt leer.
+Runde 10 hat bei T im neuen Muster noch keine dortigen T-Belege.
+Alle Teilmengen dieses Musters enthalten es selbst, daher überschreibt
+das jüngste dortige A alle acht Möglichkeiten. Ergebnis wie Nähe
+8/12. An der alten T-Zeile ausgeschlossene Zellen anderer Muster
+spielen für diese lokale Regel keine Rolle.
+
+Ein persistentes Erfahrungsbit kann höchstens zwei Antwortvektoren
+für drei Welten unterscheiden. Zwei Welten müssen denselben benutzen
+und ihre Testspalten unterscheiden sich an zwei Stellen. Somit
+höchstens 10/12 bei beliebiger fester Auslese eines Bits mit dem
+neuen Strom. Erreichbar durch Erkennen einer Welt und feste Wahl
+einer der beiden übrigen im Rest. Das erste Vergleichsbit aus 01
+ist hier sogar konstant. Diese Schranke gilt nur, wenn keine weitere
+Vorgeschichte, etwa im Feld oder in Adressspuren, mitgelesen wird.
+Eine kleine Tabelle aus zwei Diagnoseantworten und Testtripel oder
+ein gespeicherter Index der besten Spalte liefert ebenfalls 12/12.
+Die allgemeine Gewichtung ist selbst eine einfache Erklärung.
+Sie setzt keinen expliziten Umschalter Nähe/Wiederkehr voraus. Im
+Ergebnis wählt sie auf dieser Matrix genau eine vorbereitete Spalte.
+
+Bei komplett ausgefallenen Erwerbs-T bleiben alle drei Welten mit
+denselben sichtbaren Verläufen möglich. Für Zeile 2 verlangen Nähe
+und B entgegengesetzte Adressen. Ein wirklich trennendes T reicht
+für dieses Paar. Ohne Stationarität oder begrenzte Gesetzesfamilie
+kann ein weiteres Gesetz alle vier Erwerbsantworten teilen und jedes
+neue Ziel umkehren. Die Übertragung ist daher bedingt. Vorgegeben
+sind Rollen, Produktsymmetrie, Rang, Vergleich über zwei Messungen,
+zwei Einträge, additive Änderung und zeitliche Beständigkeit.
+Erworben ist deren jeweilige Relevanz. Keine freie Merkmalsbildung,
+allgemeine Segmentierung oder besondere Feldleistung belegt.
+
+4. Sparsame Funktionsprobe, nicht ausgeführt
+Beide Orte × drei Gesetze, sechs fortlaufende Erwerbspräfixe. Je
+vier Testfortsetzungen aus versiegelten Kopien, dann je zwei erste
+Endzeichen getrennt. 48 Endangebote, je Ort 24 feste Treffer gegen
+16 bei fester Nähe oder einer Verlaufswahl, höchstens 20 mit einem
+Erfahrungsbit. Gewichtung ohne zusätzlichen Konsens als Hauptregel
+bei vollständigem Erwerb. Bei fehlenden Trainingsbelegen offene
+Fälle getrennt erfassen. Kontrollen identische Vorgeschichte passiv.
+Kein Rückfluss zwischen Fortsetzungen, keine unabhängigen Wiederholungen.
+
+Unveränderter Sensor wie 10, 4+2. B,C,A jeweils ein Suchkontakt
+mit zweitem Zeichen −, erstem gleich negativem Produkt. Erwerbs-T
+je zwei Suchangebote mit erstem + und − und stabilem Produkt, nur
+ein voller Treffer. Erstzeichen der Quellen und Erfolgshälfte von T
+ermöglichen Abkürzungen. Kein Vergleich mit freiem Angebot. Nur
+volle T ändern Gewichte, kein Lernen aus Null oder Prognose. Am
+Ende nächster gerader Fokus, Adresse (2−Ort) mal erstes Zeichen
+mal Produkt. Ersatz bei Enthaltung nach Phase. Fehlorte mitzählen.
+Je Präfix 64 Suchen, 60 voll. Je Test 14 volle Suchen. Jeweils
+nächste passende Suchphase, in jedem Test dieselben vier und acht
+Leerstellen vor erstem und zweitem A, damit die Pause keine Zeile
+codiert. B/C-Reihenfolge im Test umkehren. Konservativ
+6×(256+4×70)=3216 Kontakte, 9648 Integrationen. Nach 10 rund 11 s,
+Planrahmen 60 s seriell, 256 MiB und 8 MiB inkl. Abschlussreserve.
+Je Ort vier ternäre Verlaufswerte 8 Bit, zwei A mit je drei Zeichen
+und Gültigkeit 8 Bit, drei vorzeichenbehaftete Vierbitzähler für
+−4 bis +4 plus drei optionale Kompatibilitätsbits, insgesamt 31 Bit.
+Nur vor dem Endzugriff bilanziert, für beliebige Dauer müssten
+Sättigung oder Vergessen eigens geprüft werden. Abbruch ohne Ersatz
+bei Leck, Zusatzmessung, Kopier-, Integritäts- oder Budgetfehler,
+nicht endlichen Werten, negativer Ressource oder Rest über 1e-12.
+Keine Implementierung, Buchung oder Ausführung.

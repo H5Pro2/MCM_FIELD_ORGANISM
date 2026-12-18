@@ -1,0 +1,2170 @@
+[
+ {
+  "both": {
+   "early": {
+    "flow": {
+     "present": 16384,
+     "hits": 9510,
+     "focuses": 8329,
+     "focus_hits": 5470,
+     "search_hits": 4040,
+     "n": 16384,
+     "total": 0.5804443359375,
+     "conditional": 0.5804443359375
+    },
+    "positive": {
+     "present": 16384,
+     "hits": 9277,
+     "focuses": 8329,
+     "focus_hits": 5237,
+     "search_hits": 4040,
+     "n": 16384,
+     "total": 0.56622314453125,
+     "conditional": 0.56622314453125
+    },
+    "infer": {
+     "present": 16384,
+     "hits": 9172,
+     "focuses": 8329,
+     "focus_hits": 5132,
+     "search_hits": 4040,
+     "n": 16384,
+     "total": 0.559814453125,
+     "conditional": 0.559814453125
+    },
+    "balanced": {
+     "present": 16384,
+     "hits": 8225,
+     "focuses": 8329,
+     "focus_hits": 4185,
+     "search_hits": 4040,
+     "n": 16384,
+     "total": 0.50201416015625,
+     "conditional": 0.50201416015625
+    },
+    "cut": {
+     "present": 16384,
+     "hits": 8266,
+     "focuses": 8329,
+     "focus_hits": 4226,
+     "search_hits": 4040,
+     "n": 16384,
+     "total": 0.5045166015625,
+     "conditional": 0.5045166015625
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 65536,
+     "hits": 38834,
+     "focuses": 32756,
+     "focus_hits": 22523,
+     "search_hits": 16311,
+     "n": 65536,
+     "total": 0.592559814453125,
+     "conditional": 0.592559814453125
+    },
+    "positive": {
+     "present": 65536,
+     "hits": 37732,
+     "focuses": 32756,
+     "focus_hits": 21421,
+     "search_hits": 16311,
+     "n": 65536,
+     "total": 0.57574462890625,
+     "conditional": 0.57574462890625
+    },
+    "infer": {
+     "present": 65536,
+     "hits": 36801,
+     "focuses": 32756,
+     "focus_hits": 20490,
+     "search_hits": 16311,
+     "n": 65536,
+     "total": 0.5615386962890625,
+     "conditional": 0.5615386962890625
+    },
+    "balanced": {
+     "present": 65536,
+     "hits": 32769,
+     "focuses": 32756,
+     "focus_hits": 16458,
+     "search_hits": 16311,
+     "n": 65536,
+     "total": 0.5000152587890625,
+     "conditional": 0.5000152587890625
+    },
+    "cut": {
+     "present": 65536,
+     "hits": 32668,
+     "focuses": 32756,
+     "focus_hits": 16357,
+     "search_hits": 16311,
+     "n": 65536,
+     "total": 0.49847412109375,
+     "conditional": 0.49847412109375
+    }
+   }
+  },
+  "direct": {
+   "early": {
+    "flow": {
+     "present": 8192,
+     "hits": 4824,
+     "focuses": 4170,
+     "focus_hits": 2794,
+     "search_hits": 2030,
+     "n": 8192,
+     "total": 0.5888671875,
+     "conditional": 0.5888671875
+    },
+    "positive": {
+     "present": 8192,
+     "hits": 4685,
+     "focuses": 4170,
+     "focus_hits": 2655,
+     "search_hits": 2030,
+     "n": 8192,
+     "total": 0.5718994140625,
+     "conditional": 0.5718994140625
+    },
+    "infer": {
+     "present": 8192,
+     "hits": 4609,
+     "focuses": 4170,
+     "focus_hits": 2579,
+     "search_hits": 2030,
+     "n": 8192,
+     "total": 0.5626220703125,
+     "conditional": 0.5626220703125
+    },
+    "balanced": {
+     "present": 8192,
+     "hits": 4084,
+     "focuses": 4170,
+     "focus_hits": 2054,
+     "search_hits": 2030,
+     "n": 8192,
+     "total": 0.49853515625,
+     "conditional": 0.49853515625
+    },
+    "cut": {
+     "present": 8192,
+     "hits": 4151,
+     "focuses": 4170,
+     "focus_hits": 2121,
+     "search_hits": 2030,
+     "n": 8192,
+     "total": 0.5067138671875,
+     "conditional": 0.5067138671875
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 32768,
+     "hits": 19482,
+     "focuses": 16376,
+     "focus_hits": 11343,
+     "search_hits": 8139,
+     "n": 32768,
+     "total": 0.59454345703125,
+     "conditional": 0.59454345703125
+    },
+    "positive": {
+     "present": 32768,
+     "hits": 18895,
+     "focuses": 16376,
+     "focus_hits": 10756,
+     "search_hits": 8139,
+     "n": 32768,
+     "total": 0.576629638671875,
+     "conditional": 0.576629638671875
+    },
+    "infer": {
+     "present": 32768,
+     "hits": 18413,
+     "focuses": 16376,
+     "focus_hits": 10274,
+     "search_hits": 8139,
+     "n": 32768,
+     "total": 0.561920166015625,
+     "conditional": 0.561920166015625
+    },
+    "balanced": {
+     "present": 32768,
+     "hits": 16389,
+     "focuses": 16376,
+     "focus_hits": 8250,
+     "search_hits": 8139,
+     "n": 32768,
+     "total": 0.500152587890625,
+     "conditional": 0.500152587890625
+    },
+    "cut": {
+     "present": 32768,
+     "hits": 16353,
+     "focuses": 16376,
+     "focus_hits": 8214,
+     "search_hits": 8139,
+     "n": 32768,
+     "total": 0.499053955078125,
+     "conditional": 0.499053955078125
+    }
+   }
+  },
+  "mirror": {
+   "early": {
+    "flow": {
+     "present": 8192,
+     "hits": 4686,
+     "focuses": 4159,
+     "focus_hits": 2676,
+     "search_hits": 2010,
+     "n": 8192,
+     "total": 0.572021484375,
+     "conditional": 0.572021484375
+    },
+    "positive": {
+     "present": 8192,
+     "hits": 4592,
+     "focuses": 4159,
+     "focus_hits": 2582,
+     "search_hits": 2010,
+     "n": 8192,
+     "total": 0.560546875,
+     "conditional": 0.560546875
+    },
+    "infer": {
+     "present": 8192,
+     "hits": 4563,
+     "focuses": 4159,
+     "focus_hits": 2553,
+     "search_hits": 2010,
+     "n": 8192,
+     "total": 0.5570068359375,
+     "conditional": 0.5570068359375
+    },
+    "balanced": {
+     "present": 8192,
+     "hits": 4141,
+     "focuses": 4159,
+     "focus_hits": 2131,
+     "search_hits": 2010,
+     "n": 8192,
+     "total": 0.5054931640625,
+     "conditional": 0.5054931640625
+    },
+    "cut": {
+     "present": 8192,
+     "hits": 4115,
+     "focuses": 4159,
+     "focus_hits": 2105,
+     "search_hits": 2010,
+     "n": 8192,
+     "total": 0.5023193359375,
+     "conditional": 0.5023193359375
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 32768,
+     "hits": 19352,
+     "focuses": 16380,
+     "focus_hits": 11180,
+     "search_hits": 8172,
+     "n": 32768,
+     "total": 0.590576171875,
+     "conditional": 0.590576171875
+    },
+    "positive": {
+     "present": 32768,
+     "hits": 18837,
+     "focuses": 16380,
+     "focus_hits": 10665,
+     "search_hits": 8172,
+     "n": 32768,
+     "total": 0.574859619140625,
+     "conditional": 0.574859619140625
+    },
+    "infer": {
+     "present": 32768,
+     "hits": 18388,
+     "focuses": 16380,
+     "focus_hits": 10216,
+     "search_hits": 8172,
+     "n": 32768,
+     "total": 0.5611572265625,
+     "conditional": 0.5611572265625
+    },
+    "balanced": {
+     "present": 32768,
+     "hits": 16380,
+     "focuses": 16380,
+     "focus_hits": 8208,
+     "search_hits": 8172,
+     "n": 32768,
+     "total": 0.4998779296875,
+     "conditional": 0.4998779296875
+    },
+    "cut": {
+     "present": 32768,
+     "hits": 16315,
+     "focuses": 16380,
+     "focus_hits": 8143,
+     "search_hits": 8172,
+     "n": 32768,
+     "total": 0.497894287109375,
+     "conditional": 0.497894287109375
+    }
+   }
+  },
+  "primary": {
+   "positive": {
+    "mean": 1.6815185546875,
+    "sd": 1.296764806170348,
+    "stratum_sd": [
+     1.3020573010182726,
+     1.2871502195484357
+    ],
+    "se": 0.08091407603635803,
+    "decision": "better",
+    "equivalent": false,
+    "df": 253.96632877850692,
+    "t": 2.757364062674835,
+    "low": 1.4584089892603074,
+    "high": 1.9046281201146926
+   },
+   "infer": {
+    "mean": 3.10211181640625,
+    "sd": 1.9252174534384527,
+    "stratum_sd": [
+     1.9240514774331712,
+     1.9205186117428192
+    ],
+    "se": 0.12014286601225778,
+    "decision": "better",
+    "equivalent": false,
+    "df": 253.99914207327583,
+    "t": 2.7573610687822985,
+    "low": 2.7708345549721223,
+    "high": 3.4333890778403777
+   }
+  },
+  "technical": {
+   "flow": {
+    "max_error": 1.150474030278681e-16,
+    "min_free": 0.9999273148168962,
+    "min_gap": 1.850758784296525e-12,
+    "ties": 720
+   },
+   "balanced": {
+    "max_error": 1.1102230246251565e-16,
+    "min_free": 0.9999360261009378,
+    "min_gap": 8.470822677919897e-12,
+    "ties": 694
+   },
+   "cut": {
+    "max_error": 1.1102230246251565e-16,
+    "min_free": 0.9999278534842329,
+    "min_gap": 1.9178719888595745e-12,
+    "ties": 720
+   }
+  }
+ },
+ {
+  "both": {
+   "early": {
+    "flow": {
+     "present": 12259,
+     "hits": 7005,
+     "focuses": 8331,
+     "focus_hits": 3927,
+     "search_hits": 3078,
+     "n": 16384,
+     "total": 0.42755126953125,
+     "conditional": 0.5714169181825598
+    },
+    "positive": {
+     "present": 12259,
+     "hits": 6912,
+     "focuses": 8331,
+     "focus_hits": 3834,
+     "search_hits": 3078,
+     "n": 16384,
+     "total": 0.421875,
+     "conditional": 0.5638306550289583
+    },
+    "infer": {
+     "present": 12259,
+     "hits": 6912,
+     "focuses": 8331,
+     "focus_hits": 3834,
+     "search_hits": 3078,
+     "n": 16384,
+     "total": 0.421875,
+     "conditional": 0.5638306550289583
+    },
+    "balanced": {
+     "present": 12259,
+     "hits": 6128,
+     "focuses": 8331,
+     "focus_hits": 3050,
+     "search_hits": 3078,
+     "n": 16384,
+     "total": 0.3740234375,
+     "conditional": 0.4998776409168774
+    },
+    "cut": {
+     "present": 12259,
+     "hits": 6153,
+     "focuses": 8331,
+     "focus_hits": 3075,
+     "search_hits": 3078,
+     "n": 16384,
+     "total": 0.37554931640625,
+     "conditional": 0.5019169589689207
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 49198,
+     "hits": 28729,
+     "focuses": 32756,
+     "focus_hits": 16371,
+     "search_hits": 12358,
+     "n": 65536,
+     "total": 0.4383697509765625,
+     "conditional": 0.5839465018903207
+    },
+    "positive": {
+     "present": 49198,
+     "hits": 28299,
+     "focuses": 32756,
+     "focus_hits": 15941,
+     "search_hits": 12358,
+     "n": 65536,
+     "total": 0.4318084716796875,
+     "conditional": 0.575206309199561
+    },
+    "infer": {
+     "present": 49198,
+     "hits": 28299,
+     "focuses": 32756,
+     "focus_hits": 15941,
+     "search_hits": 12358,
+     "n": 65536,
+     "total": 0.4318084716796875,
+     "conditional": 0.575206309199561
+    },
+    "balanced": {
+     "present": 49198,
+     "hits": 24558,
+     "focuses": 32756,
+     "focus_hits": 12200,
+     "search_hits": 12358,
+     "n": 65536,
+     "total": 0.374725341796875,
+     "conditional": 0.4991666327899508
+    },
+    "cut": {
+     "present": 49198,
+     "hits": 24595,
+     "focuses": 32756,
+     "focus_hits": 12237,
+     "search_hits": 12358,
+     "n": 65536,
+     "total": 0.3752899169921875,
+     "conditional": 0.49991869588194643
+    }
+   }
+  },
+  "direct": {
+   "early": {
+    "flow": {
+     "present": 6099,
+     "hits": 3485,
+     "focuses": 4162,
+     "focus_hits": 1966,
+     "search_hits": 1519,
+     "n": 8192,
+     "total": 0.4254150390625,
+     "conditional": 0.5714051483849811
+    },
+    "positive": {
+     "present": 6099,
+     "hits": 3444,
+     "focuses": 4162,
+     "focus_hits": 1925,
+     "search_hits": 1519,
+     "n": 8192,
+     "total": 0.42041015625,
+     "conditional": 0.5646827348745695
+    },
+    "infer": {
+     "present": 6099,
+     "hits": 3444,
+     "focuses": 4162,
+     "focus_hits": 1925,
+     "search_hits": 1519,
+     "n": 8192,
+     "total": 0.42041015625,
+     "conditional": 0.5646827348745695
+    },
+    "balanced": {
+     "present": 6099,
+     "hits": 3030,
+     "focuses": 4162,
+     "focus_hits": 1511,
+     "search_hits": 1519,
+     "n": 8192,
+     "total": 0.369873046875,
+     "conditional": 0.49680275454992623
+    },
+    "cut": {
+     "present": 6099,
+     "hits": 3016,
+     "focuses": 4162,
+     "focus_hits": 1497,
+     "search_hits": 1519,
+     "n": 8192,
+     "total": 0.3681640625,
+     "conditional": 0.4945072962780784
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 24587,
+     "hits": 14371,
+     "focuses": 16380,
+     "focus_hits": 8193,
+     "search_hits": 6178,
+     "n": 32768,
+     "total": 0.438568115234375,
+     "conditional": 0.5844958718021719
+    },
+    "positive": {
+     "present": 24587,
+     "hits": 14127,
+     "focuses": 16380,
+     "focus_hits": 7949,
+     "search_hits": 6178,
+     "n": 32768,
+     "total": 0.431121826171875,
+     "conditional": 0.5745719282547688
+    },
+    "infer": {
+     "present": 24587,
+     "hits": 14127,
+     "focuses": 16380,
+     "focus_hits": 7949,
+     "search_hits": 6178,
+     "n": 32768,
+     "total": 0.431121826171875,
+     "conditional": 0.5745719282547688
+    },
+    "balanced": {
+     "present": 24587,
+     "hits": 12354,
+     "focuses": 16380,
+     "focus_hits": 6176,
+     "search_hits": 6178,
+     "n": 32768,
+     "total": 0.37701416015625,
+     "conditional": 0.5024606499369586
+    },
+    "cut": {
+     "present": 24587,
+     "hits": 12306,
+     "focuses": 16380,
+     "focus_hits": 6128,
+     "search_hits": 6178,
+     "n": 32768,
+     "total": 0.37554931640625,
+     "conditional": 0.5005083987473055
+    }
+   }
+  },
+  "mirror": {
+   "early": {
+    "flow": {
+     "present": 6160,
+     "hits": 3520,
+     "focuses": 4169,
+     "focus_hits": 1961,
+     "search_hits": 1559,
+     "n": 8192,
+     "total": 0.4296875,
+     "conditional": 0.5714285714285714
+    },
+    "positive": {
+     "present": 6160,
+     "hits": 3468,
+     "focuses": 4169,
+     "focus_hits": 1909,
+     "search_hits": 1559,
+     "n": 8192,
+     "total": 0.42333984375,
+     "conditional": 0.562987012987013
+    },
+    "infer": {
+     "present": 6160,
+     "hits": 3468,
+     "focuses": 4169,
+     "focus_hits": 1909,
+     "search_hits": 1559,
+     "n": 8192,
+     "total": 0.42333984375,
+     "conditional": 0.562987012987013
+    },
+    "balanced": {
+     "present": 6160,
+     "hits": 3098,
+     "focuses": 4169,
+     "focus_hits": 1539,
+     "search_hits": 1559,
+     "n": 8192,
+     "total": 0.378173828125,
+     "conditional": 0.5029220779220779
+    },
+    "cut": {
+     "present": 6160,
+     "hits": 3137,
+     "focuses": 4169,
+     "focus_hits": 1578,
+     "search_hits": 1559,
+     "n": 8192,
+     "total": 0.3829345703125,
+     "conditional": 0.5092532467532468
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 24611,
+     "hits": 14358,
+     "focuses": 16376,
+     "focus_hits": 8178,
+     "search_hits": 6180,
+     "n": 32768,
+     "total": 0.43817138671875,
+     "conditional": 0.5833976677095608
+    },
+    "positive": {
+     "present": 24611,
+     "hits": 14172,
+     "focuses": 16376,
+     "focus_hits": 7992,
+     "search_hits": 6180,
+     "n": 32768,
+     "total": 0.4324951171875,
+     "conditional": 0.5758400715127382
+    },
+    "infer": {
+     "present": 24611,
+     "hits": 14172,
+     "focuses": 16376,
+     "focus_hits": 7992,
+     "search_hits": 6180,
+     "n": 32768,
+     "total": 0.4324951171875,
+     "conditional": 0.5758400715127382
+    },
+    "balanced": {
+     "present": 24611,
+     "hits": 12204,
+     "focuses": 16376,
+     "focus_hits": 6024,
+     "search_hits": 6180,
+     "n": 32768,
+     "total": 0.3724365234375,
+     "conditional": 0.4958758278818415
+    },
+    "cut": {
+     "present": 24611,
+     "hits": 12289,
+     "focuses": 16376,
+     "focus_hits": 6109,
+     "search_hits": 6180,
+     "n": 32768,
+     "total": 0.375030517578125,
+     "conditional": 0.4993295680793141
+    }
+   }
+  },
+  "primary": {
+   "positive": {
+    "mean": 0.6561279296875,
+    "sd": 1.0650713121048911,
+    "stratum_sd": [
+     1.0240807478824314,
+     1.1014337620489008
+    ],
+    "se": 0.06646629947240879,
+    "decision": "better",
+    "equivalent": false,
+    "df": 252.66499838206926,
+    "t": 2.7574834283573146,
+    "low": 0.47284821034809826,
+    "high": 0.8394076490269018
+   },
+   "infer": {
+    "mean": 0.6561279296875,
+    "sd": 1.0650713121048911,
+    "stratum_sd": [
+     1.0240807478824314,
+     1.1014337620489008
+    ],
+    "se": 0.06646629947240879,
+    "decision": "better",
+    "equivalent": false,
+    "df": 252.66499838206926,
+    "t": 2.7574834283573146,
+    "low": 0.47284821034809826,
+    "high": 0.8394076490269018
+   }
+  },
+  "technical": {
+   "flow": {
+    "max_error": 1.112165641750125e-16,
+    "min_free": 0.9999341844681587,
+    "min_gap": 1.7450250141751357e-13,
+    "ties": 924
+   },
+   "balanced": {
+    "max_error": 1.194790794079026e-16,
+    "min_free": 0.9999394008711915,
+    "min_gap": 2.131793239298143e-12,
+    "ties": 848
+   },
+   "cut": {
+    "max_error": 1.1102230246251565e-16,
+    "min_free": 0.9999355984565308,
+    "min_gap": 2.2117179499201533e-13,
+    "ties": 924
+   }
+  }
+ },
+ {
+  "both": {
+   "early": {
+    "flow": {
+     "present": 16384,
+     "hits": 10878,
+     "focuses": 8327,
+     "focus_hits": 6852,
+     "search_hits": 4026,
+     "n": 16384,
+     "total": 0.6639404296875,
+     "conditional": 0.6639404296875
+    },
+    "positive": {
+     "present": 16384,
+     "hits": 10691,
+     "focuses": 8327,
+     "focus_hits": 6665,
+     "search_hits": 4026,
+     "n": 16384,
+     "total": 0.65252685546875,
+     "conditional": 0.65252685546875
+    },
+    "infer": {
+     "present": 16384,
+     "hits": 10676,
+     "focuses": 8327,
+     "focus_hits": 6650,
+     "search_hits": 4026,
+     "n": 16384,
+     "total": 0.651611328125,
+     "conditional": 0.651611328125
+    },
+    "balanced": {
+     "present": 16384,
+     "hits": 8184,
+     "focuses": 8327,
+     "focus_hits": 4158,
+     "search_hits": 4026,
+     "n": 16384,
+     "total": 0.49951171875,
+     "conditional": 0.49951171875
+    },
+    "cut": {
+     "present": 16384,
+     "hits": 8160,
+     "focuses": 8327,
+     "focus_hits": 4134,
+     "search_hits": 4026,
+     "n": 16384,
+     "total": 0.498046875,
+     "conditional": 0.498046875
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 65536,
+     "hits": 45264,
+     "focuses": 32750,
+     "focus_hits": 28831,
+     "search_hits": 16433,
+     "n": 65536,
+     "total": 0.690673828125,
+     "conditional": 0.690673828125
+    },
+    "positive": {
+     "present": 65536,
+     "hits": 44264,
+     "focuses": 32750,
+     "focus_hits": 27831,
+     "search_hits": 16433,
+     "n": 65536,
+     "total": 0.6754150390625,
+     "conditional": 0.6754150390625
+    },
+    "infer": {
+     "present": 65536,
+     "hits": 43225,
+     "focuses": 32750,
+     "focus_hits": 26792,
+     "search_hits": 16433,
+     "n": 65536,
+     "total": 0.6595611572265625,
+     "conditional": 0.6595611572265625
+    },
+    "balanced": {
+     "present": 65536,
+     "hits": 32788,
+     "focuses": 32750,
+     "focus_hits": 16355,
+     "search_hits": 16433,
+     "n": 65536,
+     "total": 0.50030517578125,
+     "conditional": 0.50030517578125
+    },
+    "cut": {
+     "present": 65536,
+     "hits": 32814,
+     "focuses": 32750,
+     "focus_hits": 16381,
+     "search_hits": 16433,
+     "n": 65536,
+     "total": 0.500701904296875,
+     "conditional": 0.500701904296875
+    }
+   }
+  },
+  "direct": {
+   "early": {
+    "flow": {
+     "present": 8192,
+     "hits": 5454,
+     "focuses": 4160,
+     "focus_hits": 3426,
+     "search_hits": 2028,
+     "n": 8192,
+     "total": 0.665771484375,
+     "conditional": 0.665771484375
+    },
+    "positive": {
+     "present": 8192,
+     "hits": 5356,
+     "focuses": 4160,
+     "focus_hits": 3328,
+     "search_hits": 2028,
+     "n": 8192,
+     "total": 0.65380859375,
+     "conditional": 0.65380859375
+    },
+    "infer": {
+     "present": 8192,
+     "hits": 5359,
+     "focuses": 4160,
+     "focus_hits": 3331,
+     "search_hits": 2028,
+     "n": 8192,
+     "total": 0.6541748046875,
+     "conditional": 0.6541748046875
+    },
+    "balanced": {
+     "present": 8192,
+     "hits": 4098,
+     "focuses": 4160,
+     "focus_hits": 2070,
+     "search_hits": 2028,
+     "n": 8192,
+     "total": 0.500244140625,
+     "conditional": 0.500244140625
+    },
+    "cut": {
+     "present": 8192,
+     "hits": 4084,
+     "focuses": 4160,
+     "focus_hits": 2056,
+     "search_hits": 2028,
+     "n": 8192,
+     "total": 0.49853515625,
+     "conditional": 0.49853515625
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 32768,
+     "hits": 22683,
+     "focuses": 16381,
+     "focus_hits": 14423,
+     "search_hits": 8260,
+     "n": 32768,
+     "total": 0.692230224609375,
+     "conditional": 0.692230224609375
+    },
+    "positive": {
+     "present": 32768,
+     "hits": 22180,
+     "focuses": 16381,
+     "focus_hits": 13920,
+     "search_hits": 8260,
+     "n": 32768,
+     "total": 0.6768798828125,
+     "conditional": 0.6768798828125
+    },
+    "infer": {
+     "present": 32768,
+     "hits": 21655,
+     "focuses": 16381,
+     "focus_hits": 13395,
+     "search_hits": 8260,
+     "n": 32768,
+     "total": 0.660858154296875,
+     "conditional": 0.660858154296875
+    },
+    "balanced": {
+     "present": 32768,
+     "hits": 16458,
+     "focuses": 16381,
+     "focus_hits": 8198,
+     "search_hits": 8260,
+     "n": 32768,
+     "total": 0.50225830078125,
+     "conditional": 0.50225830078125
+    },
+    "cut": {
+     "present": 32768,
+     "hits": 16472,
+     "focuses": 16381,
+     "focus_hits": 8212,
+     "search_hits": 8260,
+     "n": 32768,
+     "total": 0.502685546875,
+     "conditional": 0.502685546875
+    }
+   }
+  },
+  "mirror": {
+   "early": {
+    "flow": {
+     "present": 8192,
+     "hits": 5424,
+     "focuses": 4167,
+     "focus_hits": 3426,
+     "search_hits": 1998,
+     "n": 8192,
+     "total": 0.662109375,
+     "conditional": 0.662109375
+    },
+    "positive": {
+     "present": 8192,
+     "hits": 5335,
+     "focuses": 4167,
+     "focus_hits": 3337,
+     "search_hits": 1998,
+     "n": 8192,
+     "total": 0.6512451171875,
+     "conditional": 0.6512451171875
+    },
+    "infer": {
+     "present": 8192,
+     "hits": 5317,
+     "focuses": 4167,
+     "focus_hits": 3319,
+     "search_hits": 1998,
+     "n": 8192,
+     "total": 0.6490478515625,
+     "conditional": 0.6490478515625
+    },
+    "balanced": {
+     "present": 8192,
+     "hits": 4086,
+     "focuses": 4167,
+     "focus_hits": 2088,
+     "search_hits": 1998,
+     "n": 8192,
+     "total": 0.498779296875,
+     "conditional": 0.498779296875
+    },
+    "cut": {
+     "present": 8192,
+     "hits": 4076,
+     "focuses": 4167,
+     "focus_hits": 2078,
+     "search_hits": 1998,
+     "n": 8192,
+     "total": 0.49755859375,
+     "conditional": 0.49755859375
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 32768,
+     "hits": 22581,
+     "focuses": 16369,
+     "focus_hits": 14408,
+     "search_hits": 8173,
+     "n": 32768,
+     "total": 0.689117431640625,
+     "conditional": 0.689117431640625
+    },
+    "positive": {
+     "present": 32768,
+     "hits": 22084,
+     "focuses": 16369,
+     "focus_hits": 13911,
+     "search_hits": 8173,
+     "n": 32768,
+     "total": 0.6739501953125,
+     "conditional": 0.6739501953125
+    },
+    "infer": {
+     "present": 32768,
+     "hits": 21570,
+     "focuses": 16369,
+     "focus_hits": 13397,
+     "search_hits": 8173,
+     "n": 32768,
+     "total": 0.65826416015625,
+     "conditional": 0.65826416015625
+    },
+    "balanced": {
+     "present": 32768,
+     "hits": 16330,
+     "focuses": 16369,
+     "focus_hits": 8157,
+     "search_hits": 8173,
+     "n": 32768,
+     "total": 0.49835205078125,
+     "conditional": 0.49835205078125
+    },
+    "cut": {
+     "present": 32768,
+     "hits": 16342,
+     "focuses": 16369,
+     "focus_hits": 8169,
+     "search_hits": 8173,
+     "n": 32768,
+     "total": 0.49871826171875,
+     "conditional": 0.49871826171875
+    }
+   }
+  },
+  "primary": {
+   "positive": {
+    "mean": 1.52587890625,
+    "sd": 0.9953763696532549,
+    "stratum_sd": [
+     0.9670533507758311,
+     1.026639403215813
+    ],
+    "se": 0.062330718366736676,
+    "decision": "better",
+    "equivalent": false,
+    "df": 253.0972972891873,
+    "t": 2.7574436381374703,
+    "low": 1.3540054634291037,
+    "high": 1.6977523490708963
+   },
+   "infer": {
+    "mean": 3.11126708984375,
+    "sd": 1.1386432918034721,
+    "stratum_sd": [
+     1.142215610920326,
+     1.1389525719501423
+    ],
+    "se": 0.07128657864483746,
+    "decision": "better",
+    "equivalent": false,
+    "df": 253.9979211732992,
+    "t": 2.757361180162089,
+    "low": 2.914704245221903,
+    "high": 3.307829934465597
+   }
+  },
+  "technical": {
+   "flow": {
+    "max_error": 1.1310939164455025e-16,
+    "min_free": 0.9999249615960274,
+    "min_gap": 2.6845773990379495e-11,
+    "ties": 779
+   },
+   "balanced": {
+    "max_error": 1.194790794079026e-16,
+    "min_free": 0.9999414610628694,
+    "min_gap": 8.471253135025749e-12,
+    "ties": 734
+   },
+   "cut": {
+    "max_error": 1.1102230246251565e-16,
+    "min_free": 0.9999262790697292,
+    "min_gap": 4.3590356251405576e-12,
+    "ties": 779
+   }
+  }
+ },
+ {
+  "both": {
+   "early": {
+    "flow": {
+     "present": 12310,
+     "hits": 8094,
+     "focuses": 8324,
+     "focus_hits": 5000,
+     "search_hits": 3094,
+     "n": 16384,
+     "total": 0.4940185546875,
+     "conditional": 0.6575142160844841
+    },
+    "positive": {
+     "present": 12310,
+     "hits": 7993,
+     "focuses": 8324,
+     "focus_hits": 4899,
+     "search_hits": 3094,
+     "n": 16384,
+     "total": 0.48785400390625,
+     "conditional": 0.6493095044679122
+    },
+    "infer": {
+     "present": 12310,
+     "hits": 7993,
+     "focuses": 8324,
+     "focus_hits": 4899,
+     "search_hits": 3094,
+     "n": 16384,
+     "total": 0.48785400390625,
+     "conditional": 0.6493095044679122
+    },
+    "balanced": {
+     "present": 12310,
+     "hits": 6251,
+     "focuses": 8324,
+     "focus_hits": 3157,
+     "search_hits": 3094,
+     "n": 16384,
+     "total": 0.38153076171875,
+     "conditional": 0.5077985377741674
+    },
+    "cut": {
+     "present": 12310,
+     "hits": 6163,
+     "focuses": 8324,
+     "focus_hits": 3069,
+     "search_hits": 3094,
+     "n": 16384,
+     "total": 0.37615966796875,
+     "conditional": 0.5006498781478472
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 49215,
+     "hits": 33431,
+     "focuses": 32773,
+     "focus_hits": 21176,
+     "search_hits": 12255,
+     "n": 65536,
+     "total": 0.5101165771484375,
+     "conditional": 0.67928477090318
+    },
+    "positive": {
+     "present": 49215,
+     "hits": 32952,
+     "focuses": 32773,
+     "focus_hits": 20697,
+     "search_hits": 12255,
+     "n": 65536,
+     "total": 0.5028076171875,
+     "conditional": 0.6695519658640658
+    },
+    "infer": {
+     "present": 49215,
+     "hits": 32952,
+     "focuses": 32773,
+     "focus_hits": 20697,
+     "search_hits": 12255,
+     "n": 65536,
+     "total": 0.5028076171875,
+     "conditional": 0.6695519658640658
+    },
+    "balanced": {
+     "present": 49215,
+     "hits": 24424,
+     "focuses": 32773,
+     "focus_hits": 12169,
+     "search_hits": 12255,
+     "n": 65536,
+     "total": 0.3726806640625,
+     "conditional": 0.4962714619526567
+    },
+    "cut": {
+     "present": 49215,
+     "hits": 24576,
+     "focuses": 32773,
+     "focus_hits": 12321,
+     "search_hits": 12255,
+     "n": 65536,
+     "total": 0.375,
+     "conditional": 0.49935995123437976
+    }
+   }
+  },
+  "direct": {
+   "early": {
+    "flow": {
+     "present": 6209,
+     "hits": 4114,
+     "focuses": 4160,
+     "focus_hits": 2538,
+     "search_hits": 1576,
+     "n": 8192,
+     "total": 0.502197265625,
+     "conditional": 0.6625865678853278
+    },
+    "positive": {
+     "present": 6209,
+     "hits": 4059,
+     "focuses": 4160,
+     "focus_hits": 2483,
+     "search_hits": 1576,
+     "n": 8192,
+     "total": 0.4954833984375,
+     "conditional": 0.6537284586889999
+    },
+    "infer": {
+     "present": 6209,
+     "hits": 4059,
+     "focuses": 4160,
+     "focus_hits": 2483,
+     "search_hits": 1576,
+     "n": 8192,
+     "total": 0.4954833984375,
+     "conditional": 0.6537284586889999
+    },
+    "balanced": {
+     "present": 6209,
+     "hits": 3181,
+     "focuses": 4160,
+     "focus_hits": 1605,
+     "search_hits": 1576,
+     "n": 8192,
+     "total": 0.3883056640625,
+     "conditional": 0.512320824609438
+    },
+    "cut": {
+     "present": 6209,
+     "hits": 3133,
+     "focuses": 4160,
+     "focus_hits": 1557,
+     "search_hits": 1576,
+     "n": 8192,
+     "total": 0.3824462890625,
+     "conditional": 0.5045901111290063
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 24572,
+     "hits": 16648,
+     "focuses": 16388,
+     "focus_hits": 10557,
+     "search_hits": 6091,
+     "n": 32768,
+     "total": 0.508056640625,
+     "conditional": 0.677519127462152
+    },
+    "positive": {
+     "present": 24572,
+     "hits": 16417,
+     "focuses": 16388,
+     "focus_hits": 10326,
+     "search_hits": 6091,
+     "n": 32768,
+     "total": 0.501007080078125,
+     "conditional": 0.6681181832980628
+    },
+    "infer": {
+     "present": 24572,
+     "hits": 16417,
+     "focuses": 16388,
+     "focus_hits": 10326,
+     "search_hits": 6091,
+     "n": 32768,
+     "total": 0.501007080078125,
+     "conditional": 0.6681181832980628
+    },
+    "balanced": {
+     "present": 24572,
+     "hits": 12146,
+     "focuses": 16388,
+     "focus_hits": 6055,
+     "search_hits": 6091,
+     "n": 32768,
+     "total": 0.37066650390625,
+     "conditional": 0.49430245808237017
+    },
+    "cut": {
+     "present": 24572,
+     "hits": 12272,
+     "focuses": 16388,
+     "focus_hits": 6181,
+     "search_hits": 6091,
+     "n": 32768,
+     "total": 0.37451171875,
+     "conditional": 0.499430245808237
+    }
+   }
+  },
+  "mirror": {
+   "early": {
+    "flow": {
+     "present": 6101,
+     "hits": 3980,
+     "focuses": 4164,
+     "focus_hits": 2462,
+     "search_hits": 1518,
+     "n": 8192,
+     "total": 0.48583984375,
+     "conditional": 0.6523520734305851
+    },
+    "positive": {
+     "present": 6101,
+     "hits": 3934,
+     "focuses": 4164,
+     "focus_hits": 2416,
+     "search_hits": 1518,
+     "n": 8192,
+     "total": 0.480224609375,
+     "conditional": 0.6448123258482216
+    },
+    "infer": {
+     "present": 6101,
+     "hits": 3934,
+     "focuses": 4164,
+     "focus_hits": 2416,
+     "search_hits": 1518,
+     "n": 8192,
+     "total": 0.480224609375,
+     "conditional": 0.6448123258482216
+    },
+    "balanced": {
+     "present": 6101,
+     "hits": 3070,
+     "focuses": 4164,
+     "focus_hits": 1552,
+     "search_hits": 1518,
+     "n": 8192,
+     "total": 0.374755859375,
+     "conditional": 0.5031961973446976
+    },
+    "cut": {
+     "present": 6101,
+     "hits": 3030,
+     "focuses": 4164,
+     "focus_hits": 1512,
+     "search_hits": 1518,
+     "n": 8192,
+     "total": 0.369873046875,
+     "conditional": 0.49663989509916406
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 24643,
+     "hits": 16783,
+     "focuses": 16385,
+     "focus_hits": 10619,
+     "search_hits": 6164,
+     "n": 32768,
+     "total": 0.512176513671875,
+     "conditional": 0.6810453272734651
+    },
+    "positive": {
+     "present": 24643,
+     "hits": 16535,
+     "focuses": 16385,
+     "focus_hits": 10371,
+     "search_hits": 6164,
+     "n": 32768,
+     "total": 0.504608154296875,
+     "conditional": 0.6709816174978696
+    },
+    "infer": {
+     "present": 24643,
+     "hits": 16535,
+     "focuses": 16385,
+     "focus_hits": 10371,
+     "search_hits": 6164,
+     "n": 32768,
+     "total": 0.504608154296875,
+     "conditional": 0.6709816174978696
+    },
+    "balanced": {
+     "present": 24643,
+     "hits": 12278,
+     "focuses": 16385,
+     "focus_hits": 6114,
+     "search_hits": 6164,
+     "n": 32768,
+     "total": 0.37469482421875,
+     "conditional": 0.4982347928417806
+    },
+    "cut": {
+     "present": 24643,
+     "hits": 12304,
+     "focuses": 16385,
+     "focus_hits": 6140,
+     "search_hits": 6164,
+     "n": 32768,
+     "total": 0.37548828125,
+     "conditional": 0.4992898591892221
+    }
+   }
+  },
+  "primary": {
+   "positive": {
+    "mean": 0.73089599609375,
+    "sd": 0.8808813570410235,
+    "stratum_sd": [
+     0.8700993358403306,
+     0.8941949320277289
+    ],
+    "se": 0.05513933753976324,
+    "decision": "better",
+    "equivalent": false,
+    "df": 253.81070408823155,
+    "t": 2.757378272550927,
+    "low": 0.5788559847987551,
+    "high": 0.8829360073887449
+   },
+   "infer": {
+    "mean": 0.73089599609375,
+    "sd": 0.8808813570410235,
+    "stratum_sd": [
+     0.8700993358403306,
+     0.8941949320277289
+    ],
+    "se": 0.05513933753976324,
+    "decision": "better",
+    "equivalent": false,
+    "df": 253.81070408823155,
+    "t": 2.757378272550927,
+    "low": 0.5788559847987551,
+    "high": 0.8829360073887449
+   }
+  },
+  "technical": {
+   "flow": {
+    "max_error": 1.249000902703301e-16,
+    "min_free": 0.9999338050174578,
+    "min_gap": 1.9734919230134318e-13,
+    "ties": 906
+   },
+   "balanced": {
+    "max_error": 1.1102230246251565e-16,
+    "min_free": 0.9999443527547015,
+    "min_gap": 1.1900085397845313e-12,
+    "ties": 822
+   },
+   "cut": {
+    "max_error": 1.1102230246251565e-16,
+    "min_free": 0.9999374883497147,
+    "min_gap": 7.386859731967278e-16,
+    "ties": 906
+   }
+  }
+ },
+ {
+  "both": {
+   "early": {
+    "flow": {
+     "present": 2048,
+     "hits": 1035,
+     "focuses": 1039,
+     "focus_hits": 527,
+     "search_hits": 508,
+     "n": 2048,
+     "total": 0.50537109375,
+     "conditional": 0.50537109375
+    },
+    "positive": {
+     "present": 2048,
+     "hits": 1052,
+     "focuses": 1039,
+     "focus_hits": 544,
+     "search_hits": 508,
+     "n": 2048,
+     "total": 0.513671875,
+     "conditional": 0.513671875
+    },
+    "infer": {
+     "present": 2048,
+     "hits": 1024,
+     "focuses": 1039,
+     "focus_hits": 516,
+     "search_hits": 508,
+     "n": 2048,
+     "total": 0.5,
+     "conditional": 0.5
+    },
+    "balanced": {
+     "present": 2048,
+     "hits": 1013,
+     "focuses": 1039,
+     "focus_hits": 505,
+     "search_hits": 508,
+     "n": 2048,
+     "total": 0.49462890625,
+     "conditional": 0.49462890625
+    },
+    "cut": {
+     "present": 2048,
+     "hits": 1040,
+     "focuses": 1039,
+     "focus_hits": 532,
+     "search_hits": 508,
+     "n": 2048,
+     "total": 0.5078125,
+     "conditional": 0.5078125
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 8192,
+     "hits": 4033,
+     "focuses": 4095,
+     "focus_hits": 2011,
+     "search_hits": 2022,
+     "n": 8192,
+     "total": 0.4923095703125,
+     "conditional": 0.4923095703125
+    },
+    "positive": {
+     "present": 8192,
+     "hits": 4070,
+     "focuses": 4095,
+     "focus_hits": 2048,
+     "search_hits": 2022,
+     "n": 8192,
+     "total": 0.496826171875,
+     "conditional": 0.496826171875
+    },
+    "infer": {
+     "present": 8192,
+     "hits": 4012,
+     "focuses": 4095,
+     "focus_hits": 1990,
+     "search_hits": 2022,
+     "n": 8192,
+     "total": 0.48974609375,
+     "conditional": 0.48974609375
+    },
+    "balanced": {
+     "present": 8192,
+     "hits": 4023,
+     "focuses": 4095,
+     "focus_hits": 2001,
+     "search_hits": 2022,
+     "n": 8192,
+     "total": 0.4910888671875,
+     "conditional": 0.4910888671875
+    },
+    "cut": {
+     "present": 8192,
+     "hits": 4064,
+     "focuses": 4095,
+     "focus_hits": 2042,
+     "search_hits": 2022,
+     "n": 8192,
+     "total": 0.49609375,
+     "conditional": 0.49609375
+    }
+   }
+  },
+  "direct": {
+   "early": {
+    "flow": {
+     "present": 1024,
+     "hits": 522,
+     "focuses": 520,
+     "focus_hits": 273,
+     "search_hits": 249,
+     "n": 1024,
+     "total": 0.509765625,
+     "conditional": 0.509765625
+    },
+    "positive": {
+     "present": 1024,
+     "hits": 533,
+     "focuses": 520,
+     "focus_hits": 284,
+     "search_hits": 249,
+     "n": 1024,
+     "total": 0.5205078125,
+     "conditional": 0.5205078125
+    },
+    "infer": {
+     "present": 1024,
+     "hits": 506,
+     "focuses": 520,
+     "focus_hits": 257,
+     "search_hits": 249,
+     "n": 1024,
+     "total": 0.494140625,
+     "conditional": 0.494140625
+    },
+    "balanced": {
+     "present": 1024,
+     "hits": 496,
+     "focuses": 520,
+     "focus_hits": 247,
+     "search_hits": 249,
+     "n": 1024,
+     "total": 0.484375,
+     "conditional": 0.484375
+    },
+    "cut": {
+     "present": 1024,
+     "hits": 510,
+     "focuses": 520,
+     "focus_hits": 261,
+     "search_hits": 249,
+     "n": 1024,
+     "total": 0.498046875,
+     "conditional": 0.498046875
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 4096,
+     "hits": 2030,
+     "focuses": 2045,
+     "focus_hits": 991,
+     "search_hits": 1039,
+     "n": 4096,
+     "total": 0.49560546875,
+     "conditional": 0.49560546875
+    },
+    "positive": {
+     "present": 4096,
+     "hits": 2043,
+     "focuses": 2045,
+     "focus_hits": 1004,
+     "search_hits": 1039,
+     "n": 4096,
+     "total": 0.498779296875,
+     "conditional": 0.498779296875
+    },
+    "infer": {
+     "present": 4096,
+     "hits": 2044,
+     "focuses": 2045,
+     "focus_hits": 1005,
+     "search_hits": 1039,
+     "n": 4096,
+     "total": 0.4990234375,
+     "conditional": 0.4990234375
+    },
+    "balanced": {
+     "present": 4096,
+     "hits": 2086,
+     "focuses": 2045,
+     "focus_hits": 1047,
+     "search_hits": 1039,
+     "n": 4096,
+     "total": 0.50927734375,
+     "conditional": 0.50927734375
+    },
+    "cut": {
+     "present": 4096,
+     "hits": 2044,
+     "focuses": 2045,
+     "focus_hits": 1005,
+     "search_hits": 1039,
+     "n": 4096,
+     "total": 0.4990234375,
+     "conditional": 0.4990234375
+    }
+   }
+  },
+  "mirror": {
+   "early": {
+    "flow": {
+     "present": 1024,
+     "hits": 513,
+     "focuses": 519,
+     "focus_hits": 254,
+     "search_hits": 259,
+     "n": 1024,
+     "total": 0.5009765625,
+     "conditional": 0.5009765625
+    },
+    "positive": {
+     "present": 1024,
+     "hits": 519,
+     "focuses": 519,
+     "focus_hits": 260,
+     "search_hits": 259,
+     "n": 1024,
+     "total": 0.5068359375,
+     "conditional": 0.5068359375
+    },
+    "infer": {
+     "present": 1024,
+     "hits": 518,
+     "focuses": 519,
+     "focus_hits": 259,
+     "search_hits": 259,
+     "n": 1024,
+     "total": 0.505859375,
+     "conditional": 0.505859375
+    },
+    "balanced": {
+     "present": 1024,
+     "hits": 517,
+     "focuses": 519,
+     "focus_hits": 258,
+     "search_hits": 259,
+     "n": 1024,
+     "total": 0.5048828125,
+     "conditional": 0.5048828125
+    },
+    "cut": {
+     "present": 1024,
+     "hits": 530,
+     "focuses": 519,
+     "focus_hits": 271,
+     "search_hits": 259,
+     "n": 1024,
+     "total": 0.517578125,
+     "conditional": 0.517578125
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 4096,
+     "hits": 2003,
+     "focuses": 2050,
+     "focus_hits": 1020,
+     "search_hits": 983,
+     "n": 4096,
+     "total": 0.489013671875,
+     "conditional": 0.489013671875
+    },
+    "positive": {
+     "present": 4096,
+     "hits": 2027,
+     "focuses": 2050,
+     "focus_hits": 1044,
+     "search_hits": 983,
+     "n": 4096,
+     "total": 0.494873046875,
+     "conditional": 0.494873046875
+    },
+    "infer": {
+     "present": 4096,
+     "hits": 1968,
+     "focuses": 2050,
+     "focus_hits": 985,
+     "search_hits": 983,
+     "n": 4096,
+     "total": 0.48046875,
+     "conditional": 0.48046875
+    },
+    "balanced": {
+     "present": 4096,
+     "hits": 1937,
+     "focuses": 2050,
+     "focus_hits": 954,
+     "search_hits": 983,
+     "n": 4096,
+     "total": 0.472900390625,
+     "conditional": 0.472900390625
+    },
+    "cut": {
+     "present": 4096,
+     "hits": 2020,
+     "focuses": 2050,
+     "focus_hits": 1037,
+     "search_hits": 983,
+     "n": 4096,
+     "total": 0.4931640625,
+     "conditional": 0.4931640625
+    }
+   }
+  },
+  "technical": {
+   "flow": {
+    "max_error": 1.0760706561918632e-16,
+    "min_free": 0.9999304213603405,
+    "min_gap": 1.4151001162280545e-11,
+    "ties": 83
+   },
+   "balanced": {
+    "max_error": 1.1102230246251565e-16,
+    "min_free": 0.9999322240654683,
+    "min_gap": 3.293329415994043e-11,
+    "ties": 90
+   },
+   "cut": {
+    "max_error": 1.0012607062903633e-16,
+    "min_free": 0.9999301073007586,
+    "min_gap": 3.821216503299912e-11,
+    "ties": 83
+   }
+  }
+ },
+ {
+  "both": {
+   "early": {
+    "flow": {
+     "present": 2048,
+     "hits": 1483,
+     "focuses": 1040,
+     "focus_hits": 976,
+     "search_hits": 507,
+     "n": 2048,
+     "total": 0.72412109375,
+     "conditional": 0.72412109375
+    },
+    "positive": {
+     "present": 2048,
+     "hits": 1483,
+     "focuses": 1040,
+     "focus_hits": 976,
+     "search_hits": 507,
+     "n": 2048,
+     "total": 0.72412109375,
+     "conditional": 0.72412109375
+    },
+    "infer": {
+     "present": 2048,
+     "hits": 1515,
+     "focuses": 1040,
+     "focus_hits": 1008,
+     "search_hits": 507,
+     "n": 2048,
+     "total": 0.73974609375,
+     "conditional": 0.73974609375
+    },
+    "balanced": {
+     "present": 2048,
+     "hits": 1024,
+     "focuses": 1040,
+     "focus_hits": 517,
+     "search_hits": 507,
+     "n": 2048,
+     "total": 0.5,
+     "conditional": 0.5
+    },
+    "cut": {
+     "present": 2048,
+     "hits": 1023,
+     "focuses": 1040,
+     "focus_hits": 516,
+     "search_hits": 507,
+     "n": 2048,
+     "total": 0.49951171875,
+     "conditional": 0.49951171875
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 8192,
+     "hits": 6139,
+     "focuses": 4094,
+     "focus_hits": 4094,
+     "search_hits": 2045,
+     "n": 8192,
+     "total": 0.7493896484375,
+     "conditional": 0.7493896484375
+    },
+    "positive": {
+     "present": 8192,
+     "hits": 6139,
+     "focuses": 4094,
+     "focus_hits": 4094,
+     "search_hits": 2045,
+     "n": 8192,
+     "total": 0.7493896484375,
+     "conditional": 0.7493896484375
+    },
+    "infer": {
+     "present": 8192,
+     "hits": 6139,
+     "focuses": 4094,
+     "focus_hits": 4094,
+     "search_hits": 2045,
+     "n": 8192,
+     "total": 0.7493896484375,
+     "conditional": 0.7493896484375
+    },
+    "balanced": {
+     "present": 8192,
+     "hits": 4096,
+     "focuses": 4094,
+     "focus_hits": 2051,
+     "search_hits": 2045,
+     "n": 8192,
+     "total": 0.5,
+     "conditional": 0.5
+    },
+    "cut": {
+     "present": 8192,
+     "hits": 4097,
+     "focuses": 4094,
+     "focus_hits": 2052,
+     "search_hits": 2045,
+     "n": 8192,
+     "total": 0.5001220703125,
+     "conditional": 0.5001220703125
+    }
+   }
+  },
+  "direct": {
+   "early": {
+    "flow": {
+     "present": 1024,
+     "hits": 740,
+     "focuses": 520,
+     "focus_hits": 488,
+     "search_hits": 252,
+     "n": 1024,
+     "total": 0.72265625,
+     "conditional": 0.72265625
+    },
+    "positive": {
+     "present": 1024,
+     "hits": 740,
+     "focuses": 520,
+     "focus_hits": 488,
+     "search_hits": 252,
+     "n": 1024,
+     "total": 0.72265625,
+     "conditional": 0.72265625
+    },
+    "infer": {
+     "present": 1024,
+     "hits": 756,
+     "focuses": 520,
+     "focus_hits": 504,
+     "search_hits": 252,
+     "n": 1024,
+     "total": 0.73828125,
+     "conditional": 0.73828125
+    },
+    "balanced": {
+     "present": 1024,
+     "hits": 512,
+     "focuses": 520,
+     "focus_hits": 260,
+     "search_hits": 252,
+     "n": 1024,
+     "total": 0.5,
+     "conditional": 0.5
+    },
+    "cut": {
+     "present": 1024,
+     "hits": 505,
+     "focuses": 520,
+     "focus_hits": 253,
+     "search_hits": 252,
+     "n": 1024,
+     "total": 0.4931640625,
+     "conditional": 0.4931640625
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 4096,
+     "hits": 3072,
+     "focuses": 2048,
+     "focus_hits": 2048,
+     "search_hits": 1024,
+     "n": 4096,
+     "total": 0.75,
+     "conditional": 0.75
+    },
+    "positive": {
+     "present": 4096,
+     "hits": 3072,
+     "focuses": 2048,
+     "focus_hits": 2048,
+     "search_hits": 1024,
+     "n": 4096,
+     "total": 0.75,
+     "conditional": 0.75
+    },
+    "infer": {
+     "present": 4096,
+     "hits": 3072,
+     "focuses": 2048,
+     "focus_hits": 2048,
+     "search_hits": 1024,
+     "n": 4096,
+     "total": 0.75,
+     "conditional": 0.75
+    },
+    "balanced": {
+     "present": 4096,
+     "hits": 2048,
+     "focuses": 2048,
+     "focus_hits": 1024,
+     "search_hits": 1024,
+     "n": 4096,
+     "total": 0.5,
+     "conditional": 0.5
+    },
+    "cut": {
+     "present": 4096,
+     "hits": 2052,
+     "focuses": 2048,
+     "focus_hits": 1028,
+     "search_hits": 1024,
+     "n": 4096,
+     "total": 0.5009765625,
+     "conditional": 0.5009765625
+    }
+   }
+  },
+  "mirror": {
+   "early": {
+    "flow": {
+     "present": 1024,
+     "hits": 743,
+     "focuses": 520,
+     "focus_hits": 488,
+     "search_hits": 255,
+     "n": 1024,
+     "total": 0.7255859375,
+     "conditional": 0.7255859375
+    },
+    "positive": {
+     "present": 1024,
+     "hits": 743,
+     "focuses": 520,
+     "focus_hits": 488,
+     "search_hits": 255,
+     "n": 1024,
+     "total": 0.7255859375,
+     "conditional": 0.7255859375
+    },
+    "infer": {
+     "present": 1024,
+     "hits": 759,
+     "focuses": 520,
+     "focus_hits": 504,
+     "search_hits": 255,
+     "n": 1024,
+     "total": 0.7412109375,
+     "conditional": 0.7412109375
+    },
+    "balanced": {
+     "present": 1024,
+     "hits": 512,
+     "focuses": 520,
+     "focus_hits": 257,
+     "search_hits": 255,
+     "n": 1024,
+     "total": 0.5,
+     "conditional": 0.5
+    },
+    "cut": {
+     "present": 1024,
+     "hits": 518,
+     "focuses": 520,
+     "focus_hits": 263,
+     "search_hits": 255,
+     "n": 1024,
+     "total": 0.505859375,
+     "conditional": 0.505859375
+    }
+   },
+   "main": {
+    "flow": {
+     "present": 4096,
+     "hits": 3067,
+     "focuses": 2046,
+     "focus_hits": 2046,
+     "search_hits": 1021,
+     "n": 4096,
+     "total": 0.748779296875,
+     "conditional": 0.748779296875
+    },
+    "positive": {
+     "present": 4096,
+     "hits": 3067,
+     "focuses": 2046,
+     "focus_hits": 2046,
+     "search_hits": 1021,
+     "n": 4096,
+     "total": 0.748779296875,
+     "conditional": 0.748779296875
+    },
+    "infer": {
+     "present": 4096,
+     "hits": 3067,
+     "focuses": 2046,
+     "focus_hits": 2046,
+     "search_hits": 1021,
+     "n": 4096,
+     "total": 0.748779296875,
+     "conditional": 0.748779296875
+    },
+    "balanced": {
+     "present": 4096,
+     "hits": 2048,
+     "focuses": 2046,
+     "focus_hits": 1027,
+     "search_hits": 1021,
+     "n": 4096,
+     "total": 0.5,
+     "conditional": 0.5
+    },
+    "cut": {
+     "present": 4096,
+     "hits": 2045,
+     "focuses": 2046,
+     "focus_hits": 1024,
+     "search_hits": 1021,
+     "n": 4096,
+     "total": 0.499267578125,
+     "conditional": 0.499267578125
+    }
+   }
+  },
+  "technical": {
+   "flow": {
+    "max_error": 1.1497964039208775e-16,
+    "min_free": 0.9999355022429444,
+    "min_gap": 7.05990589852312e-09,
+    "ties": 96
+   },
+   "balanced": {
+    "max_error": 1.0619760279495516e-16,
+    "min_free": 0.9999550576463186,
+    "min_gap": 2.4398028457172267e-09,
+    "ties": 96
+   },
+   "cut": {
+    "max_error": 1.0625181290357943e-16,
+    "min_free": 0.9999355022446916,
+    "min_gap": 1.520852133461946e-09,
+    "ties": 96
+   }
+  }
+ }
+]

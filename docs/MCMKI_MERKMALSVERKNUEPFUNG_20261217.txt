@@ -1,0 +1,92 @@
+Merkmalsverknüpfung und unvollständige Wahrnehmung · 17.12.2026
+
+Nutzerentscheidung und Start
+Der Nutzer hat diesen nächsten Schritt gewählt und startet den Workflow
+selbst. Bis zu 30 neue Arbeitsrunden ab diesem Start. Die technische
+Grenze zählt Zustellungen. Keine automatische Folgeserie. Die Projektleitung
+nutzt die verfügbaren Runden, solange sie eine konkrete Entscheidung
+voranbringen. Ein aussichtsreicher Befund rechtfertigt eine Vertiefung
+innerhalb des Rahmens, auch wenn ein erstes Teilziel schon erreicht ist.
+Effizienz und kritische Gegenprüfung gehören zu jeder Richtungsentscheidung.
+
+Ausgangslage
+Der mechanische Abschnitt ist nach 27 von 30 Runden abgeschlossen.
+Ein fortlaufendes synthetisches Vierknotenfeld hat aus eigenen Messungen
+gelernt, an welchem Ort es Details aufnehmen soll. Die Suchphasen sind
+vorgegeben. Die Bindungsbildung nutzt den Betrag des Detailkontrasts.
+Die Ortswahl allein belegt daher keine Erwartung über den fehlenden Inhalt.
+Bei stabiler Zuordnung half ältere Erfahrung. Häufige Wechsel brachten
+Anpassungsverluste. Z verbesserte die Basis bei Wechseln, kann aber eine
+richtige Bindung nach einem Ausfall schwächen. Z bleibt Forschungsoption.
+G wird nicht übernommen. Technische Kostengleichheit ist offen.
+
+Originalbelege relativ zu diesem Verzeichnis
+MCMKI_ZIELBILD_UND_FORTSETZUNG_20261029.txt, Abschnitte E und F
+MCMKI_MECHANISCHER_NACHWEIS_20261217.txt, main17/README.txt,
+cost20/README.txt, switch21/README.txt, shift22/README.txt,
+turn25/README.txt, time26/README.txt und cause27/README.txt.
+Im Quellcode besonders ../mcm_field_organism/research_detail_loop.py,
+research_shared19.py und research_turn24.py prüfen. Frühere Versuche
+bleiben verbraucht. Übertragbarkeit jeder Teilfunktion gesondert belegen.
+
+Leitfrage
+Kann dasselbe fortlaufende Feld aus selbst gemessenen Zusammenhängen
+bei einem Teilhinweis vor der nächsten Messung einen fehlenden Bestandteil
+erwarten und diese Erwartung durch spätere Beobachtung korrigieren?
+Verbessert das bei gleicher Aufnahme tatsächlich die Wahrnehmung?
+
+Erster prüfbarer Schritt nach manuellem Start
+Die folgende Operationalisierung ist ein Vorschlag der Projektleitung.
+Zuerst den Informationsweg vom einzelnen Rezeptorwert bis zur nächsten
+Entscheidung prüfen. Wo gehen Vorzeichen, Position oder Merkmalsunterschiede
+durch Summierung oder Betragsbildung verloren? Einen minimalen Gegenvergleich
+mit gleichem Ort, gleichen Häufigkeiten und vertauschter Verknüpfung festlegen.
+Beispiel mit einem sichtbaren und einem zunächst verdeckten Merkmal am
+selben Zielort. In einer Geschichte haben beide dasselbe Vorzeichen, in
+der anderen entgegengesetzte Vorzeichen. Beide Einzelwerte sind jeweils
+gleich häufig. Bei identischem sichtbarem Teil müsste sich die Erwartung
+nach der jeweiligen eigenen Erfahrung umkehren. Die Reihenfolge darf die
+Lösung nicht verraten. Vor der ersten Umsetzung prüfen, ob der vorhandene
+Zustand diese Geschichten schon unterscheiden kann. Falls Information
+verloren geht, die kleinste lokal begründete Alternative herleiten.
+
+Nachweis und Gegenproben
+1. Erwartung vor Freigabe des fehlenden Wertes verbindlich protokollieren.
+   Nur gemessene Eingänge dürfen das Feld erreichen. Verdecktes, gültige
+   Null und vollständiger Ausfall bleiben getrennt. Bei identischem
+   Vorzustand darf ein geänderter verdeckter Wert vor dem Abruf nichts
+   verändern. Eigene Erwartungen dürfen sich nicht selbst bestätigen.
+2. Gleiche äußere Folgen, Messbudgets und eigene Messgeschichten je Arm.
+   Ortswahl, bloße Häufigkeit, letzte Beobachtung, Restaktivierung und
+   festes Umschalten als Erklärungen kontrollieren. Die gelernte Wirkung
+   gezielt unterbrechen. Bei unabhängigen Merkmalen, mehrdeutigen Teilen
+   und unbekannten Kombinationen auch falsche Sicherheit und Enthaltung
+   erfassen. Verdeckte Testwerte nur außerhalb des Feldes auswerten.
+3. Bei tragfähigem Befund mehrere überlappende Merkmale, unterschiedliche
+   fehlende Teile, neue Kombinationen und echte Zuordnungsänderungen
+   prüfen. Unveränderte Beziehungen, Ausnahmen und Wiedererwerb getrennt
+   bewerten. Beobachtete Merkmale und vorhergesagte Inhalte unterscheidbar
+   halten. Erfolg bei einem binären Merkmal ist ein Teilnachweis.
+4. Inhaltsvorhersage und praktischen Nutzen getrennt messen. Prüfen, ob
+   die Erwartung die nächste Auswahl verbessert und mehr echte Details
+   erschließt. Gleiche Anzahl äußerer Messungen, interne Rechenzeit,
+   Speicher und zusätzliche Zustände getrennt bilanzieren. Frühere
+   Erfolgsquoten und Kosten gelten nur für die damaligen Verfahren.
+
+Arbeitsweise und Entscheidungen
+Jeweils einen begrenzten Auftrag über das Workflow-Routing erteilen.
+Vor jedem Versuch Hypothese, aussagekräftige Gegenprobe, Messgröße,
+Präzision, Ressourcen, Erfolg und Abbruch festlegen. Explorative Befunde
+von unabhängigen Bestätigungen trennen. Keine Auswahl nach Testresultat.
+Die unabhängige Prüfung nach jeweils drei Ergebnissen bleibt bestehen.
+Bei einem möglichen Durchbruch zuerst die stärkste einfache Gegenerklärung
+prüfen. Bleibt der Effekt bestehen, verbleibende Runden gezielt für
+Übertragung und unabhängige Bestätigung einsetzen. Bei einer Sackgasse
+Ursache sichern und begründet den Weg wechseln. Keine Varianten ohne
+neue Hypothese, keine Füllaufträge. Bei geklärter Frage, fehlendem
+tragfähigem Anschluss oder spätestens an der Laufgrenze Nutzen, Grenzen,
+Aufwand und Empfehlung bilanzieren und menschliche Rückmeldung abwarten.
+
+Die bestehenden Freigabe-, Datenschutz- und Ressourcenregeln gelten.
+Keine pauschale Versuchsfreigabe, keine Live-Sensorik, keine automatische
+Architekturübernahme. Diese Notiz startet keinen Lauf.

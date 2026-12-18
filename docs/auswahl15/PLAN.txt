@@ -1,0 +1,13 @@
+DEC-AUSWAHL-15-EINMAL | 505e839f-7656-42bd-bcf9-463fa3c40dec
+Buchung und Stopps gemäß ../AUSWAHL15_ENTSCHEIDUNG.txt.
+Regel 13 gegen S,D. Bis 5 gleiche Messungen. Nach 4 D=4 bzw. 15
+in Sechzehnteln. Bei 6 Ort 3 bzw. 1, bei 16 Ort 1 bzw. 3.
+Robust über 1e-12, Zulassung eins, positive Gradienten, Spreizung
+unter 0,01 und |H|>0,039 an den Trennstellen. 11 bzw. 13 von 17,
+mit Fundangebot 14 je ein Treffer mehr. Kopien nur drei Kontakte.
+40 Kontakte, 120 Integrationen, 4+2. 25 s intern, 30 s ab Start,
+256 MiB Spitze, 1 MiB inkl. 256 KiB Reserve. Seriell. Kontrolle je
+Integration und Zweig bis Abschluss, Zwischenräume und Auslauf unsicher.
+Abbruch bei Leck, Zusatzmessung, Update-, Kopie-, Vertrags-, Integritäts-
+oder Grenzfehler, negativer Ressource, nicht endlichen Werten oder
+Bilanzrest über 1e-12. Keine Wiederholung.

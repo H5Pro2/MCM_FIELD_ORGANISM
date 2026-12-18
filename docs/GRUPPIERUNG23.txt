@@ -1,0 +1,181 @@
+DEC-GRUPPIERUNG-23 | 245171e8-cd38-44be-a15a-a5ed2390618d
+Analytische Konstruktion, keine Feldmessung.
+
+1. Welche Verbindung fehlt?
+In 13 waren Koordinaten vorgegeben, in 14 und gruppierung15/README
+auch Trefferregeln für ältere A. In 19 und gruppierung22/README
+war der B-Übergang U schon ausgewählt. Die 20 Inhaltsbits aus 22
+halten bei B und C Rohprodukte, bei A aber ältere Verläufe und
+Inhalte. Statt der besonderen A-Rolle hier für A=XY, B=YX, C=XZ
+je zwei letzte vollständige Produkte als gleichartige lokale Spuren.
+Sechs Plätze in Reihenfolge A alt, A neu, B alt, B neu, C alt,
+C neu. Keine Übergangsprodukte speichern. T=YZ bleibt als Abruf
+und Gelegenheit zum Vergleich vorgegeben. Ohne erhaltene frühere
+Werte ist etwa A alt mal C neu bei identischem letztem A, B, C
+und entgegengesetztem alten A unbestimmbar.
+
+Ein Generatorgesetz pro Geschichte sei t=σ x_i x_j für zwei
+verschiedene Plätze, σ=±1. Alle 15 Paare und beide Polaritäten
+sind möglich. Nur zur Auswertung benannt. Die Auslese erhält
+keinen Index. Auch gleichartige Übergänge innerhalb einer Richtung
+sind darin enthalten. Das Gesetz beschreibt die Umwelt, keine
+eingespeiste Sensorfunktion. Es prüft direkt die nächste T-Adresse,
+ohne zusätzlich die Ausnahmelogik aus 22 zu verlangen.
+
+2. Strom und Zugänglichkeit
+Erwerb alle 32 Sechser x mit Produkt +, Test die 32 mit Produkt −.
+Erste fünf Zeichen lexikographisch, sechstes durch Parität. Für
+jede Teilmenge bis fünf Plätze sind alle Belegungen gleich häufig,
+weil das letzte freie Zeichen die Parität erfüllt. Negation erhält
+die Parität. Kein Testvektor oder sein Negativ kam vor.
+
+Je Zeile Quellen in Reihenfolge A alt, B alt, C alt, A neu, B neu,
+C neu. Test z.B. C alt, C neu, B alt, A alt, A neu, B neu.
+Damit ändern sich Abstände und absolute Positionen. Zusätzliche
+Leerzeiten von vier Kontakten vor wechselnden Quellen zyklisch
+über alle Welten gleich verteilen. Kein Zurücksetzen, bei T nur
+die laufenden Plätze lesen. Zeilen sind Generatorschreibweise.
+Zwei frische Werte je Rolle vor T sind eine günstige Vorgabe.
+Bei erkennbarer Quellenlücke ungültigen Platz einschieben und
+betroffenen Vergleich auslassen. Unbemerkter Verlust bleibt kritisch.
+
+Wie 20 und 22 Quellen per regulärer Suche mit erstem Zeichen
+gleich negativem Produkt und zweitem −. Erwerbs-T einmalig in
+Suchphase am Ort, erstes Zeichen f=−, zweites f t. Phasenadresse
+erreicht nur negatives zweites Zeichen. Damit werden genau die 16
+positiven Produkte als Vollpaare gemessen, die anderen bleiben
+leer. Keine Zielvorschau, kein Doppel, kein Lernen aus Null. Der
+Lerner kennt weder die Vollständigkeit des Angebots noch fehlende
+Vorzeichen. Eine Kontrollform f=+ vertauscht die sichtbare Klasse.
+Bei ungesicherter Sicht gelten die 16 nur als Soll der Konstruktion.
+Vor Testzugriff f=± getrennt aus demselben Zustand, gerader Fokus,
+d=(2−Ort) f mal Prognose, bei offenem Ergebnis Phasenersatz.
+Fokusort bleibt feldabhängig, alle Trefferzahlen bedingt auf
+richtigen Ort und planmäßig vorhandene Werte. 4+2 unverändert.
+
+Alle Welten sehen dieselben Quellen und Erstzeichen. Je Quelle
+gleiche vollständige Folge über Welten. Innerhalb der Zeile alle
+Paare von Quellenzeichen gleich verteilt. Auch letztes Quellenzeichen
+und T-Produkt sind unabhängig, weil kein Einzelplatz das Paar
+bestimmt. Für die Grenze T zur nächsten Zeile unmittelbar nach
+jedem T ein gleiches zusätzliches A+ als reguläre Messung einfügen,
+das vor dem nächsten T durch zwei A verdrängt wird. Auch nach dem
+letzten Erwerbs-T. Damit gleiche Nachbarhäufigkeiten des gesamten
+Produktstroms einschließlich der sichtbaren T-Lücken als eigener
+Kategorie. Dies behauptet keine Gleichheit aller längeren Muster
+oder der separat herausgefilterten T-Folge. Der Zusatz ist eine
+sichtbare zeitliche Regelmäßigkeit, liefert keinen Weltunterschied.
+Erstzeichen der Quellen erlauben Rekonstruktion derselben sechs
+Werte bei Kenntnis des Angebots. Die tatsächliche Auslese darf nur
+Vollpaare verwenden. Eine Notwendigkeit des zweiten Quellenzeichens
+ist hier nicht beweisbar.
+
+3. Lokale Bildung statt vorvergebener Paarregister
+Bei jedem vollständigen T je Platz dessen aktuelles Zeichen an
+eine kurze Bitfolge anhängen. Vergleich mit der gleichzeitig
+gespeicherten Folge der T-Produkte. Für jeden Platz dessen Folge
+zeichenweise mit der T-Folge multiplizieren und in einem Verzeichnis
+der tatsächlich vorhandenen anderen Spuren nach Gleichheit oder
+vollständigem Gegensatz suchen. Selbstbezug ausschließen. Nur bei
+genau einem ungeordneten Paar samt eindeutiger Polarität eine
+Verbindung mit beiden lokalen Platzadressen und Vorzeichen anlegen.
+Vorher offen. Bei jedem weiteren Vollbeleg erneut prüfen. Ein
+früher Einzelrest bleibt bei fehlerfreien Daten konsistent, weil
+die richtige Verbindung nie verschwindet. Keine vorab angelegten
+15 Paargewichte, kein festes B und kein externes Erwerbsende für
+die Entstehung. Hier genügt bei einseitiger Sicht sogar direktes
+Gruppieren gleicher oder komplementärer Spuren. Die T-Folge ist
+dann konstant, das macht die Aufgabe einfacher.
+
+Beweis. Auf den sichtbaren Zeilen gilt x_i x_j=σ. Jede andere
+Paarfunktion ist dort achtmal positiv und achtmal negativ. Ihr
+Produkt mit dem richtigen Paar enthält zwei oder vier verschiedene
+Plätze, daher über die 32 Erwerbszeilen Summe null, ebenso ihre
+eigene Summe. Die Summe auf den 16 sichtbaren Zeilen ist die
+halbe Summe beider Terme mit Faktor σ beim zweiten. Damit genau
+eine Verbindung. Bei einseitiger Sicht braucht man mindestens
+vier Vollzeilen, um sechs Spuren modulo Negation in mindestens fünf
+Klassen mit genau einer Doppelbelegung zu trennen (2^(m−1)≥5).
+Das ist nur eine Untergrenze. Fehlen bis zu sieben der 16 vollen
+Zeilen, bleibt jede falsche Polarität widerlegt. Bei acht gezielt
+fehlenden genügt Auswahl der acht Übereinstimmungen eines falschen
+Paars für Mehrdeutigkeit. Dann können beide Regeln am selben
+Teststrom Gegenteiliges verlangen. Ohne begrenzte Gesetzesfamilie
+liefert t mal Gesamtparität alle gleichen Erwerbsdaten und sämtliche
+entgegengesetzten Testwerte.
+
+4. Wirkung und Gegenrechnungen
+Über 30 Welten mal 32 Testvektoren vor Erstzeichenspiegelung
+960 richtige Produktentscheidungen. Verbindung vor Abruf entfernen
+und Wiederbildung für diesen Zugriff sperren ergibt 960 offene,
+bei Spiegelung 960 Ersatztreffer statt 1920 festen. Nur entfernen
+und sofort aus den Spuren neu bilden wäre wirkungslos. Bei
+Vertauschung eines Endpunkts gegen einen dritten Platz 480 richtig,
+480 falsch. Vorzeichenwechsel am gespeicherten Paar kehrt alle um.
+Schon die zwei Welten A alt mal C neu und B neu mal C alt liefern
+bei gleichem Eingang in 16 von 32 Fällen gegensätzliche Antworten.
+Beispiel (−,+,+,+,+,+) ergibt − und +.
+
+Jedes einzelne Zeichen auch mit gelernter Auslese, konstantes
+letztes volles T und jeder einzelne fest benannte Übergang außerhalb
+seiner passenden Welten erzielen die Hälfte. Festes Paar mit
+gelernter Polarität erreicht höchstens 2×32+28×16=512. Mit fester
+Polarität 480. Beste Wahl nur unter den drei gleichartigen
+Übergängen mit Polarität 6×32+24×16=576. Mehrheit der drei
+Übergänge ist auf dem ungeraden Testwürfel nicht konstant, aber
+gesetzesunabhängig über beide Polaritäten ebenfalls 480. Exakte
+Sechsererinnerung auch mit Inversion bleibt ganz offen. Einfacher
+nächster Nachbar mit Wiedergabe des gemessenen T liefert immer +
+und damit 480. Phasenadresse trifft genau eine Spiegelung. Eine
+feste Zeitposition kann bei geänderter Reihenfolge zufällig die
+richtigen Werte lesen. Ein einzelnes festes Positionspaar hat
+dieselbe Obergrenze 512. Mit freier Tabelle über die komplette
+Folge der T-Lücken plus bekannter Reihenfolge kann man die Welt
+ebenfalls identifizieren. Daher zusätzlich Erwerbsreihenfolge
+umkehren und Testreihenfolge unabhängig variieren. Das beseitigt
+keine beliebige vorab informierte Gesamttabelle.
+
+Eine vorbereitete Bibliothek aller 15 Produkte mit gelerntem
+Vorzeichen und Widerspruchsprüfung erreicht ebenfalls 960.
+Gleiches gilt für eine Tabelle, die für jedes Paar auf den vollen
+Zeilen Gleichheit oder Gegensatz zählt. Das Verzeichnis erzeugt
+einen konkreten Verweis erst im Betrieb, die Familie möglicher
+binärer Vergleiche ist mathematisch bereits festgelegt. Bei sechs
+Plätzen kann jede beschränkte Zustandsänderung tabelliert werden.
+Die Verhaltensdaten allein trennen daher keine dynamische Struktur
+von einer äquivalenten vorbereiteten Auswahl. Dafür wären zusätzlich
+leerer Anfangsbestand, Entstehungszeit, tatsächlich gespeicherte
+Endpunkte, Nutzung und Entzug des Verweises zu protokollieren.
+Das ist eine technische Entstehung innerhalb programmierter
+Operationen. Keine freie Bildung beliebiger Merkmalsarten und kein
+Nachweis, dass das Feld allein den Zusammenhang entwickelt.
+
+5. Grenzen und Aufwand
+Sechs ternäre Plätze 12 Bit, sieben Folgen zu 16 Bit, Füllstand
+5 Bit, zwei Adressen zu 3 Bit, Polarität und Gültigkeit je ein
+Bit, zusammen 137 persistente logische Bits je Ort. Nach 16
+Vollbelegen älteste Spalte aus allen Folgen gemeinsam entfernen.
+Bei Widerspruch sofort Verbindung sperren, nur aus übereinstimmenden
+verbleibenden realen Belegen nachbilden. Bei möglichem Regimewechsel
+alte und neue Daten im Fenster können eine falsche Verbindung
+vortäuschen. Keine Sicherheit bei Rauschen. Bei fehlender eindeutiger
+Verbindung offen bleiben. Bei m Plätzen und Fenster L Speicher
+O(mL), temporär sortierte normalisierte Folgen mit Platzverweisen,
+O(m L log m) Bitvergleiche je vollem T, Abruf zwei Werte. Bei
+sechs Plätzen ist eine vorbereitete Ausschlussmaske mit 30 Bits
+sogar kleiner. Kein pauschaler Ressourcenvorteil.
+
+6. Sparsame Gegenprobe, nur Vorschlag
+Beide Orte, zwei verschiedene Paare wie oben und je beide Vorzeichen,
+beide Erwerbsordnungen. 16 Präfixe, je 32 isolierte Testfortsetzungen
+und zwei gespiegelte Enden. Bei 4 Kontakten je Suche, 8 Suchen
+je Erwerbszeile einschließlich zusätzlichem A und vier Leerstellen,
+Test sechs Suchen plus vier Leerstellen und zwei Enden. Höchstens
+16×(32×36+32×30)×3=101376 Integrationen. Je Ort 512 feste
+Endtreffer erwartet. 210 s seriell, 256 MiB und 16 MiB inkl.
+Reserve als Planwerte. Bei Leck, Pflichtlücke, Fehlort, Kopier-,
+Integritäts- oder Grenzfehler stoppen. Passive Kontrollen vor Wahl.
+Die kleine Matrix prüft die tatsächliche Anlage und den Eingriff,
+die 30-Welten-Schranken sind keine Messwerte dieser Teilmatrix.
+Kein Versuch allein zur Unterscheidung algebraisch gleicher Verfahren.
+Keine Implementierung, Feldintegration oder Buchung.

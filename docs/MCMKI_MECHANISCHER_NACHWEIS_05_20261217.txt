@@ -1,0 +1,32 @@
+DEC-MECHANISCHERNACHWEIS-05 | 55eea843-98c1-40b0-9377-9f8c500af492
+Ein Lauf von tests.test_research_relearning, 33,404 s, OK.
+Je Richtung 35 unveränderte A,C-Paare mit Abzweig nach 8,9,10,11 Paaren.
+Danach je 12 Paare Wechsel und 12 Rückkehr. Phase 0,1,2,3 = F,S1,F,S2.
+Zeiten ab erster betroffener C-Gelegenheit einschließlich. M = erste positive
+Suche und Neubildung. F = erster richtiger und bis Abschnittsende stabiler
+Fokus. q alt/neu nach M in 1e-6, Zuflussvorsprung vor Empfang bei F in 1e-9.
+
+A  Phase  C-Wechsel  M F  q alt/neu         Vorsprung
+B    0      D>B      2 3   9.5320/17.5346    129.0494
+B    0      B>D      4 5   1.7726/17.5372    251.4283
+B    1      D>B      1 6  19.1553/17.5346    278.8860
+B    1      B>D      3 4   4.6400/17.5392    205.5067
+B    2      D>B      4 5   1.7377/17.5346    253.3860
+B    2      B>D      2 3   9.9172/17.5391    120.9263
+B    3      D>B      3 4   4.6362/17.5346    207.1479
+B    3      B>D      1 6  19.5401/17.5461    276.7920
+D    0      B>D      4 5   1.7615/17.5346    253.0068
+D    0      D>B      2 3   9.9173/17.5391    120.9272
+D    1      B>D      3 4   4.6600/17.5346    206.7689
+D    1      D>B      1 6  19.5401/17.5461    276.7921
+D    2      B>D      2 3   9.9413/17.5346    122.5200
+D    2      D>B      4 5   1.7726/17.5372    251.4298
+D    3      B>D      1 6  19.5645/17.5346    278.2937
+D    3      D>B      3 4   4.6400/17.5393    205.5081
+
+Je Richtung zusätzlicher Kontrollzweig ab Paar 9 über 12 Paare ohne
+C-Detailerwerb. Drei positive Messungen, keine neue C-Bindung, kein
+Fokuswechsel. Maximaler Bilanzfehler 8.84709e-17, Minimum frei 0.99993433.
+Maximale A-Bindungsabweichung zur unveränderten Folge 7.18194e-10.
+Nur Detailerwerb, keine rückgerichteten Hinweisangebote. Kein allgemeiner
+Zeitbeweis. Die Rückkehr kann verbliebene leitende Reste nutzen.

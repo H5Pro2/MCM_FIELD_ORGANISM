@@ -1,0 +1,20 @@
+DEC-GRUPPIERUNG-30-EINMAL | fff1debe-3cef-4688-b91f-d2c38cfce1ba
+Buchung nur referenziert gemäß ../GRUPPIERUNG30_ENTSCHEIDUNG.txt.
+Je Ort P+, Q+, P−, Q−. Basis +01 oder +23 und Kind +46 oder −46.
+Je 14 C und T mit sieben vollen Produkten. Sichtpositionen und
+Sollketten in matrix.json. JSON typgleich einschließlich 256 letzter
+Angebotspaare, vier manipulierte Paarungen müssen abgelehnt werden.
+Je Ort 4 Ketten, 56/112 voll, je Tau 504 identische T-Kontakte,
+64 Gegenpaare, 128 feste Treffer auch negationsneu. Direkt zwei
+Tripel, 128 offen oder 64 richtig. Einzelspur, Paar, h je 64.
+Exakt und invers je 128 offen. Bit und Tabelle je 128 richtig.
+Entzug 128 offen, Gegentausch 128 falsch, regulär bei Änderung
+und Wiederbelegung gesperrt. Keine Rückwirkung der Kopien.
+15480 Kontakte 4+2, 46440 von 51840 Integrationen, 88 Bits je Ort.
+Ein Worker und Rechenthread. 115 intern von 120 s inklusive Start,
+256 MiB Spitze, 16 MiB inklusive 2 Reserve. Messpunkte je Integration,
+Zweig und Abschluss. Auslauf und Zwischenräume unsicher. Messende
+vor Auswertung separat sichern. Bei Leck, ungleichem T-Erwerb,
+Fehlort, Pflichtlücke, Zusatzmessung, Vertrags-, Kopier-, Integritäts-
+oder Grenzfehler, nicht endlich, negativ oder Rest über 1e-12 Abbruch
+ohne Ersatz. Teilstände bewahren. Keine Nachziehung oder Fortsetzung.

@@ -1,0 +1,34 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-14-EINMAL
+Workflow bf1b83ce-2c39-4b5e-bbf9-c693748ad2a6
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS13.txt Abschnitt 5
+
+Einmalige Buchung für workspace/docs/schluss14 von 0 auf 25165824 Byte
+inklusive temporärer Dateien und 2 MiB Abschlussreserve. Kein früherer
+Eintrag oder Verbrauch für 14 in den Projektbelegen gefunden. Frei
+229083582464 Byte. Vor Start und vor Schreibblöcken prüfen. Nur referenzieren.
+12 bleibt verbraucht (331776 Integrationen, 600 s, 256 MiB, 32 MiB).
+
+Isolierte deterministische Funktionsprüfung. Nur selektive Regel aktiv.
+16 neue Präfixe zu 64 Blöcken, je 16 Fortsetzungen zu 7 Diagnoseblöcken
+und 12 isolierten Endabrufen. 70656 Kontakte, 211968 Integrationen.
+Aus 12 etwa 215 s und 6,4 MB. Reserve für Kopien, passive Kontrollen
+und Rückprüfung. Prozess 420 s ab Start, intern 410 s, 256 MiB Spitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenpunkte und Auslauf unsicher.
+
+Vor Ausführung Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke.
+Kein Start bei Vorverbrauch oder unklarer Zuordnung. Bei Informationsleck,
+Zusatzkontakt, Kopier-, Integritäts-, Vertrags-, Zuordnungs- oder Grenzfehler,
+nicht endlichem Wert, negativer Ressource oder Bilanzrest über 1e-12
+ohne Ersatz abbrechen. Teilstände bewahren. Fachliche Fehlschläge mitzählen.
+
+Je Ort und betroffener Kante alle 576 Wechselangebote einschließlich
+Fehlorten gegen passive Endentscheidungen auf identischer Vorgeschichte.
+Strikt mehr Treffer als Festhalten und Inhaltsneustart, keine Einbuße
+gegen Festhalten bei Ausnahme und Ausfall (je 96 Angebote pro Ort und
+Kante getrennt). Richtige Termkorrektur, keine unnötige Umschaltung,
+Gegenkante und fünf unveränderte Zielrelationen erhalten. Eindeutigkeit
+vor Zugriff gegen explizite Kandidaten prüfen. Fehlende Evidenz nie als
+Bestätigung zählen. Kein Nachweis eigenständiger Suche nach Gegenbelegen,
+kalibrierter Sicherheit oder Überlegenheit gegen äquivalente Kandidaten.
+Keine Wiederholung, Übernahme oder automatische Fortsetzung.

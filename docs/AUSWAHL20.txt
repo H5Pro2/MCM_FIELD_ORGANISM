@@ -1,0 +1,154 @@
+DEC-AUSWAHL-20 | 87cde02f-4cbd-4865-92c9-8978d3d9ab47
+Analytische Gegenprobe zur Erhaltung innerhalb einer Herkunft
+
+1. Grenze und Annahme
+In auswahl19/README.txt und analysis.json stehen 216 gegenüber 184
+Treffern. Die dortige Inversion vor dem Schreiben änderte die Wahl.
+Der jüngste Vollfund je Ort verdrängt jedoch jeden Vorgänger. Bei
+gleichem jüngstem Wert kann ein früheres Zeichen allenfalls indirekt
+in alten Kanten stecken. Hier werden deshalb alle Suchbeträge oberhalb
+der alten Schwelle gewählt. Regel 19 erhält exakt dasselbe Inhaltsbit
+für alle. Auch die Summe verschwindet wie in AUSWAHL18. Damit ist
+entscheidend, welcher Unterschied vor der Verdichtung verfügbar ist.
+
+Vorschlag mit unverändertem sensor aus tests/research_merkmal08.py.
+Basis 0,1 an 0, sonst null. Bei Vollangebot an j wie in 18 das Paar
+(−y,y)/256 mit y=(2−j)d m. Die Suchphase 1 an Ort 1 liefert m=2,3
+für X−,X+ und 4,5 für Y−,Y+. Ein weiterer neutraler Betrag 6
+ist Störung D. Freie Vollangebote haben m=1. Alles andere null.
+d folgt unverändert der Phase. Die Beträge sind exakt darstellbar,
+der Sensor trennt sie mit seinen zwei bestehenden Abfragen. Dies ist
+ein reicheres Reizalphabet als in 19. Es gibt keine zusätzliche
+Messung. X und Y sind vorgegebene lokale Betragsklassen, keine vom
+Feld entdeckten Kategorien. Kein Betrag sagt, welche Klasse gilt.
+Ohne unterscheidbare Merkmale oder sonstige Asymmetrie wäre die
+beliebige Vertauschung zweier gleichartiger Ereignisrollen bei
+identischem Messstrom bis zur Wahl unentscheidbar.
+
+2. Außenfolge
+Ein Pfad läuft von 0 bis 332 einschließlich. Für Zeilen i=1 bis 12
+gilt jeweils der phasentreue Versatz 28(i−1).
+Je Zeile an 1,5,9 drei Suchfunde derselben Herkunft in angegebener
+Reihenfolge. Zwei freie Angebote am selben Ziel bei F und F+2.
+Alle sonstigen Kontakte leer, auch an 3 während der Suche.
+Zeile      1   2   3   4   5   6   7   8   9  10  11  12
+XY        +−  −+  ++  −−  +−  −+  −−  ++  +−  −+  ++  −−
+Folge    XYD YDX DXY XDY DYX YXD XYD DXY YDX XDY YXD DYX
+F         18  22  22  18  22  18  18  22  18  22  18  22
+Ziel ist 1 für + und 3 für − der jeweils gültigen Klasse. Vier
+Pfade durch Kreuzung von Startklasse X oder Y und Wechseln jeweils
+vor Zeilen (5,9) oder (6,10). Beim zweiten Wechsel gilt wieder die
+Startklasse. Weder Zeile, F, Reihenfolge noch Wechsel gelangen zum
+Lerner. Gleiche Suchfolgen verlangen in den gespiegelten Welten
+auf jedem Konflikt entgegengesetzte Entscheidungen. Vor der ersten Wahl in Zeile 5 sind bei gleicher Startklasse
+beide Wechselpläne bis dahin ununterscheidbar.
+Jede Klasse tritt auf verschiedenen Rängen auf. Beide Zeichenpaare
+mit Gleichheit widerlegen pauschale Negation. Bei Konflikten mit D
+in der Mitte fehlt dort sogar der Nutzinhalt. Alle vier Paare treten
+je dreimal auf. Ein fester Leser des ersten, zweiten oder letzten
+Ereignisses, auch invertiert, scheitert. Ein Leser allein der
+Reihenfolge kann die gespiegelten Konflikte nicht auflösen.
+Ein auswendig gelernter Ablauf mit Kenntnis der Welt bleibt möglich.
+
+3. Lokale Regel als Vorschlag
+Zwei ternäre Inhalte (leer,−,+) aus den Betragsklassen. Bei vollem
+Suchfund nur die passende Klasse ersetzen. D bewirkt keine Ersetzung.
+Bei jedem vollen Suchfund einschließlich D das vorläufige Prüfbit
+auf null setzen. Die bestätigte Klasse bleibt unverändert. Dieses
+Zurückstellen folgt der realen Messung, keiner Zeilenmarke.
+Bei vollem freien Fund nur dann diejenige Klasse binden, deren
+Zeichen den gemessenen Ort erklärt, wenn beide vorliegen und
+verschieden sind. Bei Gleichheit bleibt die Bindung geschützt.
+Ein Vollfund beendet die vorläufige Prüfung. Bei leerer freier
+Messung mit Konflikt allein das Prüfbit umkehren. Leere Suche
+bewirkt nichts. Keine Bindung durch Leere. Bei offener Bindung
+ist X die explizite Anfangsvermutung. Prüfbit eins verwendet im
+Konflikt die andere Klasse. Die Wahl bleibt beim Differenzfokus.
+Nach jedem Kontakt wie in 19 ein Angebot 1e−5 auf die Richtung
+des so gelesenen Zeichens, null bei fehlendem Inhalt. Gleiche
+Zulassung, Last, Erholung und Abbau wie 19. Kein direkter Ortsbefehl.
+
+Sieben logische Bits mit zwei mal zwei für Inhalte, zwei für
+offen/X/Y und einem Prüfbit. Die beiden Inhalte bleiben parallel
+erhalten. Erworbener Schutz betrifft ihren Einfluss auf das Schreiben.
+Eine jüngere konkurrierende Klasse verdrängt den gebundenen Inhalt
+nicht. Ein neuer Fund derselben Klasse überschreibt ihn weiterhin.
+Das ist selektive Nutzung mit vorgegebener Klassentrennung. Eine
+stärkere Behauptung über selbstständig erfundene Speicherformen oder
+selektives Löschen wäre unbegründet. Bei beliebig später Wahl einer
+von zwei unabhängigen Klassen sind vier unterscheidbare Inhaltspaare
+nötig, zusätzlich ein Unterschied für die Bindung bei Konflikt.
+
+4. Bedingte Rechnung ohne Integration
+Nach 9 ist das Prüfbit null. Mit r=exp(−0,3) und in Einheiten des
+Angebots ist der Vorsprung vor F=18 in Richtung der Vermutung
+mindestens 1+r−r²−r³+r⁴+r⁵−r⁶−r⁷+r⁸−r⁹/(1−r).
+Denn der Kontakt 9 schreibt positiv, 10 und 11 negativ, dann je
+zwei abwechselnd. Alle älteren Angebote sind im letzten Term
+ungünstig begrenzt. Für F=22 kommen vier weitere Beiträge in
+derselben Reihenfolge der rückwärts gelesenen Paare hinzu. Beide
+Schranken sind größer als 0,60. Bei Gleichheit schreiben alle
+gleichgerichtet. Nach einem verfehlten ersten Angebot überwiegen
+zwei gegengerichtete Beiträge bei F+2. Dazu ist der alte Vorsprung
+höchstens (1+r)(1−r²)(1+r⁴)+r⁸+r⁹/(1−r) bei 18,
+bei 22 analog mit einem weiteren Viererblock. Jeweils ist r²
+mal diese Obergrenze kleiner als 1+r. Nach einem Treffer bleiben
+die Beiträge gleichgerichtet. Voraussetzung sind volle Zulassung,
+positive Gradienten über 0,01 und relative Spreizung unter 0,01
+wie in 19. Die gesamte Kantenmasse ist höchstens 1/(1−r) Einheiten,
+die mögliche Verzerrung also unter 0,039. Keine Messwerte für 20.
+
+Jeder Pfad umfasst 333 Kontakte, 36 sichere Suchfunde, 24 freie
+Chancen und 273 Leerstellen. Erwerb in Zeile 1 bei 18 für X und
+20 für Y. Je Wechsel ein verlorener Erstversuch, Bindung beim
+zweiten Fund. Bei X somit 58, bei Y 57 Treffer. Zusammen 230/1332
+einschließlich zehn Fehlern. Spätere Nutzung nach Rückkehr auf dem
+nächsten Konflikt bei frühem Wechsel in Zeile 10. Bei spätem Wechsel
+sind 11 und 12 nur Erhaltungskontrollen. Die beiden Termine 18 und
+22 sind absichtlich gleich modulo vier. Eine Verschiebung um zwei
+kann den ersten Zugriff gerade umkehren. Die Prognose ist keine
+allgemeine Robustheitsaussage.
+
+Regel 19 hat nur einen Suchort und durchgehend positives Inhaltsbit.
+Vor der ersten Bestätigung wählt sie 1, danach schreibt sie nur
+nach 1. Über gespiegelte Pfade insgesamt 48 freie Treffer und 144
+Suchtreffer, also 192/1332. Ebenso jeder reine feste Rang oder
+Nachhall der Suchzeichen ohne freie Rückmeldung auf den Konflikten
+höchstens 24 von 48, dazu maximal 48 gleiche Fälle. Selbst mit
+sicherer zweiter Wahl nach Fehler und ohne Übertrag zwischen Zeilen
+höchstens 12 von 24 ersten Konflikten, somit 228/1332. Dies gilt
+auch für stets jüngsten Nutzfund und eine feste Negation. Ein
+einfacher exponentieller Nachhall mit Faktor 1/2 pro Kontakt wird
+bei vier Takten Abstand vom jüngsten nichtneutralen Zeichen dominiert.
+Ein FIFO mit drei von fünf Symbolen plus Leerzustand je Platz kostet
+dicht acht Bits (6³ Zustände). Mit Klassendekodierung und zusätzlicher
+Bindung kann er gleichziehen. Eine ortsfeste erworbene Tabelle mit
+zwei Klassen und derselben Prüfung ist exakt gleichwertig. Bei
+bekannter Exklusivität kann schon Wechsel nach Fehlschlag Handlungen
+imitieren. Insbesondere wird die Prüfparität durch F begünstigt.
+
+5. Kleinste lokale Trennung als Ausschnitt
+Die beiden Startwelten mit Wechsel vor 5 bis einschließlich Zeile 6
+genügen für Erwerb, Wechsel und erneute Konfliktnutzung. Je 161
+Kontakte (5·28+20 einschließlich 0), 18 Suchfunde und 12 Chancen,
+29 und 28 Treffer. Bei festem Wechseltermin bleibt eine Uhrabkürzung.
+Für die vollständige Kontrolle deshalb die vier obigen Pfade.
+In X bei frühem Wechsel zählt in Zeile 6 Y als erster Fund, X als
+zweiter und D als letzter. Nur in isolierter Kopie nach 9 vor dem
+Schreiben das ältere Y invertieren. Hier wird aus −+ dann −−,
+erste Wahl wechselt von 1 auf 3. Sofortiger Rücktausch muss den
+Originalpfad herstellen. Späte Inversion vor 18 bei erhaltenen
+Kanten lässt die erste Wahl unverändert. Für die erste Wahl genügen
+zweimal 9 bis 18 und einmal 18, also 21 Zusatzkontakte. Gesamter
+kleiner Vorschlag 343 Kontakte und 1029 Integrationen pro untersuchtem
+Verfahren einschließlich Eingriffen. Ein unveränderter Vergleich
+ohne Eingriffe kostet weitere 322 Kontakte. Rohwerte, Gedächtnis,
+Zulassung, Kanten und Abstände getrennt sichern. Keine kausale
+Deutung bei abweichendem Ausgang oder ungesicherter Fokusmarge.
+
+Ein isolierter Ausfall beim ersten korrekten Konfliktzugriff kann
+auch den zweiten Treffer kosten. Die Bindung bleibt dann erhalten.
+Bei dauerhaft fehlenden Vollfunden sind Wechsel und Sichtverlust
+untrennbar. Eine falsche volle Einzelmessung kann die Bindung bis
+zum nächsten trennenden Fund verfälschen. Kein Versuch, keine
+Implementierung, Buchung oder Übernahme.

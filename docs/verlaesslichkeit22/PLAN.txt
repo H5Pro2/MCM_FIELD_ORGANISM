@@ -1,0 +1,3 @@
+DEC-VERLAESSLICHKEIT-22-EINMAL gemäß VERLAESSLICHKEIT22_ENTSCHEIDUNG und 21.
+Sieben getrennte Bäume A M L E K3 K5 Z je 359 Kontakte. A/1 früh/zurück/spät 1/3/3. Prognosen wie Entscheidung, für Folge 3 rechnerisch 88 89 87 84 89 89 89.
+2532 Kontakte, 7596 Integrationen, 25 s intern, 30 s extern, 256 MiB Spitze, 16 MiB inklusive 2 MiB Reserve. Abbruch gemäß Entscheidung, Bilanzgrenze 1e-12. Keine Wiederholung.

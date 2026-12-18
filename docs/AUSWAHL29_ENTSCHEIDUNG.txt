@@ -1,0 +1,64 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-29-EINMAL
+Workflow ac98bda7-8054-4a7a-a260-9587523b8065
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige Nettoertragsprüfung gemäß AUSWAHL28.txt. 27 verbraucht,
+28 analytisch. Keine Buchung oder Ausführung für 29 gefunden.
+Einmalige Buchung workspace/docs/auswahl29 von 0 auf 33554432 Byte
+inklusive temporärer Dateien und 3 MiB Abschlussreserve. 27 brauchte
+9,87 MB für 3098 Kontakte. Hier 4492 mit sechs Zeilen und verzweigtem
+Nachweis. Frei 228425453568 Byte, vor Start und Schreibblöcken prüfen.
+Nur referenzieren. Keine Änderung gemeinsamer Module oder Altbelege.
+
+Alle 16 gleich gewichteten Tupel, je 0–192 exakt nach 28 Abschnitt 2.
+Selektiv, Einzelzellen und fester erster Anker nach 26/28. Keine
+weiteren Fälle. Tatsächliche eigene Messpfade ab jeder möglichen
+Abweichung. Je Präfixbaum vor 46,62,78,94 gemäß 28 Abschnitt 5
+vollständige Zustände kopieren. Je ein Baum für Einzelzellen und
+Übertragung. Selektiv und fest sind bis einschließlich 143 identisch:
+vor dem ersten widersprechenden Vollfund tragen alle Mitglieder
+jeweils denselben Anker, bei 142 Fehlzugriff ohne neuen Beleg.
+Gemeinsame Repräsentation und identische Übergänge vorab nachweisen,
+am Präfix laufend beide Leseregeln und Zustände auf Gleichheit prüfen.
+Je Tupel vor Kontakt 144 vollständige Kopie, ab 144 bis 192 getrennt
+selektiv und fest fortsetzen. Keine fremden Folgebelege. Keine Kopie
+als unabhängige Wiederholung. Bei unklarer Gleichheit kein Start,
+bei Präfixabweichung abbrechen. Keine Ausweichvariante.
+
+Zweierfenster, Online-Spalten, direkter Vorrang, Prüfbit, Sensor 4+2,
+Phasen, Last, Zulassung und Differenzfokus unverändert, Beträge 2–7.
+Nur eigene freie Vollfunde schreiben Evidenz. Keine Tupel, Testzeiten,
+Ziel-, Zweig- oder Gegenortinformation im Lernpfad. Speicher 41/37/41
+logische Bits. Ankertabelle mit Konfliktprüfung nur passiv anhand
+eigener direkter Belege je Lesezugriff auf Gleichwertigkeit prüfen.
+
+Primär Gesamtüberschuss selektiv gegenüber Einzelzellen über je
+3088 logische Kontakte einschließlich aller Erwerbsfehler und Leere.
+Prognose 672 gegen 664, fest 648. Je Pfad und Kontakt exklusive
+Treffer beider Seiten, Suchfunde, Erst- und Zweitchancen ausweisen.
+Rückstand bei cb 16, danach kumuliert −8, 0, +8 nach den drei Tests.
+Erstzugriffe 158,174,190 mit offener eigener Zelle prüfen. Netto
+−1,0,+1,+2 auf 2,6,6,2 Pfaden. Tatsächliche Verteilung berichten.
+Rohwerte, Quellen, Schreib- und Lesewege, Sperrzeitpunkt, Prüfbit,
+Altbestand, Angebote, Zulassung, Mittel, Kanten, Delta, Gradienten,
+Phase, Scores, Abstände und Wahl sichern. Zulassung eins, min G>0,01,
+relative Spreizung <0,01 und Margen über 1e-12 prüfen, Gleichstände
+separat. Keine Fälle aussortieren. Ausnahmen, Ausfälle, jüngster Anker
+und Produktabkürzung nur analytisch. Gegenüber Einzelzellen kommt
+der erwartete Gewinn aus intakter Übertragung. Keine Zuschreibung
+allein an Sperrung, keine Verallgemeinerung auf unbekannte Verteilungen.
+
+Neue Grenzen ab null: 2×1854 + 16×49 = 4492 berechnete Kontakte,
+13476 Integrationen. 27 benötigte 12,792 s, proportional hier ca. 18,55 s.
+Wie dort 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vorab ohne Integration Matrix, Sensor, Phasen, Präfixe, vollständige
+Kopien, Leseregeln und JSON prüfen. Kein Start bei Vorverbrauch,
+unklarer Zuordnung oder Vorprüffehler. Quellhashes und exklusive
+Verbrauchsmarke vor erster Integration. Messende vor Auswertung sichern.
+Bei Leck, Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen
+Werten oder Bilanzrest über 1e-12 abbrechen und Teilstände bewahren.
+Prognoseabweichungen erhalten. Keine Nachjustierung, Wiederholung,
+Nachziehung oder Architekturübernahme.

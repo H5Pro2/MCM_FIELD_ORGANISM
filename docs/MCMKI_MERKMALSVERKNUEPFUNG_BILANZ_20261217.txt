@@ -1,0 +1,57 @@
+Projektleitung | 17.12.2026 | Abschluss nach 25 von maximal 30 Zustellungen
+Lauf 2db1e0e4-e302-47dd-8d50-1a3dae8aaca9
+Letzte Auswertung 47bccaa0-f8a6-4895-94c3-9b0b9fc81dbc
+Grundlage MCMKI_MERKMALSVERKNUEPFUNG_20261217.txt
+
+Das synthetische Feld erwirbt aus eigenen Messungen zwei Beziehungen
+XY und XZ. Die vorgegebene Vorzeichenverkettung kann Y zur Auswahl
+einer Messadresse für Z nutzen und umgekehrt. Nur tatsächlich gemessene
+Details zählen. Eine Erwartung ersetzt keine Beobachtung. Die kombinierte
+Auslese wurde programmiert. Eigenständiges Entdecken dieser Regel und
+allgemeines Schlussfolgern bleiben offen.
+
+MERKMAL01.txt, merkmal06/README.txt, merkmal10/README.txt und
+merkmal14/README.txt dokumentieren Informationsverlust durch Summierung,
+ältere wirksame Erfahrung und Übertragung ohne direktes YZ-Training.
+Bei 3840 kontrollierten indirekten Abrufen erreichte die Verkettung
+3840 Treffer gegenüber 1920 unverbunden. Auch einfachere verkettete
+Gedächtnisse erreichten 3840. Gemeinsame Vorgeschichten begrenzen die
+Aussage. Siehe auch merkmal12/README.txt und merkmal18/README.txt
+zu Grenzen von Unsicherheitsbewertung und einfachen Gegenerklärungen.
+
+MERKMAL19_PLAN.txt und merkmal21/README.txt, primary.json, Tabellen.txt
+Hauptvergleich mit 608 Verläufen einschließlich 32 Nullkontrollen.
+Indirekte Erfassung stabil 35,319 %, wechselnd 29,623 %. Gegen letzte
+Relation in beiden Umwelten praktisch gleichwertig innerhalb ±1 Punkt.
+Gegen Gesamtmehrheit stabil −3,193 Punkte, wechselnd +1,493 mit offener
+praktischer Mindestgröße. Gegen exponentielle Gewichtung wechselnd
+gleichwertig, stabil wegen nur 14 abweichender Verläufe offen. Gegen
+viertletzte Relation wechselnd +2,801 Punkte, stabil offen. Kein
+allgemeiner Vorteil der Ressourcenmechanik. 3225600 Integrationen,
+3197,54 s einschließlich Prüfung. Keine Nachziehung.
+
+merkmal22 bis merkmal25, jeweils README.txt
+949 von 1446 offenen Abschnitten hatten erreichbare passende Angebote,
+aber nur falsche Zweitadressen. Neun enthielten eine passende Messung
+ohne Korrektur. Folgewechsel und Verlaufende begrenzen die Beobachtung.
+Gegenwahl nach zwei Nullantworten kann Gegenbelege und Fehlumschaltungen
+auslösen. Eine Null unterscheidet Ausfall und Fehladresse nicht sicher.
+22 und 24 werten dieselben historischen Daten aus.
+
+MERKMAL25_ENTSCHEIDUNG.txt und merkmal25/analysis.json
+128 neue Folgen, je Umwelt 32 gekoppelte Paare. Fünf Prüfsummen und
+alle Treffer aus rows.gz nachgerechnet. 64 Prüfungen je Prüfarm und
+Umwelt. Wechselnd Basis/Warnung/Rang 6761/6761/6754, indirekt
+2032/2031/2036. Stabil 7839/7820/7779. Die stabile Kostengrenze hielt.
+Gesamtgewinn und indirekter Mehrertrag gegenüber Basis bei Wechseln
+fehlten. 368640 Integrationen, 358,92 s. Explorative Entscheidung.
+Ressourcen an Messpunkten erfasst, Zwischenzeiten bleiben unsicher.
+
+Warnzweig beendet. Keine Übernahme, Wiederholung oder Folgeserie.
+Vorschlag zur menschlichen Entscheidung für einen neuen Abschnitt
+Ist die Zuverlässigkeit einer indirekten Beziehung aus getrennten
+Erfahrungen überhaupt bestimmbar, wenn Fehler beider Pfade zusammenhängen?
+Zunächst zwei Welten mit gleichen einzeln beobachtbaren Paarverteilungen
+und unterschiedlicher gemeinsamer Fehlerstruktur analytisch vergleichen.
+Dann den Wert einer direkten Überprüfung der Zielbeziehung bei gleichem
+Messbudget beurteilen. Keine Freigabe durch diese Bilanz.

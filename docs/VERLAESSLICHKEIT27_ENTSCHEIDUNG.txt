@@ -1,0 +1,61 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-27-EINMAL
+Workflow c890804a-95ec-40c4-8f82-6a42b3e70c53
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+22 verbraucht, 23–26 analytisch. Für 27 weder Buchung noch Lauf
+oder Implementierung gefunden. Einmalige Buchung für
+workspace/docs/verlaesslichkeit27 von 0 auf 4194304 Byte inklusive
+temporärer Dateien und 1 MiB Abschlussreserve. Nur referenzieren.
+Frei 228336246784 Byte, vor Start und Schreibblöcken prüfen.
+22 benötigte 8391110 Byte und 9,813 s für 2532 Kontakte. Anteilig
+hier rund 0,79 MB und 0,93 s plus Start, Eingriffe und Nachweise.
+Nur workspace/tests/research_verlaesslichkeit27.py und genannter
+Belegordner. Gemeinsame Module und historische Belege unverändert.
+
+Einmal W nach VERLAESSLICHKEIT26.txt Abschnitte 2, 4 und 7 mit
+Mechanik aus 22. Prüfe, ob die selbst erworbene Warnbilanz bei
+gleichem letzten Warnurteil die Wahl in beiden Richtungen verändert.
+Zwei getrennte frische Anfänge mit 0011110 und 1010110, je beide
+Schlusszeichen 0 und 1. Jeweils 0–102 durchgehend, vor Messung 98
+für die zweite Zielseite alle Zustände unabhängig kopieren.
+Präfixgleichheit und Unabhängigkeit sichern. Je 103+5 Kontakte.
+Keine Übertragung zwischen Geschichten außerhalb der Eingriffe.
+
+Nur eigene passende Vollfunde gegen das ursprüngliche d vor
+Überschreiben bewerten, auch nach Gegenwahl oder Alternation.
+Leere liefert kein Urteil. W=(r+1)/(n+2), bei Warnung und 2r<n
+Gegenwahl, sonst A. 4+2 unverändert. Keine Takt-, Pfad-, Quellen-,
+Ausfall- oder Zielinformation im Lernpfad. Vorab alle Blockurteile,
+Orte und Gesamtfunde unabhängig analytisch fixieren. Bei 94 erwartet
+Ort im Speicher 1, d=w=1, letzter Warnvergleich falsch, (r,n)
+gleich (0,1) bzw. (2,3). Wahl 98 daher 1 bzw. 3. Schlussfunde bei
+0 entsprechend 2/1, bei 1 entsprechend 1/2.
+
+Für beide Geschichten nur Schlusszeichen 0 kontrollieren. Nach Leere
+94 vor Bildung der Prüfrichtung nur (r,n) gegen das gesicherte Paar
+der Gegengeschichte tauschen. Separat gleicher Tausch mit sofortiger
+Rückgabe vor Bildung. Je 94–98. Dritte Kopie spät vor Wahl 98 nur
+Zähler tauschen, Urteil, Vormerkung, Prüfrichtung und Kanten erhalten.
+Erwartet früh vertauschte Wahlen, Rücktausch exakt original, spät
+unveränderte Wahl. Spät keine Trennung von Vormerkung und Kanten.
+Nur im jeweiligen Kopienvergleich Zustandsidentität voraussetzen.
+Rohwerte, ursprüngliches Urteil, Zähler, Richtung, direkte Nutzung,
+Kanten, Delta, Ressourcen, Zulassung, Gradienten, Scores und Margen
+sichern. Erwerb, Schluss, Deckung, offene Fälle, Warn-Brier und
+Funde getrennt. A, I, J und einfacher Vorzeichenzähler nur analytisch
+vergleichen. Keine Schätzung der Modellmittel aus vier Pfaden.
+
+Neue Obergrenze ab null 216+2×11=238 Kontakte, 714 Integrationen.
+Wie 22 maximal 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Prozessauslauf ungesichert.
+Vorab ohne Integration Zuordnung, Verbrauch, Prognosen, Sensor, Updates,
+Phasen, Kopien, Eingriffszeitpunkte, Auswertung und JSON prüfen. Bei
+Unklarheit oder Vorprüffehler kein Start. Quellhashes und exklusive
+Verbrauchsmarke vor erster Integration. Messende vor Auswertung sichern.
+Bei Leck, Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen
+Werten oder Bilanzrest über 1e-12 abbrechen und Teilstände bewahren.
+Prognoseabweichungen erhalten. Keine Kausalaussage bei fehlenden
+Voraussetzungen. Keine Wiederholung, Nachholung, Nachjustierung oder
+Architekturübernahme.

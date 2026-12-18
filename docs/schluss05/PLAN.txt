@@ -1,0 +1,21 @@
+DEC-SCHLUSSFOLGERUNGEN-05-EINMAL | 7e67f5b7-55f9-4e51-9b24-753227d39f25
+Verbindlich SCHLUSS04 §§3/4 und SCHLUSS05_ENTSCHEIDUNG, Buchung nur referenziert.
+Kein Vorverbrauch. SCH-FOLLOW04-v1, Schlüssel Welt,j,a,b,n,k,Label wie 03
+mit n ab 0 bis 19 in B, bis 3 in A,N. 224 Folgen, je link,last,major,search
+separat ab leerem Zustand. Kein rate. Reguläre 4+2, nur vollständige
+YZ/ZY-Erfolge, search nur ungerade Phasen, Rückfall Produkt, dann Phase.
+Link zusätzlich passive Auslesen vor zweitem Zugriff. 896×320×3=860160.
+Statisch geprüft. hint und inspect mit aktuellen Grenzen, nur erste
+Entscheidung an Sensor, Gegenprüfung aus realer Geschichte und Blockrücklese.
+Grenzen 1490 intern von 1500 s, 256 MiB Peak, 64 MiB inkl. 4 MiB Reserve.
+Platz vor Schreibblöcken, ein Thread und Worker. Kontrolle nach Integration,
+Arm, Abschluss. Zwischenpunkte und Auslauf unsicher. Abbruch ohne Ersatz
+bei Vertrags-, Zuordnungs-, Zugriffs-, Integritäts-, Grenzfehler, nicht
+endlich, negativ, Bilanzrest >1e-12.
+Nach Integritätsprüfung externe Auswertung. Drei B-Intervalle wie §4
+Bonferroni Welch t über acht Schichten, search minus Kontrolle, ±.01,
+<10 Unterschiede oder SE null offen. Alle drei Untergrenzen >.01 nötig.
+Deskriptiv A,N, alle Nebenziele §4. Link-Mengenkontrolle exakt §3
+hypergeometrisch ohne Ziehung. Suchanteil K/M, .5 leer, fünf gleich
+breite Klassen, Brier gegen .5, exakte Binomialgrenzen §3 je M.
+Keine Steuerwirkung.

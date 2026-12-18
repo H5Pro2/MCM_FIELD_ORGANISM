@@ -1,0 +1,22 @@
+DEC-SCHLUSSFOLGERUNGEN-20-EINMAL | 75955f2f-cc77-4741-960e-d039f1fe769c
+Buchung SCHLUSS20_ENTSCHEIDUNG nur referenziert. SCHLUSS19 vollständig.
+Statische Matrix 2×768 Erwerb wie 14 U a=b=0, 120 Geschichten und 240
+isolierte Endangebote, 66600 Integrationen erwartet, maximal 91368.
+Je j 16 start, 16 noP, 16 noQ, 8 edit (1 Zusatz,3 Verlust), 4 stable.
+Filter aktiv, rotierende Altersmaske, Konflikt leert Fenster, neun
+neue Pulse erforderlich. Direkte Suche j mit X + dann -, kein neues
+Inhaltslernen. Fremde oder fehlende Werte nie als Bestätigung.
+Passiv Eingang, je Einzelbit mit Fenster, Produkt aller Vorzeichen,
+Wechselparität, Zählen, Pausenreset ab zwei neutralen Kontakten,
+rollendes Fenster, gemeinsames XOR, explizite Altersliste. Zusätzlich
+optimale Gruppengrenzen je Einzelinformation extern auszählen.
+Je Ort start 32 richtige echte Treffer bei richtiger Phase, einfache
+Kontrollen höchstens 16. Lücken je 32 Enthaltungen mit zwei Lagen.
+Edit 16, stable 8 richtige, kein Reset bei Pause. Fehlorte zählen.
+Phasenersatz getrennt. Keine falsche feste volle Endantwort.
+Statische Prüfung der äußeren Folgen ohne Feld. Ein Worker und Thread.
+235 intern von 240 s, 256 MiB Spitze, 16 MiB inkl. 2 Reserve.
+Freiraum vor Schreibblöcken, Kontrolle je Integration, Zweig und Ende.
+Messlücken und Auslauf unsicher. Abbruch ohne Ersatz bei Leck,
+Zusatzkontakt, Kopier-, Integritäts-, Vertrags-, Zuordnungs- oder
+Grenzfehler, nicht endlich, negativ oder Bilanzrest über 1e-12.

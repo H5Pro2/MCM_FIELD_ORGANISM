@@ -1,0 +1,114 @@
+DEC-MERKMALSVERKNUEPFUNG-15 | 64a52d63-2ef4-4768-b354-3dcc67cf0c0f
+Explorative Sekundäranalyse und Vorschlag, kein neuer Versuch
+
+1. Beobachtete Trennung
+Quellen ab workspace: docs/MERKMAL13.txt §§3–5, MERKMAL14_PLAN.txt
+(in docs), docs/merkmal14/{consumed.json,complete.json,rows.jsonl.gz},
+tests/research_merkmal14.py (detail, choose, probe, run), Suchregel aus
+tests/research_merkmal07.py select. Quellen- und Datenhashes abgeglichen.
+Ein Durchgang durch die komprimierten Zeilen, ca. 1,85 s reine Auswertung,
+ergänzend skalare Schranken. Null neue Integrationen oder Ziehungen.
+
+Je Präfix und Umkehrzweig Y-1 bzw. Z-1 am Ziel j die tatsächlichen
+detail.g auslesen. P ist die zuerst erworbene Kante, Q die andere.
+Mit b=exp(-.15), altem Umweltzeichen s und zwei Kontakten je Gelegenheit
+ist sD nach k7 gleich Altmasse minus g7. Gegen local[j] in allen 384
+Fällen auf 1e-12 geprüft. Je j=1,3 und je XY,XZ genau 48 P und 48 Q.
+
+Pfad   alte g in Zeitfolge         Altmasse bei k7          sD nach k7
+P      .1812684, .124709–.124712   .0806665–.0806676      −.0189093 bis −.0189073
+Q      .149613–.149615, .105824–.105828  .1031404–.1031427  +.0035655 bis +.0035669
+
+P trägt g1 b^12 + g4 b^6, Q trägt g3 b^8 + g5 b^4. Das gemeinsame
+Gegenangebot wird mit g7=.0995738–.0995768 zugelassen. Damit wechseln
+alle 192 P sofort und alle 192 Q bleiben zunächst beim alten Zeichen.
+Der zeitliche Abstand und die frühe höhere freie Kapazität wirken zusammen.
+Bei gleichen Einheitsmengen verbleiben vor Abzug von 1 nur .57187 bzw.
+.85001. Exponentielle Gewichtung und letzte Relation wechseln beide
+sofort. Auch eine einfache Regel nach jüngstem Abstand (4 statt 6
+Kontaktdauern) trennt diese Matrix perfekt. Keine isolierte Kausalwirkung
+der Ressourcen oder Einschätzung der Zuverlässigkeit daraus ableitbar.
+
+2. Was tatsächlich gelesen wurde
+k7 probe liegt VOR dem Widerspruch. k8 ist Suche am Ziel und im Versuch
+ein benannter Lernkontakt. Erst k9 folgt der nächste Endabruf. Nach zwei
+Gegenbestätigungen bei Y-1/Z-1 ergeben YZ und ZY mit beiden Zeichen in
+branch=0 je 1536/1536 echte Treffer für link, last und exp, 768/1536
+für separate mit ausgeglichener Ersatzwahl. Kein Zusatztreffer gegenüber
+verketteten Kontrollen. Y1/Z1 bestätigen schon k7 die alte Beziehung.
+Sie sind keine Rückkehr nach derselben Ausnahme. Die Daten enthalten
+weder einen aktiven Zwischenabruf noch eine ausgefallene zweite Bestätigung.
+
+Ab identischem Gegenkontakt k7 wären bei k8 folgende Fälle zu trennen.
+Bei vollständig gelesener Rückkehr gilt sD8=b² sD7+g8, bei Fortsetzung
+b² sD7−g8. Schon g8>.0141 reicht in beiden Gruppen für das aktuelle
+Zeichen, die Schranke aus 13 liegt über .061 bei gleicher Zulassung.
+Auch der exponentielle Rest nach k7 ist nach Alterung kleiner als eins.
+Die Ursache Ausnahme oder Wechsel ist bei k7 selbst ununterscheidbar.
+Fehlt das zweite Detail außen, kann die gelesene Adresse gültig null
+sein. Bei falscher Adresse kann derselbe Wert trotz vorhandenem Detail
+eintreffen. Ein ungültiger Kontakt entfällt samt seiner Dämpfung.
+Bei verfehltem Ort erhält der Zielort kein Paar. In allen Fällen ohne
+Zielpaar altert D nur, das erste echte Merkmal kann den Ortsweg ändern.
+Die Umweltursache darf nur extern protokolliert werden.
+
+Ohne weiteres Paar bis zur Wahl k9 bleiben b³ sD7, bei Q rund +.002274,
+bei P rund −.012056. Auch der andere Pfad behält sein Zeichen. Falls
+der Ort erreicht wird, liefert Q im konsistenten Rückkehrfall je
+Spiegelung und betroffener Kante 48×4=192 mögliche zusätzliche indirekte
+Treffer gegenüber last und exp, bei dauerhafter Umkehr ebenso viele
+Verluste. P jeweils null Differenz. Separate enthält sich, bei beiden
+Prüfzeichen je Richtung trifft die feste Ersatzadresse einmal. Das sind
+bedingte Vorzeichenrechnungen, keine gemessenen Fortsetzungen. Alterung
+allein kippt kein Zeichen. Selektive Fehlwahl kann Korrektur blockieren.
+
+3. Kleine aktive Gegenprobe, nur Entwurf
+Vier eigene Kreise link, last, exp und separate wie 14, separate direkt
+wie link. Gleiche äußere Szenen, eigene Zustände ab Start. j=1,3 × vier
+alte Zeichenpaare × P=XY,XZ × betroffene Kante XY,XZ × zwei Vorzeichen-
+masken m=±1 × Rückkehr/Dauerwechsel × k12 vorhanden/ausgefallen ergibt
+128 Fortsetzungen je Verfahren. Gemeinsame Präfixe bis k8. Richtung
+k9 vom betroffenen Außenmerkmal zum anderen, k13 umgekehrt. Je Richtung
+beide Zeichen über m. Vier Grundwerte wie 14, maximal zwei Details /256.
+Eigene Ortswahl, Phase (j+k) mod 4 ab k=−j. Ungerade Phase sucht am
+Phasenort, d=(-1,-1,1,1)[Phase] wie 07 auch bei Enthaltung, sonst
+d=(2-i) mal prognostiziertes Zeichen. Nur gewählte Adresse lesen.
+
+Bis k0 wie 14. Bei k1,3,4,7 die Paare P,Q,P,Q mit X zuerst und
+äußerem zweiten Zeichen +,−,−,+, X jeweils gemäß alter Relation.
+k5 nur X=m, k2,6 Gegensuche ohne Zielkontakt. Bei k1,3 erreicht die
+Ersatzwahl die angegebene Polarität, k4 Suche immer −, k7 nutzt Q.
+k8 Suche am Ziel erreicht wieder −, daher X=s für die Gegenbeobachtung.
+Das konditioniert den Zugang für alle gleich. Keine Wahl erzwingen,
+verfehlte Präfixe im Nenner belassen. Keine allgemeine Trefferquote aus
+dieser bewusst zugänglichen Belegung ableiten.
+
+Skalare Machbarkeit bei vollständigem Präfix. Mit c=exp(-.1) bleibt
+H(n)=b^n+(1−b)(c^n−b^n)/(c−b) einschließlich refraktärer Last.
+gk=(1−exp(-.2)) [1−Ortslast−Summe H(2(k−i)−1) gi] über frühere Paare.
+Wie 13 bis k8 Ortslast in [0,.002] bei kleinen Kontakten, keine
+zusätzliche Kürzung. Intervallrechnung mit jeweils entgegengesetzten
+Vorgrenzen liefert g1,g3,g4,g7,g8 in [.18090,.18127], [.14925,.14968],
+[.12433,.12484], [.11766,.11822], [.10324,.10388]. P unter .061
+(b^14,b^8), Q über .120 (b^10,b²). Exponentiell bleibt auch Q mit
+.96395 unter 1. Somit trennt k9 Q von beiden verketteten Kontrollen
+schon vor einer zweiten direkten Bestätigung. Ortswahl separat prüfen.
+
+Ab k9 sichtbares Zeichen m, außer bei Zielsuchen k12,16,20,24 mit
+X=m,−m,m,−m. Verdecktes Zeichen folgt der jeweiligen Welt. k11 direkte
+betroffene Kante, k12 dieselbe mit Verfügbarkeitskontrolle, k13 indirekt,
+k15 andere Kante, k16 betroffene. Ab k17 ursprüngliche Welt wiederherstellen.
+k17,21,25 indirekt abwechselnd wie k9,13,9, k19,23 betroffen direkt,
+k20,24 betroffen per Suche. Alle übrigen Gegensuchen Ziel verfehlt.
+Suchpaare decken beide Polaritäten ab, sofern vorhanden. Getrennt zählen,
+ob k11 bereits korrigiert hat. Ausfall k12 garantiert keine längere Lücke.
+
+Primär reale k9-Trefferdifferenz je Welt und Spiegelung gegen last und exp,
+P als Gegenkontrolle. Zusätzlich alle indirekten und direkten Treffer je
+Gelegenheit, Suche/Fokus, Ortsfehler, Nullursachen, erste echte Bestätigung,
+Korrektur, Erhalt und Wiedererwerb bis k25 einschließlich offener Fälle.
+Vor Zugriff Adresse festhalten. Nur echte XY/XZ-Paare buchen. Reale
+YZ-Kontakte wirken auf Ortsweg und Zeit, niemals auf beide Teilkonten
+über ein erschlossenes X. Keine YZ-Speicherung. Erst dieser geschlossene
+Vergleich prüft den möglichen Mehrertrag bei wechselnden Lücken. Kein
+allgemeiner Nettovorteil und keine Anschlussfreigabe.

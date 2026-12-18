@@ -1,0 +1,26 @@
+DEC-MECHANISCHERNACHWEIS-06 | 6d8c9e9c-771a-475d-bcc6-dd41bddda76c
+tests.test_research_exception, ein Lauf OK, 7,977 s. A,C alternierend.
+9 Paare vor C:D>B, gespiegelt 11 vor C:B>D. Dann 8 C-Gelegenheiten
+ab vollständiger Suche am alternativen Ort. Jeweils vier Fokusse.
+Beide Spiegelrichtungen identisch gezählt. P = letzter positiver Treffer,
+I = letzte eindeutige Beobachtung einschließlich gültiger Doppelnull
+unter genau einem positiven Ziel. Beide Kontrollen getrennt ausgeführt.
+
+Geschichte       Fokus richtig/falsch   Details C/8    stabil ab C   Feldmehrtreffer
+                 Feld    P     I        Feld P I       Feld P I      ggü. P bzw. I
+unverändert      4/0     4/0   4/0       6   6 6        2   2 2        0
+eine Ausnahme    4/0     3/1   3/1       7   6 6        2   4 4       +1
+zwei Ausnahmen   3/1     4/0   4/0       6   7 7        4   4 4       -1
+Wechsel          2/2     4/0   4/0       4   6 6        6   2 2       -2
+
+Stabil ab erstem durchgehend richtigen Fokus der endgültigen Zuordnung
+bis Fensterende. A stets 4/4 Fokus, zusätzlich zwei Suchtreffer je Fenster.
+Wechsel D>B, jeweils alt/neu vor C und Zuflüsse am Hinweisende
+C   q x1e6             Gefälle                   Zuflüsse x1e9
+2   14.1906/12.9899    .02153275/.02164149      305.5621/281.1213
+4    4.2741/3.9125     .02155307/.02161842       92.1204/84.5818
+6    1.2873/14.1683    .02153363/.02164032       27.7211/306.6071
+Erster Fokus C2 auch für eine und zwei Ausnahmen identisch vorbereitet.
+C2 bei zwei Ausnahmen vom Feld verfehlt, von P und I positiv erfasst.
+Bedingter Vorteil je gleich langem Fenster w1-w2-2*wWechsel.
+Keine Schätzung der Häufigkeiten, keine Garantie über das Fenster hinaus.

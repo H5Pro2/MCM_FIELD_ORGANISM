@@ -1,0 +1,48 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-28-EINMAL
+Workflow 141fd41d-3ea2-46f7-9327-94265f0a05f7
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS27 Abschnitte 1–4
+
+Einmalige Buchung für workspace/docs/schluss28 von 0 auf 8388608 Byte
+einschließlich temporärer Dateien und 1 MiB Abschlussreserve. Kein
+Eintrag oder Verbrauch für 28 in den Abschnittsbelegen gefunden.
+Frei 229034876928 Byte. Vor Start und Schreibblöcken prüfen. Nur
+referenzieren. 26 verbraucht (Grenzen 16608 Integrationen, 90 s,
+256 MiB, 8 MiB). Keine Umbuchung. Isolierter Test im Codebudget.
+
+Prüffrage ist der spätere Ertrag bei gleichem Sofortertrag. Alle
+Verfahren erhalten nur im isolierten Versuch denselben geänderten
+Rezeptor am Wahlkontakt. Nach X genau einmal Y oder Z mit Vorzeichen
+oder Null, kein Zugriff auf den anderen Wert. Übrige Kontakte wie
+bisher, 4+2. Keine Änderung der produktiven Mechanik. Kein Vergleich
+absoluter Treffer mit 26 wegen des erhöhten Informationsgehalts.
+
+Einmal deterministisch gemäß SCHLUSS27 Abschnitt 4. 10 Präfixe,
+160 Situationen, 320 eigene Pfadfortsetzungen, 640 isolierte Enden.
+Vor dem zweiten Zugriff für jede Regel aus eigener Messgeschichte
+die Wahl sichern. Nur zugehörige Fortsetzung auswerten, blind als
+hälftige Mischung. Keine Durchmischung von Zuständen. Keine Kenntnis
+von Welt, Sichtmaske, ungeprüftem Inhalt, späterer Aufgabe oder Ziel.
+Gleiche Auslese nach Wahl. Bei Uneindeutigkeit nur Konsens festlegen.
+
+Je Ort primär 32/64 unmittelbare Treffer bei jeder Hauptregel,
+32 Y- und 32 Z-Wahlen bei Nutzenwahl und blinder Mischung, strikt
+mehr spätere YZ-Treffer der Nutzenwahl einschließlich Ersatz als
+bei blinder Mischung und jeder festen Präferenz. Soll 96/128
+(64 fest, 32 Ersatz) gegen 80/128 (32 fest, 48 Ersatz). Keine
+falsche feste Prognose. Grenzfall je Ort 32 Enthaltungen mit 16
+Ersatztreffern. Fehlorte und fehlende Paare mitzählen. Einzeltreffer
+nicht durch Kopien vervielfachen. Wechselregel, Einzelunsicherheit
+und einfache Spätwerttabelle separat bewerten. Gleichstand mit der
+Tabelle erwartet. Ohne späteren Mehrertrag Zweig schließen.
+
+Maximal 10×80 + 320×12 = 4640 Kontakte, 13920 Integrationen.
+Aus 26 rund 15 s, unter 1 MB erwartet. Mit Reserve für Kopien,
+Start und Rücklese 90 s ab Prozessstart, intern 85 s, 256 MiB
+Prozessspitze. Ein serieller Worker und Rechenthread. Kontrolle nach
+jeder Integration, je Zweig und bis Abschluss. Zwischenpunkte und
+Prozessauslauf bleiben unsicher. Vor Lauf Plan, Matrix, Quellhashes
+und exklusive Verbrauchsmarke sichern. Bei unklarer Zuordnung oder
+Vorverbrauch kein Start. Bei Leck, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlichem Wert, negativer
+Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände
+erhalten. Keine Nachziehung, Architekturübernahme oder Anschlussserie.

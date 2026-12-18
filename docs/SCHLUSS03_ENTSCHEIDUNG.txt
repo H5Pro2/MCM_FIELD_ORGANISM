@@ -1,0 +1,26 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-03-EINMAL
+Workflow 8fad6901-eb51-4aa0-b143-98664eac3d14
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS02.txt Abschnitt 3
+
+Einmalige Buchung für workspace/docs/schluss03 von 0 auf 16777216 Byte
+einschließlich temporärer Dateien und 1 MiB Abschlussreserve. Kein früherer
+Eintrag oder Verbrauch für 03 gefunden. Freier Platz 229155426304 Byte.
+Vor Start und jedem Schreibblock erneut prüfen. Im Manifest nur referenzieren.
+Keine Umbuchung aus früheren Versuchen.
+
+Erster Versuch dieses Abschnitts. 24 unabhängige Folgen, 120 Armverläufe,
+38400 Armgelegenheiten, 115200 Integrationen. Aus merkmal25 mit Faktor
+5/16 rund 112 s und 3,64 MB Rohblöcke. Reserve für passive Auslesen,
+Prüfprotokolle, Kompression und Rücklese. Prozessgrenze 240 s, intern
+235 s, 256 MiB Spitze, ein serieller Worker und Rechenthread. Messpunkte
+nach jeder Integration, je Arm und bis zum Abschluss. Zwischenzeiten und
+Prozessauslauf bleiben unsicher. Vor erster Ziehung exklusive Verbrauchsmarke,
+Plan, Domäne, Matrix und Quellhashes. Kein Start bei Vorverbrauch.
+Bei Vertrags-, Zugriffs-, Zuordnungs-, Integritäts- oder Grenzfehler,
+nicht endlichen Werten, negativer Ressource oder Bilanzrest über 1e-12
+ohne Ersatz abbrechen. Teilstände erhalten, keine Gesamtaussage.
+
+Sichtungskriterium gemäß SCHLUSS02 Abschnitt 3 über alle 320 Gelegenheiten
+je Welt, gepoolte Zähler und Nenner. Prognoseverlust als Fehleranteil mit
+halber Gewichtung der Enthaltung im Zähler bei sichtbarem erstem Zeichen.
+Kein statistischer Nachweis, keine automatische Fortsetzung oder Übernahme.

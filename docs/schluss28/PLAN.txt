@@ -1,0 +1,23 @@
+DEC-SCHLUSSFOLGERUNGEN-28-EINMAL | 06167b1b-b02a-4750-9193-b93de756f1c3
+Buchung SCHLUSS28_ENTSCHEIDUNG nur referenziert. SCHLUSS27 Abschnitt 4.
+Zehn Präfixe j×(Y/Z mit ± konstant oder beide erhalten), vier direkte
+Übergänge XY dann XZ, letzte frühe XZ-Relation gleich Konstantenwert,
+Grenzfall zuletzt positiv. Grundpulse .075 früh und .125 spät.
+160 Situationen, 320 eigene Pfade, 640 isolierte Enden. Nur bei Wahl
+nach X Slot −1 Y, +1 Z, genau ein vorzeichenbehafteter Wert oder Null.
+Vor zweitem Zugriff Vektor gain (Anzahl variabler identifizierter
+Spätbits), Y, Z, blind halb, switch (letzter Versuch bei Erfolg
+halten, sonst wechseln), Einzelunsicherheit Gleichstand Y, Tabelle
+(verschiedene Spätwerte). Gleichstand Y. Keine Zielinformation.
+Nur reale Vollpaare, Konsens über spätere Produkte. Ort und Erwerb
+ungezwungen. Auswertung je Situation nur eigener vorgewählter Zweig.
+Je Ort Hauptteil je Regel 32/64 sofort, gain und blind 32/32 Y/Z.
+Später gain 96/128 (64 fest) gegen 80 (32 fest) blind und fest.
+Strikt höher, keine falsche feste Antwort. Grenzfall 32 Enthaltungen,
+16 Ersatz. Fehlorte mitzählen. 7650 Integrationen erwartet, max 13920.
+4+2, ein Worker und Thread, 85 intern von 90 s, 256 MiB Spitze,
+8 MiB inkl. 1 Reserve, Freiraum vor Schreibblöcken. Kontrolle je
+Integration, Zweig und Ende, Zwischenräume und Auslauf unsicher.
+Abbruch ohne Ersatz bei Leck, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts-, Zuordnungs- oder Grenzfehler, nicht endlich, negativ
+oder Rest über 1e-12.

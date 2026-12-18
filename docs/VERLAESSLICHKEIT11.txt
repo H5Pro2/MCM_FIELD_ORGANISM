@@ -1,0 +1,183 @@
+DEC-VERLAESSLICHKEIT-11 | 6cd59046-8c6f-432f-a806-744e4da7ab99
+Eigener Ertrag beider Handlungen
+
+1  Korrektur von 09 anhand von verlaesslichkeit10
+BD/BS/XD/XS.json und analysis.json belegen für P bei fb L=1,R=−1.
+Q bestätigt führt auch bei negativem R zur Gegenprüfung. B trifft
+bei 286 an 3, X erst bei 288 nach Fehlwahl 1. Damit sechs statt
+fünf eb/fb/gb-Funde in B. Korrigierte Bilanz je 351 Kontakte
+                         BD BS XD XS   Summe
+P gemessen               80 77 76 79    312
+I einmalig, analytisch   76 79 76 79    310
+R analytisch             74 77 77 80    308
+W Wechsel, analytisch    78 77 78 77    310
+R hat in X vier db-Funde und sechs bei eb/fb/gb, seine Basis ist 77.
+P gegen I in B damit +4 bei D und −2 bei S. Für X' (133) in B
+ergäben sich 77+1 gegen 76+2, also Gleichstand. W beginnt mit
+Nutzung und wechselt nur bei bestimmter neuer Vormerkung. Die
+Vergleichsarme wurden nicht gemessen.
+
+BD.json vor 322 zeigt bh, hb=+1, Pool (0,2), keine Vormerkung,
+Q=(0,+1), Zeiger 5 auf fb mit Suchfreigabe. Voraussetzung für den
+Entzug ist der gültige direkte hb-Beleg bei gesichertem Gesamtzustand.
+Nur hb auf offen setzen und den Pool zu (0,−1) neu ableiten. Nur
+eine auf hb selbst gerichtete Markierung würde ungültig. Zeiger 5
+und Freigabe bleiben ebenso wie Q,L,R, Warnung und Kanten erhalten.
+Die Beschränkung auf Zeiger 7 war falsch. Rücktausch müsste alle
+abhängigen Werte wiederherstellen. Kein nachträglicher Nachweis.
+
+2  Kleinste Vergleichseinheit
+Eine beobachtete Nutzung N, eine Gegenprüfung G, dann eine neue Wahl.
+Je eine erneute Gelegenheit erlaubt die Trennung von sofortigem und
+späterem Ertrag. Bei G bleibt der frühere Gegenfund in beiden
+Geschichten bestätigt. Nur der Ertrag einer eigenen Nutzung variiert.
+Die drei Situationen teilen dieselbe Gruppe, konfliktfreien Anker 3,
+offene Einzelzelle, L=1 und positive Richtung. Nicht gleich sind
+alle Zustände. Insbesondere unterscheiden sich Warnung und Stärke
+zwischen Erwerb und Anwendung. Die Zusammenfassung nach Vorzeichen
+ist eine vorgegebene Annahme. Der Vergleich zwischen den Geschichten
+hält diese Merkmale vor der neuen Wahl gleich.
+
+Regel T nutzt die bisherigen Suchfenster. Eine volle Suche eröffnet
+ein Fenster, die nächste beendet es. Nur bei neuer konfliktfreier
+Übertragung mit L=1 und R positiv ein Ertragskonto beginnen.
+Zum ersten noch unbelegten Handlungstyp bei Warnung G, sonst N.
+Ist nur ein Typ belegt, den anderen erproben. Sind beide belegt,
+den höheren beobachteten Gesamtertrag wählen, bei Gleichstand N.
+Außerhalb dieser Klasse wie R. G invertiert die R-Angebotsrichtung
+vor dem Prüfbit. Keine Wahl durch die Konten selbst. Grundprognose
+und deren Bewertung bleiben unverändert. Warnverbrauch bei G wie E.
+Die Erkundungsreihenfolge ist vorgegeben, die spätere Wahlrichtung
+ergibt sich aus eigenen Messungen.
+
+Ein Konto zählt freie Vollfunde im Ausgangsfenster und separat im
+nächsten erneuten Fenster desselben Schlüssels nach mindestens einer
+neuen vollen Suche. Bei zwischenzeitlichen anderen Schlüsseln warten.
+Direkte Wiederfunde zählen als Ertrag, nie als erneute R-Bestätigung.
+Auch nach leerem Erstfenster bleibt das Konto gebunden. Bei erneutem
+offenem Schlüssel dieselbe Handlung fortführen. Abschluss erst bei
+nächster voller Suche nach dem Folgefenster. Ein fehlendes Fenster
+bleibt offen. Ein tatsächlich durchlaufenes leeres Fenster zählt null
+Funde, ohne Behauptung über verborgene Angebote. Bei abweichender
+Zahl freier Zugriffe keine Gleichheit der Exposition behaupten.
+Hier jeweils sechs freie Kontakte je abgeschlossenem Fenster.
+Ein einziges laufendes Konto genügt. Die Verantwortung für ein
+Fenster umfasst auch den automatischen Prüfwechsel nach Leere.
+
+Konkrete sparsame Darstellung für eine aktive Vergleichsklasse
+je Handlung zwei Zähler 0 bis 6, je drei Bits, und ein Gültigkeitsbit,
+zusammen 14 Bits. Gemeinsamer Zeiger auf neun b-Zellen oder leer
+vier Bits, ein Handlungsbit und zwei Bits für Erstfenster, Warten,
+Folgefenster. Zusammen 21 Bits zusätzlich zu E. Bei belegten Konten
+für die Testwahl beide Werte unverändert lesen. Die neue Messung
+wird nur protokolliert. Keine laufende Aktualisierung aus Testzielen.
+Für unbeschränkte Dauer wären Verdrängung und Überlauf zu regeln.
+Eine einfache erworbene Ertragstabelle mit dieser Schlüsselbildung
+ist T selbst. Ein Bit für mindestens einen späteren N-Fund trennt
+ebenfalls genau diese beiden Fälle. Keine Exklusivität des Vergleichs.
+
+3  Fortlaufende Konstruktion
+Numerisch wie 09 Fall B bis einschließlich 317, für jede Regel auf
+eigenem Pfad. Insbesondere 222 nur an 1, 224 leer, 238/240 beide 1,
+254/256 beide 3, eb,fb,gb jeweils zweimal 3. T prüft db an 1,
+weil die Warnung aus F aktiv ist. Ein unmittelbarer Fund, dann zwei
+eigene Wiederfunde. Das spätere db-Fenster ab 245 korrigiert die
+Zelle außerhalb des abgeschlossenen Kontos. Bestätigung wie bei P
+an 238. T braucht Q dafür nicht. Bei fb mit negativem R nutzt T
+wie I die Richtung 1, trifft erst bei 288. Die alten Q-Vergleiche
+und T-Konten sind getrennte Größen.
+
+Fortsetzung mit Suchpaaren hb, hb, ia, ib, ib bei k=19 bis 23.
+Wie bisher Suche 16k+1 und +5 an 1, a bis i als Beträge 2 bis 10,
+vier Basiswerte (0,1 an 0, sonst null), zwei Details (−y,y)/256
+mit y=(2−j) mal Phasenrichtung mal Betrag. Frei Betrag 1. Ein
+zusätzlicher Rohwert und zwei Zweibitzellen für i, vier Bits mehr
+bei unverändert vier Bit breitem Rohwertfenster. Der Zwischenwert
+bi hat keine bekannte Spalte. Bei ia wird nur eine Zeile ergänzt.
+Angebote ausschließlich außen, alle übrigen Takte leer.
+                         knapp K       reich V
+318/320 hb                  3/3           3/3
+334/336 hb                  –/–           3/3
+350/352 ia                  1/1           1/1
+366/368 ib                  z/–           z/–
+382     ib                  z             z
+Je Geschichte z=1 und z=3 unabhängig kreuzen. Kein Signal über
+Welt, Takt, Angebot der Gegenseite oder Bedeutung einer Leere.
+
+T nutzt hb an 3. N sofort zweimal voll, später null oder zweimal
+voll. Konto G=(1,2) gegen N=(2,0) oder (2,2). Nur der verzögerte
+Anteil kehrt den Vergleich um. Vor 366 gleicher Anker, Tabellen,
+Warnung aus, L=1,R=+2, Abschluss 318, Prüfbit nach Suche null.
+Die leeren Zugriffe in K betreffen eine direkte Zelle, keine neue
+Übertragung. Ein unabhängiger Q-Beobachter hätte in beiden dieselbe
+db-Bestätigung. P selbst hat in beiden zusätzlich denselben offenen
+fb-Zeiger. Er prüft hb an 1, erreicht 3 erst bei 320. Bei ib
+greift P wegen Betrag zwei nicht ein. Alte Kanten und lokale Last
+können sich unterscheiden. Gleiche Feldzustände nur auf Kopien fordern.
+
+4  Eigene Erträge, bedingt auf volle Zulassung, min G>0,01,
+relative Spreizung <0,01, eindeutige Margen >1e−12 und Erstwahl
+sowie Prüfwechsel gemäß 03. Keine neuen Messbefunde.
+Je 383 Kontakte. Gemeinsame Rechnung ohne freie hb- und ib-Funde
+51 bis 221 plus 20 Suchfunde k14–23 plus zwei ia-Funde plus
+eigene freie db- und eb/fb/gb-Funde. Damit 73 plus folgende Blöcke.
+Regel  db  efg  Basis  hb K/V  ib-Wahl K/V   K1 K3 V1 V3
+T       4   5    82     2/4       1/3        86 84 86 88
+P       4   6    83     1/3       3/3        84 86 86 88
+R       2   5    80     2/4       3/3        82 84 84 86
+I       4   5    82     2/4       3/3        84 86 86 88
+W       3   5    81     1/3       3/3        83 84 85 86
+
+W nutzt db, kehrt bei 238 um, nutzt fb, kehrt bei hb um und nutzt
+ib. Bei erneut offenem ib nach verfehltem Erstzugriff wechselt W
+bei 382 zur Gegenprüfung. Der zusätzliche Fund bei K1,V1 ist enthalten.
+T hält seine Wahl beim erneuten offenen ib. Beim Treffer an 366
+folgt 382 direkter Vorrang. Jeweils ein Sofortfund und ein Folgefund
+oder zweimal leer. T hat bei K1 gegenüber I zwei zusätzliche Funde,
+bei K3 zwei weniger. In V Gleichstand. Bei gleichgewichteten Zielen
+T=P=I mit 344/1532. Erwerb und schädliche Gegenfälle sind enthalten.
+Es wäre irreführend, aus den größeren Kontowerten allein einen
+Vorteil gegenüber der anderen Handlung am selben Ort abzuleiten.
+
+Deckung für T bis vor ib wie I. Von vier Hauptprüfungen bis 221
+zwei abgeschlossen, dann db,eb,fb,gb,hb alle fünf abgeschlossen.
+Bei R und W ist db erst beim zweiten Fenster geklärt, also ein
+zusätzlich offener Versuch. Bei passendem ib eine weitere Prüfung
+abgeschlossen und einmal direkte Nutzung. Bei unpassendem ib zwei
+weitere unbestätigte Fenster, außer dem späteren W-Treffer. Die
+vorläufigen bb-Fenster 145 und 161 separat führen. Keine verborgene
+Richtigkeit bei fehlendem Zugang verbuchen.
+
+5  Aussagegrenze und kleinste mechanische Kontrolle
+Die Zahlen trennen den Vergleich eigener Folgezahlen von bloßer
+Q-Bestätigung und sofortigem Ertrag. Sie identifizieren keinen
+kausalen Mittelwert für die nicht gewählte Handlung. Beispielsweise
+können bei 334 und 336 in K beide Orte leer sein oder nur jeweils
+der ungeprüfte Ort anbieten. Eigene Details und Konten bleiben
+gleich. K kann eine vorübergehende Angebotslücke statt schlechter
+Nutzung bedeuten. Auch Schlüssel, Reihenfolge, R-Stärke und Warnung
+können Erträge erklären. Bei anschließendem Wechsel auf stabile 3
+schadet die Prüfung in K. Der bedingte Vorteil gegenüber I ist
+2 mal (Gewicht K1 minus Gewicht K3). Die Gewichte kennen nur die
+Auswerter. Für eine belastbare Schätzung braucht es wiederkehrende
+vergleichbare Gelegenheiten mit variierender eigener Handlung,
+ausreichender Beobachtbarkeit und übertragbarer Umweltstruktur.
+Ohne solche Annahmen bleibt der alternative Einzelertrag verborgen.
+
+Vier T-Pfade K1,K3,V1,V3 ergeben 1532 Kontakte, 4596 Integrationen.
+In K1 nach Messung 357 vor Angebot nur den späteren N-Zähler von
+0 auf den realen V-Wert 2 setzen. Erwartet 366 Wahl 3 statt 1.
+Sofort zurück vor Angebot ergibt Original, spät vor 366 bei erhaltenen
+Kanten weiterhin 1. Zwei Kopien 357–366 und eine bei 366 kosten
+21 Kontakte. Für die direkte Folgenutzung nach 369 im Fenster bi
+auf Kopie ib entfernen, Pool neu ableiten und nur tatsächlich zu ib
+gehörende abhängige Zustände entfernen. Unabhängige Zeiger bewahren.
+Nach ib-Gegenfund steht L=0,R=+1. Da die Vergleichsklasse L=1
+verlangt, würde T wie R
+weiter 1 wählen. Der Entzug trennt hier nicht. Deshalb keine solchen
+Zellkopien einplanen. Direkte Nutzung beim Treffer über die gelesene
+Zelle protokollieren, keinen isolierten Zellnachweis behaupten.
+Gesamt mit Q-unabhängigem Kontentausch 1553 Kontakte und 4659
+Integrationen. Ausgangsgleichheit, Angebotsrichtung, gerichtete
+Bestände, Scores, Margen und tatsächliche Funde sichern. Bei verletzten
+Voraussetzungen die Prognose verwerfen. Ausschließlich analytisch.

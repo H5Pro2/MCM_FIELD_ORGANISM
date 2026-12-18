@@ -1,0 +1,66 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-26-EINMAL
+Workflow 3e62fa78-2e70-4a41-bc51-d5445694abe6
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG25
+
+Einmalige Buchung workspace/docs/gruppierung26 von 0 auf 16777216
+Byte inklusive temporärer Dateien und 2 MiB Abschlussreserve für
+Messungen und Zustandsvergleiche beider Orte. Keine frühere Buchung
+oder Ausführung für 26 gefunden. Frei 230489092096 Byte, vor Start
+und Schreibblöcken prüfen. Nur referenzieren. 24 verbraucht (101376
+Integrationen, 210 s, 256 MiB, 16 MiB). 25 nur analytisch.
+Isolierter Forschungscode im bisherigen Rahmen. Keine Umbuchung.
+
+Einmal Abschnitt 4 aus 25 einschließlich des zweiten Ortes. Zwei
+Wurzeln, je zuerst 40 Zeilen F am geschützten und 40 am untersuchten
+Ort, beide im selben laufenden Zustand. Beide Verweise vor Verzweigung
+prüfen. Je untersuchtem Ort beide vorab gespiegelten Startlagen,
+je stabil, Einzelausnahme, T-Lücke, G, J und −F über 20 Angebote,
+G danach weitere 20 zurück zu F ohne Reset. Endprobe d1 mit beiden
+Erstzeichen isoliert auch unmittelbar vor Rückkehr. 14 Endzustände
+je Ort. Keine Rückwirkung oder Auswahl erfolgreicher Zweige.
+
+Sensor 4+2. Gleicher vorab bestimmter Quellplan mit wechselnder
+Reihenfolge und Abständen über Welten. Keine Kopplung an A neu.
+Erstzeichen je Fünfer fest, im zweiten negiert. Keine Kenntnis von
+Zeilennummer, Wechsel, Welt, Sichtregel oder Plan im Lerner. Vor
+Start die konkreten Sichtfolgen und Sollzustände für beide Lagen
+unabhängig aus dem Plan bestimmen. Keine nachträgliche Anpassung.
+
+Aktiv nur lokale Regel aus 25 Abschnitt 2, 60 persistente logische
+Bits je Ort. Bei erstem vollen Widerspruch sofort sperren. Frische
+Spuren ab Auslöser, Altoption nur an folgenden Vollbelegen prüfen.
+Beim Überlauf auf fünf jüngste vollständige Spalten begrenzen.
+Keine vorzeitige Freigabe bei Mehrdeutigkeit. Null ist kein Beleg.
+Bei jeder T-Gelegenheit Prognose vor Zugriff, Messung, Modus, Füllung,
+Altoption, Kandidaten, Endpunkte und Polarität vorher/nachher sichern.
+
+Primär je Ort 28/28 feste richtige Endtreffer und korrekte Verweise
+einschließlich beider Endpunkte und Polarität. F bei Stabilität, Lücke
+und unsichtbarer Ausnahme erhalten. Sichtbare Ausnahme sperrt, danach
+F wiederherstellen. G, J, −F und Rückkehr jeweils nach realem
+Widerspruch binnen zehn weiteren planmäßigen Angeboten eindeutig
+korrekt. Keine falsche neue Verbindung. Erste Irrtümer, Enthaltungen,
+volle Belege und Angebotszeiten getrennt zählen. Geschütztes lokales
+Wort vor und nach jedem Zweig bitgleich, keine Gleichheit des gesamten
+Feldes behaupten. Keine Übernahme der Fristen aus Abschnitt 3.
+
+Passiv Regel 24, Festhalten, lokaler Neustart ohne Auslöser und
+Ausschlusstabelle auf denselben Vollmessungen. Gemischtes Fenster
+aus Abschnitt 1 separat skalar prüfen: falscher Einzelrest 02 bei
+24, lokalen Zustand und Mehrdeutigkeit offenlegen. Kein weiterer
+Feldlauf. Am Endzugriff Sperre ohne Neubildung und Rücktausch zu F
+auf Kopien über gleiche Auslese. d1 trennt F gegen alle drei Änderungen,
+aber nicht G, J und −F untereinander. Zusätzlich passiv Auslese auf
+allen fünf D-Formen zur Unterscheidung prüfen. Kein passiver Feldertrag.
+
+Maximal 26760 Kontakte, 80280 Integrationen. Nach 24 rund 81 s
+erwartet. 150 s ab Prozessstart, intern 145 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vor Lauf Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke
+sichern. Bei unklarer Zuordnung oder Vorverbrauch kein Start.
+Bei Leck, Fehlort, ungeplanter Pflichtlücke, Zusatzmessung, Vertrags-,
+Kopier-, Integritäts- oder Grenzfehler, nicht endlichen Werten,
+negativer Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen.
+Teilstände bewahren. Fachliche Abweichungen berichten. Keine Nachziehung,
+Übernahme oder Anschlussserie.

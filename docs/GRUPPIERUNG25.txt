@@ -1,0 +1,198 @@
+DEC-GRUPPIERUNG-25 | 939d4690-a1c9-460d-a63b-b350bc7ea2dd
+Analytische Gegenprobe. Keine Ausführung.
+
+1. Grenze von 24
+Wie in 23/24 sechs Plätze 0 bis 5 für je zwei letzte vollständige
+Produkte von A,B,C. Stationär t=σ x_i x_j, 30 mögliche signierte
+Paare. 24 fand in allen Präfixen beim neunten Vollpaar den Verweis.
+Das ist keine allgemeine Frist. Die letzten 16 vollen T werden dort
+gemeinsam durchsucht. Auch ein eindeutiger Rest kann falsch sein.
+
+Kompakter Prüfcode D. Zeile d0 alle +, d1 bis d4 negieren jeweils
+Platz 1 bis 4 und zusätzlich 5. Die vier Änderungsbits der sechs
+Spalten relativ zu d0 sind 0000,1000,0100,0010,0001,1111.
+Paarprodukte liefern durch XOR alle 15 verschiedenen Nichtnullwörter
+(Gewichte 1,2,3,4 mit Anzahlen 4,6,4,1). d0 bestimmt die Polarität.
+Fünf binäre Vollprodukte genügen und sind für alle 30 Möglichkeiten
+minimal, da vier nur 16 Antworten erlauben. Jede Teilfolge von vier
+verschiedenen D-Zeilen lässt bei jedem nichtkonstanten sichtbaren
+Antwortmuster zwei signierte Paare zu. Bei konstanten Antworten
+bleibt dagegen nur eines, weil die fünfstelligen Codes genau alle
+nichtkonstanten Vorzeichenfolgen sind. Daher keine pauschale
+Untergrenze fünf für jedes einzelne Ziel.
+
+Konkrete 16 Vollbelege. In beiden Hälften als Grundlage D und
+nochmals d0,d1,d2. Erste acht mit x2 durch x1 ersetzt, wahre
+Beziehung F=01 (Schreibweise für positives Paar). Letzte acht mit
+x0 durch x3 ersetzt, neue Beziehung J=23. Auf der ersten Hälfte
+passt genau 01 oder 02, auf der zweiten genau 23 oder 02. Denn
+Zusammenlegen zweier Spalten dupliziert nur die betroffenen Produkte,
+das Paar der Kopien ist konstant und d0 schließt Inversion aus.
+Der Schnitt ist allein H=02. H galt in keiner Phase. Auf d2 sagt
+H − und F +, auf d3 sagt H + und J −. Der erste neue Widerspruch
+liegt bei d1 der zweiten Hälfte (x1=−, x3=x2=+). Es handelt sich
+um volle Beobachtungen, keine Interpretation fehlender Werte.
+Ein zuvor eindeutig erworbenes F ist mit diesem Fenster vereinbar,
+etwa durch zwei volle D-Zyklen davor. Die letzten acht alten Zeilen
+allein trennen F und H nicht. Eine Korrelationstabelle über dasselbe
+Fenster hat für H 16/16 Übereinstimmungen und macht denselben Fehler.
+
+2. Lokales Verfahren
+Annahme wie bei der Gegenprüfung in 21/22. Bei zuvor korrekt
+erworbener Verbindung ist die erste gemessene Abweichung entweder
+eine einzelne Ausnahme oder die Beziehung wechselte bereits vor
+dieser Messung. Danach bleibt sie bis zur Klärung konstant und
+die gemessenen Produkte sind fehlerfrei. Kein bekanntes Wechseldatum.
+Ohne solche Begrenzung lässt sich auch der nächste Wert nach einer
+beliebig langen Serie noch umkehren.
+
+Im festen Zustand nur an vollen T mit vollständigen Quellen prüfen.
+Bei Übereinstimmung behalten. Bei Widerspruch Verweis sofort für
+die Auslese sperren, Endpunkte als alte Möglichkeit aufbewahren.
+Das Spurenverzeichnis aus 24 lokal ab diesem Widerspruch neu füllen.
+Zu den mit allen frischen Zeilen einschließlich Auslöser vereinbaren
+Paaren kommt das alte Paar hinzu, solange es sämtliche NACH dem
+Auslöser gemessenen Vollwerte erklärt. Ein Bit dafür genügt. Die
+erste Ausnahme wird also allein für die alte Erklärung toleriert.
+Bei genau einem Rest Verweis freigeben, gegebenenfalls ersetzen.
+Bei mehreren offen, bei keinem Modellbruch sperren. Nie aus der
+eigenen Prognose oder einem Nullwert lernen. Bei Überlauf älteste
+Spalte entfernen, alte Möglichkeit weiter nur bei durchgehender
+Verträglichkeit erhalten. Alternativ nach fünf frischen Belegen
+nur das Fenster NACH dem Auslöser prüfen, falls dieses eindeutig
+ist. Keine Änderung fremder Ortszustände. Beim Ersterwerb ohne
+Altverweis normale eindeutige Suche. Ein fixierter Verweis benötigt
+keine alten Spuren zum Schutz vor Mischungen. Die Sperre kann durch
+einen lokal auf null gesetzten Füllstand und getrennte Modusbits
+realisiert werden. Für fünf Spalten 12 Pegelbits, 35 Spurenbits,
+3 Füllbits, 7 Verweisbits, 2 Modusbits und 1 Altverträglichkeitsbit
+ergeben 60 logische Bits je Ort. Bei 16 Spalten 139. Der kurze
+Speicher garantiert Klärung nur bei hinreichend trennenden Fenstern.
+Eine lokale 30-Bit-Ausschlusstabelle mit Altoption ist gleichwertig
+solange kein Überlauf eintritt. Die Vergleichs- und Sperrregel,
+Fehlerannahme, Kapazität und Paarfamilie bleiben programmiert.
+
+Korrektheit. Im Ausnahmefall bleibt F im Zusatzrest. Bei Wechsel
+bleibt das wahre neue Paar im regulären Rest. Vor dem Auslöser
+können beide Zustände dieselben Messungen erzeugen. Die erste
+falsche feste Prognose ist beim Festhalten unvermeidlich. Auch bei
+der nächsten Wiederholung derselben Paarprodukte sind Ausnahme
+und Wechsel vor Zugriff gegensätzlich. Ein neuer voller Beleg mit
+derselben Produktstruktur und altem Wert schließt dann sämtliche
+Wechselalternativen aus, da sie am Auslöser das Gegenteil verlangten.
+Beim neuen Wert scheidet F aus, die Endpunkte sind damit noch offen.
+Bei fehlender trennender Sicht keine endliche Frist. Bei möglicher
+zweiter Ausnahme ist die Garantie aufgehoben. Unbemerkte Änderungen
+an einer ungenutzten Quelle erfordern gesonderte Gültigkeitsprüfung.
+
+3. Kleine prüfbare Rechnung in Vollbelegen
+Zuerst F=01 über D erwerben, zusätzlich unter F wiederholt D zur
+Füllung des Vergleichsfensters von 24. Gleicher anschließender
+Strom für alle Welten. Auslöser d1, dann nochmals dieselbe
+Paarstruktur mit neuen Quellen (etwa −d1), danach d0,d2,d3,d4.
+Alle möglichen Vorzeichenumkehrungen ganzer Zeilen lassen Produkte
+unverändert. Kein Zeitpunkt wird dem lokalen Verfahren übergeben.
+
+Welt                      Auslöser   nachfolgende Vollbelege bis sicher
+F stabil                    −          0, bleibt fest
+einmalige Ausnahme          +          1, F wieder frei
+G=02 ein Endpunkt           +          5, G
+J=23 beide Endpunkte        +          5, J
+−F nur Polarität            +          5, −F
+Rückkehr von G,J,−F zu F    −          5, F
+
+Für −F ist auf d1,d0,d2,d3 bereits ein nichtkonstantes Muster
+vorhanden, ebenso für G und J und bei Rückkehr F. Die ersten
+vier verschiedenen Zeilen reichen also nicht. Bei Ausnahme und
+erster Bestätigung hat ein vollständiger lokaler Neustart unter
+Verwerfen des Auslösers noch 15 Möglichkeiten und braucht hier
+fünf statt einer. Ein Neustart unter Einbezug der Ausnahme erhält
+bei der Wiederholung einen leeren Schnitt. Ein globaler Neustart
+verliert zusätzlich den unabhängigen Ort. Eine bloße Lücke vor
+dem Auslöser lässt F fest, eine Lücke nach ihm lässt die Sperre
+bestehen. Jede ausgelassene Wiederholungsgelegenheit verschiebt
+die entsprechende Klärung, fehlendes d4 kann sie unbegrenzt
+verhindern. In den Wechselzeilen je ein falscher Auslöser, fünf
+offene Vorentscheidungen, danach keine falsche feste Antwort.
+Bei Ausnahme ein Fehler und eine offene Vorentscheidung. Der
+Auslöser ist keine zweite Bestätigung. Solange gesperrt hier
+bewusst keine Festlegung selbst bei möglichem Teilkonsens.
+
+Für Regel 24 als genauer Vergleich die letzten 16 alten Vollzeilen
+so wählen, dass ganz zuletzt d1 liegt und direkt davor drei D
+stehen. Bei Wechsel widerspricht dieses alte d1 bis einschließlich
+15 neuer voller Messungen dem neuen Gesetz. Wenn die neue Folge
+nach dem Auslöser zyklisch d1,d0,d2,d3,d4 liefert, enthalten schon
+die ersten fünf neuen einschließlich Auslöser erst vier verschiedene
+Zeilen, ab sechs alle fünf. Bis zum fünften neuen Beleg enthalten
+die alten noch ein vollständiges D und erzwingen F. Somit nach
+Auslöser durchgehend leer bis einschließlich 15, beim 16. neuen
+Beleg eindeutig neu. Bei Einzelabweichung bleibt der Auslöser
+selbst bis zum 16. Gesamtbeleg enthalten und erst beim 17. fällt
+er heraus. Mit voller alter oder frischer D-Abdeckung bleibt der
+Schnitt dazwischen leer. Ohne diese Abdeckung gilt der Mischfehler
+aus Abschnitt 1. Dauerhaftes F korrigiert nie. Bei zyklischem D
+sind seine Fehler pro fünf Folgeproben gegen G zwei, gegen J drei
+und gegen −F fünf. Eine reine Summenkorrelation mit langer Historie
+kann beliebig lange verzögert sein. Beschränkte Korrelation mit
+exakter Prüfung auf volle Übereinstimmung entspricht der Bibliothek.
+
+Nutzen an 32 unabhängigen ungeraden Testvektoren wie 24, je zwei
+isolierte Erstzeichen, korrekter Ort und volle Endsicht. Nach
+sechs neuen Vollbelegen lokal 64 feste Treffer. Regel 24 noch
+64 offen, 32 Phasenersatztreffer. Festhalten gegen G oder J je
+32 richtige und 32 falsche, gegen −F null richtige. Nach Ausnahme
+schon direkt nach dem ersten neuen Beleg lokal 64 gegen 32 Ersatz
+bei Neustart ohne Auslöser. Vorzeitiges H aus dem Mischfenster
+gegen J 32 richtig und 32 falsch. Entzug des neuen Verweises ohne
+Wiederbildung liefert 64 offen, Rücktausch auf F die genannten
+Festhaltewerte. Diese Zugriffe sind bedingte Gegenrechnungen.
+Ein kompletter Neuerwerb aus fünf frischen Zeilen hat nach echtem
+Wechsel denselben Ertrag wie lokal. Der Vorteil liegt insbesondere
+im Erhalt bei Ausnahme und am anderen Ort.
+
+4. Sicht und begrenzte Gegenprobe
+Kein f=−A neu. Einen vollständigen D-Zyklus mit vorab festen
+Erstzeichen f, den nächsten in gleicher Zeilenordnung mit jeweils
+negiertem f anbieten. Je ein regulärer Suchkontakt T, Zugriff wie
+24 nur auf negatives zweites Zeichen. Je D-Zeile unter konstantem
+Gesetz bei vollständiger Verfügbarkeit genau einmal sichtbar.
+Die Verteilung der Vollbelege hängt trotzdem vom Gesetz ab, ihre
+Reihenfolge ist nicht automatisch die Rechnung aus Abschnitt 3.
+Daher Vollbelegzahlen und Angebotszeiten trennen. In jedem beliebig
+beginnenden Zehnerfenster der periodischen Folge liegen alle fünf
+Typen sichtbar vor. Für die Garantie bei solcher Reihenfolge nach
+dem Auslöser fünf frische Vollspalten getrennt sammeln, den Auslöser
+im Zweifel aus dem Fenster entlassen. Bei einem zweiten Widerspruch
+gegen F fällt die Altoption. Das wahre neue Paar bleibt enthalten.
+Bei Ausnahme kann F erst nach Ausschluss aller Alternativen
+zurückkehren. Bei stationärem Wechsel maximal zehn Angebote bis
+zum ersten sichtbaren Widerspruch und zehn weitere bis zur Klärung.
+Bei beliebigen Lücken entfällt diese Schranke. Ein festes f an einer
+einzelnen Ausnahme kann sie vollständig verdecken. Zwei vorab
+gespiegelte Startlagen erlauben den Vergleich, ohne sie nachträglich
+sichtbar zu machen. Keine Auswertung leerer T als Gegenprodukt.
+
+Sparsamer Vorschlag je Ort ein gemeinsamer F-Erwerb mit vier
+Zehnerperioden, damit auch die passive Regel 24 gefüllt ist.
+Aus versiegelten Kopien je zwei Startlagen (f konstant − im ersten
+Fünfer, dann +, oder umgekehrt), d1 zuerst. Je Lage sechs Folgen
+stabil, einmaliges Gegenprodukt am ersten d1, leeres T am ersten
+d1, G, J, −F. Je 20 Angebote, für G zusätzlich 20 zurück zu F.
+Vorab unterschiedliche Quellreihenfolgen mit alt vor neu, zyklische
+Abstände für alle Welten gleich. Ein A+ nach T wie 24, vier
+Leerstellen je Zeile, 36 Kontakte maximal. Endprobe d1 mit beiden
+Erstzeichen nach jeder Folge einschließlich vor und nach Rückkehr,
+an versiegelten Kopien. Je Ort 40+2×140=320 Erwerbs- und Folgezeilen,
+14 Endzustände. Bis 2×(320×36+14×30)×3=71640 Integrationen.
+Zusätzlich beide Orte in jeder Geschichte durch ein jeweils eigenes
+F-Präfix belegen, falls realer Erhalt am anderen Ort geprüft werden
+soll. Dafür pro Geschichte ein weiteres 40-Zeilen-Präfix vor der
+Verzweigung, zusammen bei zwei gemeinsamen Wurzeln höchstens 8640
+weitere Integrationen. Ortswörter vor und nach lokaler Änderung
+vergleichen. Planwert 150 s seriell, 256 MiB, 16 MiB inkl. Reserve.
+Pro Vollbeleg Zustand vorher und nachher, Endpunkte, Polarität,
+Spurenfüllung, Altoption und Kandidatenzahl sichern. Sperre und
+Rücktausch passiv mit gleicher Auslese. Nur d1 trennt hier jeweils
+alt gegen neu, keine Hochrechnung der 64er Bilanz auf diese Probe.
+Keine Implementierung, Buchung oder Wiederholung.

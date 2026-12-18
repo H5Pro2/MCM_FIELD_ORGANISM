@@ -1,0 +1,163 @@
+DEC-AUSWAHL-08 | cad35c7e-3326-45a4-9034-bbdd1bb16527
+Analytischer Vorschlag, kein Eingriff in die Architektur, keine Messung.
+Zielbild E/F prüft den Nutzen erhaltener Erfahrung für die nächste
+Wahrnehmung bei gleichem Aufwand. Hier ist nur die Ortswahl betroffen.
+
+1. Kleinster Eingriff in den Informationsweg
+research_shared19.py:75–94,118–187 und research_detail_contact.py
+(_commit) unter mcm_field_organism erhalten die Aktivierung im Feld.
+Der passive Zwilling entfernt den gemeinsamen Anfangsanteil aus Δ.
+Der Aufrufer contact in tests/research_auswahl06.py hat den Zustand
+vor prepare bis zur Detailverarbeitung noch vorliegen. Daraus kann
+joint die vorherigen Nachbaraktivierungen a lesen. Kein alter Kontakt
+muss als zusätzliche Geschichte gespeichert werden. Den Hinweiszustand
+nach prepare dafür einzusetzen würde den aktuellen Reiz mitverwenden.
+
+Vorschlag für beide Richtungen jeder vorhandenen Kante i→j. Nur beim
+gemessenen j mit vollem Paar den bisherigen Faktor in
+research_merkmal02.py:27–61 ergänzen. Mit [u]+ = max(u,0) und
+M_j als Mittel über die Nachbarn von j sei
+w_ij = |x+y| ( [|Δ_i|−M_j(|Δ|)]+ + γ [a_i−M_j(a)]+ ).
+Bei unvollständigem Paar bleibt allein der alte Term nach bisherigem
+Vertrag. Kein früherer Zusatz aus Null. Bei U verschwindet die Summe.
+Die beiden positiven Anteile müssen getrennt gebildet werden. Sonst
+kann der stärkere aktuelle Hinweis den früheren Beitrag vor der
+Ressourcenzuteilung vollständig wegdrücken. Der alte Term bleibt
+unverändert, seine Zulassung kann durch Konkurrenz dennoch sinken.
+
+Ein einziger zusätzlicher lokaler Überschuss genügt. γ=1/2 ist eine
+vorgeschlagene feste relative Stärke für die Erstprüfung, keine
+erworbene Größe. Keine Quellenkennung, Paarliste, feste Wartezeit
+oder neuer persistenter Zustand. Der vor dem Hinweis bestehende
+Zustand bleibt für den laufenden Kontakt lesbar. Rechenaufwand linear
+in der Nachbarzahl. Nur w ändert sich. Gemeinsame Nachfrage aus
+Paarlast und halben Kantenangeboten, Minimum beider freien Anteile,
+Zulassung, Abbau B und Erholung bleiben wie in joint. Zusatzangebot
+vor Zulassung höchstens A min(f_i,f_j)|x+y| γ mal Überschuss.
+Im Zweiquellenfall bei 0,1 und G etwa 2e−6 pro Kontakt, je Ende
+die Hälfte. Kein Nachweis kostenloser oder störungsfreier Bindung.
+
+2. Wie lange und von wo kommt die Spur?
+Ohne gerichtete Bestände gilt für die Quellen 0 und 2 mit je zwei
+gemeinsamen Nachbarn bei Antwortzeit 1 für d=a0−a2 zunächst
+d' = −3d + u0−u2. Im Detailhalbschritt liegt kein Quellenantrieb vor,
+die zusätzliche Dämpfung am Ort 1 oder 3 ändert diese Differenzgleichung
+nicht. Bei zwei Halbschritten zu 0,5 gilt vor dem nächsten Kontakt
+d_neu = λ d_alt + c (u0−u2),
+λ=exp(−3)=0,049787, c=exp(−1,5)(1−exp(−1,5))/3≈0,05778.
+Das ist die kontinuierliche Näherung für den Ring, kein RK4-Messwert.
+Der letzte gleich starke Impuls 0,1 trägt 0,00578 bei. Alle älteren
+zusammen höchstens 0,000303 bei gleicher Obergrenze. Der Überschuss
+pro Nachbar ist |d|/2 auf der stärkeren Seite. Eine gemeinsame
+Grundaktivierung fällt heraus. Bei negativen Hinweisen kann die
+weniger negative Gegenseite gewinnen. Die Herkunftsaussage setzt
+positive Impulse voraus. Gerichtete Flüsse können d zusätzlich
+verzerren. Vorzeichen nur werten, wenn |d| die Unsicherheit aus
+Flussasymmetrie und Rundung übersteigt. Dafür je Kontakt den Rest
+d_neu−λd_alt−c(u0−u2) erfassen und seine Beträge mit λ fortschreiben.
+
+Nach m dazwischenliegenden Kontakten bleibt vom Einzelimpuls λ^m.
+Bei neutraler Differenz dazwischen wären es für m=0,1,2,3 rund
+5,78e−3, 2,88e−4, 1,43e−5 und 7,13e−7. Mit A≈0,1813, |x+y|=2/256,
+γ=0,5, freiem Anteil eins und späterem Fokusgradienten 0,02 ist
+der isolierte Scorebeitrag etwa 4,1e−8 λ^m B^(2k) für k weitere
+ganze Kontakte nach dem Schreiben. Ohne weitere Alterung liegt m=3
+noch bei etwa 5e−12, m=4 unter 1e−12. Das ist eine optimistische
+Skala, keine garantierte Reichweite. prepare verlangt eine nichtleere
+Quelle. Reizfreie Zwischenkontakte sind daher nur ein Rechengrenzfall.
+
+Ein Gegenimpuls v nach u dreht das Vorzeichen bereits bei v>λu
+aus leerem Anfang. Bei u=0,2 liegt die Grenze um 0,00996. Ein
+Zwischenreiz 0,025 gewinnt, ein schwacher 0,005 verliert, sofern
+diese Stärke verfügbar und der Fehler klein ist. Bei vertauschter
+Reihenfolge gewinnt dann der starke letzte Reiz. Bei gleichen
+Stärken dominiert praktisch die letzte Quelle. Vier zusätzliche
+Gegenkontakte wie in 07 drücken den alten Anteil auf 6,14e−6
+seiner Ausgangshöhe. Der Körper der Gleichung bestimmt den Rest,
+der Nutzen dieser Zeitkonstante ist nicht gelernt.
+
+3. Vorhersagen und Störung gleichzeitiger Verarbeitung
+Alle Zahlen für die Erweiterung sind Näherungen vor Messung. Bei
+Hinweis 0,1 ist der aktuelle Unterschied etwa 0,02590. Die relative
+zusätzliche Bindung beträgt bei gleichem Vorimpuls etwa
+ρ=γ exp(−1,5)≈0,112, bei alternierenden Quellen etwa 0,106.
+
+07, Reihenfolge P0,P2,Q0,Q2. Beide G folgen auf aktuelle Quelle 0.
+Die Vorquellen sind P bei G1 die 2 und bei G3 die 0, Q umgekehrt.
+Die bisher fehlende Quelle 2 kann daher P→1 und Q→3 anregen.
+Auch die ältere Zusatzkante in P hat vor Takt 8 noch etwa
+2e−6 exp(−1,5) Bestand. Erwarteter Score um 9e−9. Quelle 0 bevorzugt
+weiter die jüngere Kante 3. Denn selbst in Q reicht der Faktor
+(1+ρ)exp(−1,2)≈0,335 der älteren Kante gegen eins nicht aus.
+Erwartete Orte 3,1,3,3 gegen Ziele 3,1,1,3. Damit 3/4 Enden,
+11/36 reale Zweittreffer als Soll gegenüber 2/4 und 10/36 im
+Bestand. Q0 ist ein vorhergesagter Fehler. Die bisherige Gleichwahl
+1 bei Quelle 2 ist ein Gleichstand, kein robuster Treffer.
+
+04, auswahl04/README und AUSWAHL03. Der jeweils vorhergehende
+Hinweis gehört zur anderen Quelle. Die neue Regel bindet folglich
+auch falsche Kanten. In P konkurriert die richtige ältere Bindung
+nach fünf Takten mit dem falschen jüngeren Zusatz. Relativ etwa
+exp(−1,5)=0,223 gegen 0,106. In Q nach drei Takten etwa 0,407
+gegen 0,106, zusätzlich die jeweilige freie Kapazität berücksichtigen.
+Bei 04 liegt vor G in Q an beiden Seiten je eine frühere U-Last mit
+gleichem Abstand. Die vier Endorte sollten erhalten bleiben, die
+Abstände schrumpfen. Für vollständiges Q0 in 07 wäre bei rein
+additiver Kopplung ρ>exp(1,2)−1≈2,32 nötig. Das gefährdet bereits
+die ältere richtige Kante in 04. Keine Einstellung nach Ergebnis.
+
+06, auswahl06/README und AUSWAHL05. Nur Quelle 0. Vor G1 bei 5
+ist d≈c·0,1/(1−λ), vor G3 bei 7 wegen des stärkeren Hinweises
+bei 5 etwa c·0,1(1/(1−λ)+λ). Die aktuellen Stärken sind 0,2
+und 0,1. Die früheren Verhältnisse 0,936 und 1,287 werden grob
+mit (1+0,059)/(1+0,123) multipliziert, also etwa 0,88 und 1,21.
+P3 und Q1 erscheinen stabil. U erzeugt selbst keine Zusatzkante.
+Dies sind Verträglichkeitsprognosen, keine Wiederholung von 04/06.
+
+4. Unterscheidbarkeit und kleinste isolierte Prüfung
+Eine Vorquelle mit Gültigkeit und Zuordnung zum Fundort oder eine
+zeitabhängige Tabelle lösen 07 mit 12/36. Die erste Quelle plus
+bekannte Bijektion genügt dort ebenfalls, ebenso der letzte G-Fund
+mit Vorquelle und Ausschluss der Gegenseite. Die letzte Quelle
+unmittelbar vor Abruf ist stets 2. Ein einfacher signierter Nachhall
+mit λ und gleicher Auslese ist im symmetrischen Grenzfall algebraisch
+gleichwertig. Ein Treffergewinn allein identifiziert das Verfahren
+nicht. Als spätere Kontrolle erste Quelle durch gemeinsamen leeren
+Viererzyklus angleichen, beide Vorquellen unabhängig kreuzen und bei
+wiederholter Quelle letzten Fund als Ziel setzen. Unbelegte Quellen
+offen ausweisen. Bei verschobenen Abständen Phasen durch ganze
+Viererzyklen halten. Die Gewichte des letzten und vorletzten Impulses
+über die Schwelle v=λu kreuzen, statt nur gleiche Stärken zu zeigen.
+Eine Wechselwirkung mit der fortbestehenden Aktivierung wäre damit
+von einem reinen letzten Quellenbit unterscheidbar.
+
+Kernvorschlag nur für die Fälle aus 07. Je vier Geschichten zu neun
+Kontakten im unveränderten Feld und im Arm mit γ=1/2. Vor 2 und 6
+jeweils nur die Aktivierungen 0 und 2 tauschen, auf demselben
+Kopienpfad ab 2. Separate Kopie mit sofortigem Rücktausch jeweils
+vor prepare. Keine Änderung von Phasen, Kanten, Ressourcen, Docks
+oder Detailwerten. Δ und freie Mittel neu ermitteln. Erwartet beim
+Bestand identische Entscheidungen, erweitert nun Orte 3,3,3,1,
+also nur P0 richtig. Die erste Vertauschung kann bis 6 nachwirken,
+ihr Rest fällt über vier Takte um exp(−12). Rücktausch muss den
+Originalpfad reproduzieren. Je Arm zusätzlich vor 8 allein tauschen,
+ohne Änderung der robusten Endwahl. Keine Deutung von Rundungswechseln
+am Gleichstand als gerichtete Wirkung.
+
+Je Hauptarm acht volle Suchtreffer, 24 leere Gelegenheiten. Je
+früher Kopienserie 28 Kontakte mit acht Suchtreffern und den jeweils
+genannten Enden, je später Serie vier Enden. Zwei Arme zusammen
+2×(36+28+28+4)=192 Kontakte, 576 Integrationen bei 4+2. Vorschlag
+30 s, 256 MiB, 2 MiB Belege. Vergleiche der Tabellen nur skalar.
+Protokollieren d vor dem Hinweis, Δ, beide Angebotsanteile,
+Zulassung, Kanten, Ressourcen, Abstand, Ort und gemessenes Detail.
+Bei Leck, Pflichtlücke, unzulässiger Zustandsänderung, Zusatzmessung,
+negativer Ressource, nicht endlichen Werten, Vertragsverletzung,
+Bilanzrest über 1e−12 oder Grenzfehler abbrechen. Abstände bis
+1e−12 offen kennzeichnen, reale Ersatztreffer mitzählen.
+
+Vorgegeben bleiben Ring, Nachbarschaft, Zeitpunkt der Auslese,
+positiver Überschuss, γ und Gegenwelt. Welche bestehende Richtung
+tatsächlich Zuwachs erhält, ergibt sich aus der lokalen Entwicklung
+und Messung. Keine freie Wahl eines Verzögerungsgesetzes und keine
+eigenständige Erzeugung neuer Kantenarten.

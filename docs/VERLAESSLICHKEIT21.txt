@@ -1,0 +1,154 @@
+DEC-VERLAESSLICHKEIT-21 | 8d54e296-a44e-48c9-a585-5216c585bdf5
+Wann rechtfertigen überprüfte Fehler einen Richtungswechsel?
+
+1  Befund und Reichweite
+In verlaesslichkeit20/analysis.json, Pfade M000111 und L000111,
+sowie den zugehörigen Abschnitten von M.json und L.json erzielte M
+30, L 32 Funde. M hielt bis zuletzt, L wechselte nach dem vierten
+Abschluss. Die drei Schlussänderungen waren vor dem vierten Abschluss
+nicht erkennbar. Sie können auch eine zufällige Häufung sein. Die 9735
+Integrationen aus complete.json sind verbraucht. Im Folgenden stehen
+rein analytische Vorhersagen nach VERLAESSLICHKEIT19 Abschnitte 2–5.
+
+2  Lokale Regel A
+Ein Richtungsbit d (0 gleich, 1 anders) und ein Warnbit w, Start 00.
+Nach bereiter Leere bei direktem Wert d als Urteil vormerken. Bis zum
+nächsten eigenen passenden Vollfund bleibt d unverändert und ist damit
+selbst das gespeicherte Urteil. Die separate Prüfrichtung darf wie in
+19 nach weiterer bereiter Leere alternieren. Beim Vollfund vor Schreiben
+mit dem alten Zellwert vergleichen. Stimmt das Ergebnis mit d überein,
+w auf null setzen. Beim ersten Fehler w setzen. Beim zweiten Fehler in
+Folge d umkehren und w löschen. Danach direkt nutzen. Kein Update durch
+Leere, Zeitablauf, Suchfund, Treffer ohne offene Prüfung oder eigene
+Vermutung. Auch bei einer Nachprüfung zählt das ursprüngliche Urteil.
+Start Halten ist eine vorgegebene Ausgangswahl, im Folgenden als
+binäre Prognose gewertet, keine erworbene Sicherheit.
+
+Vier unterscheidbare Zustände, denn bei gleichem d trennt ein weiterer
+Fehler die beiden Warnlagen. Zwei Bits plus zwei für die Vormerkung
+(inaktiv, halten, umkehren) und Bereitbit ergeben fünf neben der Zelle.
+M benötigt für -18 bis +18 sechs Saldobits. Einfache gleichwertige
+Beschreibung von A nach einem gleichen Paar ist die Richtung des
+jüngsten gleichen Paars, davor Standard 0. Bei alternierenden Zeichen
+kann dieses Paar beliebig weit zurückliegen. A verwirft nach zwei
+Fehlern die alte Richtung vollständig. Es lernt weder die Schwelle noch
+eine Wechselwahrscheinlichkeit. Die Richtung der Beziehung ist getrennt
+vom aktuell gemessenen Ort.
+
+3  Rechnung auf eigenen Pfaden
+Wie 19 mit 18 Blöcken, i=0 bis 17. Startort 1 bei 6, Suche 1+4k
+bis 221 mit Betrag 2. Beidseitige Leere bei 10+12i. Das Außenbit 1
+wechselt das letzte äußere Ziel, 0 behält es. Bei 14+12i und 18+12i
+je dasselbe Ziel mit Betrag 1. Sonst leer. Basispuls 0.1 an 0,
+Details (-y,y)/256 wie 19. Nur lokale Angebote 1e-5, unveränderter
+4+2-Zugang und Differenzfokus. Vier Kontakte derselben Richtung
+überwinden gemäß 19 die Altlast auch nach Umkehr, sofern volle
+Zulassung, keine Fremdbeiträge, Gradient >0,01, relative Spreizung
+<0,01 und freie Marge >1e-12 bestehen. Für 223 Kontakte ungeprüft.
+
+M volle Mehrheit, L letzter Vergleich, E jemals Änderung, K3 und K5
+Mehrheit der letzten höchstens drei bzw. fünf Abschlüsse. Z startet
+bei null und bildet nach jedem Abschluss Z_neu=0,75 Z_alt + (2z-1).
+Positiv bedeutet wechseln, sonst halten. Abschwächung in Erfahrungszeit,
+kein Verfall bei Lücken. Alle starten haltend. Die Wörter sind feste
+Außenbeispiele, keine Zufallsstichprobe. Jede Spalte nutzt eigene Funde.
+Mit zwei Angeboten erzwingt die Nachprüfung bei einem ersten Fehler
+den Abschluss auf dem zweiten Zugriff. Daher per Induktion vor jedem
+neuen Block gleiche direkte Ausgangsseite, unabhängig vom Zeitpunkt
+des letzten Fundes. Die Reihen der eigenen Vergleiche stimmen nur unter
+dieser Bedingung mit den Außenbits überein.
+
+Je 223 Kontakte, 56/111 Suchfunde, 112 freie Kontakte, davon ein
+Erstfund, 18 auslösende Leeren, 36 Zielzugriffe und 57 übrige Leeren.
+Bei f falschen ersten Wahlen 18-f sofortige Abschlüsse, f nachgeholte,
+18-f direkte Wiederverwendungen. Gesamt 57+18+(18-f)=93-f.
+Prüfdeckung sofort (18-f)/18, zuletzt 18/18. Keine kostenlose Lernphase.
+Zum Nachrechnen ist f die Zahl der Unterschiede des jeweiligen vorab
+aus dem linken Präfix gebildeten Zeichens zum nächsten Außenbit.
+
+Außenwort             M   L   E  K3  K5   Z   A   Fehlerblöcke A
+000000 000000 000000  93  93  93  93  93  93  93   keine
+111111 111111 111111  92  92  92  92  92  92  91   1,2
+000000 100000 000000  92  91  81  92  92  92  92   7
+000000 110000 000000  91  91  82  89  91  91  89   7,8,9,10
+000000 101000 000000  91  89  82  90  91  91  91   7,9
+000000 000111 111111  84  92  92  91  90  90  91   10,11
+000000 111111 000000  87  91  86  89  87  88  89   7,8,13,14
+000000 100101 111111  84  88  89  90  89  89  89   7,10,12,13
+000000 101000 111111  85  88  88  88  88  89  89   7,9,13,14
+000000 101000 000111  88  88  85  88  88  88  89   7,9,16,17
+
+4  Nutzen und Fehlalarme
+Bei neun Nullen vor der dauerhaften Änderung treffen L und E ab
+Block 11, A und K3 ab 12, K5 und Z ab 13, M innerhalb der Folge
+gar nicht mehr. A verliert zwei statt neun Funde gegenüber sofort
+richtiger Nutzung, benötigt 24 Kontakte vom ersten betroffenen
+Zielzugriff bis zum ersten angepassten Ersttreffer. Nach Rückkehr
+in Zeile 7 trifft A ab 15 wieder direkt auf der richtigen Richtung.
+Das ist Wiedererwerb. Ein gespeichertes früheres Regime wird nicht
+reaktiviert. M hält dort durchgängig und profitiert bei Rückkehr
+von der alten Mehrheit, E bleibt auf Änderung. In Zeile 8 steigt der
+Änderungsanteil je Sechserblock von 0 über 3/6 auf 1. K3 reagiert
+hier früher als A. Das Wort zeigt einen Verlauf, keinen geschätzten Trend.
+
+In Zeile 4 verursachen zwei Ausnahmen einen falschen Wechsel und zwei
+weitere Verluste bis zur Korrektur. Bei unveränderter unabhängiger
+Fehlerchance e relativ zur aktuell richtigen Grundrichtung beträgt
+die Chance eines sofortigen Doppelfehlers ab w=0 genau e². Die mittlere
+Wartezeit bis zum Fehlalarm ist (1+e)/e² Abschlüsse für e>0, aus
+T0=1+(1-e)T0+eT1 und T1=1+(1-e)T0. Auch ohne Umweltwechsel gibt es
+Fehlalarme. Nach abruptem Wechsel mit Gegenzeichenchance p gilt dieselbe
+Formel mit p für den ersten Umschlag ab ungewarnter Ausgangsrichtung.
+Diese Parameter kennt nur der Auswerter.
+
+Trennbeispiel letzte Zeile. Durch Block 15 verlieren M,K5,Z je 2,
+K3 3, L 4, E 8 und A 2. In Block 16–18 verlieren sie zusätzlich
+3,3,3,2,1,0 und 2 in derselben Reihenfolge. A erzielt somit nach
+Erwerb 1 mehr als M,L,K3,K5,Z und 4 mehr als E. Bei K3 ist der
+Vorsprung schon vor dem Wechsel entstanden. Gegen M entsteht er erst
+mit Block 18. Die Folge wurde als trennendes Beispiel ausgewählt.
+Sie begründet keine pauschale Rangfolge. Bei Mischung nur dieser
+Zeile mit Zeile 4 und Gewicht r der letzten Zeile ist A gegen M
+um r-2(1-r) besser, also erst für r>2/3. Allgemein muss die Zahl
+zusätzlich richtiger Erstzugriffe die Zahl zusätzlicher Fehlzugriffe
+übersteigen. Die ungewählte Alternative wird dem Lerner nie gutgeschrieben.
+
+5  Fehlende Gelegenheit und Informationsgrenze
+In der letzten Zeile vor 218 haben A,L,E Wechsel und M,K3,K5,Z
+Halten gewählt. Fällt nur das Angebot 218 aus, bleibt 222 erreichbar.
+Die Wechselgruppe prüft nun die alte Seite und bleibt offen, die
+Haltegruppe erhält den Gegenfund. Somit A 87, L 86, E 83, übrige
+je 88. Die ersten drei haben 17/18 Abschlüsse, die übrigen 18/18.
+A hat 13 sofortige Abschlüsse, vier späte und eine offene Prognose,
+also 13/17 bedingt und 13/18 bis 14/18 einschließlich Unsicherheit.
+Fällt nur 222 aus, trifft die Wechselgruppe bei 218 ohne Wiederverwendung,
+die Haltegruppe bleibt offen. A 88, L 87, E 84, übrige je 87.
+Fehlt stattdessen der Suchfund vor einem leeren Zugriff, erfolgt ohne
+Bereitschaft keine Alternation. Eine offene Erwartung bleibt erhalten.
+Für Lücken mitten im Erwerb sind spätere Außenbits keine zulässigen
+Ersatzbelege. Der nächste Vollfund vergleicht mit der erhaltenen Zelle
+und kann mehrere verdeckte Änderungen zusammenfassen.
+
+Gleiche Präfixe bis 15 mit anschließend 000 oder 111 lassen sich
+vor der ersten neuen Vollmessung nicht trennen. Selbst nach zwei
+Änderungen bleiben Ausnahme und Dauerwechsel vereinbar. Beobachtbar
+ist die Fehlerhäufung. Ihre Fortdauer setzt Umweltstruktur voraus.
+
+6  Begrenzte mechanische Gegenprobe, keine Ausführung
+Für die konkrete Nettotrennung der letzten Zeile je ein eigener
+223-Kontakt-Pfad aller sieben Regeln. A vor Abschluss 17 bei 210
+auf vollständiger Kopie nach Detailmessung vor Auswertung nur w=1
+auf den ungewarnten Wert 0 aus Block 15 setzen. Gleiche Zelle,
+d=0, Prüfrichtung, Rohwerte, Ressourcen und Kanten. Bei 210 erfolgt
+der nachgeholte Vollfund auf 1 nach zwei äußeren Wechseln seit 15.
+Original schaltet d auf 1, Eingriff bleibt bei 0 mit Warnung.
+Bei 214 gleiche Leere, Angebote danach 03 bzw. 01. Bei 218 original
+3 voll, Eingriff 1 leer. Sofortiger Rücktausch vor Auswertung muss
+alle Zeilen exakt herstellen. Spät bei 218 nur d auf 0 setzen,
+Vormerkung und Kanten erhalten, weiter 3 voll. Bei 222 Original
+direkte Nutzung. Prüfung von Ausgangsgleichheit, Urteil vor Wahl,
+Bereitschaft, Zelle vor und nach Fund, Zulassung, Gradienten, Delta,
+Scores, Margen und Bilanz wie 20. Zwei Kopien 210–218 und eine bei
+218 kosten 19 Kontakte. Mit allen Regeln 1580 Kontakte und 4740
+Integrationen, nur A und M mit denselben Kontrollen 465 und 1395.
+Kein Feldlauf, keine Implementierung, Buchung oder Architekturübernahme.

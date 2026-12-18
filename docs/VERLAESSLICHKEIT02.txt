@@ -1,0 +1,175 @@
+DEC-VERLAESSLICHKEIT-02 | 9b937b0a-f24a-4247-8242-0bcd111baee9
+Erwerb der Richtung aus abgeschlossenen Übertragungsprüfungen
+
+1. Trennung
+Wie in VERLAESSLICHKEIT01 bedeutet 1, dass die vorab vorgemerkte
+ungefilterte Gruppenprognose durch einen eigenen Vollfund bestätigt
+wurde. 0 bedeutet einen tatsächlich gemessenen anderen Ort. Diese
+Zahlen werden ausschließlich lokal aus Messungen gebildet. Die
+folgende Tabelle beschreibt die außen konstruierte Folge, keinen
+Eingang des Feldes.
+
+Welt   abgeschlossene Prüfungen    gleich/anders   neue Prüfung
+S             0 0 1 1                   2/1              1
+A             0 1 0 1                   0/3              0
+
+In S überwiegt Fortsetzung mit einem Wechsel, in A strikte Umkehr.
+Eine völlig konstante Historie wäre nicht zugleich mit einer
+alternierenden nach Häufigkeit abgleichbar. Beide enden mit 1,
+haben die gleiche erste Prüfung und Quote 2/4. Erstes und letztes
+Zeichen sowie die Reihenfolge der Suchwerte trennen die Welten
+nicht. Vier abgeschlossene Prüfungen sind minimal für diese strikte
+Mehrheitstrennung bei gleicher Häufigkeit und gleichem Endzeichen.
+Bei drei wären für eine strikte Mehrheit zwei gleiche Übergänge
+und damit drei identische Zeichen nötig. Eine Entscheidung über
+Gleichstand wäre dann eine zusätzliche Vorgabe.
+
+2. Lokaler Vorschlag
+Je Gruppe letzten abgeschlossenen Status L und vorzeichenbehaftete
+Summe R führen. Anfang offen und null. Nach erster abgeschlossener
+Prüfung nur L setzen. Bei jeder weiteren +1 für Gleichheit mit L,
+sonst −1 addieren, dann L ersetzen. Sättigung bei ±3 vorgegeben,
+vor der Vergleichswahl ohne Wirkung. Bei R>0 L vorhersagen, bei
+R<0 das Gegenteil. Bei fehlender Richtung bleibt die Einschätzung
+offen. Handlung in diesem Fall versuchsweise wie der Anker. Keine
+Wahrscheinlichkeit oder gelernte Sicherheit aus drei Übergängen.
+
+Wie in 01 bei jedem vollen Suchfund das überlappende Zweierfenster
+aktualisieren und den alten offenen Vorschlag verwerfen. Ausschließlich
+bei offener eigener Zelle und konfliktfreier belegter Gruppenprognose
+diese vor der Wahl vormerken. Schon vor der ersten freien Messung
+auch die vorhergesagte Gültigkeit protokollieren. Erst der erste
+freie Vollfund zum selben Fenster bewertet die Vormerkung, vor dem
+Schreiben der direkten Zelle. Weder Prüfwechsel noch eigene Erwartung
+verändern die Vormerkung. Eine spätere direkte Wiederholung darf
+weder R noch L ändern. Ohne Vollfund keine Wertung. Der Bezug ist
+zur nächsten abgeschlossenen Prüfung, nicht unbedingt zur nächsten
+Gelegenheit. Bei zwischenzeitlich offenen Fällen ist das eine
+andere Zielgröße. Die Klasse bleibt hier stabil, nur der gemeinsame
+Folgewert kann zwischenzeitlich gesperrt sein.
+
+Bei prognostizierter Bestätigung den Anker nutzen, bei prognostizierter
+Widerlegung auf die Übertragung verzichten
+und Ort 1 als Grundrichtung verwenden. Direkte
+Zellen behalten Vorrang. Prüfbit nach leerem freiem Zugriff kippen,
+nach voller Suche oder freiem Vollfund auf null. Leere Suche hält.
+Nur das Angebot von 1e−5 auf der jeweiligen Richtung ändert sich,
+der unveränderte Differenzfokus wählt.
+
+Zwei Bits für L einschließlich offen und drei Bits für R pro Gruppe,
+zwei Bits für die einzige laufende Vormerkung einschließlich leer.
+Bei zwei Gruppen zwölf Zusatzbits zu den 41 aus AUSWAHL29, insgesamt
+53. Gegenüber 01 sechs weitere Bits. Rechenaufwand je Abschluss ein
+Vergleich und eine begrenzte Addition. Minimal für die reine Trennung
+genügt sogar das letzte Gleichheitsbit neben L, mit Gültigkeit zwei
+Bits statt drei für die Richtung. Das ist bei binären Ergebnissen
+genau die Wiederholung des vorletzten Status. Die Summe ist die
+kleinste hier betrachtete exakte Zählung der sieben Summenstände
+von −3 bis +3, kein Nachweis minimaler allgemeiner Architektur.
+
+3. Realisierung der Geschichten im Messvertrag
+a,b,c,d,e,f sind Beträge 2 bis 7. Basis 0,1 an 0, sonst null.
+Bei j das Paar (−y,y)/256 mit y=(2−j) mal Phasenrichtung mal Betrag.
+Freier Betrag 1. Sonst null. Wie 01 Suchfunde an 1 bei 16k+1 und
+16k+5. Zwei freie Chancen am selben Ziel bei 16k+14 und 16k+16.
+Alle anderen Angebote leer. k nur in der Außenkonstruktion.
+Keine Rücksetzung, keine Übergabe von Status, Zeit oder Welt.
+
+k       0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15
+Paar   aa ba ca da ea fa ab bb bb cb cb db db eb eb fb
+S       +  +  +  +  +  +  −  +  −  +  −  −  −  −  −  −
+A       +  +  +  +  +  +  −  +  −  −  −  +  −  −  −  +
+
+Plus ist Ort 1, Minus Ort 3. Die erste Spalte gruppiert alle sechs
+Werte gleich. ab liefert den Anker −. Die ersten Zugriffe auf bb,
+cb, db und eb prüfen den Anker. Die jeweils zweite Zeile desselben
+Paars stellt durch echten Direktfund − wieder her. Auch wenn beim
+Übergang von bb zu bb das Fenster gleich bleibt, ist die eigene
+Zelle bereits voll. Die beiden Chancen einer Zeile sind keine zwei
+unabhängigen Prüfungen. Die frühesten verschiedenen Übergänge sind
+beim zweiten Abschluss in S und A belegbar. Dort erreicht die offene
+Anfangsregel in A bei 158 Ort 3 voll, in S erst bei 160 Ort 1.
+Vorher ist die Leere in S kein Gegenbeleg.
+
+Vor fb sind die Vergleichswerte gleich, alle fünf direkten b-Werte
+negativ, fb offen, letzter Direktfund an 3 bei 240, letzte neue
+Prüfung bestätigt und bei der Summenregel in beiden Welten bereits
+bei 222 voll. In S R=+1, in A R=−3. Das Fenster fb ist ab 245
+vollständig. Erwartete Erstwahl 254 in S Ort 3, in A Ort 1.
+Erst danach prüfen. Für R sind die Folgezustände nach dem Test
+unerheblich. Bei min G>0,01, relativer Spreizung <0,01 und voller
+Zulassung gilt die Marge aus AUSWAHL28 von 0,85 bis 1,38 in
+Angebotseinheiten bei neun Schritten ab voller Suche. Nach Fehlwahl
+überwiegen zwei Gegenangebote bis zur zweiten Chance. Diese Bedingung
+begrenzt auch den Einfluss unterschiedlicher alter Kanten. Keine
+Gleichheit aller Feldbestände zwischen den Welten behauptet.
+
+4. Vollständige bedingte Kosten
+Jede Regel erhält ihre eigenen Vollfunde. Unter den genannten
+Bedingungen erreichen alle spätestens die zweite Chance. Damit
+sind die abgeschlossenen Ergebniszeichen gleich, obwohl sie zu
+verschiedenen Zeiten zugänglich werden. 257 Kontakte je Welt bis
+256, 32 Suchtreffer, 32 freie Chancen, 193 beidseits leere Takte.
+Sechs Vergleichspaare bringen zwölf, ab einen, die vier direkten
+Wiederholungen zusammen sechs Treffer. Je zweimal muss ein positiver
+Direktwert korrigiert werden. Dazu fünf sichere zweite Chancen der
+neuen Paare. Somit 56 plus richtige erste Gültigkeitsprognosen,
+wobei offene Bewertungen mit der tatsächlichen Ersatzhandlung 1
+in der folgenden Tabelle stehen. Keine offene Bewertung als
+bestätigte Vorhersage zählen.
+
+Regel                         Handlungen S/A    richtig S/A   Ertrag S/A
+Übergangssumme                11011 11010          2/4          58/60
+letzter Prüfstatus            10011 10101          3/0          59/56
+feste Umkehr                  11100 11010          1/4          57/60
+Mehrheit bisher, Gleichstand 1 10001 10101         2/0          58/56
+Anker mit Konfliktprüfung     11111 11111          3/2          59/58
+letzter Nachfolger je Status  11011 11110          2/3          58/59
+vorletzter Status             11001 11010          1/4          57/60
+
+Die Übergangstabelle merkt für jeden Vorgänger den zuletzt tatsächlich
+beobachteten Nachfolger, bei leerer Zelle 1. Eine Tabelle mit
+Übergangszahlen und gemeinsamer Auszählung der Diagonale bildet
+die Summe exakt nach. Die Mehrheit zählt nur abgeschlossene Prüfungen.
+Vor der fünften Wahl treffen letzter Status, Häufigkeit und Anker
+dieselbe Grundentscheidung in beiden Welten, feste Umkehr ebenso
+in Gegenrichtung. Vorletzter Status und Nachfolgertabelle trennen
+die Endfälle gleich gut wie R. Auch ein gespeichertes Zeichen der
+zweiten Prüfung trennt diese zwei festgelegten Folgen. Daher belegt
+das Ergebnis keine notwendige Summenbildung. Die Summenregel trifft
+rechnerisch 118/514. Davon sind die ersten zwei Entscheidungen je
+Welt und die vierte in S Ersatzhandlungen. Nur fünf von zehn
+Gültigkeitsurteilen haben eine erworbene Richtung. Davon treffen
+vier. Alle zehn Grundprognosen werden später durch Vollfunde geprüft.
+
+5. Grenzen und kleinste isolierte Kontrolle
+Als uninformative Gegenwelt zu jeder Geschichte bei unverändertem
+Präfix beide möglichen Testziele gleich gewichten. Jede Vorhersage
+trifft dann genau eine von zwei Erstwahlen. Bei umgekehrten Enden
+verfehlt R beide. Es gibt keinen zugänglichen Beleg dafür, welche
+Fortsetzung jetzt eintreten muss. Die Richtung der Übergänge ist
+erworben, die Fortsetzung ihres Musters eine Außenannahme.
+
+In A bei 190 steht die frühere Prognose 0 für db an. Der gewählte
+Ort 1 bestätigt hier tatsächlich die Widerlegung des Ankers. Allgemein
+kann ein Treffer der Handlung gerade ein Fehler der Grundprognose
+sein. Bei fehlender Gegenseitenprüfung oder beidseitigem Ausfall
+bleiben Nullen unentscheidbar. Eine ausgefallene zweite Chance kann
+gezielt gerade Fehler der gewählten Regel aus der Übergangsstatistik
+entfernen. Offene Fälle und abgeschlossene Übergänge getrennt zählen.
+Das Archiv aus 29 belegt diese neue Regel nicht.
+
+Kleine spätere Gegenprobe nur die beiden Hauptpfade mit Summenregel,
+514 Kontakte. Bei S nach leerer Suche 253 vor Angebot nur R der
+betroffenen Gruppe durch den erworbenen A-Wert ersetzen. L, Zellen,
+Vormerkung, Prüfbit, Aktivierung und Kanten erhalten. Das Angebot
+verwendet den aktuellen R-Wert, die ursprüngliche Vorhersage bleibt
+im Protokoll. Ein Richtungswechsel um zwei Angebotseinheiten soll
+254 Ort 1 statt 3 ergeben. Sofortiger Rücktausch vor Schreiben muss
+die Originalfolge exakt reproduzieren. Später Tausch erst vor 254
+bei erhaltenen Kanten lässt die Wahl 3. Je zweimal 253–254 und einmal
+254 zusätzlich, insgesamt 519 Kontakte und 1557 Integrationen.
+Nur bei gleicher Ausgangslage und gesicherter Marge kausal auswerten.
+Ein weiterer vollständiger Vergleichsarm kostet 514 Kontakte und
+1542 Integrationen. Die obige Tabelle ist reine Gegenrechnung.
+Keine Implementierung, Feldintegration, Wiederholung oder Buchung.

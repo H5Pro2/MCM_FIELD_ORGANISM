@@ -1,0 +1,184 @@
+DEC-GRUPPIERUNG-19 | f44e0ca1-c662-4cb0-8c45-4103c1b0bfe1
+Analytische Sollwerte. Kein Feldlauf.
+
+1. Vergleichsströme
+Wie 16–18 sind N,B,C drei aus realen A-Inhalten gebildete
+Vorschläge. V(u,v,h) bedeutet B(uh), B(h), C(vh), C(h).
+Vor T die drei A mit Übergängen (u,−v),(−u,v),(−u,−v)
+und Inhalten B,C,N, danach V(u,v,h). Jedes A erhält sein V
+unmittelbar davor. Erste zwei Einheiten dürfen tauschen. Nur
+laufende Pegel und die letzten drei A werden gebraucht. Keine
+Zeilenmarke. Auf die vier sauberen Erwerbszeilen aus 17 mit
+anfangs N folgen echte Widersprüche. a bezeichnet hier die jeweils
+zuletzt bestätigte Achse, b die jeweils andere aus N,B, c=C.
+Diese Buchstaben dienen nur der Rechnung. Aktive Achsen aus der
+gemessenen Menge bestimmen. Bei einem Widerspruch mit Tripel
+(−,+,−) in Reihenfolge a,b,c und vollem Produkt + öffnet die
+Regel aus 17 genau {a,b}. Das Vorzeichen u des tatsächlich
+gemessenen B-Übergangs an diesem Kontakt ist der Umstand U.
+Es steuert bereits die Inhaltszuordnung und hat keine übergebene
+Bedeutung für die Verlässlichkeit. v konstant +. Alle Achsen
+und Übergänge wie bisher vorgegeben, die neue Kontextwahl ebenfalls.
+
+Vier beobachtete Verdachtsfälle in einem Strom ohne Rücksetzung
+                         1   2   3   4
+alte Achse               N   N   B   N
+Folge                    E   W   W   E
+U in Geschichte I        +   −   −   +
+U in Geschichte II       −   +   +   −
+erste Probe relativ      a   b   a   b
+erstes Vollpaar          ja  ja  nein nein
+späteres Vollpaar        −   −   ja  ja
+
+E bedeutet nach der ersten Ausnahme wieder a, W stabil b. Beide
+Ströme enden mit N. In beiden stimmen Reihenfolge, Messkosten,
+absolute Achsen, Produkte der Widersprüche, Anzahl der Wechsel,
+Erfolgspositionen und Häufigkeiten von U überein. Das Wechseln
+von u ändert in jedem betroffenen Vergleich zwei positive und
+zwei negative B-Übergänge gegeneinander. Auch die Quellprodukte
+bleiben in Summe balanciert bezüglich dieser Änderung. Die
+jeweilige Bindung U zu E/W ist genau entgegengesetzt. Ein bloßer
+Vergleich letzter U kann auf diesem engen Paar die Geschichte
+verraten. Als Kontrolle auch E,W,E,W oder andere balancierte
+Reihenfolgen mit zwei W und entsprechend neu gebildeten U
+betrachten. Bei E,W,E,W ist der letzte Ausgang W statt E.
+Damit ist das letzte U allein bei Kreuzung beider Ordnungen
+wirkungslos, das letzte vollständige (U,Ausgang) genügt weiterhin
+unter perfekter Gegensymmetrie.
+
+Realisierbarkeit der Tabelle. Für die erste Probe (+,−,+) und
+bei weiter offenem Fall eine frische andere Folge (−,+,+) in
+a,b,c verwenden, jeweils nur einen geraden Fokus nach 19 regulären
+Quellsuchen. Erstzeichen f unabhängig, d=(2−Ort) f mal gewähltes
+Produkt. Erste Wahl je U zunächst alt, beim zweiten Auftreten
+desselben U neu wäre hier nicht die angegebene Folge. Deshalb
+stattdessen für alle Verfahren dieselbe vom Ausgang unabhängige
+abwechselnde Startwahl je neuem Verdacht mit einem lokalen Bit.
+Bei weiter offener Menge wechselt die versuchte Achse an der
+nächsten trennenden Gelegenheit. Diese ist ein neuer Vergleich
+mit eigenen A und eigener möglicher Lücke. Kein Suchdoppel,
+keine garantierte zweite Gelegenheit oder Vollsicht. Die Tabelle
+beschreibt einen möglichen Strom mit vorhandenen Zielwerten an
+den passenden Adressen. Beide erfolglosen ersten Versuche bleiben
+ohne Update. Bei unabhängiger Sicht q hat genau die notwendige
+Viererfolge passender Volltreffer bedingt auf diese Gelegenheiten
+Wahrscheinlichkeit q^4, bei 0,8 also 0,4096. Dies ist keine
+unbedingte Erwerbsquote. Bei fehlender Klärung bleibt der Fall
+offen, kein neuer Fall wird aus bloßem Zeitablauf konstruiert.
+Eine zweite Weltänderung davor verletzt die Annahme aus 16.
+
+2. Lokales Lernen und Auswahlverzerrung
+Beim Öffnen U und alte Achse merken. Nur die erste tatsächlich
+klärende Vollmessung der offenen Zweiermenge zählt einmal.
+Bei gleicher Achse einen Punkt für E, sonst für W. Bei Ungewissheit
+oder Modellbruch keine Buchung. Die erste Ausnahme selbst ist kein
+W-Nachweis. Differenz W minus E je U mit Sättigung bei ±2 genügt
+hier. Vorzeichen bestimmt erste Probe, Gleichstand unabhängiger
+Start. Für einen fairen Vergleich im Erwerb zunächst unabhängig
+beginnen, bis beide Zellen je zwei gleichgerichtete Belege haben
+(Absolutwert 2). Kein externes Startsignal. Danach weiterlernen,
+auch unterhalb der Schwelle kann wieder exploriert werden. Diese
+Schwelle ist eine Versuchsvorgabe, keine Sicherheitsgarantie.
+Eine Häufigkeitstabelle entspricht bis zur Sättigung exakt dieser
+Regel. Noch einfacher genügt hier ein bestätigter Fall pro U oder
+unter der zusätzlichen Komplementannahme insgesamt ein Fall.
+Kein Nachweis einer besonderen Berechnungsform.
+
+23 Bit aus 17, ein U-Bit, zwei Bits alte Achse mit Leerzustand,
+ein Startbit, ein Bit versuchte Seite und zwei Dreibitdifferenzen
+ergeben 33 persistente logische Bits je Ort. Öffnung nur aus
+Einzelzustand, Quellen und Relevanzmaske laufen fort. Für genau
+zwei Versuche kann das Seitenbit die nächste Wahl darstellen.
+Kein Zugriff auf Kennung, Wahrheitswert oder künftige Aufgabe.
+
+Sei w=P(W|U,Verdacht), g die Wahrscheinlichkeit b zuerst zu prüfen.
+Bei gleicher Sicht und nur einer Gelegenheit ist der Anteil W unter
+vollen Belegen wg/[wg+(1−w)(1−g)]. Bei w=1/2,g=0,9 erscheinen
+90 Prozent W. Bei g=1 fehlen E vollständig. Eigene Erwartungen
+können sich schon durch selektive Aufnahme verfestigen. Eine
+ausbleibende zweite Messung ist kein E- oder W-Beleg. Unter gleicher
+Sicht, symmetrischer unabhängiger Erstwahl und gleicher Gelegenheit
+ist der Anteil unverzerrt. Bei zwei sicher angebotenen verschiedenen
+Konflikten mit Achsenwechsel nach Fehlschlag wird jede Welt genau
+einmal passend adressiert, Klärung je q. Bei nur mit Chance r
+erreichbarer zweiter Gelegenheit sind die Aufnahmequoten für W
+q[g+(1−g)r], für E q[1−g+gr]. Unbekannte selektive Ausfälle
+lassen die Umweltquote offen. Auch der Zugang zum ersten Gegenbeleg
+kann selektieren. Gelernt wird höchstens die bedingte Häufigkeit
+unter erreichten Verdachtsfällen. Abhilfe bei fehlender Abdeckung
+durch wiederkehrende balancierte Startwahl und getrennte Zählung
+von Versuchen und vollen Belegen, keine fiktiven Erfolge. Zusätzliche
+Zähler dafür sind im 33-Bit-Vorschlag nicht enthalten.
+
+3. Transfer und Nutzen
+Gleiche neue Widerspruchsfolge je U in beiden Geschichten, nun h=−
+statt +, C-Block zuerst und alte A umgekehrt. Bei der einzelnen
+Prüfung (+,−,−) statt (+,−,+) oder (−,+,+), also neuer C-Inhalt
+gegenüber der ersten Probe und neue konkrete Quellen. Die binären
+Einzelwerte sind bekannt. Der gesamte Verlauf bis zur Wahl ist
+für festes U gleich, Maske jeweils {N,B}. In I bei + alt, in II
+bei + neu, bei − umgekehrt. Unterschiedliche Adressen trotz gleicher
+aktueller Unsicherheit. Kein Feldzustand als weiterer Eingang.
+Einzelne Fokusprobe, danach zwei isolierte gespiegelte Endabrufe
+mit erneutem Konflikt und voller Endsicht. Keine Rückwirkung.
+Günstiger Ort vorausgesetzt. T-Sicht bei der Probe q=0,8 wie 18.
+Volles Paar klärt, sonst an beiden Enden offen mit einem Ersatz.
+Ausgang bei balanciertem U und beiden Geschichten insgesamt
+halb E, halb W. s ist die Trefferquote der gelernten Seitenwahl
+vor Ausfällen. Alle Prüfungen kosten denselben Kontaktumfang.
+
+Verfahren                       sofort   später    gesamt   offen je Fall
+Festhalten, sofort b je           0,4      1,4       1,8        0,6
+Unabhängig halb, alternierend je  0,4      1,4       1,8        0,6
+Gelernte Tabelle, lokal s=1 je    0,8      1,8       2,6        0,2
+Gekippte Zuordnung s=0            0        1         1          1
+
+Offen bezeichnet ungeklärte Fälle nach der Probe. Später jeweils
+2qs feste richtige und 1−qs Ersatztreffer. Keine falsche feste
+Umschaltung unter stabiler Klärungsphase. Falsche Prüfseiten sind
+Fehlzugriffe, keine Festlegungen. Der vorab alternierende Plan
+erhält beide Startlagen gleich gewichtet oder läuft nach vier Fällen
+mit gleicher Phase weiter. Über die gespiegelten Geschichten ist
+jede feste Funktion nur der Position und des neuen Eingangs halb
+richtig. Gelernte und balancierte unabhängige Wahl verwenden gleich
+oft a,b. Für beide festen Extreme gilt nur Kostengleichheit.
+Ein vorab festgelegter Plan, der das letzte bestätigte Paar auswertet,
+ist bereits erfahrungsabhängig und kann hier gleichziehen.
+
+Allgemein h=qs, Gesamt 1+2h. Vorteil 2q(s−1/2), davon je die Hälfte
+sofort und später. Keine Vorhersagbarkeit bei s=1/2. Bei abruptem
+Tausch kann ohne zweite Gelegenheit die falsche Strategie dauerhaft
+ohne Gegenbeleg bleiben. Von +2 bis zum negativen Vorzeichen braucht
+die Differenz drei tatsächlich bestätigte E, davor kann bereits
+die Explorationsschwelle greifen. Ohne Beleg keine endliche Frist.
+Bei unbegrenzt wiederkehrenden frischen Konflikten und abwechselnder
+Prüfung nach jedem Fehlschlag mittlere Dauer 2/q−s, also 1,5
+gegen 2 beim vorab alternierenden Plan und 2,5 bei unabhängigen
+Versuchen. Dauer zählt erreichte Konflikte. Nach genau zwei
+Konflikten gleiche Klärungsquote q für beide alternierenden Methoden.
+Dann entfällt der spätere Vorteil. Permanente feste Seite bleibt
+in der Gegenwelt ungeklärt. Bei garantiert sichtbarem zweitem
+Zeichen wäre auch ein Fehlschlag logisch trennend, siehe 18.
+
+4. Begrenzter Vorschlag wegen Unterschied zum festen Wechselplan
+Je Ort die beiden Hauptgeschichten. Sauberer Ersterwerb wie 17,
+danach vier einzelne günstig erreichbare Widersprüche und sechs
+einzelne Prüfungen gemäß Tabelle. Keine Wiederholung bei Ausfall.
+Aus jeder versiegelten Geschichte beide U, je ein neuer Widerspruch,
+beide ersten Prüfseiten und beide Sichtzustände mit Gewichten 4:1.
+Alle Verfahren auf ihrem passenden eigenen Pfad weiterführen.
+Bei Zweifeln am Erwerb offenen Zustand dokumentieren, keine Auswahl
+erfolgreicher Präfixe im Nachhinein. 4 Präfixe, 8 neue Verdachtsfälle,
+32 Prüfpfade und 64 isolierte Endangebote. Jeder Widerspruch als
+einzelnes günstiges Suchangebot mit erreichbarem zweiten Zeichen,
+für alle Verfahren gleich. Kein garantierter Klärungsbeleg durch
+Doppel. Konditionierung auf günstigen Erwerb und deterministische
+Folgen ausdrücklich ausweisen. Erstzeichen der Prüfungen über
+Welten identisch. 4+2 unverändert. Konservativ bis 84 Kontakte
+je Erwerbszeile, 80 je weiterer Zeile einschließlich Ausrichtung
+bzw. beider Enden. 3×[4×(336+10×80)+8×80+32×160]=30912
+Integrationen. Planwert 90 s seriell, 256 MiB und 8 MiB inkl.
+Reserve. Fehlorte, Lecks, Kopier-, Integritäts- und Grenzfehler
+gesondert prüfen und bei Vertragsbruch stoppen. Keine Buchung.
+Der Versuch würde bedingte Übertragung nachweisen, keine freie
+Wahl von Kontextmerkmalen oder Garantie gegen Beobachtungsverzerrung.

@@ -1,0 +1,57 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-06-EINMAL
+Workflow 2ab58d8d-48ed-4be1-a9ce-a97e6b5cd832
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG05 Abschnitt 5
+
+Einmalige Buchung für workspace/docs/gruppierung06 von 0 auf 16777216
+Byte einschließlich temporärer Dateien und 2 MiB Abschlussreserve.
+Kein Eintrag oder Verbrauch für 06 in den Abschnittsbelegen gefunden.
+Frei 230536396800 Byte. Vor Start und Schreibblöcken prüfen. Nur
+referenzieren. 04 bleibt verbraucht (Grenzen 29952 Integrationen,
+90 s, 256 MiB, 8 MiB). Keine Umbuchung. Forschungscode im bisherigen
+Rahmen. Keine Änderung der produktiven Architektur.
+
+Einmal deterministisch gemäß GRUPPIERUNG05 Abschnitt 5. Prüfziel ist
+der Erwerb der Aufteilung ohne vorgegebene Gruppenzahl, feste Anker
+oder Rückgriff auf das gesamte Protokoll. Aktiv nur der lokale Zustand
+aus Abschnitt 3, maximal 33 persistente logische Zusatzbits je Ort.
+Feld, Messsteuerung, temporäre Rechnung und externe Prüfprotokolle
+getrennt ausweisen. Weder Vorgeschichte noch Referenzmodelle, Fall,
+Vergleichsnummer, Sollgruppe oder Erfolgsposition als Auslesehilfe.
+Nur vollständige gemessene Produkte als Beleg. Kein Feldreset im Strom.
+Unveränderter Sensor 4+2. Entscheidungen vor dem zweiten Zugriff sichern.
+
+Je Ort 15 Aufteilungen nur extern, 12 Vergleiche je Präfix, 108 volle
+von 120 Suchangeboten erwartet. Sechs unabhängige Zustandskopien je
+Präfix mit je 14 Suchangeboten und zwei isolierten ersten Endzeichen.
+Keine Rückwirkung oder statistisch unabhängigen Wiederholungen.
+Primär je Ort vor Verzweigung 15/15 exakte Aufteilungen samt Anzahl
+aus erworbenen Beziehungen und 180/180 feste echte Endtreffer ohne
+Ersatz oder falsche Festlegung. Fehlorte und fehlende Paare mitzählen.
+Nach Gruppenzahl und Paar aufschlüsseln. Erste eindeutige Zuordnung
+und Anzahl getrennt berichten. Keine Behauptung minimaler Bitzahl.
+
+Passiv auf gleichen Messungen vollständige Referenz und einfache
+Überschreibtabelle (je 180 erwartet), vollständige Trennung (120),
+jüngstes A (60), strikte Zweiteilung (84 feste, 96 offen erwartet).
+Getrennte Kontrolle der Transitivität ohne weitere Integrationen:
+Für jedes Endpaar beide direkten Diagnosebelege samt indirekten
+Erfolgshinweisen aus der Beziehungsauswertung ausblenden. Nur übrige
+belegte Beziehungen schließen. Bei zwei isolierten Mustern oder
+isolierter Zweiergruppe bleibt die Verbindung offen, sonst ableitbar.
+Bei vollständigem Erwerb je Paar vier offene von 15 Aufteilungen,
+je Ort 48 offene und 132 eindeutige Zielentscheidungen erwartet.
+Keine fiktiven Felderträge. Positionstabelle und Erstzeichen als
+Abkürzungen benennen. Keine freie Strukturentdeckung unterstellen.
+
+Maximal 30×(480+6×58)=24840 Kontakte, 74520 Integrationen. Nach 04
+rund 80 s und 2,7 MB linear. Mit Reserve für Referenzen, Kopien,
+Start und Rücklese 150 s ab Prozessstart, intern 145 s, 256 MiB
+Prozessspitze. Ein serieller Worker und Rechenthread. Kontrolle nach
+jeder Integration, je Zweig und bis Abschluss. Zwischenpunkte und
+Prozessauslauf bleiben unsicher. Vor Lauf Plan, Matrix, Quellhashes
+und exklusive Verbrauchsmarke sichern. Bei unklarer Zuordnung oder
+Vorverbrauch kein Start. Bei Leck, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlichem Wert, negativer Ressource
+oder Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände bewahren.
+Fachliche Abweichungen auswerten. Keine Nachziehung, Übernahme oder
+automatische Anschlussserie.

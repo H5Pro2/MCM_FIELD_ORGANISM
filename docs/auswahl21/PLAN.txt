@@ -1,0 +1,9 @@
+DEC-AUSWAHL-21-EINMAL | 73fd350c-e002-4eda-afb1-be3302b16c8a
+Einmal gemäß ../AUSWAHL21_ENTSCHEIDUNG.txt und ../AUSWAHL20.txt.
+230 gegen 192 je 1332, Schranke 228 nur ohne Übertrag. Eingriffe 3,1,1
+bei 158. Verschiebung und Ausfall identisch bis 160, erwartet Wahl 3 dort.
+2693 Kontakte 8079 Integrationen 4+2 seriell 25 s intern 30 s ab Start,
+256 MiB Spitze, 16 MiB inkl. 1 MiB Reserve. Stopps gemäß Entscheidung,
+Bilanzrest maximal 1e-12. G>0,01, Spreizung <0,01, Zulassung eins,
+Abstände bis 1e-12 offen. Kontrollen je Integration und Zweig bis Abschluss,
+Zwischenräume und Auslauf unsicher.

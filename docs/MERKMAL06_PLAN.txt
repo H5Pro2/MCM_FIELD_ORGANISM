@@ -1,0 +1,27 @@
+DEC-MERKMALSVERKNUEPFUNG-06-EINMAL a37b4985-658b-4458-9eb7-807787ba5049
+Vorab exakt MERKMAL05. Schlüssel [Modus,j,s,t,u+,u-,v]. j=1,3,
+s,t je ±1, S Masken 0, K alle acht ±1-Tripel. 8 S und 64 K.
+A=.1, k=-j..7, ungenannte Paare Doppelnull. k0 (1,0), k1 V_-s,
+k3 V_s, k4 und 5 W_t, k7 W_-t, Einheit 1/256. S V+=W+=(1,1),
+V-=W-=(3,-1). K V_p=(u_p,p u_p), W_t=v(1,t), W_-t=v(-1,t).
+k8 aus identischem Zustand x=-1,+1, Soll -s,+s unabhängig vom Feld.
+4+2, Prüfzweige ohne Lernen, Commit vor Öffnung von y=±1 oder fehlend.
+Frisch und Leiter gesperrt enthalten sich. Angeglichener schneller
+Vektor bei Auslese. Gleiche letzte drei Paare samt Zeit und Adresse,
+gleiche Paarmultimenge, bei S Summen je Schritt, bei K Häufigkeiten
+ganzer Kanalfolgen je j,t,v zwischen den s vergleichen.
+Kontrollen jeweils Relation mal Prüfzeichen. Vier letzte Relationen
+einzeln, Dreiermehrheit, alle vollständigen Paare, Gleichstand 0.
+Einzelkanäle bei k3 sign(2-|x|) in Planeinheiten und sign(y),
+Summenbetrag dort >0 als + sonst -. Exponentialvergleich Einheitsbeitrag
+mit b=exp(-.15) je Kontakt, Gewicht b^(2(7-k)). Keine Rohfolge im Feld.
+Primär 144/144 bei regulären Adressen, Bilanz und gesperrtem Unterschied.
+Alle g gegen MERKMAL05, ältere und jüngere Klammer separat, sD7>.00554,
+sD8>.00477, Zielreserve F bei 1,3,5,7 >1.87e-8. Abweichungen berichten.
+Statisch: prepare/passive/focus vor zwei adressgebundenen Leseaufrufen,
+joint wie 02 aus Vorbestand, 256 RK4, je Hinweis ein passiver Zwilling.
+36*(9+11)*3+72*2=2304 Integrationen. Matrix und SHA256 im exklusiven
+Verzeichnis vor erster Integration. 1 Worker/Thread, 118 s intern von
+120 s, 256 MiB Peak, Messpunkte nach jeder Integration ohne Garantie
+dazwischen. Abbruch bei Vertragsfehler, nichtendlich, negativ, Bilanzrest
+über 1e-12 oder Grenzverletzung. Keine Ersetzung oder Wiederholung.

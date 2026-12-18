@@ -1,0 +1,200 @@
+DEC-AUSWAHL-18 | 12d08366-2696-4c9e-ac7c-648354cc14a4
+Analytische Informationsgrenze und trennende Gegenprobe
+
+1. Welche Information heute fehlt
+Die Projektnotiz verlangt Erzeugung, Auswahl und Wirkung getrennt.
+07 zeigt die Auslöschung des gemeinsamen Anfangsanteils in Δ, 12
+die Zusammenführung von Kantenangeboten. 15 rettete 13/17 gegenüber
+10/17 durch getrennte Aktualisierung. In 17 eröffnete Abschwächung
+den Erstfund bei 60 und sein Angebot nach 63 rettete 64. Das hilft
+nur, wenn der Inhalt des früheren Fundes noch unterscheidbar ist.
+
+Exakter Gegenfall mit dem numerischen Zugang. Basis stets 0,1
+an 0, sonst null. Beim regulären Suchkontakt an j mit d gemäß
+Phase seien die beiden gemessenen Werte (−y,y)/256 mit
+y=(2−j)d m und m gleich 1 oder 2. Beide Werte sind im vorhandenen
+sensor von tests/research_merkmal08.py exakt erreichbar. Auch 2/256
+liegt innerhalb der normierten Grenzen. Es wird keine neue Adresse
+benötigt. Verträge mit ausschließlich binären Beträgen würden diese
+Konstruktion ausschließen. Die Größen sind Außenreize, keine
+mitgelieferte Aussage darüber, welche Spur später zählt.
+
+research_detail_loop.receive übergibt die Summe null an den Integrator.
+tests/research_auswahl15.py und 17 verwenden für die Kanten ebenfalls
+Kontrast null, Relation −1, gleiche Paarlast und denselben Vollstatus.
+Die Spuren stammen aus dem identischen Basisreiz. Auch Fundseite,
+S,D, Leerbits und Refraktärlast ändern sich bei Austausch der Beträge
+nicht. Die vorzeichenverkehrten Summanden sind binär exakt. Bei
+gleichem Anfang und sonst gleichen Angeboten folgt induktiv derselbe
+wirksame Zustand einschließlich Nachbild, Aktivierung und gerichteter
+Kanten. Das gilt auch bei beliebig hoher Genauigkeit. Die Rohwerte
+stehen nur während der Messung und im externen Protokoll getrennt
+zur Verfügung. Kein späteres Auslesen des Feldes kann sie trennen.
+
+2. Verläufe und unabhängig vorab bestimmte Fortsetzung
+Ein Suchfund mit m=2 heißt in der Rechnung +, mit m=1 heißt er −.
+Die ungeraden Phasen suchen weiter an 1 bzw. 3. Freie Angebote haben
+ebenfalls (−y,y)/256 mit m=1. Sonst überall (0,0). Immer 4+2.
+Alle Takte ab 0, keine Rücksetzung, Markierung oder Zeitinformation
+für das Lernen. Nur für den Außenaufbau und die Zählung gelten
+folgende Zeitpunkte.
+
+Suchort 1      1:+   5:+   9:−   13:−a  17:a
+Suchort 3      3:+   7:−  11:+   15:−b  19:b
+Freie Angebote bei 4,8,12 und T. T ist 24 oder 28. a und b variieren
+unabhängig in {−,+}. Nach 19 bleiben alle Suchorte leer. Jeder
+nicht genannte Kontakt vor T ist beidseits leer. Welt A legt den
+ergiebigen Ort nach dem letzten tatsächlich angebotenen vollen
+Suchreiz an 1 fest, Welt B nach dem an 3. Plus bedeutet 1, Minus 3.
+Fehlende Angebote überschreiben nichts. Das ist eine Außenannahme.
+Sie benutzt weder die Feldwahl noch interne Register.
+Ziele bei 4,8,12 sind in A 1,1,3 und in B 1,3,1. Am Ende gilt
+A nach a, B nach b. Beide Welten haben gleich viele frühe Angebote
+pro Ziel. Pro Suchort und Welt sind die Einzelhäufigkeiten über
+die vier Varianten konstant, weil der frühere Gegenwert mitwandert.
+Für festes T sind die letzten vier bzw. acht Kontakte vor der Wahl
+einschließlich Basis und beider empfangener Nullwerte gleich.
+Die eigenen freien Handlungen eines erfolgreichen neuen Mechanismus
+können sich schon dort unterscheiden. Beim Bestand bleiben auch
+diese innerhalb jeder Welt gleich. Das aktuelle Basisangebot ist
+identisch. Die Zielinformation erscheint erst nach Wahl.
+
+Beim Erwerb sind die Abstände 3 und 1. Im Endfall betragen sie
+7 und 5 bzw. 11 und 9. Ein neuer Versuch mit nur einem dritten
+festen Zeitplatz würde keinen dieser Endabstände direkt erfassen.
+Für jede Welt und jedes T kann der Bestand wegen Abschnitt 1 bei
+vier Enden nur zwei treffen. Das gilt ebenso für einen beliebigen
+Nachhall der im Feld angekommenen Summen. Unabhängige a,b verhindern
+den sicheren Schluss vom jüngsten Suchfund auf den anderen.
+
+3. Kleinste fehlende Funktion und ein möglicher Realisierungsweg
+Für die gegensätzlichen Enden einer bekannten Welt muss wenigstens
+ein Bit aus der vollständigen Messung vor der Summenbildung erhalten
+bleiben. Soll aus derselben noch nicht zugeordneten Vorgeschichte
+später wahlweise a oder b abrufbar sein, müssen alle vier Zeichenpaare
+unterscheidbar bleiben. Das sind mindestens zwei Inhaltsbits plus
+gegebenenfalls Gültigkeit und Zuordnung. Der zweite Satz gilt bei
+später Auswahl, nicht als Untergrenze nach abgeschlossener Auswahl.
+
+Erzeugung als Vorschlag. Bei jedem tatsächlichen vollen Suchfund
+lokal am gemeinsamen Konkurrenzknoten einen freien Eintrag für die
+benutzte Nachbarschaftsrichtung anlegen, sofern keiner besteht.
+Sonst nur deren Inhalt ersetzen. Schlüssel aus der eigenen örtlichen
+Messhandlung, Zeichen aus |y| mit Grenze 1,5/256. Keine externe
+Kennung. Die Spur hält bis zur nächsten Vollmessung derselben
+Herkunft, ohne Uhr. Bei jedem vollen freien Fund werden erstmals
+Beziehungen zwischen allen aktuell belegten Einträgen und der
+erreichten Seite erzeugt. Keine vorbereitete Liste von Verzögerungen.
+
+Auswahl. Je Eintrag den ersten Wert p=(j−2)·Zeichen aus einem
+freien Fund speichern. Bei abweichendem Produkt Kandidat sperren.
+Leere hat keine Stimme. Nur bei genau einem noch verträglichen
+belegten Kandidaten binden. Für diese Probe ist die Struktur der
+zwei möglichen Orte aus der festen Geometrie bekannt. Es gibt
+keine Aussage, dass nie mehr Orte auftreten. Ein später hinzukommender
+ungetesteter Eintrag muss offen bleiben. Eine falsche Einzelmessung
+oder unangekündigte Änderung kann dauerhafte Sperren verursachen.
+Für Wiedererwerb wäre eine gesondert begründete Revisionsregel nötig.
+
+Nutzung. Nach jedem Kontakt mit eindeutigem Kandidaten ein Angebot
+κ=1e−5 auf der Richtung mit positivem lokalem Produkt aus Polarität,
+gespeichertem Zeichen und Seitenvorzeichen, auf der anderen null.
+Eintrag nach der aktuellen Messung für den folgenden Kontakt.
+Gemeinsame Zulassung und halbe Last pro Ende wie 13, Abbau und
+Erholung unverändert. Leere darf bestehende Evidenz wirken lassen,
+sie verstärkt keine Verträglichkeit. Die direkte Wahl bleibt allein
+bei focus. Dies ist ein isolierter Ersatz des zeitlichen Angebotsterms
+aus 15. Gleichzeitige Kontrastterme sind hier null. Keine numerische
+Addition zu einem zweiten gelernten Angebot vorausgesetzt.
+
+Zwei dynamische Einträge benötigen je ein Belegungsbit, ein lokales
+Richtungsbit, ein Inhaltsbit und zwei Bits für offen, positiv,
+negativ oder gesperrt. Zusammen zehn logische Bits statt des
+Zeitregisters und der Gewichte, ohne physische Speicherabrechnung.
+Keine neue Kante außerhalb der vorhandenen Geometrie. Einfache
+ortsindizierte Register sparen die Richtungsbits. Der Mechanismus
+erzeugt konkrete Verweise aus Ereignissen, aber die Schlüsselart,
+die jüngste volle Erfahrung je Schlüssel, die binäre Schwelle,
+die Polaritätsprüfung und das Erhaltungsgesetz bleiben programmiert.
+Bei nur zwei Orten ist die dynamische Anlage beobachtbar äquivalent
+zu einer vorbereiteten Tabelle. Ein Nachweis freier Bildung beliebiger
+zeitlicher Beziehungen wäre damit unzulässig.
+
+4. Vorhersage einschließlich Erwerb
+Leerer Ring. Bis 4 und 8 kein eindeutiger Kandidat, freie Gleichwahl
+1. Bei 4 zwei negative Polaritäten. A trifft bei 8 und schließt
+den zweiten Eintrag aus. B verfehlt und bleibt offen. Bei 12 trifft
+B am Gleichstand 1 und schließt den ersten Eintrag aus. In A schreibt
+8 noch nach 1, die Funde ab 9 bewirken Angebote nach 3. Vor 12
+ist H=(q03−q01)/κ gleich 1+r+r²−r³>0 mit r=exp(−0,3).
+Damit auch A bei 12 richtig. Früheste Trennung in A durch den Fund
+8, in B erst 12. Der Fehlzugriff bei 8 darf B nicht vorwegnehmen.
+Ein einziges früheres trennendes positives Beispiel genügt nur bei
+schon festgelegter Polarität.
+
+Vor 24 liegen selbst in B fünf gleichgerichtete neue Angebote aus
+19–23 vor. Bei voller Zulassung ist der gerichtete Mindestvorsprung
+in Einheiten κ mindestens (1−2r^5)/(1−r)>2,13, da die gesamte
+Altlast höchstens 1/(1−r) betrug. Bei 28 ist er größer.
+Für diese Prognose positive Gradienten, relative Spreizung <0,01,
+min G>0,01 und ungekürzte Zulassung prüfen. Abstände bis 1e−12
+offen berichten. Alle Zahlen sind bedingte Sollwerte.
+
+Je Verlauf zehn erreichbare Suchfunde, vier freie Angebote,
+T+1−14 Leerstellen. In A 14, in B 13 Treffer einschließlich des
+Erwerbsfehlers. Je vier Kombinationen in beiden Welten und zwei
+Endzeiten ergeben als einzeln gezählte Verläufe 216/432, davon
+16/16 Enden. Bei Archivierung gemeinsamer Präfixe keine doppelte
+Verbrauchszählung. Der bisherige Zweispurmechanismus erreicht
+höchstens 160 Suchtreffer plus 48 frühe freie und acht Endtreffer,
+also höchstens 216/432. Das ist noch kein strikter Gesamtvorteil.
+Schärfer für Regel 15 ohne Zusatzprüfung bleibt die Basis immer
+gleich. Ab 2 wird bei jedem vollen Fund die einzige aktive Stimme
+zur aktuellen Seite gezogen. Die beiden Welten sind bis zur Wahl
+8 identisch, 4 und 8 liefern daher zusammen höchstens drei Treffer
+pro Weltenpaar. Damit höchstens 208/432 einschließlich 12 und T.
+Für jeden vorab festen Zeitplan gilt dieselbe obere Schranke.
+
+Ein einfacher exponentieller Nachhall der rohen signierten Funde
+mit λ≈0,0498 und Null bei Leere folgt im Vorzeichen dem jüngsten
+Fund. Selbst mit optimaler Polarität je Welt höchstens 6/8 Enden
+je T, bei endlicher Genauigkeit kann die Spur verschwinden.
+Ein beliebiger exakter reeller Kodierer mit nichtlinearer Dekodierung
+fällt nicht unter diese Schranke. Eine vollständige Bibliothek von
+elf zurückliegenden Kontaktwerten reicht bei zusätzlicher Auswahl
+des jüngsten gültigen Wertes je Ort. Bei beobachtbarer Suchphase
+genügen dafür sechs ternäre Suchwerte, zehn Bits dicht kodiert,
+zuzüglich Auswahllogik und Polaritäten. Ein rein auf den Erwerbslag
+1 oder 3 fixierter Leser findet bei T nur Leere. Eine erworbene
+Tabelle mit identischer Kantenintegration erreicht genau dieselbe
+Prognose wie die dynamischen Einträge. Selbst ein Bit zur Auswahl
+des Ortes nach Erwerb reicht bei bekannter Polarität und erhaltenen
+Inhalten. Keine Überlegenheit über diese Abkürzungen.
+
+5. Kleinste gezielte Gegenprobe als Vorschlag
+Für beide Welten und beide Abstände vier ununterbrochene Pfade
+mit (A,24,+,−), (B,24,+,−), (A,28,−,+), (B,28,−,+).
+Dafür 108 Kontakte und 324 Integrationen. Sollorte 1,3,3,1,
+54/108 inklusive Erwerb. Diese kleine Teilmenge allein lässt eine
+Negationsabkürzung zu. Für deren Ausschluss die volle Kreuzung
+aus Abschnitt 4 verwenden. Noch kleinerer reiner Wirkungsnachweis
+an einer Kopie vor 19 in B bei T=24. Nur das tatsächlich an 19
+aufgenommene Inhaltszeichen nach der Messung vor dem Schreiben
+invertieren. Erwartet Wechsel 3 auf 1. Sofortige Rückinversion
+muss den Originalpfad reproduzieren. Zwei Kopien über 19–24
+kosten zwölf weitere Kontakte. Zusätzlich nur vor 24 den Eintrag
+verändern, die bereits geschriebenen Kanten erhalten. Die aktuelle
+Wahl muss gleich bleiben. Zusammen mit den vier Pfaden 121 Kontakte,
+363 Integrationen. Die volle Kreuzung mit denselben drei Eingriffen
+kostet alternativ 445 Kontakte und 1.335 Integrationen für den
+Vorschlag allein. Ein eigener durchgehender Vergleichspfad je
+Variante kostet zusätzlich 432 Kontakte und 1.296 Integrationen.
+Bei unterschiedlicher Sicht vor der Intervention,
+ungeklärter Ressourcenbilanz oder Zusatzmessung keine Kausalaussage.
+
+Fazit. Für die vorgelegten Gegenwelten fehlt im heutigen Feld
+nachweisbar der Inhalt, den der Rezeptor bereits gemessen hat.
+Der vorgeschlagene Weg schützt diesen vor dem Zusammenführen und
+ermöglicht Auswahl über variable Lücken. Er zeigt zugleich die
+Grenze der Zuschreibung an selbstständige Verbindungsbildung.
+Keine Implementierung, Integration, Versuchswiederholung oder Buchung.

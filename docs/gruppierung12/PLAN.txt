@@ -1,0 +1,18 @@
+DEC-GRUPPIERUNG-12-EINMAL | c7a6abc9-a949-4a89-a0af-6ee17938a0d3
+Nur Referenz GRUPPIERUNG12_ENTSCHEIDUNG. GRUPPIERUNG11 Abschnitte 1–4.
+Beide Orte, je drei Gesetze, vier Erwerbszeilen +++,+--,-+-,--+,
+Test deren Negative, h wechselt, C vor B, vier und acht Leerstellen.
+6 Präfixe, 24 Zweige und 48 Enden. 4+2, aktiv 28 Bit, additive
+Gewichte nur nach T-Vollpaar, kein Konsens. Je Präfix vier Updates,
+genau eine Achse 4. Je Ort 24 feste Treffer, alle 18 Konflikte,
+kein Fehler. Fehlorte und fehlende Messungen zählen. Vergleiche
+identische neue Messungen bis Endwahl. Passiv N,B,C und 10 je 16,
+Mehrheit 18, ein Bit 20 ohne Seitenkanal, Null offen, letztes T 12,
+Diagnose und Vorzeichenumkehr 24, beide zyklischen Vertauschungen
+je 12. Keine passiven Felderträge.
+Maximal 9648 Integrationen, ein Worker und Thread, 55 intern von 60 s,
+256 MiB Spitze, 8 MiB inkl. 1 Reserve. Messpunkte je Integration,
+Zweig und Abschluss. Zwischenpunkte und Auslauf unsicher.
+Bei Leck, Zusatzmessung, Vertrags-, Zuordnungs-, Kopier-, Integritäts-
+oder Grenzfehler, nicht endlich, negativ oder Rest über 1e-12
+Abbruch ohne Ersatz. Teilstände bewahren. Keine Nachziehung.

@@ -1,0 +1,23 @@
+DEC-MECHANISCHERNACHWEIS-20 | 0e3329c8-b2f4-4647-929a-0a84bcc1df25
+Kostenvergleich, keine bestätigende Leistungsstudie. PCG64 SeedSequence
+mit Entropie hex 0e3329c8b2f44647929a0a84bcc1df25 und spawn_key=(20,j,k).
+Zellen j=0..3 und acht float64 je Schritt wie COMPARE16_PLAN. Index
+k=0..31, gespiegelt ab 16. Reihenfolge je k zyklisch ab Zelle k mod 4.
+Je Verlauf kalt, Schritte 0..63 und 64..319 ohne Reset. Pro Schritt
+bei n+k+j gerade fair zuerst, sonst both. Identisches Ereignis und
+eigener Messpfad. 128*320*(2+3)=204800 Integrationen. Prüfroutine run_one
+aus 19 mit angepassten Grenzen. Armzeit perf_counter wie 19 einschließlich
+Adressbindung und gleicher Instrumentierung. Kontrolle separat, zusätzlich
+Sensitivität inklusive Kontrolle. PeakWorkingSetSize kumulativ je Fenster.
+Abbruch bei Vertragsfehler, nichtendlich, negativer Freiheit, Rest >1e-12,
+595 s intern oder 256 MiB nach jeder Integration. Ein Thread, keine Wiederholung.
+Je Fenster und Zelle sowie gleichgewichtet gesamt Summen H Treffer und T
+Armzeit. Effizienz R=(Hb/Hf)/(Tb/Tf). Deskriptives punktweises 95%-Intervall
+auf log R über Einflusswerte hb/Mittel(hb)-hf/Mittel(hf)-tb/Mittel(tb)
++tf/Mittel(tf) je ganzem Verlauf. SE² Summe der Stichprobenvarianzen
+je Zelle x Orientierung geteilt durch 16 und durch Schichtenzahl².
+Faktor 2,13145 (t15), rücktransformieren. Keine Multiplizitätsaussage,
+keine Absicherung gegen gemeinsame Lastdrift. Zusatzzeit x je Gelegenheit
+additiv identisch. Vorteil falls (Hb/Hf-1)x > tb-(Hb/Hf)tf mit mittleren
+Zeiten je Gelegenheit. Historisch nur getrennte Projektion mit Quoten
+aus main17 für Hauptfenster. Keine Messung realer Sensorzeit.

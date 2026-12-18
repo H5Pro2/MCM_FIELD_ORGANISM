@@ -1,0 +1,28 @@
+DEC-MECHANISCHERNACHWEIS-22 | afaf0154-c727-46cd-b6a3-9657ff9c1523
+Vorab. Erwartung sinkender relativer C-Erfassung mit zunehmender Wechselrate.
+PCG64 SeedSequence mit Auftrags-ID hex ohne Striche, spawn_key=(22,j,k)
+j=0,1,2 für .01,.05,.125, k=0..127 ab 64 gespiegelt. 320x9 float64,
+erste acht wie COMPARE16_PLAN bei p=.90,e=0. u8 nur vor C wirksam,
+bei u8<Rate verborgene Präferenz umkehren, auch beim ersten C. Start
+A-B C-D oder gespiegelt. u1>=.9 Einzelabweichung unabhängig vom Wechsel.
+Arme sehen nur Hinweis und adressierte Werte. Last merkt Treffer beider
+Vorzeichen, infer zusätzlich Gegenort nach gültiger Null. 4+2 je Gelegenheit.
+384*320*3=368640 Integrationen einschließlich passiv. Unveränderte
+shared19 Mechanik. Serial, 1 Thread, 895 s intern, 256 MiB nach jedem
+Schritt. Abbruch bei Vertragsfehler, nichtendlich, negativer Freiheit,
+Rest >1e-12 oder Grenzverletzung. Keine Ersetzung.
+Primär je Verlauf C-Treffer geteilt durch eigene C-Anzahl in 64..319
+(Nullnenner sperrt Auswertung). Feld minus last bzw infer, je Orientierung
+Mittel gleich gewichtet. Welch SE und df wie COMPARE16_PLAN mit n=64
+je Schicht. Sechs Bonferroni-t-Intervalle 99,16667%, Familie ca. 95%.
+Ganz positiv Vorteil, ganz negativ Nachteil, sonst offen, SE=0 offen.
+Gemeinsamer Vorteil nur bei beiden positiv. Angenommene gepaarte SD 2/4/6
+Prozentpunkte, t rund 2,68, Halbbreiten ca. 0,47/0,95/1,42 Punkte.
+Keine Trendinferenz. Deskriptiv gepoolt im Hauptfenster einschließlich
+Zustand ab Start, C-Alter 1=Wechsel, 9=9+, none vor erstem Wechsel.
+Anpassung erste vier C bis ggf. erneutem Wechsel, alle Treffer und Fehler.
+q und Score als Präferenz minus Alternative vor Detail, gap absolut.
+Episoden über alle 320 Schritte. Unvollständig wenn vor erneutem Wechsel
+kein passender Fokus (Feld strikt), auch ohne Fokus. Bereits passende
+Wahl zählt, kein Nachweis dauerhafter Stabilität. Letzte offene Episoden
+rechtszensiert, bleiben in Treffern enthalten. Keine historischen Daten.

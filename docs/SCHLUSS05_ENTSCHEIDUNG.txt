@@ -1,0 +1,32 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-05-EINMAL
+Workflow b599f7e0-5d51-4839-9b32-645f5637e7b4
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS04.txt Abschnitte 3 und 4
+
+Einmalige Buchung für workspace/docs/schluss05 von 0 auf 67108864 Byte
+einschließlich temporärer Dateien und 4 MiB Abschlussreserve. Kein Eintrag
+oder Verbrauch für 05 in den Projektbelegen gefunden. Frei 229140295680
+Byte. Vor Start und jedem Schreibblock prüfen. Im Manifest nur referenzieren.
+03 bleibt verbraucht (115200 Integrationen, 240 s, 256 MiB, 16 MiB Belege).
+
+Unabhängige Domäne SCH-FOLLOW04-v1, B 160, A und N je 32, über acht
+Schichten gleich verteilt. Vier eigene Arme link, last, major, search,
+je 320 Gelegenheiten bei 4+2. 896 Arme, 286720 Armgelegenheiten,
+860160 Integrationen. Bei angenommener Streuung 5 Prozentpunkte geplante
+Halbbreite 0,99 statt 1,40 Punkte im kleineren Vergleich, keine Garantie.
+Hochrechnung aus 03 rund 867 s und 30,2 MB. Reserve für Mengenkontrolle,
+Rückprüfung und Auswertung. Prozess 1500 s ab Start, intern 1490 s,
+256 MiB Spitze, ein serieller Worker und ein Rechenthread. Messpunkte
+nach jeder Integration, jedem Arm und bis Abschluss. Zwischenzeiten und
+Prozessauslauf bleiben unsicher.
+
+Vor erster Ziehung Plan, Schlüssel, Matrix, Quellhashes und exklusive
+Verbrauchsmarke sichern. Bei Vorverbrauch oder unklarem Stand kein Start.
+Bei Vertrags-, Zuordnungs-, Zugriffs-, Integritäts- oder Grenzfehler,
+nicht endlichem Wert, negativer Ressource oder Bilanzrest über 1e-12
+ohne Ersatz abbrechen. Teilstände bewahren, keine Gesamtaussage.
+
+Drei primäre gepaarte B-Vergleiche wie Abschnitt 4. Allgemeiner Mehrertrag
+in B nur bei allen drei korrigierten Intervallen vollständig über +1
+Prozentpunkt und erfüllten Auswertbarkeitsregeln. A und N deskriptiv.
+Mengenkontrolle und Unsicherheitsdiagnose nur extern. Keine Nachziehung,
+Schwellenänderung, Architekturübernahme oder automatische Fortsetzung.

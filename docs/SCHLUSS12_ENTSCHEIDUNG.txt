@@ -1,0 +1,36 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-12-EINMAL
+Workflow ccb189de-7ba1-4605-8f61-366c2b310fbf
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS11.txt Abschnitt 4
+
+Einmalige Buchung für workspace/docs/schluss12 von 0 auf 33554432 Byte
+inklusive temporärer Dateien und 2 MiB Abschlussreserve. Kein früherer
+Eintrag oder Verbrauch für 12 in den Projektbelegen gefunden. Frei
+229094219776 Byte. Vor Start und vor Schreibblöcken prüfen. Nur referenzieren.
+09 bleibt verbraucht (129024 Integrationen, 360 s, 256 MiB, 32 MiB).
+Der Vorschlag aus 10 bleibt zurückgestellt.
+
+Isolierte deterministische Prüfung der Übertragung und regelabhängigen
+Eindeutigkeit. Vier aktive Arme mit je 16 eigenen Erwerbspräfixen,
+je 64 Erwerbsblöcke und 20 × 4 getrennte Testblöcke zu 12 Kontakten.
+110592 Gelegenheiten, 331776 Integrationen. 4+2 unverändert. Aus 09
+hochgerechnet etwa 338 s und 10,4 MB, Reserve für passive Vergleiche,
+Kopien und Rückprüfung. Prozess 600 s ab Start, intern 590 s, 256 MiB
+Spitze, ein serieller Worker und Rechenthread. Kontrolle nach jeder
+Integration, je Zweig und bis Abschluss. Zwischenpunkte und Auslauf unsicher.
+
+Vor Ausführung Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke.
+Kein Start bei Vorverbrauch oder unklarer Zuordnung. Bei Informationsleck,
+Zusatzkontakt, Kopier-, Integritäts-, Vertrags-, Zuordnungs- oder Grenzfehler,
+nicht endlichem Wert, negativer Ressource oder Bilanzrest über 1e-12
+ohne Ersatz abbrechen. Teilstände bewahren. Fachliche Fehlschläge mitzählen.
+
+Erfolg nur bei strikt mehr gemessenen zweiten Treffern gegen jeden
+aktiven Vergleich je Kombination aus Ort und Struktur über alle vier
+a,b (256 neue Angebote je Arm und Kombination) sowie auf gemeinsam
+erreichten Zielorten. Je Präfix separat ausweisen. Bekannte Wörter
+8/8 je Präfix bei Tabelle und Gleichungsspeicher, korrekte Eindeutigkeit
+6/9/16 vor Zugriff bei vollständigen Ständen, vier Enthaltungen im
+offenen Frühtest und richtige Vorhersagen beim eindeutigen Frühtest.
+Ersatztreffer nicht als Schluss werten. Keine Rückwirkung der Prüfzweige.
+Keine Aussage über autonome Regelfamilienwahl oder kalibrierte Sicherheit.
+Keine Nachziehung, Übernahme oder automatische Fortsetzung.

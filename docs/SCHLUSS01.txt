@@ -1,0 +1,113 @@
+DEC-SCHLUSSFOLGERUNGEN-01 | 9cd68b9c-332e-4b35-b3c0-24064ea499ab
+17.12.2026 | Analytische Gegenprobe, keine neue Versuchsausführung
+
+1. Zwei Gesetze für den vorhandenen Sensor
+Gleicher leerer Start, 320 Gelegenheiten ohne Reset, gleicher fester
+Zielort j=1 (Spiegelung 3), a=b=+1. Auch für beliebige feste Zeichen
+a,b gilt unten r=ab. Je k frisch und unabhängig von Vorgeschichte und
+Phase X fair ±1, Y=aX(-1)^I, Z=bX(-1)^J. Fehlerpaare 00,01,10,11
+in A mit (.7,0,0,.3), in B mit (.4,.3,.3,0). Sonstige Ziehungen
+voneinander und hiervon unabhängig. Angebot gleichverteilt XY,YX,XZ,ZX
+im Trennversuch, im offenen Vergleich zusätzlich YZ,ZY (je 1/6 für
+alle sechs). Alternativ erste YZ-Frage nach beliebigem rein direktem
+Präfix. Geordnete Werte unabhängig mit .10 bzw. .25 auf gültige Null
+maskiert, Skalierung 1/256. Grundkontakt, Adressgeometrie und Phasen
+wie Runde 20/21. Diese hypothetischen Gesetze ersetzen analytisch die
+unabhängigen .10-Fehler des Plans 19 (dort Paritätsfehler .18).
+Keine Behauptung, beide Gesetze seien in den alten Daten realisiert.
+
+Alle Einzelzeichen fair. XY hat je Vorzeichen von X Masse .35 für
+Y=aX, .15 für Y=-aX, XZ analog. Invertierte Leserichtung permutiert
+nur Koordinaten. Gemeinsame Fehlermasse h bleibt in [0,.3] frei.
+P(YZ=r)=.4+2h, bedingt auch auf jedes sichtbare Y bzw. Z. Somit
+optimal r in A (1), -r in B (.6), Gleichstand bei h=.05.
+Unabhängigkeit wäre eine Zusatzannahme. Selbst exakte Teilverteilungen
+identifizieren die Entscheidung nicht. Für feste bekannte a,b ist die
+Grenze bereits vorhanden, geschätzte Teilbeziehungen beseitigen sie nicht.
+
+2. Gleichheit vor dem ersten informativen Zugriff
+Kopple an jedem direkt angebotenen Kontakt X, Masken, Reihenfolge und
+den benötigten Fehler gleich. Ergänze den ungelesenen Fehler in A
+identisch, in B bei benötigtem Fehler 1 stets 0, sonst mit Chance 3/7
+auf 1. Das reproduziert beide Gesetze. Keine wiederholte Beobachtung
+derselben Szene unter anderer Maske. Bei gleichem bisherigen Zustand
+sind die vier Grundwerte, passive Differenz, Phase k mod 4, Fokusvergleich
+(gerade) oder Suchort 1/3 (ungerade), Rezeptoridentität, erster Wert,
+Prognose und Adresse gleich. Ebenso zweite Antwort einschließlich Null
+bei falschem Ort, falscher Adresse oder Ausfall. Also gleiche Summen,
+Aktivierung, gerichtete Ortslasten, freie/leitende/refraktäre Bestände,
+D_XY,D_XZ und gleiche nächste Wahl. Induktion gilt auch für adaptive
+Wahl aus dieser Historie. An der ersten YZ-Frage ist das erste Zeichen
+wieder fair und koppelbar. Bis zur Festlegung der Adresse bleibt die
+Gleichheit bestehen. Keine Aussage für zeitlich korrelierte Szenen,
+verratende Masken oder Kenntnis von Generator/Schlüssel durch den Agenten.
+
+3. Gegenbeleg im offenen Aufbau
+tests/research_merkmal21.py execute erzeugt die Folge extern, ruft
+research_merkmal20.py armrun auf und wertet danach aus. event/generate
+liefern Paar, Werte und externe Marker. hint erhält keine aktuellen
+Detailwerte. read/decide sieht nach Ortswahl i nur das erste Messergebnis,
+Pfad, lokale Erinnerung, Phase und Ort. Für YZ/ZY gilt beim Feld
+p=sign(erstes)*sign(D_XY D_XZ). Im Fokus d=(2-i)p, sonst bei Suche
+oder Enthaltung d=(-1,-1,+1,+1)[Phase]. sensor aus research_merkmal08
+liest nur d. Ungelesenes ist keine Nullmessung. Protokoll und latente
+Marker sind keine Rückkanäle.
+
+Kleinster informativer Kontakt bei vorhandenem ersten Zeichen u am Ziel
+ist bereits die reguläre zweite Abfrage derselben Szene. Für d=(2-j)ru
+ist die Chance auf einen Nichtnullwert in A .75, in B .30, für die
+Gegenadresse 0 bzw. .45. Dies gilt auch bei zufällig passender Suchwahl.
+Eine gemessene Null auf der ersten Adresse hat Likelihoodverhältnis B/A
+.70/.25=2.8, beweist keinen Wechsel. Ein echter Gegenzeichentreffer
+schließt A bei festem r aus. Ein gleichgerichteter Treffer beweist A
+nicht. Bei unbekanntem r schließen zwei verschiedene reale Paritäten
+eine konstante perfekte Kopplung aus, lokalisieren aber keinen fehlerhaften
+Teilpfad. Fehlt u, ist das zweite Zeichen allein marginal fair, falscher
+Ort liefert nur Nullen. Bei sicherem Ausfall fehlt jede Trennung.
+Ohne vollständiges YZ-Paar ist daher schwächer als ohne informative
+YZ-Abfrage. Auch eine Folge bloßer Fehlzugriffe ist selektiv. Nach der
+ersten abweichenden Antwort können die Messgeschichten auseinanderlaufen.
+
+4. Was bleibt und was kostet es?
+armrun gibt reale Kontakte an receive, für YZ an advance (Summe,0).
+In research_merkmal02.joint bleibt der Kontrast |Summe| wirksam.
+Bei u=+1 in Zeicheneinheiten ergeben +1,0,-1 als Antwort Beträge
+2,1,0 vor Skalierung. Bei positivem Ortsangebot kann die gerichtete
+Last variieren, damit später auch freie Kapazität und Erwerb. Schnelle
+Feldwirkung kann ebenfalls fortbestehen. Gleiche Summe etwa bei
+(+,-) und (0,0) trennt diese Kontakte allein nicht. Kein garantierter
+dauerhafter Code für Fehlerkopplung. g=0, T,D_XY,D_XZ altern mit B,
+U folgt dem normalen Umsatz, kein Eintrag in h der Vergleichsarme.
+memory(link) liest nur beide Differenzen. Ohne neue direkte Bestätigung
+ändert YZ so kein Teilvorzeichen am selben Ort. Spätere indirekte
+Rückwirkungen über Fokus und Ressourcen sind möglich. Ihre Stärke und
+Dauer folgen nicht aus dem Quellweg allein.
+
+Vorhandene YZ-Antworten auswerten kostet keinen weiteren Kontakt.
+Bei gleicher 4+2-Gelegenheit verdrängt Gegenwahl die reguläre Adresse,
+bei Wahl gegen r bedingt auf u am Ziel in A Verlust .75, in B Gewinn
+.15 gegenüber r. Beide Adressen lesen oder zusätzlich X messen geht
+nicht. Die Paarung bestimmt die Umwelt. Ohne Angebot hilft keine
+Adresspolitik. Eine umschaltbare Paarung wäre neue Sensorsteuerung,
+würde z.B. eine XY- oder XZ-Erwerbschance verdrängen. Beim bestehenden
+Sechserangebot sind die YZ-Plätze bereits reserviert.
+
+5. Konsequenz
+Als nächste Entscheidung zuerst den Wert bereits angebotener Kontakte
+prüfen. Kleinste Kontrolle je Ort letztes tatsächlich vollständiges
+YZ-Produkt (leer bis Ersttreffer, dann symmetrisch in beiden Richtungen),
+zusätzlich signierte Treffermehrheit mit Rückfall auf Verkettung bei
+Gleichstand. Nur Erfolge zu zählen ist adressselektiv. Stärkere einfache
+Kontrolle zählt pro geprüfter Parität Versuche und Treffer einschließlich
+Nullantworten bei vorhandenem u. Gleiche unabhängige Suchgelegenheiten,
+beide Welten und Spiegelungen, eigene Verläufe, Vorentscheidung vor Zugriff,
+keine Bestätigung über X. Erst externe Vorhersagefehler und reale Gesamt-,
+direkte und indirekte Treffer getrennt gegen bisherige Verkettung prüfen.
+Gezielte Exploration nur separat gegen gleich häufige unabhängige Prüfung.
+Keine neue Warnschwelle. Keine Ausführung oder Übernahme.
+
+Bezug docs/MCMKI_SCHLUSSFOLGERUNGEN_20261217 und MCMKI_MERKMALSVERKNUEPFUNG_BILANZ_20261217,
+MERKMAL13 Z.76–82, MERKMAL19_PLAN, README in merkmal12 (Konkurrenz
+ohne ausreichenden Zusatznutzen), 14 (terminaler Abruf), 21 (offener
+Messweg mit eigener Rückwirkung), 22 (Zugang zum Gegenbeleg) und 25
+(Warnzweig beendet). Aufwand nur Quellenprüfung und skalare Rechnung.

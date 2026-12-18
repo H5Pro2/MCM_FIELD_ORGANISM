@@ -1,3 +1,12 @@
+## Forschungsstand vom 18. Dezember 2026
+
+[Ergebnisse, Versuchsberichte und Grenzen](PROJEKTSTAND_20261218.md)
+
+Die 30 Runden zur Verlässlichkeit eigener Erfahrungen sind abgeschlossen.
+Frühere Prüfergebnisse beeinflussen die Ortswahl. Ob Erfahrungen veraltet
+sind, bleibt bei mehrdeutigen Beobachtungen offen. Die folgenden Einträge
+dokumentieren frühere Arbeitsstände.
+
 # Dokumentationsübersicht
 
 ## Aktuell: Exportengpass kuenstlich belegt; getrennte Budgetkorrektur geprueft (2026-10-19)

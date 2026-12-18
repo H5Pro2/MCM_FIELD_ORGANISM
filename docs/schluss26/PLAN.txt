@@ -1,0 +1,19 @@
+DEC-SCHLUSSFOLGERUNGEN-26-EINMAL | 177dbc3e-ed4c-425c-b231-18473d553a3f
+SCHLUSS26_ENTSCHEIDUNG nur referenziert. Keine Vorbelege.
+A aus 24, u=a=b=c=f=t=0, XZ und XY-Anker durch Suche, beide Orte.
+Je Ort v=0,1 × Sichtbits m,n × AA,AB,L. Zwei eigene XY-Foki Phase 0
+mit X positiv. Lokale erste Adresse bei Dissens −1, zweiter Zugriff
+L wechselt nach eigener Null bei weiterem Dissens. Nur echte Paare.
+Zwei Y-Endzeichen aus versiegelten Kopien, YZ bei Dissens Ersatz.
+Externe Gewichte (3 wenn sichtbar sonst 1) multipliziert, je Ort
+und Arm durch 32. Ende halb gewichtet. I=3/8 AA+5/8 AB. Vergleich
+L 1,90625 > AB 1,625, I 1,572265625 und AA 1,484375 je Ort.
+Gleiche Wechsel L/I, keine falsche feste L-Antwort. Fehlorte zählen.
+Feldsiegel und Ortswerte vergleichen, direkte Wiederholungen und
+spätere Treffer getrennt. Statische Angebotsprüfung 13890 erwartet.
+4+2, ein Worker und Thread, 16608 maximal, 85 intern von 90 s,
+256 MiB Spitze, 8 MiB inkl. 1 Reserve, Platz vor Schreibblöcken.
+Kontrolle nach Integration, Zweig und Abschluss. Messlücken und
+Auslauf unsicher. Abbruch ohne Ersatz bei Leck, Zusatzkontakt,
+Kopier-, Integritäts-, Vertrags-, Zuordnungs- oder Grenzfehler,
+nicht endlich, negativ oder Rest über 1e-12.

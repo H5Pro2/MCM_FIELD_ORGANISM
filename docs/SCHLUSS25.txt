@@ -1,0 +1,137 @@
+DEC-SCHLUSSFOLGERUNGEN-25 | 1d251c08-1a46-4b92-a0ed-066dbb1a0b7c
+Analytische Entscheidung. Ungeprüfte Gruppierungsübertragung beendet.
+
+1. Tatsächlich verfügbare Wahl
+tests/research_schluss23.story setzt Ort, Pfad, Pulsfolge, Werte und
+Zeitpunkte. hint nutzt research_merkmal20, research_compare16,
+research_change.focus und research_shared19.measured_loop mit
+research_detail_loop.prepare/receive. Vier Basisadressen, Phase k mod 4.
+Ungerade 1,3 suchen am entsprechenden Ort, gerade 0,2 wählen Ort 3
+nur bei strikt höherem zweiten Feldscore, sonst 1. Kein Ortswechsel
+nach dem ersten Detail. research_merkmal08.sensor liefert am gewählten
+Ort i zuerst Slot 0. Erst jetzt wird in run/choose der Slot ±1 festgelegt.
+Nur d=(2−i) mal zweites Zeichen trifft am richtigen Ort. Die Suche
+liest daher an beiden Orten das negative Zeichen. Bei Fokus und
+Enthaltung ist die Ersatzadresse in Phase 0 negativ, in 2 positiv.
+receive summiert beide Werte, der Auslese liegen die Einzelwerte vor.
+advance bucht Paarinformation nur bei nichtverschwindendem Produkt.
+In 23 beschränkt choose die Kandidatenwahl selbst auf XZ. XY hat
+nur Phasenersatz. Eine andere Fokusauslese wäre ein Forschungsarm
+am bestehenden Sensor. Keine freie Wahl XY statt XZ, eines anderen
+Worts, eines dritten Slots oder eines Aufschubs. Die äußere Phase
+kann der Entscheider nicht setzen.
+
+2. Ausschluss für SCHLUSS24
+Bei 74 ist h=a XOR c XOR v unbekannt. Das vorgegebene X=+,− bei
+gleichem h und fester negativer Suche prüft beide Paritäten genau
+einmal. Bei Sicht genau ein Vollpaar und ein Bit über v, bei der
+geplanten Doppellücke null, unabhängig von jeder Fokuspolitik.
+Das erklärt auch die 100/200 Kerndiagnosen je Ort in schluss23.
+Bei unabhängig verfügbarer zweiter Komponente mit Wahrscheinlichkeit
+s trifft die allein passende Hälfte mit s, unabhängig von v.
+Die Restwahrscheinlichkeit 1−s lässt beide v offen. Für gleich
+gewichtete v beträgt der Informationsgewinn s Bit, bei einem
+anschließenden sichtbaren YZ-Fokus s feste Treffer und (1−s)/2
+Ersatztreffer im Mittel. Keine verdrängten Volltreffer durch
+Kontrollen mit unveränderter Suche. Alle drei Verfahren identisch.
+Auch am ersten isolierten Fokus sind beide Adressen bei gleicher
+Masse und symmetrischen Ausfällen gleichwertig: Treffer s/2,
+Information H2(s/2)−H2(s)/2. Eine Null ist mit Ausfall und Gegenwert
+vereinbar. Keine Buchung. Weiteres XZ löst v nicht. SCHLUSS16
+belegt Blockierung bei falscher fester Erwartung, keine garantierte
+Übertragbarkeit von Ortsquoten. Kein Wiederaufnehmen des Warnzweigs.
+
+3. Wo eine reale Wahl dennoch wirkt
+Äußere Gegenprobe statt des garantierten 74-Doppels. Zwei reguläre
+Foki derselben Phase vier Kontakte auseinander ohne neuen Puls,
+gleiches erstes Zeichen. Dazu ein späterer sichtbarer YZ-Fokus wie
+24 mit balanciertem Y. Kein weiterer Zugriff pro Kontakt. Bedingt
+auf richtigen Ort, sichtbares erstes Zeichen und gleichbleibende
+Relation. Die erste gewählte Adresse heiße A, andere B. Ausgang
+gleichverteilt, beide zweiten Werte unabhängig mit s=3/4 verfügbar.
+Nur Analyseparameter, keine Ausfallmarker für den Entscheider.
+Nach Vollpaar ist A richtig. Nach gemessener Null bleiben zwei
+Möglichkeiten, Masse für B dann 1/(2−s)=0,8. B hat dann 0,60
+Trefferchance, A 0,15. Die Richtung der Ordnung benötigt keine
+Kenntnis von s für 0<s≤1. Falscher Ort oder fehlendes erstes
+Zeichen erzeugt keine solche Evidenz. Unveränderte bekannte Paare
+haben keinen Dissens und behalten stets ihre Adresse.
+
+R wiederholt A (gleiche reguläre Phase, nach Erfolg ebenfalls A).
+L behält bestätigtes A, prüft bei weiter offenem Paar nach eigener
+Null einmal B. I wählt B beim zweiten Fokus unabhängig vom Ergebnis
+mit Anteil r=1−s/2=5/8, gleichem erwarteten Wechselaufwand. Alle
+ersten Wahlen gleich, keine spätere Steuerung durch Zielwissen.
+Vergleich I innerhalb derselben vorab offenen Fälle, damit keine
+künstlichen Verluste durch Exploration sicherer Fremdbeziehungen.
+
+Für AA ist P(mindestens ein Vollpaar)=s−s²/2, für AB und L je s.
+Bei I daher s−(1−r)s²/2. Erwartete direkte Treffer R und I je s,
+L s+s²/2. L gewinnt beim wahren B im Mittel s gegen R, verliert
+bei wahrem A s(1−s) durch den Ausfall des ersten richtigen Zugriffs.
+I verliert bei A rs und gewinnt bei B rs. Bei vorab bekannter
+stabiler Beziehung kosten alle drei null zusätzlich, ungezieltes
+Umschalten dort würde rs kosten. Persistenz ist wesentlich: kehrt
+ein einmalig abweichendes B zum üblichen A zurück, verfehlt L nach
+erstem Nullwert den nun richtigen Slot, und ein zuerst gelesenes B
+kann ebenfalls irreführen. Bei Ziel immer A am zweiten Kontakt
+und erster Wahrheit B ist die zweite Trefferzahl von L null, von R
+s und von I (1−r)s. Keine Korrekturgarantie bei wechselnder Wahrheit.
+
+Bilanz je anfänglich offenem Verlauf, alle Stellen Erwartungswerte.
+P ist Vollpaarwahrscheinlichkeit, E die spätere Enthaltung. Nur volle
+Paare berechtigen zur Festlegung. Ersatz trifft bei fairem Y zur Hälfte.
+       direkt       P        E       YZ inkl. Ersatz    gesamt
+R      0,750000  0,468750  0,531250    0,734375         1,484375
+I      0,750000  0,644531  0,355469    0,822266         1,572266
+L      1,031250  0,750000  0,250000    0,875000         1,906250
+Keine falsche feste Folgeantwort bei konstanter Wahrheit. Verfehlte
+Zweitdetails einschließlich Ausfällen gleich 2 minus direkt, falsche
+Ersatzentscheidungen E/2. Bei späterer Sichtquote z und richtiger
+Ortswahl YZ-Spalte mit z multiplizieren, sofern unabhängig. Keine
+Hochrechnung auf auseinanderlaufende Feldzustände. Bei identischer
+Vorgeschichte ist der erste Zugriff gleich, nach dem zweiten können
+die Feldscores bereits abweichen.
+
+Information ist nicht gleich P. Bei zwei Nullen AA bleibt Masse
+(1−s)^2/[1+(1−s)^2] für A, bei AB und L bleibt Gleichstand.
+Gesamtinformation R=1−(1−P_R)H2(1/17), L=0,75 Bit, I konvexe
+Mischung (1−r)R+rL bei bekannter eigener Wahl. R kann mehr Bits
+liefern, obwohl weniger Vollpaare gelesen werden. Auch die optimale
+bloße Rateregel nach AA-Nullen könnte B wählen, dann 0,96875
+richtige YZ-Adressen inklusive unsicherer Vermutungen. Das wäre
+kein erworbenes Paar. Die feste Folge AB erreicht ebenfalls P=s
+und dieselbe spätere Leistung wie L, verliert aber s²/2 direkte
+Treffer gegenüber L. Eine einfache Regel „Treffer behalten, sonst
+anderen Slot“ ist hier exakt L. Kein Nachweis besonderer Feldlogik.
+
+4. Begrenzte Option nur für diese Auswahlwirkung
+Kleinster balancierter Kern für s=3/4 je Ort zwei Wahrheiten ×
+16 gleich gewichtete Ausfallkonstellationen (beide da neunmal,
+nur erste bzw. zweite je dreimal, beide weg einmal). Nur acht
+verschiedene äußere Fälle. I exakt als Gewicht 3:5 zweier
+geschlossener Zweige AA und AB, keine Ziehung. L aus denselben
+versiegelten Vorzuständen, je zwei isolierte Y-Zeichen. Gemeinsamer
+Erwerb wie 24 bis 64 mit A-Strom und festen a=b=u=c=0, v verdeckt
+gekreuzt. Sichtbare Pulse bis 74 und 95 wie 24, f=t=0. Erster
+X-Wert fest +. In diesem reduzierten Test ist ausschließlich die
+Adresswahl Gegenstand. Passiv bekannte stabile Paare ohne Dissens
+als Kontrolle, keine Vorabkenntnis des tatsächlichen v. R, AB, L
+je eigene Feldfortsetzung. Beide Orte, 48 Zweige, 96 Endangebote.
+Je Ort bis 64 höchstens 272 Kontakte, je Zweig danach höchstens
+31×3+8+2+1=104 mit zweitem Ende. Insgesamt höchstens 16608
+Integrationen, linear aus 23 ca. 17 s, 0,3 MB, Vorschlag seriell
+90 s, 256 MiB, 8 MiB inkl. 1 Reserve. Ein offenes Prüfbit und
+voriger Slot zusätzlich zur Basis. Fehlorte, tatsächliche Wechsel,
+Treffer aller Pfade, falsche Festlegungen und Ersatz getrennt.
+Bei ungleichem Wechselaufwand keine Gleichheitsbehauptung. Abbruch
+ohne Ersatz bei Leck, Zusatzmessung, Kopier-, Budget-, Integritäts-
+fehler, nicht endlich, negativ oder Rest über 1e-12.
+
+Entscheidung: Unter 24 kein aktiver Mehrertrag. Unter wiederholtem
+gleichgerichtetem Fokus ist ein lokaler Gewinn möglich, vollständig
+durch einfache Slotwiederholung nach Erfolg und Wechsel nach Misserfolg
+erklärt. Für echte Wahl zwischen verschiedenen Belegarten müsste
+mindestens ein zweites konkurrierendes Merkmal am selben Ort als
+Alternative für den einen zweiten Zugriff verfügbar sein. Keine
+zusätzliche Aufnahme. Keine Umsetzung, Buchung oder Wiederholung.

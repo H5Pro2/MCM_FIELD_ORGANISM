@@ -1,0 +1,185 @@
+DEC-VERLAESSLICHKEIT-26 | 70b780c2-411c-460c-a386-f8a37eb9f348
+Wie viel eigene Erfahrung braucht die Warnquote?
+
+1  Ergebnis
+Bei unbekannter, pro Geschichte beständiger Zugehörigkeit zur hälftigen
+Mischung S/D gewinnt die gelernte Warnquote nach 144 Blöcken 3,27633
+Funde gegenüber der besten gemeinsamen festen Warnhandlung. Ihr
+Warn-Brier beträgt 0,23522 gegenüber 0,24987 für die beste gemeinsame
+feste Quote. Nach 18 Blöcken verfehlt sie beide Ziele. Der kurze
+Ausschluss aus 25 bleibt gültig. Die Mischung liefert eine neue,
+innerhalb der Geschichte fortbestehende Informationsquelle.
+
+2  Bedingte Grenze und eigene Schätzung
+Wie VERLAESSLICHKEIT23–25. F,S,B,C,D haben (Wechsel, Ausnahme)
+(0,0.5), (0,0.2), (0.05,0.15), (0.10,0.20), (0.25,0.05).
+X zieht vor dem ersten Block fair S oder D für den ganzen Pfad.
+Auswerter führt beide Massen getrennt und mischt erst die Ergebnisse.
+Y=1 bedeutet, dass der eigene Vollfund den ursprünglichen Vorschlag d
+bestätigt. Bei Warnzustand w ist die beste nur von w abhängige feste
+Quote p_w = Summe richtiger Masse / Summe Entscheidungsmasse für w.
+Ihr Brier ist p_w(1-p_w), Kalibrierfehler null. Das ist eine Grenze
+für diese Informationsklasse. Für den einzelnen Block dieselbe Formel
+ohne Summation über die Zeit. Keine dieser Quoten geht an den Lerner.
+
+W schätzt vor jeder Warnwahl (r+1)/(n+2) aus n früheren eigenen
+Warnabschlüssen mit r richtigen. Keine Erfahrung gibt 1/2. Nur unter
+1/2 Gegenwahl. Ungewarnt bleibt die Handlung A. Für die zusätzliche
+Gesamtbewertung wird ungewarnt analog aus ungewarnten Abschlüssen
+geschätzt. Keine Schwellenanpassung. A hält seinen Vorschlag, I kehrt
+ihn bei jeder Warnung um. Letztes gemessenes Änderungszeichen als
+Richtung ist exakt I, denn nach einem Abschluss weicht d genau bei
+gesetztem w vom letzten Zeichen ab. Zusätzlich J wie 24, letztes
+geprüftes Warnurteil als 0/1-Güte, vor Erfahrung 1/2, bei 0 Gegenwahl.
+Neutrale 1/2 mit Halten entspricht A. Bei harter Wertung von A oder I
+als 1 oder 0 für Y beträgt der Warn-Brier 1-p1 bzw. p1. Neutrale
+Referenz immer 0,25. Ihr Kalibrierfehler ist (p1-0,5)².
+
+3  Exakte Zustandsrekursion
+Vor Block i+1 genügen dem Auswerter a=[Grundrichtung ungleich d],
+w, n, r und letztes Warnurteil einschließlich unbekannt. Anfang a
+fair, Rest leer. Grundrichtung vor der Ausgabe mit Wahrscheinlichkeit
+h wechseln (bei fairer Initialisierung im ersten Block wirkungslos).
+Für das so entstandene a' ist Fehler f=a' mit Wahrscheinlichkeit 1-e,
+sonst f=1-a'. Die Masse jedes Zweigs wird zum gleichen Folgezustand
+addiert. Mit b=w·f gilt a_neu=a' XOR b, w_neu=f(1-w), n_neu=n+w,
+r_neu=r+w(1-f). Letztes Warnurteil nur bei w=1 durch 1-f ersetzen.
+Ungewarnt waren i-n Prüfungen mit i-2n-w richtigen abgeschlossen,
+da jeder ungewarnt begangene Fehler genau eine Warnung eröffnet.
+Diese Identität dient der Auswertung, lokal genügen eigene Zähler.
+Keine Wortauflistung, keine Stichprobe oder abgeschnittenen Massen.
+O(i²) Zustände pro Schicht. Endliche Summen numerisch gerundet,
+18er Werte mit 23–25 abgeglichen. Der Lerner sieht weder a noch e,h.
+
+Bei Masse m, richtiger Teilmasse u und Schätzung q Beitrag
+u(1-q)²+(m-u)q². Für Kalibrierung gleiche q zusammenfassen und
+m(q-u/m)² summieren. Jeweils durch passende Gesamtmasse teilen.
+X vor Kalibrierung nach q zusammenführen. Mittel über Entscheidungen,
+keine Gleichgewichtung von Pfadquoten mit unterschiedlichen Nennern.
+
+Modell, Blöcke, erwartete Warnungen, p0, p1, bester fester Warn-Brier,
+Warn-Brier W, Kalibrierfehler W, Warn-Brier J, Gesamt-Brier und
+Gesamt-Kalibrierfehler der getrennten eigenen Schätzungen
+F 18 5.77778 0.50000 0.50000 0.25000 0.27343 0.02343 0.45673 0.27214 0.02214
+F 36 11.77778 0.50000 0.50000 0.25000 0.27162 0.02162 0.47877 0.26827 0.01827
+F 72 23.77778 0.50000 0.50000 0.25000 0.26675 0.01675 0.48949 0.26329 0.01329
+F 144 47.77778 0.50000 0.50000 0.25000 0.26163 0.01163 0.49477 0.25888 0.00888
+S 18 3.57029 0.73937 0.61038 0.23782 0.25807 0.02704 0.36797 0.22257 0.02341
+S 36 6.99887 0.75210 0.64448 0.22912 0.24844 0.02481 0.34550 0.21062 0.01742
+S 72 13.85601 0.75842 0.66206 0.22374 0.24028 0.02006 0.33289 0.20207 0.01178
+S 144 27.57029 0.76157 0.67098 0.22076 0.23338 0.01474 0.32648 0.19632 0.00744
+B 18 3.31930 0.76190 0.52904 0.24916 0.27106 0.02431 0.42194 0.21692 0.02197
+B 36 6.49011 0.77410 0.55719 0.24673 0.26956 0.02409 0.43920 0.20503 0.01554
+B 72 12.83173 0.78015 0.57176 0.24485 0.26508 0.02085 0.44813 0.19647 0.00992
+B 144 25.51497 0.78317 0.57916 0.24373 0.25926 0.01583 0.45268 0.19064 0.00587
+C 18 4.22984 0.67579 0.49354 0.24996 0.27301 0.02357 0.44417 0.24727 0.01845
+C 36 8.45207 0.68467 0.50560 0.24997 0.27291 0.02317 0.46916 0.24085 0.01414
+C 72 16.89651 0.68911 0.51164 0.24986 0.26898 0.01921 0.48172 0.23486 0.00949
+C 144 33.78540 0.69133 0.51466 0.24979 0.26377 0.01402 0.48800 0.23011 0.00579
+D 18 4.01648 0.69681 0.32809 0.22045 0.25344 0.03303 0.39603 0.23860 0.01171
+D 36 8.03483 0.70470 0.33037 0.22122 0.24948 0.02827 0.42064 0.23013 0.00772
+D 72 16.07152 0.70865 0.33150 0.22161 0.24318 0.02158 0.43300 0.22301 0.00515
+D 144 32.14492 0.71062 0.33207 0.22180 0.23680 0.01501 0.43918 0.21775 0.00373
+X 18 3.79339 0.71842 0.46094 0.24847 0.25562 0.01164 0.38282 0.23058 0.01526
+X 36 7.51685 0.72883 0.47660 0.24945 0.24900 0.00872 0.38566 0.22037 0.01008
+X 72 14.96377 0.73402 0.48455 0.24976 0.24184 0.00602 0.38665 0.21254 0.00621
+X 144 29.85761 0.73661 0.48854 0.24987 0.23522 0.00448 0.38714 0.20704 0.00386
+
+4  Wahrnehmung einschließlich Erwerb
+Pro N Blöcke 12N+7 Kontakte, 3N+2 Suchfunde, Erstfund und N sichere
+Zugriffsfunde. Dazu jede richtige ausgeführte Erstwahl einmal extra.
+Gesamt 4N+3+richtige Erstwahlen. Erwerbsverluste gegen durchgehend
+richtige Wahl sind 5N+3 minus Gesamt. Je richtiger Erstwahl eine
+direkte Wiederverwendung, sonst spätere Klärung. N/N abgeschlossen,
+null offen bei zwei gleichbleibenden Angeboten. Auch nach Gegenwahl
+wird nur der erste eigene Vollfund gegen das ursprüngliche d bewertet.
+Damit erreicht jeder Arm die gleichen Zeichen auf eigenem Weg.
+Die Rechnung setzt die gerichtete Wirkung wie in 21–22 voraus und
+ist für längere Pfade kein mechanischer Nachweis.
+
+Modell N  Funde A  I=letzte Folge  J  W  Anteil Gegenwahl W unter Warnungen
+F 18 84.00000 84.00000 84.00000 84.00000 0.33476
+F 36 165.00000 165.00000 165.00000 165.00000 0.38402
+F 72 327.00000 327.00000 327.00000 327.00000 0.41828
+F 144 651.00000 651.00000 651.00000 651.00000 0.44232
+S 18 87.84816 87.06000 87.67492 87.63083 0.26665
+S 36 173.32245 171.30000 173.14257 172.89449 0.25055
+S 72 344.27102 339.78000 344.09102 343.54547 0.20303
+S 144 686.16816 676.74000 685.98816 685.13368 0.14034
+B 18 87.94127 87.74850 87.78854 87.79629 0.30586
+B 36 173.45984 172.71750 173.16638 173.15815 0.31983
+B 72 344.49698 342.65550 343.92487 343.91234 0.30419
+B 144 686.57126 682.53150 685.44191 685.53351 0.26469
+C 18 86.39334 86.44800 86.34410 86.34961 0.33606
+C 36 170.13467 170.04000 170.03486 170.03659 0.37603
+C 72 337.61734 337.22400 337.41640 337.40476 0.39607
+C 144 672.58267 671.59200 672.17948 672.14046 0.40109
+D 18 86.06158 87.44250 86.73571 86.69146 0.47033
+D 36 169.36154 172.08750 170.92726 170.97804 0.60251
+D 72 335.96144 341.37750 339.31135 339.86065 0.72583
+D 144 669.16126 679.95750 676.07953 678.11648 0.83290
+X 18 86.95487 87.25125 87.20531 87.16115 0.37448
+X 36 171.34199 171.69375 172.03491 171.93626 0.43865
+X 72 340.11623 340.57875 341.70118 341.70306 0.48378
+X 144 677.66471 678.34875 681.03385 681.62508 0.51314
+
+5  Dauer und Grenzen
+In X ist I bei allen vier Horizonten die beste gemeinsame feste
+Warnhandlung. Ungewarnt ist A günstiger. Die Anfangswahl zählt voll.
+Die erste positive kumulierte Differenz W gegen die jeweils bessere
+feste Warnhandlung tritt bei N=24 auf (+0,00863). Gegen die beste
+gemeinsame feste Warnquote liegt der Brier bei 34 noch um 0,000169
+höher, bei 35 um 0,000147 niedriger. Dies sind erste Überschreitungen
+im Modellmittel, keine Mindestgarantien für eine einzelne Geschichte.
+Bei 36 schlägt J die Handlung W noch um 0,09865 Funde, bei 72 liegt
+W um 0,00187 vorn. Bei 144 wählt W im letzten Block unter Warnung
+in S mit 4,79 Prozent, in D mit 96,85 Prozent die Gegenrichtung.
+Das Feld benötigt dafür keine Kennung. Mit Kenntnis der Quelle wäre
+fest A in S und I in D im Mittel 683,06283 wert, noch 1,43775 mehr
+als W. In F fehlt jede Information, jeder Abstand zu 0,25 ist hier
+reiner Schätzfehler. In C liegt p1 nahe 1/2, selbst 144 Blöcke
+garantieren keinen ausreichenden Abstand. In S und D allein bleibt
+die jeweils richtige feste Entscheidung billiger als ihr Erwerb.
+
+6  Unangekündigter Wechsel nach 72
+Ab Übergang zu 73 gelten h,e der neuen Quelle. Die Grundrichtung wird
+fortgeführt, in S friert sie ein. Kein Neuziehen und kein Löschen.
+Vergleich nur extern mit Zurücksetzen allein der Gütezähler an der
+bekannten Grenze bei erhaltenem A. Diese Hilfe hat der Lerner nicht.
+                         S nach D       D nach S
+W alle 144 Funde         678,39907      678,42906
+W Funde letzte 72        334,85360      338,56841
+mit Zählerneustart       337,02829      341,28243
+Verlust durch Altlast      2,17469        2,71401
+Warn-Brier letzte 72       0,28367        0,28750
+mit Zählerneustart         0,24478        0,23502
+Kalibrierfehler W          0,06053        0,06830
+Gegenwahl letzte 72        0,30080        0,72045
+Die alten Warnungen dominieren lange. Selbst bei 144 liegt die aktuelle
+Gegenwahlchance erst bei 0,50641 bzw. noch bei 0,52347. Vor dem ersten
+geänderten Beleg sind identische Präfixe ununterscheidbar.
+
+7  Kleine trennende Gegenprobe als Herleitung
+Sieben abgeschlossene Zeichen 0011110 und 1010110. Je vier Änderungen,
+Ort 1, d=1,w=1, letztes Warnurteil falsch. Warnbilanz 0/1 gegen 2/3,
+also W=1/3 gegen 3/5. Unter gleicher letzter Warnantwort erfordern
+strikte Gegensätze mindestens drei Warnabschlüsse in einem Arm
+(zwei Erfolge und letzter Fehler oder umgekehrt). Warnungen frühestens
+in 2,4,6 und erneut in 8. Damit ist diese Länge minimal unter diesem
+Abgleich. In X berechnet der Auswerter nach beiden Präfixen Chancen
+0,39458 und 0,56728 für das nächste Änderungszeichen 1. Die Rangfolge
+stimmt hier. W hält zuerst Ort 1 bzw. prüft 3. Schlussbit 0 liefert
+zwei bzw. einen Fund, Schlussbit 1 einen bzw. zwei. Ein Tausch nur der
+Zähler vor Angebotsbildung bei 94 muss die Wahlen bei 98 vertauschen,
+Rücktausch sie wiederherstellen. Spät bei 98 mit erhaltener Richtung
+und Kanten keine Änderung. Vier gekreuzte Pfade bis 102 plus zwei
+Kopien 94–98 und eine bei 98 wären 423 Kontakte, 1269 Integrationen.
+Die kleine Paarung trennt die Wirkung, belegt kein Verteilungsmittel.
+
+Maximal eine Warnung je zwei Blöcke. n und r je 4/5/6/7 Bits für
+18/36/72/144, bei 144 zusammen 14 Bits zusätzlich zu A, optional
+zwei weitere Achtbitzähler für die ungewarnten Güten. J braucht
+drei Zustände. Leere erhält alle Belege. Bei fehlender Nachprüfung
+entfällt die Garantie gleicher Abschlüsse aus Abschnitt 4.
+Reine analytische Auswertung. Keine Implementierung, Feldintegration,
+Wiederholung, Buchung oder Architekturübernahme.

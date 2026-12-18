@@ -1,0 +1,19 @@
+DEC-GRUPPIERUNG-06-EINMAL | 347816ce-c9ba-4c99-bcc0-bd4449cca9f3
+Nur Referenz GRUPPIERUNG06_ENTSCHEIDUNG. GRUPPIERUNG05 Abschnitt 5.
+Beide Orte, je 15 äußere Aufteilungen. Paare lexikographisch
+mit + dann rückwärts mit −. 120 Suchangebote, 108 volle erwartet.
+6 versiegelte Fortsetzungen mit je 14 Suchangeboten und zwei
+isolierten Endzeichen. Unveränderter Sensor 4+2. Aktiv nur 33 Bit
+je Ort. Vollpaare, keine äußere Zuordnung, kein Protokollzugriff.
+Primär je Ort 15 korrekte Strukturen und Anzahlen, 180 feste echte
+Treffer, keine falschen, kein Ersatz. Zeiten als Kontakt ab 1 und
+Anzahl voller T. Passiv getrennt 120, jüngster 60, zwei Gruppen
+84 und 96 offen, Referenz und Direkttabelle 180. Ohne direkte
+Beziehung ausschließlich andere Kanten schließen, 132 eindeutig,
+48 offen. Alle Fehlorte und fehlenden Paare zählen.
+Max 74520 Integrationen, 145 intern von 150 s, seriell ein Thread,
+256 MiB Spitze, 16 MiB inkl. 2 Reserve. Kontrolle je Integration,
+Zweig und Abschluss. Zwischenpunkte und Auslauf unsicher.
+Bei Leck, Zusatzmessung, Vertrags-, Zuordnungs-, Kopier-, Integritäts-
+oder Grenzfehler, nicht endlich, negativ oder Rest über 1e-12
+Abbruch ohne Ersatz. Teilstände bewahren. Keine Nachziehung.

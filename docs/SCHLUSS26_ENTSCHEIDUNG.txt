@@ -1,0 +1,42 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-26-EINMAL
+Workflow 393f4afe-f681-4a0d-a676-2c8c3a87781c
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS24 und SCHLUSS25
+
+Einmalige Buchung für workspace/docs/schluss26 von 0 auf 8388608 Byte
+einschließlich temporärer Dateien und 1 MiB Abschlussreserve. Kein
+Vorverbrauch oder Eintrag für 26 in den Abschnittsbelegen gefunden.
+Frei 229038735360 Byte. Vor Start und Schreibblöcken prüfen. Nur
+referenzieren. 23 verbraucht (58464 Integrationen, 240 s, 256 MiB,
+16 MiB als Grenzen). Keine Umbuchung. Forschungscode im bisherigen Rahmen.
+
+Ziel ist die tatsächliche Wirkung der zweiten Adresswahl bei eigener
+Feldfortsetzung. Die Ortswahl nach abweichenden Erfahrungen bleibt offen.
+Einmal exakt SCHLUSS25 Abschnitt 4, nur stabile verdeckte Beziehung,
+4+2 unverändert. Zwei versiegelte Präfixe mit je maximal 272 Kontakten,
+48 Fortsetzungen mit je maximal 104 inklusive zweitem isolierten Ende.
+5536 Kontakte, 16608 Integrationen, 96 Endangebote maximal. Je Ort
+2 Wahrheiten mal 4 Masken mal AA, AB, L. Gewichte 9,3,3,1 nur extern.
+I als feste Mischung 3/8 AA und 5/8 AB. Keine Zufallsziehung. Keine
+Rückwirkung zwischen Kopien. Vor jedem Zugriff Entscheidung sichern.
+
+Aus 23 linear rund 17 s, Belege voraussichtlich unter 1 MiB. Mit
+Reserve für Start, Kopien, Protokolle und Rücklese maximal 90 s ab
+Prozessstart, intern 85 s, 256 MiB Prozessspitze, ein serieller Worker
+und Rechenthread. Kontrolle nach jeder Integration, je Zweig und bis
+Abschluss. Zwischenräume und Prozessauslauf bleiben unvollständig erfasst.
+Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke vor Lauf sichern.
+Bei unklarer Zuordnung oder Vorverbrauch kein Start. Abbruch ohne Ersatz
+bei Leck, Zusatzmessung, Kopier-, Vertrags-, Integritäts- oder Grenzfehler,
+nicht endlichem Wert, negativer Ressource oder Bilanzrest über 1e-12.
+Teilstände erhalten. Fachliche Fehlschläge und Fehlorte mitzählen.
+
+Primär je Ort gewichtete echte Zweitdetailtreffer beider XY-Foki plus
+ein späterer YZ-Abruf, über beide Y gemittelt, Präfix nicht doppelt
+zählen. Erfolg nur wenn L je Ort AA, I und AB strikt übertrifft, L und
+I gleich häufig gewichtet wechseln und L keine falsche feste YZ-Antwort
+gibt. Sollwerte L 1,90625, AA 1,484375, I 1,572265625, AB 1,625 bei
+voller Ortserreichbarkeit. Direkte Treffer, feste und Ersatztreffer,
+Enthaltungen, Fehlorte und Wechsel separat. YZ-Gleichstand mit AB
+erwartet. Nur Vollpaare als Erwerb. Kein Nachweis allgemeiner aktiver
+Informationssuche oder besonderer Feldleistung. Keine Nachziehung,
+Übernahme oder automatische Anschlussserie.

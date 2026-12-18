@@ -1,0 +1,125 @@
+DEC-GRUPPIERUNG-02 | 70556729-957e-4ac7-9b22-784b13054975
+Analytische Gegenprobe zur Wahl eines früheren Belegs
+
+1. Zugang und Vorannahmen
+GRUPPIERUNG01 und MCMKI_ERFAHRUNGSGRUPPIERUNG_20261217 verlangen
+Übertragung bei widersprechenden Hinweisen. In research_schluss30.py
+erhält choose den geordneten Messpfad bereits vor dem zweiten Zugriff.
+research_merkmal20.paths6 unterscheidet XY,YX,XZ,ZX,YZ,ZY. edge
+fasst die Richtungen im bisherigen Feldspeicher zusammen. Hier muss
+die Auslese die zugängliche Richtung zusätzlich behalten. Ohne dieses
+Wissen wäre die Konstruktion so nicht begründet. Kein neuer Rezeptor.
+
+Vier konkurrierende Quellen sind die vier gerichteten Angebote mit X.
+Jeweils letztes tatsächlich gemessenes Produkt der beiden Zeichen am
+selben Ort behalten. Sie betreffen verschiedene Zeitpunkte, keine
+simultanen inversen Paare. An jedem YZ-Angebot sei das Produkt gleich
+dem letzten äußeren Produkt einer stabilen, zunächst unbekannten Quelle.
+Dies ist eine enge Kopierannahme. Die vier Alternativen folgen aus
+den vorhandenen Eingängen. Keine Liste von Zeitabständen, kein Wechsel
+zwischen Nähe und Wiederkehr. Kein Episodenbeginn, kein Löschen bei
+YZ, kein Wissen über die nächste Frage. Bei jeder vollen YZ-Messung
+alle sicher widersprechenden Quellen ausschließen. Bei mehreren
+verbliebenen Quellen nur deren übereinstimmenden gültigen Wert nutzen.
+Null Kandidaten bedeutet Modellkonflikt. Keine erschlossene Bestätigung.
+
+2. Konkreter fortlaufender Strom
+A,B,C,D stehen im Text für XY,YX,XZ,ZX. Zeichen sind Produkte.
+T ist ein tatsächliches YZ-Angebot. Zeilenumbrüche ohne Messfunktion.
+A+ B+ C− D− T(u)
+C+ D− B− T(v)
+D+ A+ C− T(w)
+Der Speicher unmittelbar vor T in Reihenfolge ABCD ist
+++−−, +−+−, +−−+. A bleibt über zwei Fragen erhalten, B über die
+letzte. Die beiden ersten gemessenen Antworten ++,+−,−+,−− bestimmen
+jeweils A,B,C,D. Vor der ersten Frage vier, danach zwei, danach eine
+Quelle. w ist entsprechend +,−,−,+. Insbesondere A und B haben
+dasselbe u und denselben Vergleich mit dem jüngsten D−, verlangen
+aber verschiedene Endadressen. Die neue Kombination kam nie zuvor
+vor. Kein gemeinsamer Reset und keine Übergabe einer sortierten Zeile.
+Die frühere Beobachtung zählt unabhängig von der Anzahl anderer Werte.
+
+Zwei binäre Produktbelege sind notwendig und ausreichend zur sicheren
+Trennung aller vier bei dieser Folge. Für einen konkreten Schluss kann
+einer reichen, etwa erneutes ++−− nach u. Fehlt v, bleiben A/B oder
+C/D mit gegensätzlichem w. Bei identischen sichtbaren Ausfällen beider
+v-Angebote und gleichem u sind Zustand und Wahl bei gleicher Politik
+identisch. Höchstens 1/2 richtige Endadressen bei gleicher Gewichtung.
+Ein reales trennendes Produkt genügt dann. Bei stets gleichen Spalten
+ist die Quelle auch nach beliebig vielen Messungen unbestimmbar.
+
+3. Zugang ohne signierten Wahlslot
+research_merkmal08.sensor liefert am Ort j=1 oder 3 zuerst x und
+danach nur auf d=(2−j)y den zweiten Wert y, sonst null (Skala 1/256).
+Reguläre Suche bei Phase j hat d=−1 bzw. +1, somit an beiden Orten
+y=−1 lesbar. Für jedes oben genannte Erwerbsprodukt p zwei äußere
+Angebote derselben Richtung mit x=+1,−1 und y=xp bei gleicher Suche,
+vier Kontakte auseinander. Genau eines liefert das vollständige
+Paar. Alle Zwischenkontakte neutral, auch zusätzliche Vielfache von
+vier Leerangeboten möglich. Keine Rücksetzung, jeder Kontakt 4+2.
+Die Quelle muss bis zur zweiten Darbietung stabil bleiben. Der
+Entscheider braucht weder die Paargrenze noch die Zahl der Versuche.
+Für die Konstruktion nur tatsächlich nichtleere Eingänge als
+Angebote, erstes Zeichen dort immer sichtbar. Bei unklaren verlorenen
+Aktualisierungen muss die betreffende Quelle bis zur erneuten Messung
+als unsicher gelten. Die garantierte zweite Chance gilt nur im
+konstruierten Strom. Bei beliebigen Masken kein solcher Schluss.
+
+Nach zehn Quellwerten und zwei Diagnosen also 24 nichtleere
+Erwerbsangebote, zwölf zweite Treffer und zwölf verfehlte Slots,
+davon zwei vollständige Diagnosen. Bei Start k=0 erste Suche k=j,
+letzte k=j+92, nächster gerader Fokus k=j+93. Dort erstes Zeichen
+y fair gespiegelt über Vergleichsfälle, zweites Ziel z=yw.
+Nur bei erreichtem Ort und Sicht ein späterer Treffer pro richtiger
+Adresse. Die Umschaltung auf Fokus ist regulär, kein Lernsignal.
+Keine Aussage über tatsächliche Ortswahl oder Feldertrag. Der
+signierte Slot aus 28/30 würde die Polaritätssuche teilweise ersparen
+und Pfadauswahl einführen. Hier entfällt diese Ausweitung.
+
+4. Trennschärfe und Abkürzungen
+Für die vier Welten bei identischer Quellfolge 4/4 mögliche Endtreffer
+gegen 2/4 bei fester Quelle, jüngstem Wert oder fester Quellposition.
+Ein einzelnes Bit über die erste Diagnose genügt nicht. Die letzte
+YZ-Relation v erreicht 2/4. Eine konkrete Falle ist w=uv. Deshalb
+alternativ nach v etwa B+ C− A− D− B+ T anbieten (−+−−), oder
+A− D+ C+ B− A− T (−−++). Alle drei Testvektoren sind neu, nur
+je eine Fortsetzung pro Verlauf. Im ersten Zusatzfall ist w bei
+B positiv und sonst negativ, im zweiten gleich −u. Die drei
+Antwortspalten über diese Testformen unterscheiden jede Quelle
+(A +−−, B −+−, C −−+, D +−+). Ein einziges erhaltenes Diagnosebit
+kann daher selbst mit Kenntnis der Testform nicht alle Antworten
+tragen. Für jede Testform zusätzlich alle vier aktuellen Werte in
+anderer Reihenfolge schreiben, etwa ABCD bzw. DCBA, und einzelne
+andere Quellen beliebig oft wiederholen. Dadurch wechseln Rang und
+Alter des relevanten Eintrags. Gleiches Diagnosepaar bei anderen
+aktuellen Werten widerlegt rein diagnoseabhängige Antworten.
+Ein festes Fenster kann durch genügend fremde Aktualisierungen
+überschritten werden. Ein Fenster über den gesamten Strom kann die
+Lösung nachbilden. Die Reichweite ergibt sich aus der letzten
+Aktualisierung der erlernten Quelle, eine zeitliche Verfallsgrenze
+wird weder vorgegeben noch erlernt.
+
+Auch bei unverändertem Sensor verrät die erfolgreiche Hälfte das
+Produkt. Bei fester Trainingsfolge genügen zwei solche Positionsbits
+als Schlüssel zur Quelle. Gegen diese Tabelle Spalten der beiden
+Diagnosevektoren gemeinsam vertauschen, z.B. A/B. Bei gleichem
+u=v=+ ist jetzt B statt A richtig, bei unverändertem ersten Test
+also das entgegengesetzte Ziel. Dazu in der zweiten Zeile A− statt
+B− schreiben. Die stärkste einfache Erklärung bleibt eine Tabelle
+der tatsächlich beobachteten Übereinstimmungen je Richtung oder
+eine Gewichtung mit Nullgewicht nach dem ersten Widerspruch. Sie
+ist vollständig gleichwertig. Eine reine Erinnerung des letzten
+Produkts je Richtung enthält die Werte, aber keine Auswahl.
+
+5. Aufwand und Aussage
+Je Ort vier ternäre Werte (acht Bit einschließlich Gültigkeit)
+und vier Verträglichkeitsbits, zusammen zwölf Bit, für beide Orte 24.
+Aktuelles Zeichen und vorhandene Messsteuerung zusätzlich. Nach
+eindeutigem Erwerb reichen im stabilen Fall zwei Auswahlbits und
+ein gültig markiertes Produkt je Ort, ohne weitere Konfliktdiagnose.
+Die Zahlen bezeichnen logischen Speicher, keine Prozessmessung.
+Für eine feste endliche Uhrzeitreichweite gibt es hier keinen Beleg.
+Der Erwerb bestimmt eine wiederverwendbare Verbindung aus Messfolgen.
+Quellklassen, Überschreiben, Produktgleichheit und Stabilität sind
+vorgegeben. Weder freie Bildung dieser Organisation noch ein eigener
+Beitrag der Felddynamik ist nachgewiesen. Nur Analyse, kein Versuch.

@@ -1,0 +1,166 @@
+DEC-AUSWAHL-10 | 603bd9ab-371f-4c50-9421-bc6059506d12
+Analytische Konstruktion. Keine neue Messung oder Buchung.
+
+1. Ausgangsbefund und Grenze
+07 und 08 trennen aktuellen Differenzreiz und Restaktivierung.
+auswahl09/analysis.json und 1_07P2.json, 1_07Q2.json zeigen 10/36
+gegen 11/36. Früher Aktivierungstausch kehrte beide Wahlen bei
+Quelle 2 um. In 1_04P0.json entstand bei 7 zugleich die für 0 falsche
+Kante 0→3 mit 1,59543e−6. Der Betrag des Endabstands sank von
+4,96838e−8 auf 3,03096e−8. Die fest gekoppelte Kante trägt nach
+der Addition keine getrennte Herkunft ihrer Beiträge. Ein späterer
+Fund kann daher aus ihrem Gesamtbetrag allein keinen der beiden
+Anteile gezielt entwerten. Auch der letzte Aktivierungsunterschied
+ist keine verlässliche zweite Spur (λ≈0,0498 je Kontakt, Abschnitt 08).
+Gamma bleibt 1/2. Vorgeschlagen wird eine getrennte Bewertung am
+Fokus, keine nachträgliche Änderung der physikalischen Kantenlast.
+
+2. Zwei fortlaufende Welten
+Einzige Basisanregung stets (0,1 im Dezimalsinn an Stelle 0,
+sonst null), wie 06. Phasen 0,1,2,3 fortlaufend ab Takt 0.
+Ungerade Phasen suchen regulär an Ort 1 bzw. 3. Dort erscheint
+(x,−1)/256 mit x aus +1,−1. Beide Adressen erreichen den zweiten
+Wert (tests/research_merkmal08.py, sensor). Bei freien geraden
+Phasen liegt am extern bestimmten Ort j das Paar (1,(2−j)d)/256,
+d=−1 bei Phase 0, +1 bei 2. Sonst überall null. Somit ist das
+erste Zeichen dort konstant, der zweite Wert am Ziel erreichbar.
+Kein Detail vor der Wahl. Dies ist eine gesetzte Sichtbedingung.
+Jeder Kontakt kostet vier Basiswerte und zwei Detailzugriffe.
+
+Die Umwelt nimmt bei gerader Phase die letzten zwei nichtleeren
+ungeraden Angebote. N verwendet das jüngere Zeichen n, F das ältere
+f. Plus führt zu 3, Minus zu 1. Diese Zuordnung kennt der Lerner
+nicht. Bei weniger als zwei Angeboten und direkt nach einer leeren
+Suche gibt es kein Angebot. Außenfolge unabhängig von der Wahl.
+Takt 0 leer, 1 Suchzeichen +, 2 leer. Danach viermal die Folge
++ − − + an aufeinanderfolgenden Suchen mit je einer freien Wahl
+danach. Vor dem zweiten Zeichen der zweiten Folge zwei leere
+Suchgelegenheiten mit je leerer freier Folge einfügen. Kein Reset.
+Die vier Folgen sind nur Zählhilfe der Auswertung. Welt A verwendet
+N N F N, Welt B F F N F. Keine Mitteilung des Wechsels.
+
+Pro Folge ergeben sich (f,n) = (++),(+−),(−−),(−+).
+Ziele N 3 1 1 3, F 3 3 1 1. Je zwei Ziele pro Ort, beide Zeichen
+gleich häufig im Vierer, gleiche Suchbelastung und Quellenfolge.
+An den beiden Konflikten verlangt dieselbe aktuelle Anregung
+entgegengesetzte Entscheidungen. Die Lücke verschiebt den älteren
+Abstand von drei auf sieben Kontakte, ohne die Phase zu verschieben.
+Die tatsächlich gebundenen Mittel können nach verschiedenen Wahlen
+abweichen. Auch die sichtbaren zweiten Zeichen hängen von Phase
+und Ziel ab. Keine Behauptung identischer innerer Ressourcen.
+Insbesondere ist eine reine Phasenkorrelation bei den Konflikten
+zu kontrollieren. Alle Konflikte fallen hier auf Phase 2, mit je
+beiden Zielen. Die Zuordnung von Suchzeichen zu Suchort ist je
+Vierer ausgeglichen. Der gemeinsame Anfang verrät keine Welt.
+
+3. Kleinster funktionaler Weg für diese Konstruktion
+Am vorhandenen Konkurrenzpunkt der zwei Nachbarorte die letzten
+zwei vollständigen Suchzeichen geordnet verfügbar halten. Nur eine
+wirklich abgeschlossene Suche schiebt die Spur weiter. Das ist
+neuer lokaler Speicher am gemeinsamen Quellknoten. Das Feld von 09
+stellt diese geordnete Herkunft nicht von selbst bereit. Die
+Suchphase ist eine eigene Messhandlung, kein externer Abschnitt.
+Bei freier Wahl mit beiden Spuren sind die zwei vorzeichenbehafteten
+Beiträge n und f getrennt zu bewerten. Der gemessene Ort liefert
+bei vollem Paar das lokale Richtungszeichen z=j−2. Das ist die eigene
+gewählte Seite, nur gemeinsam mit dem realen Fund aussagekräftig.
+Eine Vertauschung der Seiten ändert die gelernte Polarität mit.
+
+Sparsame Regel für deterministische Verhältnisse. Halte zwei anfangs
+offene Vorzeichen S und D. Bei voller freier Messung mit n=f setze
+S=z n, bei n≠f setze D=z n. Sonst beide unverändert. Damit sind die
+Beiträge zum Ortsvergleich äquivalent zu w_n=(S+D)/2, w_f=(S−D)/2,
+offene Werte als null. Denn w_n n+w_f f ist S n bei Gleichheit und
+D n bei Konflikt. Positiv wählt 3, negativ 1. Bei offenem Ergebnis
+als feste Kontrolle 3 wählen. Vor zwei Spuren weiter Fokus aus 09.
+Keine Änderung der Suchphasen. Die zusätzliche Auslese ist ein
+hypothetischer Ersatz der freien Auswahl bei zwei Spuren. Sie ist
+keine schon vorhandene Eigenschaft von joint. Keine Belohnung.
+Bei S=D ist die ältere Verbindung ohne Stimme, bei S=−D die jüngere.
+So kann eine widersprechende vollständige Wahrnehmung selektiv
+Einfluss entziehen. Kein physischer Abbau aus einem Leerwert.
+
+Je Vergleichsart ein Prüfbit. Nach leerem oder unvollständigem
+Zugriff bei bekannter Stimme beim nächsten gleichen Vergleich die
+Gegenseite der dann vorhergesagten Seite prüfen. Bei weiterem
+Fehlschlag alternieren, bei Fund Prüfbit löschen. Bei offener Stimme
+bleibt die Wahl 3. Vor dem ersten vollen Vergleich keine Bestätigung.
+Die eingefügte Lücke folgt auf ++, betrifft also nur S. Zwei leere
+freie Zugriffe stellen durch zweimaliges Umschalten den Ausgang
+wieder her. Kein künstliches Löschen. Bei einem isolierten Ausfall
+kann ein zusätzlicher Treffer verloren gehen. Bei echter Umkehr
+bleibt ohne Prüfung die falsche Stimme unter selektiver Sicht
+unbegrenzt bestehen. Ein voller Fund am anderen Ort widerlegt die
+alte Vorhersage nur unter der Annahme eines einzigen ergiebigen
+Ortes und stabiler Zuordnung bis zum Vergleich. Bei zwei ergiebigen
+Orten, wechselnder Sicht oder Ausnahmen genügt ein Fund nicht zur
+Rangordnung. Ohne erreichbare Gegenmessung sind Ausfall und Wechsel
+ununterscheidbar. Bestätigung nur durch die eigene Wahl wäre zirkulär.
+
+Zwei Zeichen samt Füllstand haben 1+2+4=7 Zustände, also drei Bits.
+Zwei ternäre Stimmen benötigen vier Bits und die Prüfbits zwei.
+Neun logische Zusatzbits am aktiven Konkurrenzpunkt genügen, keine
+Kontaktuhr. Konstante Arbeit. Keine zusätzliche physische Ressource
+im Modell gebucht. Kapazitätskosten der neuen Speicherfunktion sind
+offen. Bei bekannter Polarität und zwei Gesetzen genügt ein Auswahlbit
+nach einem trennenden Fund. Ohne bekannte Polarität trennt ein
+Konflikt allein N positiv und F negativ nicht. Ein Fund je Klasse
+identifiziert die vier signierten Möglichkeiten. Der eine Kontext
+darf den anderen bei unabhängigen Störungen nicht überschreiben.
+
+4. Skalare Vorhersagen und Alternativen
+Erster ++ Fund setzt S positiv. Beim ersten +− wählt offen 3.
+A verfehlt und lernt D erst am −+ Fund, B trifft sofort und lernt
+D negativ. Danach ist Folge zwei trotz Lücke vollständig lösbar.
+Beim unangekündigten Wechsel verfehlt der erste Konflikt, die
+Gegenprüfung trifft beim zweiten und dreht D. Dasselbe bei Rückkehr.
+Jeweils zwei Konflikte bis zur bestätigten Korrektur. Keine falsche
+gespeicherte Änderung durch Leere. Viererträge A 3,4,3,3 und
+B 4,4,3,3. Pro Welt 3+4·8+4=39 Kontakte mit 17 Suchtreffern,
+16 freien Angeboten und sechs Leerangeboten (0,2 und vier
+Lückenkontakte). Drei bzw. zwei verfehlte Angebote ergeben
+A 30/39, B 31/39 und zusammen 61/78.
+
+Immer n trifft A 14 und B 10 der 16 freien Angebote, immer f
+umgekehrt. Ein fester Kontaktabstand drei ohne Ersatz verliert in
+B am verlängerten Konflikt die Verfügbarkeit der benötigten Spur.
+Ein dominanter abklingender Nachhall der Suchzeichen entspricht n
+bei Restfaktor unter 1/2 je Suchfund. Immer Ort 3 trifft je acht.
+Alle vom Weltverlauf unabhängigen Pläne erreichen zusammen höchstens
+24/32 freie Treffer, da acht Konfliktpaare gegensätzlich sind.
+Die lernende Regel erreicht 27/32. Eine einfache Tabelle mit den
+beiden Vergleichsarten und Prüfzustand ist exakt gleichwertig.
+Sogar ein Plan mit gelerntem Weltbit und Kenntnis des externen
+Wechselplans wäre überlegen, besitzt aber unzulässiges Vorwissen.
+Bei dauerhaft konstantem N gewinnt die feste richtige Wahl bereits
+vom ersten Konflikt an. Keine allgemeine Dominanz.
+
+Feste Kopplung 09 und Wahl des weniger belasteten Ortes hängen von
+eigenen Folgemessungen ab. Für sie gilt die Plangrenze nicht.
+Keine erfundenen Erträge. Kontrolliert man vor derselben Konfliktwahl
+sämtliche Feldbestände einschließlich Ermüdung und Phase identisch
+auf zwei Kopien, liefern beide Verfahren dieselbe Wahl. Gegensätzliche
+erworbene D bei gleichem S und Prüfbit null liefern zwei verschiedene
+Wahlen. Alleinige Vertauschung von D muss beide umkehren, Rücktausch
+sie wiederherstellen. Das isoliert die Zusatzfunktion. Die feste
+Kopplung bleibt im Hintergrund einschließlich ihrer Fehlbindungen
+unverändert. Kein Nachweis eigenständiger Wahl der Vergleichsarten.
+
+5. Begrenzter Vorschlag, keine Freigabe
+Beide Geschichten je einmal mit 09, geringster gebundener Gesamtlast
+am Nachbarort (Gleichstand 1) und neuer Regel mit eigenen Zuständen.
+Vor dem verlängerten Konflikt je neuer Geschichte Kopien mit allein
+invertiertem D und sofortigem Rücktausch für je einen Kontakt.
+Dazu auf einem gemeinsamen Feldzustand beide Stimmenvarianten
+rein skalar auslesen. 6·39+4=238 Kontakte, 714 Integrationen,
+4+2, 30 s, 256 MiB, 2 MiB Belege als Vorschlag. Haupt- und Kopien-
+treffer getrennt. Erwartet beim verlängerten Konflikt A Ort 1,
+B Ort 3, invertiert zwei Fehlzugriffe, Rücktausch zwei Treffer.
+Protokoll vor und nach jeder Wahl mit Spuren, Stimmen, Prüfbits,
+Phase, Lasten, tatsächlichen Details und Ertrag. Bei Zusatzinformation,
+unerlaubtem Update, Kopierfehler, Vertragsbruch, Grenzfehler oder
+Bilanzrest über 1e−12 stoppen. Die Wiederholung der Zeichenfolge
+erlaubt Positionsabkürzungen innerhalb einer Welt. Beide Welten
+gemeinsam schließen rein feste Positionen aus. Der Transfer auf
+sieben Kontakte folgt aus der vorgegebenen Ereignisspeicherung.
+Erworben ist nur, welche Spur und Polarität bei späterer Messung zählt.

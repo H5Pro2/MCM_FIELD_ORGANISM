@@ -1,0 +1,167 @@
+DEC-AUSWAHL-28 | e1682128-2528-4989-a75b-5a77da79d596
+Wann trägt die Übertragung ihre Fehlkosten?
+
+1. Ausgang und Schwelle
+AUSWAHL25 zeigt den Vorrang bereits belegter Zellen. Ein zweiter
+Zugriff auf dieselbe belegte Kombination zählt nicht automatisch
+als neuer Übertrag. AUSWAHL26 und auswahl27/README.txt beschreiben
+die Sperre. In auswahl27/analysis.json sind bei 126,128,142,144,
+158,160 die Treffer der lokalen Regel 0,8,8,8,8,8 und der Einzelzellen
+8,8,4,8,4,8. Acht verlorene Erwerbsfunde, acht spätere Mehrtreffer.
+Insgesamt je 276/1288. Die acht Pfade teilen paarweise Vorgeschichten.
+
+Exakt für gleich lange eigene Messpfade ist der Nettogewinn die Zahl
+der Kontakte mit ausschließlich lokalem Treffer minus die mit
+ausschließlich Einzelzelltreffer. Zusätzlich nach Erstzugriff,
+zweiter Chance, Suche und sonstigen Folgekosten aufschlüsseln.
+Unter den Bedingungen von 26 erreichen beide die zweite Chance,
+der Erwerb der Vergleichszeichen und Anker ist gleich teuer und
+eine offene Zelle wird nach dem Vollfund direkt gelesen. Dann gilt
+für die Zeit nach der ersten Korrektur
+
+    Netto = G − F − K
+
+K ist der bis dahin aufgelaufene Rückstand einschließlich Erwerb
+und Korrektur. G sind zusätzliche Ersttreffer, F zusätzliche Fehler
+bei später abweichenden Entscheidungen. Verhindert die Sperre einen
+Fehler, den eine Einzelzelle ohnehin vermieden hätte, ist der Beitrag
+null. Bei N=G+F solchen trennenden Chancen ist G>(N+K)/2 erforderlich.
+Bei K=1 braucht es zwei richtige von zwei oder drei von drei.
+Bei nur einem Gewinn herrscht Gleichstand. Bei Messlücken oder
+Folgefehlern den tatsächlichen Überschuss der übrigen Kontakte
+addieren. Ihn pauschal null zu setzen wäre unzulässig.
+
+2. Kleinste ausgewogene Erweiterung dieses Aufbaus
+Eine Konfliktzeile c und zwei Anker a,b sind im bisherigen Aufbau
+verbraucht. Zwei offene Zeilen genügen bei zwei günstigen Ergebnissen,
+aber bei ausgewogenen Zielseiten bringen zwei Tests gegen Standard +
+höchstens einen Mehrtreffer im Mittel. Für strikten Gewinn bei K=1
+sind daher mindestens drei offene Zeilen nötig. Genau eine zusätzliche
+Zeile f gegenüber 27. Diese Minimalität gilt für die Zweispaltenregel,
+ausgeglichene Erstziele und dieselbe zweite Chance, nicht allgemein.
+
+Unveränderter 4+2-Zugang und Differenzfokus. Wie 26, Beträge a bis f
+gleich 2 bis 7, gleiche Richtung d aus der Phase, am angebotenen Ort j
+Paar (−y,y)/256 mit y=(2−j)d mal Betrag. Frei Betrag 1. Basis 0,1
+an 0, sonst null. Suchfunde an 1 bei 16k+1 und 16k+5. Freie Chancen
+bei 16k+14 und 16k+16. Sonst null. Kein Marker oder Reset. Bis 192
+einschließlich. Plus ist Ort 1, Minus Ort 3.
+
+k          0  1  2  3  4  5  6  7  8   9  10 11
+Paar      aa ba ca da ea fa ab bb cb  db  eb fb
+Ziel       +  −  C  D  E  F  −  −  +  CD  CE CF
+
+CD, CE, CF sind Zeichenprodukte der vorab festgelegten Außenwelt.
+F in der Matrix ist ein Zeichen, kein Fehlerzähler. Alle 16 Tupel
+(C,D,E,F) aus ± genau einmal gleich gewichten. Dies ist eine neue
+Folge, keine Wiederholung von 27. Für jedes feste D,E,F stehen sich
+bei sonst gleichen Vergleichsbelegen beide Konfliktseiten gegenüber.
+Für jedes feste C kommen alle acht Zieltripel genau einmal vor.
+Damit bleiben auch nach ein oder zwei Testantworten beide nächsten
+Ziele gleich häufig. Konstante Wahl, Wiederholung, Negation, Uhr und
+ein festes Vergleichsvorzeichen allein erreichen je Testposition
+höchstens acht von 16. Kein zusätzlicher Reihenfolgenfaktor nötig.
+Die acht Tripel allein reichen für die Antwortfolgen, die Spiegelung
+ist zur Kontrolle der festen Vergleichsseite nötig. Die Kreuzung
+enthält ausdrücklich auch +++ und −−−. Das äußere Modell nimmt an,
+dass weitere Mitglieder der Konfliktgruppe dem neuen + folgen.
+Diese Annahme wird nicht aus einem einzigen Konflikt bewiesen.
+
+3. Vorhersage und Kosten
+Wie 26 werden nur tatsächlich erreichte freie Vollfunde geschrieben.
+Anker negativ bestätigt bei 112 und 128. Übertragende Regeln verfehlen
+142 und bestätigen den Widerspruch bei 144. Ab da wird für C lokal
+gesperrt. Einzelzellen treffen schon 142. Die Tests beginnen bei
+158,174,190 mit jeweils offener eigener Zelle. Die zweite Chance
+liegt jeweils zwei Takte später. Das Zweierfenster läuft auch über
+die Grenzen weiter. Die Vorsprungsschranke aus 26 gilt erneut, da
+nach der zweiten Suche neun Schritte verbleiben. In Angebotseinheiten
+0,85 bis 1,38, bei Inversion zwei Beiträge zur Gegenrichtung bis zur
+zweiten Wahl. Voraussetzung volle Zulassung, min G>0,01, relative
+Spreizung <0,01 und sichere Abstände über 1e−12. Keine Messprognose
+für beliebige andere Angebotsphasen.
+
+n ist die Zahl negativer Vergleichswerte unter den ersten sechs,
+H die Zahl negativer Testziele. Je 193 Kontakte mit 24 Suchfunden,
+24 freien Chancen und 145 Leerstellen. Erwerb kostet n+2 verfehlte
+Erstzugriffe für alle und einen weiteren für Übertrag bei cb.
+Bei selektiver Sperre treffen alle drei ersten Testwahlen. Genau H
+davon retten eine Fehlwahl der Einzelzellen. Der Rest entspricht
+der Standardwahl. Feste erste Anker verlieren 3−H positive Tests.
+
+Regel                        Treffer je Pfad     Summe von 3088
+selektiv                     45−n                    672
+Einzelzellen                 46−n−H                  664
+fester erster Anker          42−n+H                  648
+Ankertabelle mit Prüfung     45−n                    672
+
+Summe n=48, Summe H=24. Bei H=0,1,2,3 gibt es 2,6,6,2 Pfade
+mit Netto −1,0,+1,+2. Der erste Test allein lässt im Mittel noch
+einen halben Treffer Rückstand, der zweite bringt Gleichstand,
+erst der dritte +0,5 je Pfad. Über alle Pfade 24 zusätzliche
+Testtreffer gegen 16 anfängliche Fehler. Kein Gewinn auf jedem Pfad.
+Die Bilanz gilt für diese Gleichgewichtung, nicht für eine unbekannte
+Häufigkeit solcher Situationen. Der feste Anker trifft negative
+Tests genauso gut. Gegen ihn rettet die Sperre die positiven Tests.
+
+4. Was die Beobachtung trägt
+Stabiler Sonderfall mit cb und allen Tests negativ bei beiden
+negativen Ankern. Dann profitieren selektiv und fest schon bei cb,
+zusammen vier Mehrtreffer gegenüber Einzelzellen. Das ist keine
+ausgewogene Leistungsprobe. Bei lokaler Ausnahme nur cb positiv,
+alle Tests negativ. Selektiv erzielt 45−n−(3−H), fest 45−n,
+einzeln 43−n. Der selektive Gewinn bleibt H−1, obwohl die Sperre
+gegen Festhalten schadet. Hier zählt H weiterhin die Zahl der
+Mitglieder außerhalb von C. Bei breiter Änderung gilt Abschnitt 3.
+Ändert sich zusätzlich ein Mitglied der bisher intakten Gruppe,
+kann dessen erster Fehltransfer auch diese sperren. Danach zählen
+nur noch tatsächlich abweichende Wahlen. Keine garantierte Rendite.
+
+Fehlt in der Hauptwelt nur die zweite Chance bei 144, hat selektiv
+keinen Widerspruch gesehen. Bei 142 war Ort 3 leer. Einzelzellen
+hatten bei 142 schon einen Fund. Für genaue Fortrechnung ist der
+erste positive Test wichtig. Beide Gruppen bleiben zunächst negativ.
+Bis zum ersten positiven Test treffen alle negativen Übertragungen.
+Der erste positive Test kostet einen Fehlzugriff und sperrt C erst
+nach seinem Vollfund. Alle weiteren positiven Tests treffen dann
+den Standard. Somit selektiv 44−n−[H<3], einzeln 45−n−H,
+fest 41−n+H bei 47 erreichbaren Funden. Fehlen beide cb-Angebote,
+verliert die Einzelzelle zusätzlich ihren Fund bei 142. Leere
+bestätigt weder Stabilität noch Wechsel.
+
+Vor der Wahl sind direkte Belegung, Widerspruch, gemeinsame Richtung
+und Unterschied zum Standard lokal zugänglich. Eine Abweichung ist
+nur eine Gelegenheit. Ob sie nützt, entscheidet der spätere Fund.
+Bei garantiert genau einem stabilen Ziel und zwei komplementären
+Zugriffen kann eine volle zweite Messung die Richtung aufklären.
+Ohne diese Garantie bleibt eine Null mehrdeutig. Die genaue Differenz
+zwischen Verfahren verlangt eigene Messpfade. Weder künftige H noch
+Umweltart oder die unbeobachtete Gegenseite sind zulässige Eingänge.
+Eine ex ante positive Erwartung braucht entsprechend begründete
+Häufigkeiten zuverlässiger abweichender Prognosen und Folgekosten.
+Aus den Archivzahlen allein folgen solche Häufigkeiten nicht.
+
+5. Begrenzung
+Zwölf ternäre Einzelzellen zu je zwei Bits, zwei dreibittige
+Spaltenkennungen, zwei dreibittige Fensterplätze und Prüfbit ergeben
+37 logische Bits. Mit zwei gemeinsamen Vierzustandswerten 41 Bits.
+Beträge 2 bis 7 und leer passen je in drei Bits. Fester Anker mit
+zwei gespeicherten Werten ebenfalls 41. Eine Ankertabelle mit
+Konfliktprüfung durch Sichtung von sechs Zeilen benötigt nur 37
+und liefert dieselben Entscheidungen. Auch der jüngste Anker je
+Gruppe und der direkte Vergleich mit dem Zeichen von c genügen in
+der Hauptwelt. Die Probe belegt keine besondere Speicherform.
+
+Als kleiner Wirkungsfall genügt C+,D−,E+,F−. H=2, n=3,
+selektiv 42, einzeln und fest je 41. Die Folge −,+,− allein lässt
+Negation zu und ist deshalb kein eigenständiger Leistungsnachweis.
+Für die vollständige Kontrolle die 16 oben festgelegten Welten
+ohne zusätzliche Varianten. Drei eigene Verfahren, Tabelle durch
+Gleichwertigkeit, maximal 9264 Kontakte und 27792 Integrationen
+ohne Präfixteilung. Optional für genau dieselben Folgen innerhalb
+jedes Arms gemeinsame Zustände nur bis vor den ersten abweichenden
+Außenreiz teilen. Erste Unterschiede bei 46,62,78,94. Damit je Arm
+46+2·16+4·16+8·16+16·99=1854 Kontakte, insgesamt 5562 und
+16686 Integrationen. Logische Erträge weiter je vollständigem Pfad.
+Keine Laufzeitfreigabe daraus ableiten. Alle Gegenfälle rein analytisch.
+Keine Implementierung, Integration, Budgetbuchung oder Übernahme.

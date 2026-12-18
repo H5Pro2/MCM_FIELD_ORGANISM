@@ -1,0 +1,167 @@
+DEC-VERLAESSLICHKEIT-09 | 0873ff30-d273-4ba0-903e-75b9e10c7946
+Gegenfunde durch eigene Folgemessungen bewerten
+
+1  Aussage und Grenze
+Ein einzelner überprüfter Gegenfund reicht zur Trennung zweier
+Erfahrungszustände. Mit einem Beleg je Geschichte misst man keine
+belastbare Häufigkeit. Geprüft wird die Fortdauer des Fundes bis zur
+nächsten erneuten Messung. Der Nutzen der ausgelassenen Handlung
+ist selbst bei eindeutiger Fortdauer kein eigener Messwert.
+
+Grundlage 06, 08 und verlaesslichkeit07/README.txt, analysis.json,
+R1/R3/U1/U3.json. Gemessen wurden 51 Funde bis 221 und verschiedene
+leere Ortswahlen ab 214. Die Abstände bei 222 waren +2,56839e−7
+und −2,35579e−7. Alle folgenden Bilanzen sind bedingte Rechnungen.
+Kein Anschluss an archivierte Zustände, keine Gleichsetzung der Kanten.
+
+2  Lokaler Vorschlag P
+R und L nach 07, Warnung mit Verbrauch nach E aus 08. Ergänze pro
+Gruppe Q aus {offen, bestätigt, widerlegt}. Bei bestimmter R-Erwartung
+mit Betrag eins und offenem Q gilt E als anfängliche Erkundung.
+Bei bekanntem Q und Betrag eins nur nach Bestätigung gegenprüfen,
+sonst nutzen. Bei null Ersatz wie R, bei größerem Betrag nutzen.
+Gegenprüfung invertiert die bevorzugte Angebotsrichtung vor Anwendung
+des Prüfbitwechsels. R-Prognose getrennt festhalten. Warnung bei
+qualifizierter Gegenprüfung wie in 08 verbrauchen. Die Bereitschaft
+ist vorgegeben, die Richtung des beobachteten Folgebelegs ist frei.
+
+Nur wenn die tatsächlich gewählte Gegenrichtung beim ersten freien
+Vollzugriff mit Prüfbit null die ursprüngliche Prognose widerlegt,
+die betreffende direkte Zelle für eine spätere Prüfung markieren.
+Die Bedingung lässt sich vor dem Schreiben aus Wahl, offener Vormerkung,
+Q, Warnung und R prüfen. Kein Zugriff auf den nicht gemessenen Ort.
+Bei Wiederfund noch im selben Fenster keine Wertung. Nach einer neuen
+vollen Suche beim nächsten eigenen freien Vollfund desselben Schlüssels
+den Ort vor Überschreiben mit dem gespeicherten Gegenfund vergleichen.
+Gleichheit setzt Q auf bestätigt, Abweichung auf widerlegt. Markierung
+löschen. Leere lässt den Vergleich offen. Invalidierung der Zelle
+verwirft die Markierung ohne Wertung. Bei belegtem Prüfplatz keinen
+zweiten anlegen. Q merkt nur den letzten Vergleich. Eine Tabelle mit
+einem letzten Ergebnis je Gruppe ist exakt gleichwertig.
+
+Zusatz gegenüber E für zwei Gruppen vier Bits Q, ein gemeinsamer
+Zeiger auf eine der acht b-Zellen oder leer (vier Bits) und ein Bit
+für zwischenzeitliche volle Suche. Insgesamt neun Zusatzbits, der
+alte Ort steht in der Zelle. Für den binären Spezialfall genügt eine
+einzige aktive Gruppe mit zwei Q-Bits. Kein Ertragsspeicher für
+ungewählte Handlungen. Die Zuordnung von Beständigkeit zu Prüfneigung
+bleibt eine Hypothese, keine gelernte kausale Nutzenfunktion.
+
+3  Außenfolge, getrennte eigene Pfade
+Wie 07 Fall F bis 221. Vier Basiswerte mit 0,1 an 0, zwei Details
+(−y,y)/256 am gewählten j, y=(2−j) mal Phasenrichtung mal Betrag.
+Buchstaben a bis h als 2 bis 9, volle Suchfunde an 1 bei 16k+1 und
++5, frei Betrag 1, sonst leer. Differenzfokus unverändert. Bedingt
+auf volle Zulassung, min G>0,01, relative Spreizung <0,01 und klare
+Erstwahlen gemäß 03 mit Marge über 1e−12 und erfolgreichem Prüfwechsel.
+Die folgenden Zahlen bleiben allein beim Auswerter.
+
+k    Paar   freie Takte   Geschichte B   Geschichte X
+13   db     222/224          1/–             1/–
+14   db     238/240          1/1             3/3
+15   db     254/256          3/3             3/3
+16   eb     270/272          3/3             3/3
+17   fb     286/288          3/3             3/3
+18   gb     302/304          3/3             3/3
+19   hb     318/320          z1/–            z1/–
+20   hb     334/336          z2/–            z2/–
+21   hb     350              z3              z3
+
+B bestätigt den Gegenfund bei der nächsten Nutzung zweimal, X zeigt
+eine lokale Ausnahme. Die gemeinsame spätere Korrektur bei 254/256
+begrenzt bewusst die Dauer von B. Sie ist kein Reset. Den ersten
+Folgevergleich nach seiner Wertung nicht nachträglich umetikettieren.
+Fortsetzungen jeweils unabhängig kreuzen mit D=111, S=333 und X'=133.
+Kein Wechselzeitpunkt oder Ergebnis gelangt als Hinweis ins Feld.
+
+P erreicht bei 222 Ort 1. Damit L=0,R=0 und Gruppenwiderspruch.
+Bei 238 liest P direkt 1. B trifft und bestätigt, X verfehlt und
+erhält erst bei 240 durch eigenen Wechsel den Vollbeleg 3. Die Leere
+238 entscheidet nichts. Bei 256 ist db in beiden wieder 3. Direkte
+Korrekturen verändern L,R nicht. Die drei neuen Bestätigungen eb,
+fb,gb ergeben nacheinander (L,R)=(1,−1),(1,0),(1,+1). Bei fb daher
+zunächst Ort 1 und erst bei 288 Vollfund. Vor hb dieselben direkten
+Zellen, Anker 3, hb offen, keine aktive Warnung, Prüfbit nach Suche
+null. Letzter neuer Abschluss 302. Nur B hat Q bestätigt, X widerlegt.
+Alter der letzten Korrektur, frühere Zugriffe und Feldreste können
+zwischen Geschichten variieren. Keine Folgerung allein aus Endwahlen.
+
+4  Vollkosten und Vergleich
+R unverändert, U dauerhafte Warnregel, I einmalige Umkehr beim ersten
+bestimmten neuen Fenster, W abwechselnd Nutzung und Umkehr ab erster
+bestimmter Vormerkung, E wie 08, A immer Anker. Direkter Vorrang für
+alle. Vergleichstabelle wie P. Bei wiederholtem hb entsteht erst bh
+ohne bekannte Spalte, dann erneut hb. Nach offenem Erstversuch kann
+somit eine neue Prüfung entstehen. Bei P/X kann die lange Leere eine
+Warnung erzeugen, Q=widerlegt hat Vorrang. E kann nach verfehltem hb
+durch die erneute Warnung beim nächsten hb wieder prüfen.
+
+Bis 317 je 51 plus 14 Suchfunde (k14–20) plus folgende freie Funde.
+Für die Endbilanz die zwei Suchfunde k21 hinzunehmen. Basis bis 350
+ohne die drei z-Chancen somit 67 plus beide Zahlenblöcke.
+Regel     db 222–256 B/X    eb bis gb B/X    Basis B/X
+P,I,E,U       4/4              5/5              76/76
+R             2/4              5/6              74/77
+W             3/3              5/5              75/75
+A             2/4              6/6              75/77
+
+R,W,A lassen 222 aus, haben deshalb bei 238 eine neue Übertragung.
+R und A wählen dort 3, W 1. Bei X erwerben sie durch den Abschluss
+die Folge 111 statt 110, also R=+2. W nutzt danach eb, kehrt fb um
+und nutzt gb. Bei B hat W nach 240 R=0, nutzt bei fb die bestimmte
+R-Richtung 1. U wählt bei fb ebenfalls 1. Die einmalige Umkehr I
+ist nach 222 verbraucht. E hat vor hb keine neue Warnung erhalten.
+
+Endblock je Eintrag Wahlfolge / zusätzliche Funde / Zahl der neuen
+hb-Vormerkungen. Genau eine davon schließt bei mindestens einem Fund,
+sonst keine. Nach Vollfund sind weitere Nutzungen direkt.
+                   D             S            X'
+P/B,U,W        111/3/1       siehe unten     111/1/1
+P/X,R,I,A      333/0/3       333/3/1         333/2/2
+E              311/2/2       333/3/1         313/1/3
+S für P/B und U ergibt 111/0/3, für W 133/2/2.
+Bei E nach verfehlter erster Nutzung wird die Warnung beim Verwerfen
+gesetzt und nach der nächsten Gegenprüfung verbraucht. Bei W vor hb
+in B wie X ist Umkehr an der Reihe. Jede Zeile plus ihre eigene Basis
+ist der Ertrag unter 351 Kontakten. Beispielsweise P/B 79,76,77 und
+P/X 76,79,78. E 78,79,77 in beiden. P/B gewinnt gegenüber I in D
+drei, verliert in S drei und in X' einen. Der bestätigte Gegenfund
+führt in D zu zwei späteren direkten Treffern, in X' zu zwei leeren
+Direktzugriffen. Bei gleichgewichteten gekreuzten Enden rechtfertigt
+die frühere Bestätigung allein keine positive Nutzenannahme.
+
+Prüfdeckung vor hb je Pfad zwei bestätigte Hauptprüfungen von vier
+bis 221, danach eine abgeschlossene db-Prüfung bei P,I,E,U aus einer,
+bei R,W,A aus zwei. Dazu drei von drei bei eb bis gb. Vorläufige
+Fenster 145 und 161 separat wie 07. Der Vergleich 238/240 bei P ist
+ein eigener Direktbeleg und keine neue Übertragungsprüfung. Bei P/X
+in D fehlt jeder spätere hb-Beleg. Die unbekannte Folge 111 und drei
+leere Angebote könnten dieselbe eigene Leere liefern. Für N bestimmte
+Urteile, H richtige unter C Abschlüssen bleiben bei binärem Ziel nur
+H/N bis (H+N−C)/N. Bei N=0 keine Quote. Die Tabelle ist eine externe
+Paarbilanz. Im Lernzustand steht niemals die Differenz beider Erträge.
+
+5  Trennende Kontrollen
+Kern P/B und P/X mit D und S, vier eigene Pfade bis 350, 1404 Kontakte
+und 4212 Integrationen. X' bleibt analytischer Schadensfall. In P/B,D
+nach Suchmessung 309 vor Angebot nur Q durch den tatsächlich erworbenen
+X-Wert ersetzen, alle übrigen Zustände erhalten. Erwartet 318 Ort 3
+statt 1. Sofortiger Rücktausch vor Schreiben muss Original reproduzieren.
+Spät erst vor 318 bei erhaltenen Kanten bleibt Wahl 1. Zwei Kopien
+309–318 und eine bei 318 kosten 21 Kontakte. Um die direkte Nutzung
+zu isolieren, nach 321 im Fenster bh auf Kopie nur hb entfernen und
+Pool aus Zellen neu bilden. Nach Gegenfund war L=0,R=0. Ohne hb nun
+Anker 3 statt Direktwahl 1 bei 334. Rücktausch muss 1 herstellen.
+Zwei Kopien 322–334 kosten 26 Kontakte. Zusammen 1451 Kontakte und
+4353 Integrationen. Vollständige Ausgangsgleichheit vor Eingriffen,
+Rohwerte, Prüfzugang, Angebote, Zulassung, gerichtete Bestände, Delta,
+Scores und Margen prüfen. Keine kausale Auslegung bei verletzten
+Voraussetzungen. Keine Freigabe, Umsetzung oder Messung.
+
+Die kleinste noch fehlende Information für eine echte Nutzenbewertung
+ist eine vergleichbare Erfahrung auch nach unterlassener Prüfung.
+Bei identischem zugänglichem Verlauf kann ihr verborgener Ertrag
+verschieden sein. Eigene variierende Handlungen in wiederkehrenden
+vergleichbaren Situationen könnten unter einer Beständigkeitsannahme
+beide bedingten Erträge schätzbar machen. Ein einzelner bestätigter
+Gegenfund liefert nur die hier geprüfte Fortdauerinformation.

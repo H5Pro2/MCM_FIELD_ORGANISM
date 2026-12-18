@@ -1,0 +1,151 @@
+DEC-SCHLUSSFOLGERUNGEN-08 | c4346d2b-7dd8-4bb7-9753-f6a1d2d88160
+17.12.2026 | Analytische Konstruktion, keine Versuchsausführung
+
+1. Messweg und Grenze
+Zielbild 20261029 E/F verlangt zeitliche Zuordnung im fortlaufenden
+Kreis und echten Aufnahmeertrag. tests/research_merkmal20.hint ruft
+contact(tick,0) aus test_research_detail_loop auf. Grundvektor
+(.1,0,0,0), danach passive Differenz, eigene Ortswahl und genau zwei
+Detailzugriffe. research_schluss05.generate variiert Paar, Vorzeichen,
+Fehler und Masken unabhängig über k bei festen Verlaufsparametern.
+Die Suchphase bestimmt Ort und Slot. Weder sie noch der einzelne faire
+erste Wert identifizieren die aktuelle Fehlerkopplung. Frühe reale Paare
+können feste Verlaufsparameter anzeigen, aber keinen in 05 fehlenden
+wechselnden Zusammenhang. Schnelle Aktivierung, Summen, Bindungen und
+Ressourcen sind Funktionen der bisherigen Kontakte. Bei identischen
+Eingängen können sie keine unabhängige aktuelle Störung verraten.
+Sie können sehr wohl vergangene Unterschiede tragen. Ob diese lesbar
+bleiben, ist gesondert nachzuweisen. Siehe SCHLUSS01, SCHLUSS06 und
+schluss07/README zur Nichtidentifizierbarkeit ohne passende Evidenz.
+
+2. Minimale Änderung der Signalquelle
+Nur den bereits gemessenen Grundwert an Position 0 zeitweise modulieren,
+L=.075, H=.125, sonst .1. Keine geänderte Rezeptorzahl. Zwei aufeinander
+folgende Auslenkungen liefern beobachtete Zeichen c,d (L minus, H plus).
+Danach mindestens zwei neutrale Kontakte. Die jüngste vollständige
+Folge wirkt bis zur nächsten, auch über Detailausfälle. Keine Zeit,
+Folgenummer, Welt, Objekt-ID oder Grenzmarke an den Entscheider.
+Physikalisch ist dies ein synthetisches Intensitätsmuster, noch kein
+Nachweis natürlicher Objektkontinuität. Die Zuordnung der Detailfolgen
+zum Muster muss sich ebenfalls ändern, sonst ist der Hinweis wertlos.
+
+Vier Muster --,-+,+-,++. Feste unbekannte a,b je Verlauf. Die Umwelt
+erzeuge X fair und Y=acX, Z=bdX. Klarschrift nur für die externe
+Erzeugung. Gleich häufige Muster ergeben für alle Einzelwerte faire
+Zeichen und für XY,XZ,YZ jeweils alle vier Wertpaare gleich häufig,
+denn die Paritäten ac,bd,abcd sind jeweils ausgeglichen. In keiner
+einzelnen Auslenkung steckt die YZ-Richtung. Die globale Verteilung
+der drei Detailzeichen ist sogar uniform. Durch Vertauschung von a
+bei festem b bleiben diese Verteilungen gleich, aber dieselbe Spur
+fordert das entgegengesetzte YZ. Keine feste Tabelle aus den Reizen
+allein löst beide Welten. Auch die zeitliche Reihenfolge der beiden
+Pegel allein ist nicht das Ziel, denn -+ und +- haben gleiche Parität.
+
+3. Konkrete Zeugen
+a=b=+, zu --,-+,+-,++ gehören XY/XZ = --,-+,+-,++ und YZ = +,-,-,+.
+Nach Erwerb beider Paare je Muster und gemeinsamer Unterbrechung
+vergleiche Rückkehr ++ gegen -+. Die zweite Auslenkung, neutrale
+Zwischenwerte, Ort, Phase, Leserichtung und sichtbares Y=+ sind gleich.
+Z ist einmal + und einmal -. Ein anderer Vergleich ++ gegen +- hält
+die erste Auslenkung fest. Beide Folgen können nach identischem Präfix
+alle vier Muster in nur vertauschter Reihenfolge anbieten. Die erste
+Prüfung ist entscheidend, spätere Antworten dürfen sie nicht erklären.
+Bei wiederkehrendem Muster muss auf frühere, durch andere Muster
+unterbrochene Erfahrungen zugegriffen werden. Ein alter gänzlich
+kontextfreier Paarspeicher sieht am ersten Test dieselben letzten
+Paare. Ein bloßer Wertwiederholer, fester Slot oder gleich getakteter
+Wechsel erreicht über die balancierten Alternativen bei gleichem
+erreichbaren Ort höchstens 1/2. Das gilt nicht pauschal für eine
+Ortswahl, die selbst Spurinformation trägt. Deshalb separat messen.
+
+Ein einfacher konstruktiver Zeuge speichert die letzte vollständige
+XY- und XZ-Parität je beobachteter Zweierfolge. Er liest ihr Produkt
+bei YZ/ZY, ohne den Zusammenhang mit c,d zu kennen. Bei vollständig
+erworbenen deterministischen Paaren stimmen alle solche Prognosen.
+Ein noch kleineres Gegenmodell speichert XY nach erstem und XZ nach
+zweitem Pegel (vier ternäre Zellen). Stärkste aufgabenspezifische
+Abkürzung ist eine gelernte globale Vorzeichenkorrektur je Pfad nach
+Multiplikation mit dem zugehörigen Pegel. Sie benötigt bereits die
+vorgegebene Zerlegung. Kein Beleg für autonome Strukturentdeckung.
+Ein reines direktes YZ-Gedächtnis ist beim ersten Test leer.
+
+Am Fokus mit richtigem Ort i und erstem Zeichen u ist der physische
+Slot (2-i)u mal geschätzte Parität. Bei vorhandenem zweiten Wert
+ergibt das im idealen Zeugen einen statt im Mittel 1/2 Treffer.
+Bei unabhängiger Verfügbarkeit s beträgt der bedingte Gewinn s/2.
+Bei unerreichtem Ort kein solcher Ertrag. Die gegenwärtige Auslese
+decide erhält keine frühere Grundspur als Argument. Ein Spurregister
+und dessen Kopplung an Erwerb/Auslese wären zusätzliche Struktur.
+Keine Garantie einer Feldleistung aus der Konstruktion.
+
+4. Begrenzte deterministische Gegenprobe als Vorschlag
+Zwanzig Blöcke je 8 Kontakte, fortlaufend ohne Reset. In jedem Block
+Auslenkungen auf lokalen Plätzen 0,1, sonst neutral. Nur auf einem
+Platz ein Detailpaar, sonst beide Details maskiert (XY angeboten).
+Beim Erwerb Platz 4+j für Ziel j=1,3, reguläre Suche.
+Die ersten acht Blöcke sind vier Muster mit XY und dieselben vier mit
+XZ, also genau ein Paar pro Block, acht Paare insgesamt.
+Reihenfolge der Pfade und
+Muster spiegeln. Für den vollständig balancierten Nachweis die acht
+Erwerbsblöcke ein zweites Mal mit invertiertem X wiederholen.
+Damit verbindlich 16 Erwerbsblöcke und vier Prüfblöcke = 20 Blöcke,
+160 Kontakte. X im ersten Achterpaket überall + oder überall -,
+im zweiten umgekehrt. Je Muster und Kante trifft die reguläre Suche
+genau einmal, weil sie an beiden Orten das zweite Zeichen - liest.
+Keine Korrektur des Zugriffs. Das ist absichtlich garantierte äußere
+Abdeckung, keine Evidenz für zufällige Erwerbsgeschwindigkeit.
+Globale Paarhäufigkeiten beziehen sich auf vollständige äußere
+Detailangebote, zugängliche Erfolge sind selektiv.
+
+Prüfblöcke je ein Muster, zyklische Rotation um 0,1,2,3 ausgehend von
+--,-+,+-,++. Geprüft bei Platz 4 oder 6 (Fokus), YZ oder ZY, erstes
+Zeichen u jeweils gleich im Viererpaket, beide u über Matrix. Daraus
+X nach den Gleichungen bestimmen. Der erste Abruf bleibt ohne frühere
+YZ-Messung. Die vier Rotationen balancieren jeden Prüfzeitpunkt exakt.
+Spätere direkte YZ-Erfahrungen nur bei realem vollständigem Kontakt
+für direkte Vergleichsspeicher. Keine Buchung auf XY/XZ über X.
+Für die beiden Spiegelungen sind die angebotenen Grundfolgen gleich.
+X-Vorzeichen, Prüfzeichen und Zeit dürfen nicht die Parameter verraten.
+
+Matrix j(2) × a,b(4) × Pfadfolge(2) × Erwerbsreihenfolge der Muster
+vorwärts/rückwärts(2) × erstes X(2) × Prüfrotation(4) × u(2) ×
+Leserichtung(2) × Fokusplatz(2) = 2048 Folgen pro Arm. Ohne weitere
+Faktoren feste Aufteilung der vier Prüfungen im Hauptvergleich sauber
+halten. Als getrennte kleine Störkontrolle aus jedem erworbenen
+Vorzustand einmal nur den ersten Prüfblock abzweigen. Im einen Zweig
+erste Auslenkung invertieren bei unveränderten Details (irreführende
+Ähnlichkeit), im anderen denselben Pegelwechsel samt real geänderter
+XY-Beziehung und entsprechend neuem Ziel (echter Wechsel). Bei gleichem
+u und gleicher gemessener Spur sind die beiden Ursachen vor Zugriff
+ununterscheidbar. Keine allgemeine Sicherheit. Zeitversetzte Kontrolle
+verwendet nur die vorangegangene Blockspur beim Abruf. Bei erster
+Prüfung ist diese konstant je Erwerb und unabhängig von der Rotation.
+Eine feste Umbenennung in Erwerb und Test wäre kein wirksamer Bruch.
+
+Sechs Arme mit eigener Historie. Unveränderte Feldverkettung, Löschung
+der Erfahrungslese vor jedem Test mit regulärer Ersatzwahl, letzte
+kontextfreie Teilpaare, letzte Teilpaare je Zweierfolge, dasselbe mit
+zeitversetztem Abruf, direktes YZ-Gedächtnis je Spur. Fester Slot und
+phasenabhängiger Wechsel zusätzlich passiv auf identischer Vorgeschichte.
+Bei leerer Erinnerung reguläre Ersatzwahl. Frischstart der Auslese
+isoliert den Inhalt, kein Zurücksetzen des Ortsfeldes. Primär echte
+zweite Treffer beim ersten Test je angebotenem Kontakt gegenüber
+Frischstart, letzter und vertauschter Auslese in beiden Spiegelungen.
+Zusätzlich alle vier, Verluste, Ortsfehler, Enthaltungen, vollständige
+Erwerbe und Störzweige getrennt. Gleiche Vorgeschichte zusätzlich passiv
+prüfen. Bei fehlendem Mehrertrag oder gleich guter vertauschter Auslese
+keine Zuordnungsbehauptung. Bei Gleichstand mit einfachem Speicher kein
+spezifischer Feldvorteil. Erstprüfung trennt Testposition von Zeitplan,
+die feste Blockstruktur selbst bleibt eine Grenze. Keine Verallgemeinerung.
+
+Mit Präfixteilung 2048×6×(160+16)×3=6488064 Integrationen, daher zuerst
+nur den analytischen Zeugen empfehlen. Kleinere Sichtung durch Festlegen
+XY vor XZ, Muster vorwärts, erstes X+, Platz 4 ergibt 128 Folgen je Arm,
+405504 Integrationen, ca. 398 s nach 05, ca. 14 MB Rohdaten. Dann keine
+Aussage zur Robustheit gegen diese vier Ordnungsfaktoren. Spur zwei Bits
+plus Gültigkeit und Zustand der Erkennung, acht ternäre Zellen (16 Bit
+bei Einzelcodierung) je Ort, verzögerte Kontrolle zusätzlich alte Spur.
+Keine zusätzliche Feldkapazität unterstellen. 4+2 unverändert. Abbruch
+ohne Ersatz bei Informationsleck, weiterer Messung, falscher Zuordnung,
+nicht endlich, negativer Ressource, Bilanzrest >1e-12 oder Budgetfehler.
+Keine Implementierung, Ziehung oder Feldintegration.

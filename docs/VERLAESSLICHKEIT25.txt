@@ -1,0 +1,203 @@
+DEC-VERLAESSLICHKEIT-25 | da08690b-141a-4b5d-8058-40e89fa8deb9
+Erwirbt A aus eigenen Warnprüfungen eine bessere Güteschätzung?
+
+1  Entscheidung
+Bei streng eingefrorenen Schätzungen schlägt keine bedingte Tabelle
+auf späteren Warnungen die neutrale 0,5 in einem der fünf Modelle. In D lohnt sich die
+Gegenwahl, aber eine feste Gegenwahl bei jeder Warnung erzielt dort
+mehr. Die rohe Warnquote wird als allgemeine Entscheidungsregel für
+diesen Prüfvertrag abgeschlossen. Das schließt Information in längeren
+oder anders strukturierten Geschichten nicht aus.
+
+2  Vor der Rechnung festgelegte Bedingungen
+Wie VERLAESSLICHKEIT23 Abschnitte 1–3 und VERLAESSLICHKEIT24 Abschnitte
+1–2. A startet mit d=w=0. Y=1, wenn der erste eigene passende Vollfund
+das vor der Wahl gespeicherte d bestätigt. Der Vergleich erfolgt mit
+der alten Zelle, auch bei alternierender Nachprüfung. Bei Erfolg w
+löschen, bei erstem Fehler setzen, bei zweitem Fehler d umkehren und w
+löschen. Keine Buchung bei Leere. Jede Geschichte startet ohne Zähler.
+Für jede neue Warnung genau eine von zwei Zeilen vor der Wahl binden.
+Drei getrennte Varianten, keine gemeinsame Kombination oder Nachwahl.
+
+B  bisher weniger richtige als falsche Warnurteile
+L  letztes abgeschlossenes Warnurteil falsch
+K  mindestens zwei unmittelbar vorangegangene geprüfte A-Fehler in Folge
+
+Bei fehlender Vorgeschichte ist die Bedingung falsch. Bei K zählen
+auch ungewarnt abgegebene Urteile. Wegen A liegt bei Warnung eine
+ungerade Fehlerfolge vor, die zweite Zeile bedeutet hier mindestens
+drei. Ein einzelner unmittelbar vorangegangener Fehler wäre bei jeder
+Warnung gegeben und würde keine Information liefern. Pro Zeile nur
+Abschlüsse n und richtige r, Schätzung (r+1)/(n+2), bei n=0 0,5
+mit gesondertem Leerstatus. Bei B lässt sich die bisherige Warnbilanz
+aus beiden Zeilen summieren. Vier Vierbitzähler reichen für höchstens
+neun Warnungen in 18 Blöcken. L zusätzlich ein Bit, K zwei Bits für
+die bei zwei gesättigte Fehlerfolge. Die laufende Zeile bleibt bis
+zum Abschluss rekonstruierbar. Der eigene ursprüngliche Vorschlag
+bleibt auch bei bewusster Gegenwahl gespeichert.
+
+Spalten der Prognosetabellen N H W R B L K
+N konstant 0,5. H gesamte eigene A-Güte. W bisherige Warnquote.
+Beide Häufigkeiten wie oben geglättet. R wie 24 fest 0,75 ungewarnt
+und 0,5 gewarnt. W,B,L,K ungewarnt neutral. Jeder Wert steht vor dem
+zugehörigen Ergebnis fest. Die ersten elf Blöcke sind Erwerb. Bei
+12–18 zunächst Vorhersage, dann Bewertung und erst danach Aktualisierung.
+Zusätzlich strenger Test mit nach 11 eingefrorenen Schätztabellen,
+H und W. Die vor jeder Wahl beobachtbaren Bedingungen laufen auch dort
+weiter. Keine Übernahme zwischen Wörtern oder Umweltmodellen.
+
+3  Vollständige analytische Auswertung
+Alle 262144 Wörter. Wie 24 verborgene Grundrichtung anfangs fair,
+(Wechsel, Ausnahme) F (0,0.5), S (0,0.2), B (0.05,0.15),
+C (0.10,0.20), D (0.25,0.05). Modellbuchstaben links, Schätzer oben.
+Beide Richtungsmassen je Präfix vor jedem weiteren Block mit der
+Wechselchance mischen und mit der bedingten Zeichenchance verzweigen.
+Bei Masse m, davon u richtig, und vorheriger Schätzung p beträgt der
+Fehlerbeitrag u(1-p)²+(m-u)p². Kalibrierfehler je identischem p aus
+m_p(p-u_p/m_p)². Jeweils Summe geteilt durch Entscheidungsmasse.
+Vollständige Summen, Werte gerundet. Kleinere Werte besser.
+
+Gewarnt, links Brier N H W R B L K, rechts Kalibrierfehler gleiche Folge
+Erwerb 1–11
+F 0.25000 0.27130 0.27091 0.25000 0.26582 0.26649 0.26709   0.00000 0.02130 0.02091 0.00000 0.01582 0.01649 0.01709
+S 0.25000 0.24050 0.26578 0.25000 0.25662 0.25712 0.26591   0.00475 0.02002 0.02662 0.00475 0.01259 0.01280 0.02805
+B 0.25000 0.24644 0.27055 0.25000 0.25988 0.26015 0.26885   0.00003 0.01140 0.02438 0.00003 0.01046 0.01066 0.02323
+C 0.25000 0.25976 0.27036 0.25000 0.26298 0.26324 0.26771   0.00047 0.01361 0.02174 0.00047 0.01358 0.01383 0.01916
+D 0.25000 0.26076 0.25402 0.25000 0.25943 0.25858 0.25579   0.03056 0.04145 0.03463 0.03056 0.04000 0.03915 0.03638
+Ungesehene Fortsetzungen 12–18
+F 0.25000 0.26338 0.27717 0.25000 0.27603 0.27883 0.27634   0.00000 0.01338 0.02717 0.00000 0.02603 0.02883 0.02634
+S 0.25000 0.21849 0.24514 0.25000 0.25201 0.25960 0.24356   0.03239 0.00684 0.03493 0.03239 0.03913 0.04718 0.03366
+B 0.25000 0.25214 0.27194 0.25000 0.26933 0.27323 0.27210   0.00751 0.01085 0.03004 0.00751 0.02726 0.03101 0.03025
+C 0.25000 0.26479 0.27718 0.25000 0.27423 0.27717 0.27607   0.00031 0.01540 0.02761 0.00031 0.02463 0.02756 0.02652
+D 0.25000 0.29242 0.25254 0.25000 0.25762 0.25452 0.25340   0.02801 0.07043 0.03055 0.02801 0.03563 0.03253 0.03141
+Alle 18
+F 0.25000 0.26810 0.27343 0.25000 0.26994 0.27147 0.27082   0.00000 0.01810 0.02343 0.00000 0.01994 0.02147 0.02082
+S 0.25000 0.23228 0.25807 0.25000 0.25490 0.25805 0.25756   0.01218 0.01467 0.02704 0.01218 0.02020 0.02383 0.02851
+B 0.25000 0.24856 0.27106 0.25000 0.26339 0.26501 0.27005   0.00084 0.01102 0.02431 0.00084 0.01511 0.01671 0.02445
+C 0.25000 0.26171 0.27301 0.25000 0.26735 0.26865 0.27095   0.00004 0.01423 0.02357 0.00004 0.01755 0.01884 0.02173
+D 0.25000 0.27308 0.25344 0.25000 0.25872 0.25700 0.25486   0.02955 0.05272 0.03303 0.02955 0.03829 0.03656 0.03444
+Streng eingefroren 12–18
+F 0.25000 0.26622 0.27876 0.25000 0.27778 0.27652 0.27585   0.00000 0.01622 0.02876 0.00000 0.02778 0.02652 0.02585
+S 0.25000 0.23000 0.25824 0.25000 0.26517 0.26548 0.25310   0.03239 0.01357 0.04187 0.03239 0.04867 0.05132 0.04020
+B 0.25000 0.26339 0.27507 0.25000 0.27219 0.27285 0.27348   0.00751 0.02112 0.03266 0.00751 0.02978 0.03052 0.03165
+C 0.25000 0.27401 0.27809 0.25000 0.27526 0.27490 0.27542   0.00031 0.02438 0.02841 0.00031 0.02559 0.02524 0.02586
+D 0.25000 0.30661 0.25357 0.25000 0.25999 0.25485 0.25274   0.02801 0.08462 0.03158 0.02801 0.03800 0.03286 0.03075
+
+Alle Entscheidungen einschließlich ungewarnt, Brier und Kalibrierfehler
+12–18
+F 0.25000 0.26383 0.25906 0.29167 0.25868 0.25961 0.25878   0.00000 0.01383 0.00906 0.04167 0.00868 0.00961 0.00878
+S 0.25000 0.20098 0.24907 0.19345 0.25038 0.25183 0.24877   0.06178 0.01439 0.06288 0.00635 0.06377 0.06495 0.06114
+B 0.25000 0.20091 0.25387 0.18361 0.25341 0.25409 0.25389   0.06302 0.01478 0.07117 0.00240 0.07016 0.07068 0.06979
+C 0.25000 0.23959 0.25637 0.22377 0.25568 0.25637 0.25611   0.02319 0.01338 0.03369 0.00251 0.03251 0.03306 0.03249
+D 0.25000 0.24688 0.25057 0.21598 0.25170 0.25101 0.25076   0.01633 0.01380 0.03606 0.00734 0.03374 0.03368 0.03339
+1–18
+F 0.25000 0.26889 0.25752 0.29244 0.25640 0.25689 0.25668   0.00000 0.01889 0.00752 0.04244 0.00640 0.00689 0.00668
+S 0.25000 0.21907 0.25160 0.20416 0.25097 0.25160 0.25150   0.04570 0.02227 0.04856 0.00251 0.04739 0.04800 0.04754
+B 0.25000 0.21839 0.25388 0.19417 0.25247 0.25277 0.25370   0.04794 0.02400 0.05452 0.00027 0.05260 0.05288 0.05343
+C 0.25000 0.24736 0.25541 0.23057 0.25408 0.25438 0.25492   0.01768 0.01829 0.02564 0.00422 0.02387 0.02415 0.02452
+D 0.25000 0.25154 0.25077 0.22211 0.25195 0.25156 0.25109   0.01312 0.01948 0.02684 0.00879 0.02405 0.02398 0.02481
+
+Je Wort erwartete Warnungen Erwerb / später, davon später ohne eigene
+Erfahrung in der benutzten Zeile W B L K, richtige A-Erstwahlen aller
+Art im Erwerb / später und Gesamtfunde A
+F 3.44434 2.33344 0.00097 0.10995 0.17593 0.21934 5.50000 3.50000 84.00000
+S 2.23693 1.33337 0.04243 0.14970 0.20892 0.17757 7.60820 5.23996 87.84816
+B 2.08620 1.23310 0.04941 0.18681 0.25859 0.16272 7.68406 5.25722 87.94127
+C 2.58785 1.64200 0.02069 0.15088 0.23788 0.18472 6.82727 4.56607 86.39334
+D 2.45378 1.56269 0.02209 0.20231 0.25032 0.19072 6.66716 4.39443 86.06158
+
+H hat genau einen erfahrungslosen Start. Die Zeilen sehen später nur
+wenige neue Beispiele. In S verbessert K den späteren Warn-Brier
+gegen W und N, bleibt aber hinter H. Diese Ausnahme ist unten für
+die Abgrenzung zwischen laufendem und strengem Test berücksichtigt.
+
+4  Handlungsertrag bei unverändertem Lernziel
+Nur gewarnt bei p<0,5 die erste Richtung gegenüber A umkehren.
+Gleichstand bleibt A. Keine alternative Belohnung. Bei den zwei
+gleichen Angeboten kommt jeder Pfad selbst zum Vollfund und aktualisiert
+das ursprüngliche Urteil. Deshalb bleiben die Vergleichszeichen trotz
+verschiedener Erstwahlen gleich. Je umgekehrter Wahl beträgt der
+externe Mehrertrag m-2u, sonst null. Immer umkehren bei Warnung (I)
+ist eine feste Kontrolle. N und R verändern keine Wahl.
+
+Nettodifferenz zu A in Funden, Spalten H W B L K I
+Erwerb 1–11 bei sofortiger Nutzung
+F 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+S 0.09744 -0.13194 -0.06069 -0.05821 -0.16835 -0.30820
+B 0.19739 -0.08419 -0.02082 -0.02033 -0.09646 0.02094
+C 0.15926 -0.02504 -0.00049 0.00113 -0.03655 0.11273
+D 0.45882 0.30191 0.13025 0.14415 0.22376 0.85784
+Später 12–18
+F 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+S -0.03029 -0.08539 -0.10394 -0.13192 -0.09888 -0.47996
+B -0.00882 -0.06080 -0.05782 -0.06694 -0.07838 -0.21372
+C 0.00310 -0.01868 -0.01645 -0.02008 -0.03058 -0.05807
+D 0.14156 0.32797 0.24717 0.27884 0.27712 0.52307
+Gesamt 1–18 bei sofortiger Nutzung
+F 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+S 0.06715 -0.21733 -0.16462 -0.19013 -0.26723 -0.78816
+B 0.18857 -0.14499 -0.07863 -0.08727 -0.17484 -0.19277
+C 0.16236 -0.04372 -0.01694 -0.01895 -0.06713 0.05466
+D 0.60038 0.62988 0.37742 0.42299 0.50088 1.38092
+Später 12–18 mit eingefrorenen Schätztabellen
+F 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000
+S -0.05210 -0.11008 -0.14781 -0.15938 -0.11924 -0.47996
+B -0.01985 -0.07062 -0.06885 -0.07477 -0.08400 -0.21372
+C -0.00662 -0.02134 -0.01942 -0.02233 -0.03075 -0.05807
+D 0.14669 0.31482 0.23017 0.25508 0.26909 0.52307
+
+Bis 11 insgesamt 139 Kontakte, 35 Suchfunde, ein Erstfund, elf sichere
+Zugriffsfunde und die ausgewiesenen richtigen Erstwahlen. Ab 12 weitere
+84 Kontakte, 21 Suchfunde, sieben sichere Funde plus richtige Erstwahlen.
+Damit Erwerb 47+richtige Erstwahlen, später 28+richtige Erstwahlen.
+Zu diesen Werten die jeweilige Differenz addieren. Bei ausschließlich
+passivem Erwerb nur die spätere Differenz addieren. Beispiel D mit
+passivem Erwerb und laufendem W ergibt 86,06158+0,32797=86,38955,
+I erreicht 86,58465. In S kostet W später 0,08539. Ein Gewinn in D
+belegt keine gute Kalibrierung. Die Wahl hängt nur von der Seite der
+Schwelle ab. In S ist selbst der geringere laufende Fehler von K
+gegenüber N mit 0,09888 verlorenen Funden verbunden.
+
+5  Strenge Paarung und Ausfälle
+Nach 01111001001 und 10101010101 jeweils d=0,w=1, Direktort 1,
+fünf richtige A-Urteile, H=6/13. W=2/5 bzw. 6/7. Die vorab gebundenen
+Zeilen liefern B 1/2, L 1/3, K 1/4 im ersten und jeweils 6/7 im
+zweiten Fall. B bleibt zweimal auf 1. L und K wählen erst 3 bzw. im
+zweiten Präfix 1. Bei Fortsetzung 0 bringt 1 zwei Funde und 3 einen,
+bei 1 umgekehrt. In Modell B beträgt die äußere Haltechance gemäß 24
+0,546 bzw. 0,343. Die höhere Schätzung ist hier gerade im schlechteren
+Fall gegeben. In F ist für jedes Präfix exakt 0,5 richtig.
+
+Mit vollständigen Angeboten Deckung 18/18, je richtiger ausgeführter
+Erstwahl ein direkter Folgefund, sonst späterer Abschluss. Bei fehlendem
+218 oder 222 bleibt der Lernzustand bis zur Wahl identisch. Sei q die
+Ersttrefferchance des jeweiligen Handelnden bei vollem Schlussangebot.
+Ohne 218 Gesamtverlust 2q, offen q, ohne 222 Verlust 1, offen 1-q.
+Deckung (18-offen)/18. Bei passiver Bewertung sind ohne 218 nur Fehler
+belegt, ohne 222 nur Bestätigungen. Bei Umkehr gilt lokal das Gegenteil
+für das ursprüngliche Urteil. Ungeklärte Urteile werden nie gebucht.
+Für k richtige und o offene ursprüngliche Urteile liegen die Grenzen
+bei k/18 und (k+o)/18. Bei selektivem Ausfall nur die betroffenen
+Präfixmassen abziehen. Offene Brier-Beiträge liegen zwischen dem
+kleineren und größeren der beiden Werte p² und (1-p)².
+
+q mit laufender Nutzung für A H W B L K I
+F 0.50000 0.50000 0.50000 0.50000 0.50000 0.50000 0.50000
+S 0.74857 0.74438 0.73547 0.73528 0.73042 0.73544 0.68000
+B 0.75103 0.74989 0.74222 0.74245 0.74103 0.74029 0.72050
+C 0.65230 0.65250 0.64947 0.64976 0.64932 0.64799 0.64400
+D 0.62778 0.64761 0.67720 0.66655 0.66981 0.67015 0.70250
+Die Nettodifferenz ohne 218 sinkt gegenüber der vollständigen Rechnung
+um zweimal die Differenz der q, ohne 222 bleibt sie gleich. Bei Ausfall
+mitten im Erwerb kann der nächste Vergleich mehrere Außenänderungen
+umfassen. Die vollständige Wortgleichheit wäre dann nicht gesichert.
+
+6  Aussagegrenze
+Unter F fehlt Information grundsätzlich. Bei S bis D zeigte 24 eine
+modellabhängige Restinformation selbst bei gleicher Gesamtquote und
+gleichem letztem Warnurteil. Deren Zuordnung kennt das Feld nicht.
+Die niedrige Zahl eigener Abschlüsse und die weitere Aufteilung auf
+zwei Zeilen lassen keinen allgemeinen Ausschluss besserer Schätzer zu.
+Für die drei festgelegten Tabellen ist kein gemeinsamer Vorteil in
+Prognose und Handlung gegenüber allen einfachen Referenzen nachweisbar.
+Keine mechanische Probe, Feldintegration, Buchung oder Übernahme.

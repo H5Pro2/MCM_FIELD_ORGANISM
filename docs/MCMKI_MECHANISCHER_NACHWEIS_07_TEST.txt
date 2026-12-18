@@ -1,0 +1,14 @@
+42e218ac-d35e-4128-90bf-97a7b4290f32 | rein technischer Funktionstest
+.venv/Scripts/python.exe -B -m unittest -fv tests.test_research_comparison
+OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=1. Ein Lauf, OK, Exit 0.
+4,912 s Test, 5,3881749 s inkl. Prozessstart. Keine Zufallsfolge.
+PeakWorkingSetSize vor/nach den Blöcken 34619392/34766848 Byte (Prozess).
+Adressfolge 1=B 3=D und Trefferzahl, links ohne und rechts mit Ausfällen
+flow     1111113311111133 6   1111113331111133 3   50,038806 ms
+positive 1111113331111133 5   1111113331111133 3    0,075725 ms
+infer    1113113331113133 7   1111113331111133 3    0,074581 ms
+balanced 1113133311113333 8   1113133311113333 7   52,960747 ms
+cut      1111113311111133 6   1111113311111133 4   50,259056 ms
+Je Zeile 32 Gelegenheiten, Zeit je Gelegenheit. Keine Wirksamkeitsschätzung.
+Seriell hochgerechnet 1088 x 320 x 0,153409 s = 14,84 h ohne Zusatzaufwand.
+Keine Speicher- oder Laufzeitgarantie. Keine Hauptausführung.

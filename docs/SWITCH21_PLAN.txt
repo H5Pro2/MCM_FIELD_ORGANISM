@@ -1,0 +1,29 @@
+DEC-MECHANISCHERNACHWEIS-21 | c5b52438-31c4-4425-8864-0a55551eb886
+Vorab. 2 Spiegel x 2 Ausfallregime. Pro Arm 19 AC-Paare, unveränderliche
+Abzweige nach 16..19 Paaren. Eigene Phase 0..3. Je Zweig 8 CCAA-Gruppen
+(16 C und 16 A). Same, one, two, switch unterscheiden sich nur am C-Ziel
+für 0,1,2,16 C. Switch wird nach vier voll grundgekoppelten Nullkontakten
+ohne Detail oder Phasenfortschritt mit 8 CCAA-Gruppen zurückgeführt,
+auch bei ausbleibender Korrektur. Keine Rücksetzung. Gedächtnisse ruhen.
+Im Ausfallregime fehlen C-Details bei eigenen Nummern 4,5,10 je Fenster.
+A durchgehend gleich. H-Index (k+floor(k/4)+i)%4, je vier Zyklen jede
+Stärke einmal je Phase. Detailbetrag (k+i)%3. Polaritäten und Slots
+gemäß pair im fixierten Skript. k je Quelle ab 0. Auswahl vor Zugriff.
+Last speichert jeden von null verschiedenen Treffer, infer ergänzt
+Gegenort nur bei ausgeschlossenen Ausfällen. Vier Grundwerte, zwei Slots.
+Cut aus both-Vorzustand wie switch, nur C-Erwerb mit Nullbeteiligung,
+echter Detailwert physisch integriert. Bis einschließlich erster Neubildung
+gleiche schnelle Antwort prüfen. Kein Eingriff in Auswahl oder Lernregel.
+Zählung 4*38*5 + 16*(160*5 + 32*3 + 2*4) = 15224 Integrationen.
+Vollständige Treffer und Fehlaufbau nach realer Quelle. Je Wechsel und
+Rückkehr ab 1 eigene C / äußere inklusive A, ohne Ruhe. Erste Messung,
+erste passende Neubildung, erster richtiger Fokus, stabil ab erstem
+durchgehend richtigen Fokus mit mindestens drei verbleibenden Fokussen
+einschließlich dieses. Bei Feldern nur strikte Siege. Fehlend offen lassen.
+Fokusverluste bei vorhandenem Detail getrennt von Suchfehlern. Ausnahmen
+nach tatsächlichem Empfang und Folgefokus gegen unverändert und Wechsel.
+A-Erhalt als strikte Fokuswahl. Keine Verallgemeinerung über die Fenster.
+Vorab Schnittstellen geprüft wie speed19, Ruhe über fast_loop ohne
+Phasenzähler. Abbruch bei Vertragsfehler, nichtendlich, negativer Freiheit,
+Bilanzrest über 1e-12, 298 s intern, 256 MiB nach Integration. Ein Thread.
+Keine Wiederholung.

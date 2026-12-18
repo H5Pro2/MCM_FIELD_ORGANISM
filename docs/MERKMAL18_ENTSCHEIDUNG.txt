@@ -1,0 +1,24 @@
+17.12.2026 | DEC-MERKMALSVERKNUEPFUNG-18-EINMAL
+Projektleitung | Workflow bb2fb036-4882-4c0d-aedb-323476ecefbb
+Lauf 2db1e0e4-e302-47dd-8d50-1a3dae8aaca9 | Grundlage MERKMAL17.txt
+
+Einmalige Buchung für workspace/docs/merkmal18 von 0 auf 33554432 Byte
+inklusive Vorabplan, Matrix, Verbrauch, temporärer Dateien, Rohdaten,
+Auswertung und Abschluss. Keine Vorbuchung oder Ausführung für 18 gefunden.
+Im Manifest nur referenzieren. Keine Umbuchung aus 16 oder 10.
+Freier Platz bei Prüfung 229372203008 Byte. Vor Start erneut prüfen und
+vor jedem Schreibblock Platz einschließlich Abschlussreserve sichern.
+
+16 ist verbraucht (37920 Integrationen, 180 s Grenze, 256 MiB).
+18 erhält einmalig 191232 Integrationen, 300 s Prozesszeit (intern 295 s),
+256 MiB Prozessspitze, einen seriellen Worker mit einem Rechenthread.
+6 mal 128 mal (15 + 4 mal 17) mal 3. Aus 16 hochgerechnet 185,32 s
+und 11471772 Byte Rohdaten. Reserve für Kontrollen und Belegumfang.
+Viertletzte Relation als reine Kontrollauslese bei k9 ohne Zusatzlauf.
+Messpunkte nach jeder Integration, je Zweig und zum Abschluss, keine
+Garantie zwischen Messpunkten oder für den Prozessauslauf.
+Exklusive Verbrauchsmarke vor erster Integration. Bei Vorverbrauch kein Start.
+Bei Vertrags-, Zugriffs-, Budget- oder Integritätsfehler, nicht endlichen
+Werten, negativer Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen.
+Teilstände erhalten, keine Gesamtaussage bei Abbruch. Fehlaufnahmen zählen.
+Nur deterministische Gegenprobe, keine Verallgemeinerung oder Übernahme.

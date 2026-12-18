@@ -1,0 +1,152 @@
+DEC-AUSWAHL-14 | 5453ab5b-a5ce-4857-9725-16a589b6468c
+Analytische Herleitung mit vorhandenen Belegen. Keine Feldmessung.
+
+1. Drei verschiedene Ursachen
+auswahl13/analysis.json und 1_Bm.json, 1_Bp.json, Index ab null.
+Seien S=(w_n+w_f)/2 und D=(w_n−w_f)/2 für die Richtung nach 3.
+Gleichheit E sieht nur nS, Konflikt K nur nD. Die Gegenseite trägt
+das Negative. Die Protokolle zählen w in Sechzehnteln.
+
+Bm. Bei 52,54,57,59,60 fehlt jeder E-Fund. Die freien Wahlen
+3,1,3 bei 52,54,60 verfehlen, ebenso die Suchorte 1,3 bei 57,59.
+S bleibt null und D=−1. Auch ein perfekter Schutz von S erzeugt
+hier keinen Erstbeleg. Bei 60 beträgt der Abstand +171,121e−9
+trotz fehlenden E-Angebots aus 59. Alte Kanten entscheiden weiter.
+Auf genau dieser Vorgeschichte bleiben alle fünf Fehler bestehen,
+solange kein anderer Pfad einen E-Fund ermöglicht.
+
+Bp. Bis vor 57 ebenfalls S=0,D=−1. Drei volle E-Funde bei 57,59,60
+ändern (S,D) auf (12,−4), (15,−1), (16,0), jeweils geteilt durch 16.
+D verliert seinen Betrag ohne trennenden Konfliktfund. Bereits bei
+58 reicht der richtige Zusatz von 2,5e−6 nach 1 nicht gegen den
+Altbestand. Der Abstand bleibt +20,245e−9, Ort 3 verfehlt. Bei 60
+verschwindet das Angebot für 61 ganz. 61 ist eine feste Suche,
+kein Beleg für eine freie Fehlwahl. Unter identischem Zustand bis
+57 würde geschütztes D für 58 weitere 7,5e−6 nach 1 anbieten.
+Schon ein Gradient über 0,00270 bei sonst festen Gradienten würde
+den Abstand umkehren. Diese Rechnung friert die Antwort ein.
+Tatsächlich ist Δ mit geänderten Kanten neu zu bestimmen. Ab einer
+anderen Wahl dürfen die Originalfunde nicht fortgeschrieben werden.
+
+2. Minimale Änderung
+Für das beobachtete alte Paar v=(n,f) und die eigene Fundseite
+z=j−2 lautet die Projektion w' = w + η (z−w·v/2) v, η=3/4.
+Denn v·v=2. Die orthogonale Komponente bleibt exakt erhalten.
+Direkt in S,D rechnen. Nur bei vollem Paar und zwei alten Zeichen
+die sichtbare Komponente C durch Q(C/4+3zn/4) ersetzen, Q rundet
+in Sechzehnteln, halb zur geraden Zahl. Die andere unverändert lassen.
+Bei Leere keine Gewichtsänderung. Danach wie 13 Spuren verschieben
+und mit dem neuen Paar κ mal den positiven bzw. negativen Teil von
+n' C_neu anbieten, wobei die Klasse des neuen Paares bestimmt,
+welche gespeicherte Komponente gelesen wird. κ=1e−5. Kein Zugriff
+auf Welt, Sollort oder wechselnde Gesetzesparameter. Suchphasen,
+4+2, Gamma, Abbau, halbe Endlasten, gemeinsame Zulassung und focus
+bleiben wie 12/13. Insbesondere keine direkte Wahl aus C.
+
+Bei Regel 13 fällt die nicht beobachtete Komponente vor Rundung
+auf ein Viertel. Zwei getrennte Register vermeiden auch Übertrag
+durch Rundung. Beide liegen in [−1,1], je 33 Werte, zusammen mit
+den Spuren weiterhin 15 logische Bits. Die rückgerechneten w können
+jetzt bis ±2 reichen. Sie dürfen nicht einzeln auf ±1 beschnitten
+werden. Nur die aktive Projektion bindet, weiterhin höchstens κ
+zusammen pro Kontakt. Das ist eine Änderung des darstellbaren
+Gewichtsbereichs bei gleichem Bitrahmen. Physische Speicherkosten
+bleiben offen. Eine getrennte erworbene Tabelle mit derselben
+Rundung und derselben Kantenbildung ist mathematisch identisch.
+
+3. Kurze Gegenprobe mit zwei Fortsetzungen
+Eine durchlaufende Geschichte bis 16 und ein isolierter zweiter
+Verlauf ab vor 14. Die Zuordnungen wechseln unabhängig voneinander.
+E kippt bei 7 von + auf −, K erst bei 11 von + auf −. Vorher
+stimmen sie überein, dazwischen sind sie gegensätzlich, danach
+wieder gleich. Keine Mitteilung dieser Takte. Das Vorzeichen bedeutet
+Multiplikation mit n, Ziel j=2+n mal Klassenzeichen, genauer
+j=2+(n·Klassenzeichen). Kein globaler Wechsel beider Beziehungen.
+Basis wie 13, + ist 0,2 und − ist 0,1 am Knoten 0.
+Takt       0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+Basis      + − + + + − − + − +  −  +  +  +  −  −  +
+Klasse     . . K K E E K E K K  K  K  K  E  E  K  E
+Ziel       . . 1 3 3 3 1 3 3 1  3  3  1  1  1  3  3
+Im Ausfallpfad entfällt allein das Angebot 14 an beiden Orten.
+Im Vergleichspfad bleibt es bestehen. Jeweils y=(2−j)d und
+erstes Zeichen −y, beide /256, d nach Phase wie in 13. Somit
+bleibt das ursprüngliche Kontrastangebot null. Bei 5 verlangt
+die Phase Ort 1, das Angebot liegt bei 3. Alle anderen ungeraden
+Takte ab 3 sind erreichbar. Das ist eine günstige Außenfolge.
+Die Positionen sind kein Eingang der Gewichtung. Der Plan schließt
+eine eigens auf ihn zugeschnittene Zeittabelle nicht aus.
+
+4. Trennrechnung ohne Feldintegration
+H=(q03−q01)/κ unmittelbar vor focus. Bei ungekürzter Zulassung
+H(t+1)=r H(t)+n' C_neu mit r=exp(−0,3)≈0,740818. Vorzeichen
+sagen die Wahl nur bei hinreichend ähnlichen positiven Gradienten
+voraus. Genau ist Score3−Score1=q03 G3−q01 G1. Die Summe beider
+Bestände ist höchstens 3,86κ. Daher genügt für die unten genannten
+robusten Wahlen eine relative Gradientenspreizung unter 0,01 bei
+|H|>0,039. In 13 lag sie unter 3e−6, hier erneut zu prüfen.
+Vor 2 ist H=0. Beide wählen 1 und treffen. Bei 3 trifft die Suche
+3, beide haben D=15/16. Vor 4 bleibt H=0,75r, weil S offen ist.
+Altbestand trifft 3 und liefert den ersten E-Beleg. Jetzt ist
+S=12/16. D bleibt geschützt 15/16, bei 13 nur 4/16 durch Rundung
+von (15,−15) auf (16,8). Bei 5 kein Fund.
+H6 = 0,75(r³+r)−D, also etwa −0,077 gegen +0,611.
+Gleiche bisherige Wahrnehmungen, jetzt 1 mit Treffer gegen 3 ohne.
+Dies ist der erste trennende freie Zugriff. Bereits sieben Kontakte
+je Arm reichen für diesen mechanischen Teilnachweis.
+
+Bei 7 bestätigt Suche 3 mit n=− nur die geänderte E-Beziehung.
+Geschützt S=−9/16, D=1 nach 6. Regel 13 hat nach 7 die Rohwerte
+(−8,−10)/16 und D=1/16. Bei 8 wählen dennoch beide 3, geschützt
+mit H≈0,54 und bei 13 mit H≈0,259. Die spätere Suche 11 an 3 mit
+n=− korrigiert D von +1 auf −1/2, bei 12 folgt der Treffer 1
+und D=−14/16. S bleibt geschützt bis zur Bestätigung bei 13 und
+wird dort −14/16. Keine Änderung durch die Lücke 14. Bei 15
+bestätigt Suche 3 die Konfliktregel. Für 16 bleibt S=−14/16.
+In 13 sind die Rohwerte nach 13 (−16,−8), nach leerer 14 gleich,
+nach 15 (−16,10), je /16. S=−3/16. Damit folgt nach der Lücke
+ein weiterer Unterschied. Zum Nachrechnen die gerundeten H vor
+den freien Wahlen ab 8 im Ausfallpfad, Reihenfolge 8,10,12,14,16
+Schutz ungefähr +0,54 +0,56 −0,94 −1,81 +0,53
+Dabei H13=r H12−9/16, da schon das Angebot für 13 Gleichheit
+verwendet. H14=r H13−14/16, H15=r H14+14/16, H16=r H15+14/16.
+Regel 13 ungefähr +0,26 +0,52 −0,95 −1,27 −0,33
+Im Pfad mit Fund 14 bleibt 16 beim Schutz richtig. Bei 13 folgt
+auf 14 (−16,−14) und auf 15 (−16,8), also S=−4/16. Der negative
+Altbestand vor 15 und das kleine positive E-Angebot lassen H16
+negativ. Die Lücke ist somit keine hinreichende Erklärung des Fehlers.
+
+5. Ertragsrechnung und einfachere Erklärungen
+Ausfallpfad mit 17 Kontakten. Zwei Startleerstellen, eine isolierte
+Leere, sieben Suchangebote mit sechs Treffern und sieben freie
+Angebote. Bedingte Sollwerte einschließlich des Lernens
+Schutz 13/17, Regel 13 11/17. Mit Angebot 14 jeweils ein Treffer
+mehr. Bei gemeinsamer Nutzung des Präfixes zählen die drei Kontakte
+14–16 des Kontrollzweigs separat, nicht doppelt als Hauptpfad.
+Eine direkte Tabelle mit getrennten zuletzt bestätigten Vorzeichen
+und offener Wahl 1 verfehlt bei 4 den E-Erstfund, weil ihr der
+Altbestand fehlt. Bei 7 erwirbt sie E erstmals negativ, bei 11
+korrigiert sie K. Sie trifft 12/17, ohne Ausfall 13/17.
+Bei sofortiger Inversion der bekannten Klassenregel nach freiem
+Fehler verfehlt sie zusätzlich 16, denn 15 bestätigt nur K.
+Somit 11/17 bzw. 13/17. Ein einziges globales Vorzeichen aus dem
+letzten Vollfund, multipliziert mit n, beginnt offen an 1 und
+verfehlt bei 8 nach dem E-Wechsel. Bei 9 wird es wieder positiv.
+Es erreicht 12/17 bzw. 13/17. Wird dieses globale Bit bei leerer
+freier Messung invertiert, stellen 9 bzw. 15 es vor der nächsten
+freien Wahl wieder her. Diese Zahlen sind skalare eigene Wahlfolgen.
+Eine Tabelle mit derselben Kantenintegration wie der Vorschlag
+erreicht exakt dessen Sollwerte. Kein Anspruch auf allgemeine
+Überlegenheit. Ein einzelner bestätigter Ausreißer kann schon
+die aktive Stimme drehen. Die nicht beobachtete bleibt geschützt,
+selbst wenn sie inzwischen falsch geworden ist.
+
+Kleinster Vorschlag für alle obigen Prüfungen je Feldarm 17+3
+Kontakte, zusammen 40 Kontakte, 120 Integrationen. Vor 14 isolierte
+Kopie. Keine Fortsetzung aus fremden Messungen. Je Kontakt alte
+Spuren, S,D vor und nach Fund, Angebot, Zulassung, q, G, Abstand,
+Wahl und reale Werte erfassen. Bei 6 und 16 zusätzlich skalar
+alten Anteil und frischen Beitrag getrennt prüfen. Bei ungleichen
+Präfixen vor dem abweichenden Schreiben, Messleck, Zusatzmessung,
+unzulässigem Update oder Bilanzverletzung keine Kausalaussage.
+Gradienten und Zulassung als Bedingungen berichten, Abstände bis
+1e−12 offen markieren. Keine Ausführung oder Buchung.

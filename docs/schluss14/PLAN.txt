@@ -1,0 +1,20 @@
+DEC-SCHLUSSFOLGERUNGEN-14-EINMAL | 82f1e258-8d38-4975-ab99-4192820782c3
+SCHLUSS13 Abschnitt 5 vollständig, Buchung SCHLUSS14_ENTSCHEIDUNG nur referenziert.
+16 neue j,U/V,a,b. G dann F wie 11, F 6,12 zuletzt, Masken bit0 zuerst.
+Je 64 Blöcke und je Kante 6 Einzelterme, Ausnahme und Lücke aus Kopien.
+15 mit altem Ziel +, dann 14,13,11 jeweils X +,- bei 8+j. Sieben
+Diagnoseblöcke. Vorher jeweils Kandidaten, sechs Ziele und Schutzwort 17.
+Terminal aus Vollkopien jeweils sechs Zielmasken × u± bei 10, + YZ, - ZY.
+Nur select aktiv, hold, reset beider Inhalte ab Konflikt, last je Kante,
+UV strikt eliminierend, invert ab Konflikt und explizite Kandidaten passiv.
+Einmalige Konfliktdiagnose bis Eindeutigkeit. Vergleich mit realen
+Paaren allein. Enthaltung Phasenersatz. Externe Auswertung nach Prüfung.
+Je Ort und Kante Wechsel 576 erwartet gegen 480 hold und 288 reset,
+strikt mehr als beide erforderlich. Ausnahme und Lücke je 96 ohne
+Einbuße gegen hold. Keine Fehlumschaltung, Gegenkante und fünf Ziele
+erhalten. Fehlorte zählen. 4+2, 70656 Kontakte ×3, seriell ein Thread.
+410 intern von 420 s ab Prozessstart, 256 MiB Peak, 24 MiB inkl. 2 Reserve.
+Platz vor Schreibblöcken. Kontrolle nach Integration, Zweig und Abschluss,
+Auslauf und Messlücken unsicher. Abbruch ohne Ersatz bei Leck,
+Zusatzkontakt, Kopier-, Integritäts-, Vertrags-, Zuordnungs- oder
+Grenzfehler, nicht endlich, negativ oder Bilanzrest >1e-12.

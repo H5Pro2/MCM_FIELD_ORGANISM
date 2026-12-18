@@ -1,0 +1,58 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-15-EINMAL
+Workflow c5999688-7210-4665-82a5-ff03c926b042
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte Gegenprobe nach AUSWAHL14.txt Abschnitte 2–5.
+13 verbraucht (1596 Integrationen, 30 s, 256 MiB, 4 MiB), 14 analytisch.
+Keine Ausführung oder Buchung für 15 gefunden. Einmalige Buchung
+workspace/docs/auswahl15 von 0 auf 1048576 Byte inklusive temporärer
+Dateien und 256 KiB Abschlussreserve. 13 benötigte 1542857 Byte für
+532 Kontakte. Bei 40 Kontakten bleiben Platz für beide Prüfprotokolle,
+Quellhashes und Abschluss. Frei 228392943616 Byte, vor Start und
+Schreibblöcken prüfen. Diese Buchung nur referenzieren.
+
+Hypothese: Ein Gleichheitsfund darf eine gelernte Konfliktbeziehung
+unverändert lassen und umgekehrt. Prüfe, ob das über gerichtete
+Kanten spätere reale Wahrnehmungen rettet. Regel 13 unverändert
+gegen getrennte S,D nach 14. Je 15 logische Zusatzbits. Keine
+Beschneidung rückgerechneter Gewichte auf ±1. Nur die aktive
+Projektion anbinden. Übrige Parameter, gemeinsame Zulassung,
+Lasten, Suchphasen, numerischer 4+2-Vertrag und focus wie 13.
+Keine Takt-, Ziel-, Klassen- oder Weltvorgabe an den Lernpfad.
+Klasse nur aus eigenen alten Zeichen. Keine Änderungen gemeinsamer Module.
+
+Zwei getrennte fortlaufende Arme exakt nach Matrix 14. Hauptpfad
+0–16 mit beidseitiger Leere bei 14, je eigene Kopie vor 14 für
+14–16 mit Angebot. Kein fremder Fund. Primär gleiche Messgeschichte
+bis einschließlich 5 und D nach 4 geschützt 15/16 gegen 4/16,
+bei 6 Ort 1 gegen 3, nach Ausfall bei 16 Ort 3 gegen 1, jeweils
+Schutz mit echtem Treffer und beide Abstände betragsmäßig über 1e-12.
+Keine Gewichtsänderung aus Leere. Wechsel E und K bei 7 und 11
+und nachfolgende Nutzung getrennt prüfen. Hauptprognose 13/17
+gegen 11/17, mit Angebot 14 insgesamt 14/17 gegen 12/17.
+Kopien separat bilanzieren. Keine unabhängige Wiederholung.
+
+Je Kontakt Spuren, Gewichte vor/nach, Angebot, Zulassung, Mittel,
+Kanten, Delta, Gradienten, Scores, Abstand, Phase, Wahl und Messung
+sichern. Bei 6 und 16 Altbestand und neuen Beitrag getrennt prüfen.
+Ungekürzte Zulassung, positive Gradienten, relative Spreizung <0,01
+und H-Bedingung aus 14 prüfen. Abweichungen und Gleichstände offen
+ausweisen, tatsächliche Scores entscheiden. Einbitregel, Sofortwechsel
+und getrennte Tabelle nur skalar mit eigenen Beobachtungen vergleichen.
+Tabellengleichwertigkeit bei gleicher Kantenintegration ausweisen.
+Kein Nachweis freier Spurbildung oder Lösung fehlender Erstbelege.
+
+Neue Grenzen ab null: 40 Kontakte, 120 Integrationen, 30 s ab
+Prozessstart, intern 25 s, 256 MiB Prozessspitze, ein serieller
+Worker und Rechenthread. Zeit und RAM wie 13 wegen Start und Import.
+Kontrollen nach jeder Integration, je Zweig und bis Abschluss.
+Zwischenräume und Auslauf unsicher. Vorab ohne Integration Matrix,
+Phasen, Sicht, Rundung, Kopien und JSON-Rücklesen prüfen. Kein Start
+bei Vorverbrauch, unklarer Zuordnung oder Vorprüffehler. Quellhashes
+und exklusive Verbrauchsmarke vor erster Integration. Messende vor
+Auswertung sichern. Abbruch mit Teilbelegen bei Informationsleck,
+Vertrags-, Kopier-, Integritäts- oder Grenzfehler, Zusatzmessung,
+unzulässigem Update, negativer Ressource, nicht endlichen Werten
+oder Bilanzrest über 1e-12. Abweichende Prognosen als Befund erhalten.
+Bei ungleichen Ausgangsbedingungen keine Kausalaussage. Keine
+Nachjustierung, Wiederholung, Nachziehung oder Architekturübernahme.

@@ -1,0 +1,181 @@
+DEC-VERLAESSLICHKEIT-01 | f4bb2ae9-515f-4c1d-b9e1-1f344d4a7b4f
+Verlässlichkeit einer Übertragung vor der nächsten Wahl
+
+1. Ausgang und Aussagebereich
+Gemäß MCMKI_VERLAESSLICHKEIT_DER_ERFAHRUNGEN_20261218.txt.
+Die Hashes aus auswahl29/complete.json stimmen mit den archivierten
+Dateien überein. 13476 Integrationen im damaligen Lauf. Aus analysis.json
+erneut summiert wie in README.txt 672, 664 und 648 Treffer für lokale
+Regel, Einzelzellen und feste Anker. AUSWAHL28 trennt Erwerbskosten von
+späterem Gewinn. AUSWAHL30 zeigt, dass eine unerwartete Änderung den
+Vorteil umkehren kann. Weder die dortigen 658 gegen 688 noch 4/19
+sind gemessene Zuverlässigkeiten. Für die folgende Rechnung wurden
+keine Feldzustände fortgeschrieben.
+
+Ein früherer überprüfter Übertrag kann Information enthalten, die
+der letzte Wert samt Alter und die aktuelle Belegtabelle verloren
+haben. Ob diese Information die Zukunft vorhersagt, ist eine zweite,
+nur unter einer Fortsetzungsannahme beantwortbare Frage.
+
+2. Lokales Kriterium vor dem Zugriff
+Wie 29 Gruppierung über die direkt gemessene Vergleichsseite, eigene
+Zelle zuerst. Bei neuem Suchfenster mit offener zweiter Zelle und
+eindeutigem gemeinsamem Wert diesen als zu prüfende Grundprognose
+vormerken. Bei Konflikt keine neue Gruppenprognose. Der vorgemerkte
+Wert bleibt von der tatsächlich gewählten Prüfseite getrennt. Nur
+der erste eigene freie Vollfund zum noch offenen Paar bewertet ihn,
+vor dem direkten Schreiben. Gleiche Seite ergibt bestätigt, andere
+Seite widerlegt. Spätere Direktwiederholungen sind keine weiteren
+Übertragungsprüfungen. Mit neuem Suchfund verfällt der ungeprüfte
+Vorschlag. Fehlt der Fund, bleibt die Frage offen.
+
+Pro Gruppe genügt für diese Unterscheidung der letzte Prüfstatus
+(offen, bestätigt, widerlegt), zwei logische Bits. Nach mindestens
+einer Prüfung reicht ein Bit. Zwei weitere Bits für die ausstehende
+Grundprognose (keine, 1, 3) am einzigen laufenden Fenster genügen.
+Die Gruppe ist bis zum Schreiben über die Vergleichszelle abrufbar.
+Bei zwei Gruppen höchstens sechs Zusatzbits gegenüber 41 in 29.
+Bei geänderter Zugehörigkeit frühere Bewertungen nicht blind mitnehmen.
+In dieser Folge bleiben die Vergleichsseiten stabil. Aufwand je
+Vollfund ein Seitenvergleich zusätzlich zur bisherigen Aktualisierung.
+
+Handlungsregel als Vorschlag. Bei offenem Status vorläufig wie 29
+übertragen, bei Bestätigung ebenfalls, nach Widerlegung bei weiter
+offener eigener Zelle auf Standard 1 zurückfallen. Die ungefilterte
+Gruppenprognose trotzdem vorab festhalten. Direkter Vorrang, Prüfbit
+und Angebot 1e−5 bleiben wie in 29. Die Sperre der aktuellen Tabelle
+hat Vorrang. Ein leeres freies Resultat darf nur die Prüfseite ändern.
+Der Differenzfokus entscheidet. Die Abstufung ist ordinal und keine
+kalibrierte Wahrscheinlichkeit. Verzicht auf Übertragung lässt die
+Frage epistemisch offen, verbraucht aber die reguläre Messwahl.
+
+3. Kleine trennende Geschichte mit identischer Endtabelle
+a,b,c stehen für die Beträge 2,3,4. Basis 0,1 an 0, sonst null.
+Am angebotenen Ort j wie 28 das Paar (−y,y)/256 mit y=(2−j)d m,
+d aus der vorhandenen Phase, freier Betrag m=1, sonst beide null.
++ bedeutet Ort 1, − Ort 3. Fortlaufend ab 0, 4+2. Nur die Außenwelt
+legt für Zeile k die Suchfunde an 1 bei 16k+1 und 16k+5 sowie zwei
+freie Angebote am gleichen Ziel bei 16k+14 und 16k+16 fest. Sonst
+leer. Keine Zeilennummer, Uhr oder Zielseite im Lerner. Alle
+überlappenden Fenster werden regulär verarbeitet.
+
+k                 0   1   2   3   4   5   6
+Suchpaar         aa  ba  ca  ab  bb  bb  cb
+Geschichte G      +   +   +   −   −   −   −
+Geschichte W      +   +   +   −   +   −   +
+
+Die äußere Modellannahme lautet, dass der Ausgang der ersten neuen
+Übertragung nach dem Anker auch für das nächste neue Mitglied gilt.
+Die Wiederholung ist eine direkte Messung mit in beiden Welten
+gleicher Folge. Das spätere Ziel ist vorab definiert. Weder die
+Prognose noch die Feldentscheidung bestimmt es. Die erste Prüfung
+und der spätere Test verwenden verschiedene Zeilenwerte.
+
+Nach ab bei 64 ist der gemeinsame Wert −. Bei 69 liegt bb vor.
+Vor 78 wird in beiden Fällen − erwartet. Bei 78 misst G an 3 voll,
+W dort null. Das ist der erste zugängliche Unterschied. Die Null
+gestattet noch keine Widerlegung. Bei 80 erreicht W nach Prüfwechsel
+1 und liefert den ersten eindeutigen Gegenbeleg. In G ist 80 bereits
+direkte Wiederholung. In W bleibt bb positiv direkt vorrangig, bis
+94 an 1 leer bleibt und 96 an 3 der neue Direktfund gelingt. In G
+treffen 94 und 96 an 3. Damit nach 96 identische direkte Zellen
+(+,+,+) und (−,−,offen), konfliktfreier Anker −, gleicher letzter
+Fund am selben Ort zur selben Zeit, Prüfbit null. Die Suchfolge
+97 bis 109 und das vor Wahl zugängliche Basisangebot bei 110 sind
+gleich. Altbestände im Feld müssen nicht identisch sein.
+
+Der Prüfstatus vor 110 lautet in G bestätigt, in W widerlegt. Er
+prognostiziert in G Übertragung sinnvoll, erste Wahl 3, in W
+Übertragung riskant, erste Wahl 1. Erst danach bewerten. Der Test
+selbst ist kein Erwerbsbeleg für seine eigene Prognose. Wie in 28
+liegen neun Schritte seit der zweiten Suche bei 101. Bei Zulassung
+eins, min G>0,01 und relativer Spreizung <0,01 beträgt der gerichtete
+Vorsprung 0,85 bis 1,38 Angebotseinheiten einschließlich ungünstiger
+Altlast. Der Wechsel nach Leere überwiegt bis zur zweiten Chance.
+Damit sind unterschiedliche Kantenreste allein keine Erklärung der
+entgegengesetzten Vorhersage unter diesen Bedingungen.
+
+Vier verschiedene Funktionen sind nötig, wenn auch die Endtabelle
+gleich sein soll. Anker, neue Übertragungsprüfung, Überschreiben des
+abweichenden Direktwerts und neue offene Testzelle. Dazu drei eigene
+Vergleichsbelege. Das ergibt sieben Paare in dieser Konstruktion.
+Die ersten drei Vergleichspaare dürfen gemeinsam vertauscht werden.
+Die Phasen und die Folge der Paaridentitäten sind in G und W gleich.
+Eine Verschiebung um zwei Kontakte kann die Prüfparität ändern.
+Daher kein Anspruch auf allgemeine Phasenunabhängigkeit.
+
+4. Bedingte Ertragsrechnung, keine neuen Messwerte
+Je 113 Kontakte, 14 Suchfunde, 14 freie Chancen, 85 Leerstellen.
+Jedes Verfahren folgt ab seiner eigenen Wahl seinen eigenen Funden.
+Die ersten drei Vergleichspaare liefern sechs freie Treffer, ab einen.
+Für bb, Wiederholung und cb folgen diese Trefferzahlen.
+
+Regel                         G             W          gesamt G/W
+Prüfstatus                   2 2 2         1 1 2         27/25
+Letzter Gruppenwert          2 2 2         1 1 1         27/24
+Ankertabelle mit Konflikt    2 2 2         1 1 1         27/24
+Einzelzellen                 1 2 1         2 1 2         25/26
+
+Die Einzelzelle trifft in W schon 78 an 1. Sie kann denselben vorab
+protokollierten Gruppenwert dadurch früher widerlegen. Die Tabelle
+mit Konfliktprüfung verliert den Widerspruch bei 96. Eine Regel,
+die ihn dauerhaft merkt, hat bereits zusätzliche Geschichte.
+Der Prüfstatus erreicht 52/226 gegenüber jeweils 51/226. Das ist
+eine Konstruktionsrechnung mit einem Mehrtreffer, kein Nachweis
+eines allgemeinen Vorteils. Eine einfache Häufigkeit ausschließlich
+geprüfter neuer Übertragungen ergibt hier 1/1 und 0/1 und ist exakt
+gleichwertig. Auch ein Bit für den früheren bb-Wert oder einen
+früheren Konflikt reicht. Die ungeprüfte Quote voller Zugriffe ist
+durch Wiederholungen und die eigene Wahl verzerrt.
+
+5. Kleinste Kontrolle gegen diese Häufigkeit
+Zwei bewertete neue Mitglieder statt eines sind für gleiche Häufigkeit
+bei verschiedener Reihenfolge unverzichtbar. Mit d' als Betrag 5
+folgende zehn Paare nach demselben Außenmuster verwenden.
+aa ba ca d'a ab bb bb cb cb d'b
+Die vier Vergleichsziele sind +, ab und beide Direktwiederholungen
+sind −. Erste Ziele von bb und cb in U (+,−), in V (−,+).
+Testziel d'b wie das erste cb-Ziel. Nach beiden Wiederholungen
+gleiche aktuelle Tabelle, letzter Anker − bei 144, je 1/2 bestätigte
+Übertragungen. Grundprognose für beide Prüfungen jeweils −.
+In U wird cb trotz vorgemerktem − zuerst an 1 geprüft und erst beim
+zweiten Versuch an 3 bestätigt. In V wird cb zuerst an 3 verfehlt
+und dann an 1 widerlegt. Vor 158 prognostiziert der letzte Prüfstatus
+3 in U und 1 in V. Die reine Häufigkeit mit gleicher Bindung bei
+Gleichstand kann nur eine der beiden ersten Wahlen treffen. Ein Bit
+für das jüngste Prüfergebnis genügt weiterhin. Eine zeitgewichtete
+Quote kann das nachbilden. Austausch der Identitäten b und c in
+den Prüf- und Wiederholungszeilen bei gleicher Vergleichsseite trennt
+eine feste Wertpräferenz von der Reihenfolge. Eine Regel, die den
+letzten ungeprüften Direktwert vor seiner Wiederholung speichert,
+bleibt bei dieser Konstruktion eine mögliche Abkürzung.
+
+6. Selektionsgrenze und Schluss
+Eine nicht gewählte Seite hat keinen Messwert. Ein beidseitiger
+Ausfall und eine falsche Wahl können lokal dieselben Nullen erzeugen.
+Erst ein tatsächlich erreichter anderer Ort widerspricht der vorab
+notierten Seitenprognose unter der Annahme eines exklusiven Ziels.
+Bei wechselndem Ziel zwischen den Chancen prüft der spätere Fund
+nur die vorab behauptete Fortsetzung. Deshalb je neuer Prognose
+Prüfdeckung und offene Fälle getrennt ausweisen. Sind von N Fällen
+B bestätigt und O offen, liegt der mögliche bestätigte Anteil ohne
+Annahmen über Ausfälle zwischen B/N und (B+O)/N. Nur auf Vollfunde
+zu konditionieren kann gerade die durch Fehlwahl verdeckten Fehler
+entfernen. In der kleinen Rechnung wird je Geschichte eine von einer
+früheren Prognose vollständig geprüft. Bei Ausfall beider Chancen
+bleibt diese Prüfung offen.
+
+Gegenwelt G* reproduziert G einschließlich aller eigenen Messungen
+bis vor 110 und legt erst das Ziel bei 110 und 112 auf 1. Kein
+vorhandener Zustand kann G und G* vor dieser Wahl trennen. Ein
+wirklicher früherer Erfolg belegt die damalige Passung. Die aktuelle
+Tabelle belegt Widerspruchsfreiheit. Erst eine wiederkehrende
+Abhängigkeit zwischen früherem Prüfergebnis und neuem Ausgang macht
+daraus Vorhersagekraft. Gerade diese Abhängigkeit ist hier gesetzt
+und in 29 nicht unabhängig nachgewiesen. Die kleinste Gegenregel
+bleibt das letzte geprüfte Ergebnis. Ein Feldbeitrag wäre erst
+isoliert, wenn bei sonst gleichem Zustand allein sein Austausch vor
+dem Schreiben die spätere Wahl ändert. Das wurde hier nicht gemessen.
+
+Ausschließlich analytisch und lesender Archivabgleich. Keine
+Implementierung, Integration, Wiederholung, Buchung oder Übernahme.

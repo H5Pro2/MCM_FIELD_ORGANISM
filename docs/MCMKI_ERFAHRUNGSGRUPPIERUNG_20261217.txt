@@ -1,0 +1,141 @@
+Selbstständige Entdeckung zusammengehörender Erfahrungen
+Nutzerentscheidung und Vorbereitung vom 17.12.2026
+
+Auftrag des Nutzers
+Der Nutzer startet den Workflow selbst. Erst danach bis zu 30 neue
+Runden. Der technische Zähler zählt Zustellungen. Keine Übertragung
+aus früheren Läufen. Der Nutzer kann den Lauf über Nacht nicht betreuen.
+Die Projektleitung soll die verfügbaren Runden sauber und effizient
+nutzen und bei früh gelöster Leitfrage selbstständig an einem weiteren
+wesentlichen, aussichtsreichen Bereich des MCM-Vorhabens weiterarbeiten.
+Dies gilt innerhalb desselben Laufs und der bestehenden Delegation.
+Keine neue Serie, keine Verlängerung und kein Start durch diese Notiz.
+
+Ausgangspunkt
+MCMKI_SCHLUSSFOLGERUNGEN_BILANZ_20261217.txt schließt 30 Runden ab.
+In schluss30/README.txt und analysis.json stehen je Ort 96/128 spätere
+Treffer gegenüber 80/128 bei gleicher unmittelbarer Ausbeute. Echte
+Zuordnung trug Information. Die Phasen waren markiert, die Regelfamilie
+war vorgegeben und die feste Reihenfolge ermöglichte einen Vergleich
+der Episoden 1 und 3. Eine einfache Paritätstabelle erreichte ebenfalls
+96. Die passive Vertauschung war kein Feldversuch. Der isolierte
+Rezeptor aus 28/30 trägt mehr Information als der ältere Messweg.
+Frühere Einmalversuche bleiben verbraucht.
+
+Originale relativ zu docs
+MCMKI_ZIELBILD_UND_FORTSETZUNG_20261029.txt Abschnitte E und F,
+SCHLUSS17.txt (Pausen), schluss20/README.txt (bekannte Länge),
+SCHLUSS21.txt und schluss23/README.txt (begrenzte Längenauswahl),
+SCHLUSS24.txt (unzulässige Übertragung), SCHLUSS27.txt,
+schluss28/README.txt, SCHLUSS29.txt, schluss30/PLAN.txt,
+schluss30/README.txt und ../tests/research_schluss30.py.
+
+Leitfrage
+Kann das fortlaufende Feld allein aus eigenen verfügbaren Messungen
+erkennen, welche zeitlich getrennten Beobachtungen zusammengehören?
+Wann hilft diese Zuordnung bei einer späteren realen Wahrnehmung,
+und wann muss die Zuordnung oder nur der daraus gezogene Schluss
+offenbleiben? Quellenzeit, Rechenschritt und innere Nachwirkung trennen.
+
+Präzisierung des Nutzers im Gespräch am 17.12.2026
+Zum Gesprächsabschluss bestätigt der Nutzer den ursprünglichen Einstieg
+über die Zuordnung ohne vorgegebene Grenzen. Freiheit und Emergenz sind
+begleitende Gesichtspunkte für die Bewertung. Sie begründen keinen
+eigenen Versuchsblock und verschieben den Einstieg nicht.
+Innerhalb derselben 30 Runden auch untersuchen, ob sich die Fähigkeit
+zum Verknüpfen selbst aus der Wahrnehmung und ihren Folgen entwickelt.
+Möglichst wenig inhaltlich vorgeben. Offenlassen, ob und wie eine
+Verbindung entsteht, sich verändert oder wieder löst. Freiheit meint
+den Entwicklungsspielraum. Eine Maximierung der Aktivität oder Streuung
+ist kein Ziel. Keine Aussage über Bewusstsein oder menschliche Entwicklung.
+
+Prüfvorschlag der Projektleitung
+Bei der Einordnung zwischen dem Eintragen neuer Inhalte nach
+fester Regel und dem Erwerb eines übertragbaren Auswahlkriteriums
+unterscheiden. Zwei Vorgeschichten mit vergleichbaren Häufigkeiten
+so wählen, dass etwa zeitliche Nähe in der einen und ein wiederkehrender
+Verlauf in der anderen verlässlich zusammengehörige Beobachtungen
+ankündigt. Keine Kennung dafür liefern. Mit bisher ungesehenen Inhalten
+und widersprechenden Hinweisen prüfen, ob bei gleichem aktuellem Eingang
+die frühere Erfahrung die Zuordnung vor dem nächsten Zugriff sinnvoll
+ändert. Gegen feste Nähe, feste Verlaufswahl, einfache erlernte
+Gewichtung, reine Paarerinnerung und fehlende Vorerfahrung vergleichen.
+Vorgegebene Auswahl zwischen zwei Regeln als solche ausweisen.
+
+Wenn die Messlage es trägt, prüfen, ob eine erworbene Verbindung später
+weitere Verknüpfungen ermöglicht. Zwischen äußeren Kontakten bei gleichem
+Eingang die fortlaufende innere Entwicklung gegen eine passende Kontrolle
+des bloßen Nachhalls abgrenzen. Ein innerer Schluss ist kein neuer
+Messbeleg. Übertragung, Fehlverknüpfungen, Korrektur bei veränderter
+Verlässlichkeit und tatsächlichen Wahrnehmungsnutzen getrennt bilanzieren.
+Im Abschluss deutlich machen, was vorgegeben, was erworben und was
+durch eine einfachere Erklärung abgedeckt ist. Maßstab für Emergenz sind
+GRUENDUNGSVERTRAG.md Abschnitt 21 und KORREKTURVERTRAG_DIGITALE_NATURREKURRENZ.md.
+
+Vorschlag der Projektleitung für die erste Aufgabe nach Nutzerstart
+Zunächst analytisch und anhand des tatsächlichen Messwegs klären,
+welche vor dem Zugriff verfügbare Beobachtung mögliche Zuordnungen
+trennt. Keine Versuchsausführung im ersten Schritt. Eine veränderte
+Reihenfolge allein beseitigt noch keine vorgegebene Gruppierung.
+
+Hypothese: Ein aus eigener Messgeschichte zugänglicher Zusammenhang
+über mehrere Kontakte kann die Zuordnung auch ohne explizite Grenzen
+tragen. Bei identischen zugänglichen Geschichten und entgegengesetzten
+Zielwerten wäre eine sichere Entscheidung ausgeschlossen.
+Konstruiere möglichst kleine Vergleichsströme mit gleichen Einzelwert-
+häufigkeiten, verschiedenem Zusammenhang und gegensätzlicher Zielwahl.
+Zeige auch einen unentscheidbaren Fall. Prüfe genau, was über Takt,
+Pausen, Pulspegel, Suchphase, Reihenfolge, Wiederholungen, Adressen,
+Masken, Ortswahl oder Rücksetzungen verraten wird. Keine Episoden-ID,
+Sollgrenze, Zukunftsinformation, beispielweise vorgegebene Kopplung
+oder externe Sortierung als Eingang. Kein Zurücksetzen je Situation.
+Unterscheide das Wiederfinden einer bekannten Phase, die Auswahl aus
+vorgegebenen Längen und das Erlernen einer zuvor offenen Gruppierung.
+Erster Abschluss ist ein vorhersagbarer Unterschied zur stärksten
+einfachen Erklärung oder ein präziser Nachweis fehlender Information
+mit der kleinsten realistisch beobachtbaren Ergänzung.
+
+Entscheidungen im weiteren Verlauf
+Zuerst Abkürzungen durch feste Position, Pausen, letzte Messung,
+gleitendes Fenster, einfache Tabellen und explizite Kandidatenauswahl
+prüfen. Bei trennender Vorhersage kleinste belastbare Gegenprobe
+vorab festlegen. Gelernte Zuordnung auf zurückgehaltenen Reihenfolgen,
+Abständen und Unterbrechungen prüfen. Falsche Zusammenführungen und
+Trennungen, Verzögerung bis zur Wiedererkennung, Abdeckung, falsche
+Sicherheit und begründete Enthaltungen ausweisen. Eindeutige Zielwahl
+bei offener Gruppierung getrennt bewerten. Prüfkenntnis nur extern.
+
+Alle Verfahren mit demselben Messzugang und gleichem 4+2-Budget.
+Vorgegebene Funktionen und zusätzlichen Speicher offenlegen.
+Unmittelbare, spätere und Ersatztreffer sowie verlorene Messgelegenheiten
+getrennt zählen. Kopien sind keine unabhängigen Wiederholungen.
+Bei abweichender Wahl eigene Folgezustände auswerten. Kein Rückschluss
+von passiven Gegenrechnungen auf tatsächlichen Feldgewinn. Besonderen
+Feldbeitrag nur bei trennendem Vergleich mit einfacheren Verfahren
+und gezielter Kontrolle der Nachwirkung behaupten.
+
+Selbstständige Weiterarbeit
+Nach jedem Ergebnis und Prüfbericht den Befund, die stärkste offene
+Gegenerklärung und den Nutzen des nächsten Schritts gegen Aufwand
+und Restzähler abwägen. Bei früher Lösung oder begründetem Ausschluss
+den wichtigsten noch prüfbaren Anschluss selbst wählen und begründen.
+Mögliche Richtungen sind die Wiederaufnahme nach Unterbrechungen,
+die Trennung überlagerter Verläufe, das Erkennen einer ungültig
+gewordenen Zuordnung und die aktive Wahl einer klärenden Messung.
+Auch andere signifikante Anschlüsse innerhalb des MCM-Ziels sind
+zulässig. Das sind Optionen, keine feste Reihenfolge oder Reservierung.
+Bei Stillstand die Ursache eingrenzen und einen anderen tragfähigen
+Ansatz wählen. Keine Wiederholungen oder Varianten ohne neue Aussage.
+
+Jeweils nur einen offenen Entwicklungsauftrag über das Workflow-Routing.
+Unabhängige Prüfung nach je drei Ergebnissen beibehalten. Vor jeder
+Freigabe Bestand, Belege und Verbrauch prüfen. Neue Versuche einzeln
+mit ID, Vergleich, Erfolgskriterium, Abbruch, Ressourcen und eindeutiger
+Buchung begrenzen. Keine pauschale Ausführungs- oder Übernahmefreigabe.
+Keine neuen Ausgaben, Änderungen geschützter Rechte, Sicherheits- oder
+Datenschutzvorgaben, Löschungen oder grundlegenden Zieländerungen.
+Routinedetails im Team klären. Bei echtem Hindernis unabhängige
+zulässige Arbeit ausschöpfen, keine Zustimmung aus Abwesenheit ableiten.
+Bei fehlendem sinnvollem Anschluss, unvermeidbarer Nutzerentscheidung
+oder spätestens an der Laufgrenze Ergebnisse, Grenzen, Aufwand und
+empfohlene Richtung mit Belegen zusammenfassen und Rückmeldung abwarten.

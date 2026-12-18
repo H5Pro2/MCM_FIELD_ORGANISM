@@ -1,0 +1,58 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-29-EINMAL
+Workflow cf77690a-d061-4afc-8c8f-4d6fcb94e8bc
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+27 verbraucht, 28 analytisch. Für 29 keine Buchung, Implementierung
+oder Ausführung gefunden. Einmalige Buchung workspace/docs/verlaesslichkeit29
+von 0 auf 4194304 Byte inklusive temporärer Dateien und 1 MiB
+Abschlussreserve. Nur referenzieren. Frei 228334497792 Byte, vor
+Start und Schreibblöcken prüfen. 27 benötigte vor Bericht 801721 Byte
+und extern 1,553 s für 238 Kontakte. Anteilig hier rund 1,73 MB und
+3,34 s plus Reserve. Nur workspace/tests/research_verlaesslichkeit29.py
+und genannter Belegordner. Gemeinsame Module und alte Belege unverändert.
+
+Einmal VERLAESSLICHKEIT28.txt Abschnitte 2 und 6 mit Mechanik von 27.
+Prüfe, ob das gespeicherte erste Fehlwahlsignal bei der zweiten
+bestätigten Fehlwahl über die Abschwächung die nächste Warnwahl ändert.
+W, Viererfenster und V getrennt frisch ab 0, je 11001101010 mit
+beiden Schlusszeichen bis 150. Je vor Messung 146 alle Zustände
+unabhängig kopieren, Gleichheit und Unabhängigkeit sichern. Je 156
+Kontakte. Kein Reset, keine Kopien zwischen Regeln. 4+2 unverändert.
+Kein Takt, Weltwissen, Ziel oder Fremdpfad im Lerner. Vorab Urteile,
+Wahlen, Buchungen und Gesamtfunde blockweise analytisch festlegen.
+Nur beim eigenen passenden Vollfund vor Zellschreiben gegen originales
+d bewerten. Bei Warnung getrennt die Richtigkeit der tatsächlichen
+Erstwahl sichern. Leere und Wiederverwendung liefern kein Urteil.
+V halbiert nach zweiter aufeinanderfolgender bestätigter Fehlwahl
+unter Warnungen nach Aufnahme des Urteils beide Anzahlen getrennt
+abgerundet, löscht die Fehlerspur. Ungewarnte Blöcke unterbrechen
+die Spur nicht. Warnurteile 00011 erwartet. W q=3/7, 4 und V q=1/2.
+W bei 146 Ort 1, 4 und V Ort 3. Schlussfunde bei 0 entsprechend
+2/1/1 und bei 1 entsprechend 1/2/2.
+
+Nur V Schlusszeichen 0. Nach Messung 126 vor Bewertung allein
+gesetztes Widerspruchsbit löschen, gesondert löschen und sofort vor
+Bewertung zurückgeben. Je 126–146. Spät nur das Bit vor Wahl 146
+invertieren, Vormerkung, Richtung und Kanten erhalten. Erwartet
+früh keine Halbierung und Ort 1, Rückgabe exakt Original, spät Ort 3.
+Kontrollen separat. Vorzustände, Rohwerte, Zellwerte, Zähler vor und
+nach Abschwächung, Angebote, Kanten, Delta, Ressourcen, Zulassung,
+Gradienten, Scores und Margen sichern. Erwerb, Schluss, Warn-Brier,
+Deckung, offene Fälle und Funde getrennt. V und 4 auf diesen Pfaden
+handlungsgleich. Kein Nachweis einer erkannten Umweltänderung oder
+der Modellmittel. Spät keine Trennung von Vormerkung und Kanten.
+
+Neue Obergrenze ab null 3×156+2×21+1=511 Kontakte, 1533 Integrationen.
+Wie 27 maximal 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf ungesichert.
+Vorab ohne Integration Zuordnung, Verbrauch, Prognosen, Sensor, Updates,
+Phasen, Kopien, Eingriffszeitpunkte, Auswertung und JSON prüfen.
+Bei Unklarheit oder Vorprüffehler kein Start. Quellhashes und exklusive
+Verbrauchsmarke vor erster Integration. Messende vor Auswertung sichern.
+Bei Leck, Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen
+Werten oder Bilanzrest über 1e-12 abbrechen und Teilstände bewahren.
+Prognoseabweichungen erhalten. Keine Kausalaussage bei fehlenden
+Voraussetzungen. Keine Wiederholung, Nachholung, Nachjustierung oder
+Architekturübernahme.

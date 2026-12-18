@@ -1,0 +1,24 @@
+DEC-SCHLUSSFOLGERUNGEN-12-EINMAL | 91818f56-aaf9-4d1b-a88f-cdaf20b4f875
+Gemäß SCHLUSS11 §4, Buchung SCHLUSS12_ENTSCHEIDUNG nur referenziert.
+Kein Vorverbrauch. 4×16 Präfixe je 64+80 Blöcke ×12×3=331776.
+Schlüssel j,U/V,a,b, Wortbit 0 ist erste Auslenkung. G dann F in
+aufsteigender Kombinationenfolge, F Masken 6,12 zuletzt. X + dann -.
+Nur tatsächlich gemessene direkte Paare. Pulssammler ab leerem Start,
+keine Blocknummer. Tests vor Ergänzung Masken 21 und 7, danach 0,6
+und alle 16 Wörter Gewicht ≥3. Je ± und YZ/ZY, P/Q wie 11. Alle aus
+getrennten Vollkopien, Rückprüfung der Siegel, keine Testbuchung.
+Vier eigene Arme table,prod,cond,quad. Vor Zugriff passiv leer, letzte
+Teilpaare, enge U/V-Familie mit unbekannten a,b, 120 geordnete
+Selektorbelegungen und 64 signierte Produkte. Keine Kontrolle steuert
+quad. Externe Wertung erst nach Integritätsprüfung. Bei Enthaltung
+Phasenersatz, separat werten. Primär je j und Struktur strikt mehr reale
+Treffer auf 256 neuen Angeboten gegen jede Kontrolle und an gemeinsamen
+Zielorten. Je Präfix bekannte Wörter bei table/quad 8/8, quad früh
+4 richtige und 4 Enthaltungen je nach Wort, Eindeutigkeit 6/9/16.
+Statisch geprüft. Nur eigener Slot wirksam. 4+2, eine Messwertkopie
+aus privater Kontaktabbildung. Ein Worker/Thread, 590 intern von 600 s,
+256 MiB Peak, 32 MiB inkl. 2 MiB Reserve. Platz vor Schreibblöcken.
+Kontrolle nach Integration, Zweig und Abschluss, Auslauf und Zwischenräume
+unsicher. Abbruch ohne Ersatz bei Informationsleck, Zusatzmessung,
+Kopier-, Integritäts-, Vertrags-, Zuordnungs-, Grenzfehler, nicht endlich,
+negativ oder Bilanzrest >1e-12. Fachliche Fehlschläge zählen.

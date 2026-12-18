@@ -1,0 +1,147 @@
+DEC-AUSWAHL-07 | 91bf8fe6-ee32-4bc8-9237-a9c23f3d6ace
+Analytische Gegenprobe und Grenze des vorhandenen Pfades
+Keine Implementierung, Integration oder Wiederholung.
+
+1. Abgrenzung
+In auswahl04/README.txt und analysis.json trafen Feld und nach Hinweis
+getrennter Nachhall je 24/44. Den Hinweis gab es dort gleichzeitig mit
+dem wirksamen Detail. In auswahl06/README.txt und analysis.json änderte
+eine frühere kontrastfreie Vollmessung die spätere Wahl bei gleichem
+Kontrastverlauf. Feld und lokale Ermüdung trafen 8/18. Der in AUSWAHL05
+hergeleitete Unterschied der lokalen Lasten entfällt hier. Wir tauschen
+nur Hinweise, solange beide Detailwerte null bleiben. Anders als beim
+Gegenfall in AUSWAHL02 ist die Reihenfolge numerisch beobachtbar.
+
+2. Vier kurze fortlaufende Geschichten
+Quelle bedeutet die einzige von null verschiedene der vier Basisstellen,
+immer mit Stärke 0,1. Wie in 04 zählt jede ihre Phase selbst. Bei leerem
+Angebot sind beide Werte überall null. G ist (−1,−1)/256 am genannten
+Ort, anderswo leer. Keine Richtungsnamen oder Abschnittssignale.
+Takt           0  1  2  3  4  5  6  7  8
+Quelle P       0  2  0  2  2  0  0  2  s
+Quelle Q       2  0  0  2  0  2  0  2  s
+Phase beide    0  0  1  1  2  2  3  3  0
+Detail beide   –  – G1  –  –  – G3  –  ?
+Je Welt zwei eigene Verläufe mit s=0 und s=2. Pro Quelle vier
+Vorbesuche, pro Ort eine volle Messung zur selben Zeit, je Takt
+gleiche Detailzeichen. Suffix ab 6 einschließlich aktuellem Hinweis
+für jedes Weltenpaar gleich. Die beiden G haben immer Quelle 0.
+Die Adresse ist bei Phase 1 gleich −1, bei 3 gleich +1 und erreicht
+daher beide negativen zweiten Zeichen. Dies sind reguläre Suchorte.
+
+Die Außenregel paart jeden vollen Suchfund mit der Quelle genau
+einen Kontakt zuvor. Beim nächsten externen Abruf liegt das Angebot
+an dem so mit s gepaarten Ort. Vorab festgelegt aus dem Angebot,
+unabhängig von Messung und Feld. P2→1, P0→3, Q0→1, Q2→3.
+Am Ziel j lautet das Paar (+1,j−2)/256, damit trifft die Adresse
+−1 der Phase 0. Erstzeichen und Detail werden erst nach Ortswahl
+zugänglich. Je Paar entscheidet ein einziges früheres Ordnungsbit.
+Die Regel ist eine prüfbare Annahme der Umwelt. Die beobachteten
+Daten erzwingen ohne diese Annahme keine eindeutige Fortsetzung.
+
+3. Weshalb die Kanten den Unterschied verlieren
+Im verwendeten Viererring aus tests/research_auswahl06.py, contact
+und flow, ist für die beiden Quellen die Nachbarmenge gleich.
+mcm_field_organism/research_shared19.py:75–94,118–187 berechnet
+bei gegebener Kantenmatrix den Hinweis und die passive Entwicklung
+mit demselben Anfang a und derselben linearen Dynamik. Ein Schritt
+hat die Form M a + L u, der passive M a. Auch die RK4-Teilschritte
+sind bei festen Koeffizienten affin. Deshalb gilt in exakter Rechnung
+Δ=L u. a kann verschieden sein. Seine Herkunft ist im Unterschied
+nicht mehr sichtbar. research_change.py:12–23 verwendet nur Δ und
+die gerichteten Bestände. Die vorherige Flusswahl von prepare wird
+auf geraden Phasen überschrieben, ungerade Phasen sind fest.
+
+Induktion über die vertauschten Kontakte. Wenn Details null sind,
+verschwinden in research_merkmal02.py:27–Ende sowohl |Summe| als
+auch das Zeichenprodukt. Alle gerichteten und lokalen Bestände
+altern ohne Zuwachs, unabhängig von Quelle und ausgewähltem Ort.
+Die lokal gebundene Masse p wird B p, der refraktäre Anteil r wird
+(1−R)r+(1−B)p. Beide tragen Ort und Alter eines früheren Zuwachses.
+Seine Hinweisquelle steht in keiner dieser beiden Größen.
+Nach jedem vertauschten Zweierblock sind die Phasenzähler wiederum
+identisch. Bei 2 und 6 liegen deshalb derselbe aktuelle Hinweis,
+dieselben Kanten und freien Mittel, derselbe Pflichtort und dasselbe
+volle Paar vor. Δ, Nachfrage, Zulassung und Kantenwachstum stimmen
+überein. Das gilt auch bei nichtlinearer Ressourcenbegrenzung, weil
+deren Eingaben gleich sind. Bei 8 sind alle für focus relevanten
+Größen je s weltgleich. Keine sichere Gegenauswahl möglich.
+
+Das ist eine Grenze für umgeordnete, spurenlos bleibende Anregungen
+bei abgeglichenen Phasen. Ein früherer Hinweis mit gleichzeitigem
+Kontrast kann sehr wohl seine Herkunft in einer Kantenrichtung
+hinterlassen. Eine bloße Produktlast kann später über den Ort der
+Verknappung indirekt auf ihre Ursache hinweisen, wie in 06.
+Weder Aussage rechtfertigt einen allgemeinen Verlust aller Geschichte.
+
+4. Vorhersagen und Alternativen
+Je Verfahren 36 Kontakte, davon 24 leer und acht volle Pflichtfunde.
+Gleiche Wahl je s ergibt genau zwei von vier richtigen Endorten,
+also 10/36 Zweittreffer oder 10/12 auf nichtleeren Angeboten.
+Für s=0 sollte die jüngere Kante nach 3 gewinnen. Die ältere hat
+acht zusätzliche Halbschritte mit Faktor B⁸≈0,301. Für s=2 erwartet
+man wie in 03 keinen positiven Überschuss der gegenüberliegenden 0
+über die Nachbarn und damit Gleichstand mit Vorrang 1. Diese konkrete
+Seitenprognose ist für die Paargrenze entbehrlich. Kleine numerische
+Differenzen durch getrennte Integration und Subtraktion sind möglich.
+Exakte Null, Abstände bis 1e−12 und robuste Vorzeichen getrennt
+berichten. Keine Auswertung von Rundungsresten als Herkunftscode.
+
+Vollzähler 1:1, getrennter Kontrastnachhall und lokale Ermüdungsregel
+aus 06 sehen dieselben relevanten Ereignisse. Auch ein gemeinsamer
+Zeitplan oder der jüngste Vollort erreicht nur 10/36. Eine Tabelle,
+die beim vollen Fund die Vorquelle mit dem Fundort verbindet, erreicht
+12/36. Zwei gespeicherte Ortsbits mit Gültigkeit und ein Vorquellenbit
+mit Gültigkeit genügen. Mit Bijektionswissen reicht sogar das letzte
+Paar. In dieser Matrix verrät auch die erste Quelle zusammen mit s
+die Lösung. Der Gewinn belegt damit nur nutzbare Reihenfolge.
+Die Hinweisstärken, zeitgleichen Erstzeichen und vollständige
+Phasenfolge verraten die Welt nicht. Für eine spätere Kontrolle
+vor beide Welten denselben leeren Viererzyklus einer Quelle
+setzen, die Reihenfolge der beiden frühen Hinweise unabhängig vom zweiten
+Block kreuzen und bei mehrfachen Fundorten derselben Vorquelle den
+letzten Fund verwenden. Damit kann die erste Quelle nicht allgemein
+genügen. Für eine sauber balancierte Variante ohne Bijektionshilfe
+die beiden Fundorte unabhängig variieren, sofern die Suchphase dies
+erlaubt. Keine freie Variation von Pflichtorten unterstellen.
+Zeitmaß kontrollieren, indem nach dem entscheidenden Hinweis vier
+leere Kontakte derselben anderen Quelle eingefügt werden. Die Phasen
+kehren zurück. Bei beibehaltenem Außenbezug über fünf Kontakte
+versagt ein starrer Einerschritt. Diese Varianten sind nicht in den
+obigen Zahlen enthalten.
+
+5. Kleinster funktionaler Anschluss und Gegenprüfung
+Für zwei Quellen fehlt beim Eintreffen des Details genau eine
+Unterscheidung der Vorquelle. Zusätzlicher Sensorzugang ist unnötig.
+Schon die vorhandene Aktivierung vor dem aktuellen Hinweis könnte
+diese Unterscheidung tragen. Bei symmetrischen leeren Kanten hebt
+sich im Unterschied a0−a2 der gemeinsame Nachbarterm auf. Die letzte
+Anregung dominiert bei gleich starken Impulsen nach einer Kontaktzeit
+mit Restfaktor exp(−3). Die Detailmessung an 1 oder 3 wirkt auf beide
+Quellstellen symmetrisch. Nach Kantenbildung wäre die Vorzeichentreue
+gesondert zu prüfen. Die heutige Auslese nutzt diesen Rest nicht.
+
+Als kleinste neue Funktion vor dem Hinweis den lokalen
+Aktivierungsüberschuss der beiden Nachbarn des später gewählten Ortes
+für die Beteiligung bei vollem Detail verfügbar halten. Im vorhandenen
+Kantenangebot die Herkunft aus diesem früheren Überschuss beziehen,
+die aktuelle Differenz für die Ortswahl beibehalten. Gleiche
+Kapazitätsgrenzen, kein Beleg aus Leerstellen. Alternativ ein Bit
+für die vorangegangene Quelle plus Gültigkeit, das erst nach dem
+Detail fortgeschrieben wird. Das programmiert eine feste Verzögerung.
+Kein Nachweis frei entstandener zeitlicher Zuordnung.
+
+Gezielte Prüfung nur als Vorschlag. Vor 2 und 6 die Quellaktivierungen
+0 und 2 auf Kopien vertauschen, jede andere Größe einschließlich
+Kanten und Phasen erhalten. Im Bestand keine robuste Änderung des
+Zuwachses erwartet, bei wirksamer Voraktivierung dagegen getauschte
+Herkunft. Separat vor 8 nur Aktivierungen tauschen, dann darf die
+bereits geschriebene Zuordnung nicht kippen. Bei identischen
+Postzuständen der Ressourcen die Unterschiede der Aktivierungen,
+Δ und Zuwächse protokollieren. Vier Originale und ein zeitlicher
+Tabellenvergleich mit eigenen Pfaden kosten 72 Kontakte. Vier
+Kopien ab 2 mit beiden frühen Tauschen kosten 28 weitere, vier späte
+Enden 4. Insgesamt 104 Kontakte, 312 Integrationen bei 4+2 für diese
+zwei Verfahren, ohne Umsetzungsfreigabe. Bei ungeklärtem Messzugang,
+Pflichtlücke, Leck oder verletzter Bilanz keine Trennaussage.
+Primärer Befund hier ist die analytische Grenze des vorhandenen Pfads.

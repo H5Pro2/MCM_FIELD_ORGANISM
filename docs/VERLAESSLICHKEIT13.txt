@@ -1,0 +1,179 @@
+DEC-VERLAESSLICHKEIT-13 | 6e9f4336-6486-4afa-9816-70c2684d8ee8 | analytisch
+Gleiche Angebotsdichte, unterschiedliche Seiten
+
+1  Außenregel vor jeder Ertragsrechnung
+Zuerst H aus {1,3} gleich gewichten. Vier vorgegebene Fortsetzungen
+für die beiden Anwendungen eines neuen Schlüssels
+stabil (H,H), gegenläufig (4−H,4−H), uninformativ (Z,Z) mit fairer
+unabhängiger Seite Z, unangekündigter Wechsel (H,4−H).
+H bestimmt die Angebote bei beiden Erwerbsschlüsseln db und hb.
+Jede Außenfolge gilt unverändert für beide Erwerbsreihenfolgen und
+alle Vergleichsregeln. Weder Saldo noch Handlung bestimmen ein Ziel.
+Im Wechselmodell wechselt die Beziehung erst nach der ersten Anwendung.
+Keine Verteilung geht in die Lernregel ein.
+
+Aus 11 und 12 bleiben zwei Fenster pro Konto, direkte Priorität,
+Prüfwechsel, L und R, die Vergleichsklasse L=1 und R positiv und die
+Entscheidung G genau bei D>0. Abweichend von der Warninitialisierung
+werden zwei komplementäre Startpräferenzen für die erste Erkundung
+gekreuzt. Ein internes Bit, ohne Bezug zur Welt. Zweite Erkundung
+jeweils die noch unbelegte Handlung. Kein Taktgeber. Warnung wie 11
+protokollieren, sie bestimmt hier nicht die Reihenfolge. G invertiert
+die R-Präferenz, N nutzt sie. Vor abschließendem Vergleich bleiben
+beide Konten gesperrt, solange eines noch unvollständig ist. Danach
+eingefroren. Nur eigene freie Vollfunde +1 bei G und −1 bei N,
+einschließlich der Prüfwechsel und der direkten Folgemessungen.
+Richtungsangebot 1e−5, Auswahl durch unveränderten Differenzfokus.
+
+2  Numerischer Ablauf
+Vier Basiswerte mit 0,1 an 0, sonst null. Zwei Details (−y,y)/256
+am gewählten j, y=(2−j) mal Phasenrichtung mal Betrag. Suchorte 1
+bei 16k+1 und +5, a bis l als 2 bis 13. Freie Angebote Betrag eins
+bei +14 und +16, außer expliziten Leerstellen. Sonst null.
+k        Paare                                freie Seiten
+0–11     aa ba ca da ea fa ga ha ia ja ka la   1
+12–14    da ha la                             1
+15       ab                                   3
+16       bb                                   1, leer
+17–19    bb cb cb                             3
+20–22    db db db                             H,H | H,H | 3,3
+23–25    eb fb gb                             3
+26–28    hb hb hb                             H,H | H,H | 3,3
+29–31    ib jb kb                             3
+32–33    lb lb                                z1,leer | z2,Ende
+Ende 542, 543 Kontakte. Erste lb-Wahl 526. Je Pfad 68 Suchangebote
+und 65 freie Angebote, zusammen 133. Die Zeitverteilung ist gleich.
+Zusätzliche Zeilen j,k,l gegenüber 12 kosten zwölf Zellbits.
+Vier Bits je Fenstereintrag reichen. Für zwölf b-Zeilen und leer
+reichen vier Zeigerbits. D wie 12 mit 14 statt 21 Verwaltungs-
+und Ertragsbits bei T, zusätzlich je ein Startbit.
+
+Die Konten umfassen db ab 325 und 341 sowie hb ab 421 und 437,
+je sechs freie Zugriffe pro Fenster. Der Folgeschlüssel wird erst
+nach neuer voller Suche wieder aktiv. Die dritten db- und hb-Paare
+liegen außerhalb der Konten. Sie korrigieren einen Widerspruch
+durch echte Vollmessung. Keine künstliche Tabellenrücksetzung.
+Bedingungen wie 11, insbesondere volle Zulassung, Minimum des
+Gradienten >0,01, relative Spreizung <0,01, eindeutige Margen
+>1e−12 und erfolgreicher Prüfwechsel nach erster Leere.
+Die Rechnung setzt die Erstwahl mechanisch voraus. Runde 10
+(BD.json, XD.json, analysis.json) zeigte schon bei 286 eine frühere
+Wirkung als in 09 erwartet. Deshalb alle Zwischenentscheidungen prüfen.
+
+3  Herleitung einschließlich Zwischenanwendung
+Wie F aus 11 plus vier erste Zeilen und drei Wiederholungen ergeben sich 71
+Funde vor dem ersten freien db-Zugriff einschließlich beider
+db-Suchfunde (51+8+12). Noch 26 Suchfunde k21–33. Basis also 97.
+Vor db ist L=1,R=1. Bei H=1 schließt db mit 0, danach L=0,R=0.
+eb,fb,gb ergeben 2,1,2 Treffer, denn bei fb wird mit R=−1 zunächst
+1 gelesen. Danach L=1,R=1. Bei H=3 schließt db mit 1, R=2, und
+eb,fb,gb ergeben 2,2,2 bis zur Sättigung. Das bereits abgeschlossene
+erste Konto löst hier eine wichtige Zwischenwirkung aus. Bei H=3
+ist eb schon für das zweite Konto geeignet. Ohne weitere lokale
+Abgrenzung würde der Lerner eb statt hb aufnehmen und ohne Wiederkehr
+von eb blockieren. Auch bei H=1 können weitere Schlüssel stören.
+
+Deshalb folgende explizite, vorab festgelegte lokale Einschränkung
+für die gesamte Konstruktion. Zulässig sind nur Schlüssel mit bereits
+wahrgenommener Wiederholung des ersten Rohwerts in der ersten
+Spalte über zwei volle Suchpaare mit direktem Fund. Diese Eigenschaft
+für db,hb,lb vorab durch je eine zusätzliche Wiederholung da,ha,la
+direkt nach den zwölf ersten Paaren erwerben. Keine Kennung wird
+mitgegeben. Pro Zeile ein Bit beim erneuten freien Vollfund im
+a-Fenster nach erneuter Suche. Ein zweiter Fund im selben Fenster
+zählt nicht. Zur Unterscheidung beim Öffnen merken, ob die Zelle
+bereits belegt war. Ein Fensterbit zusätzlich, also 13 Bits für
+die Eingrenzung. Diese Auswahl ist
+vorbereitet und begrenzt die Aussage auf so markierte Schlüssel.
+Es gibt 272 freie und 271 Suchzugriffe. Zeit und
+Schlüsselbezeichnungen bleiben dem Lernpfad verborgen als externe
+Information. Nur numerische Fensterwerte werden verglichen.
+
+Bei H=1 ergeben beide Konten zusammen sieben Funde. G sofort zwei,
+N nach Fehlwahl einen, später je zwei. D=+1. Bei H=3 umgekehrt,
+D=−1. Die dritte Wiederholung bringt je einen bzw. zwei Funde.
+Nach hb dieselbe R-Rechnung für ib,jb,kb wie zuvor für eb,fb,gb.
+Die zusätzliche Einschränkung lässt die Füllschlüssel bei R.
+Beide Reihenfolgen enden daher vor lb mit 97+7+2+10=116 bei H=1
+bzw. 97+7+4+12=120 bei H=3, einschließlich beider lb-Suchpaare.
+Beide Anker 3, lb offen, L=1, R=1 bzw. 3. Die unterschiedliche
+R-Stärke ist eine echte Abkürzung, nicht als Gleichheit behandeln.
+Die beiden vorläufigen bb-Fenster und die verworfene erste bb-Prüfung
+liefern keine Evidenz. Von vier Hauptprüfungen bis cb zwei geschlossen,
+danach acht neue Abschlüsse db bis kb. Bei lb passende Erstwahl
+ein Abschluss und eine direkte Nutzung. Bei Fehlwahl neue Prüfung
+am Ende, die nur bei Zielwechsel schließt. Die ursprüngliche
+Fehlwahl bleibt offen. Bei Zielwechsel nach Erfolg direkte Leere.
+
+4  Vollbilanz und Vergleich
+Stabil D/T je Reihenfolge 118 und 122. Gegenläufig 116 und 120.
+Uninformativ im Mittel 117 und 121. Wechsel genau 117 und 121.
+Erster und späterer Gewinn im stabilen Fall je eins gegenüber
+zweimaliger Fehlwahl. Beim Wechsel nur ein Fund. Über beide H und
+beide Reihenfolgen 480,472,476,476 je 2172 Kontakte.
+Bei gleicher Erkundung ergibt N ohne Transfer (hier auch R am
+Test), fest G oder erneute Wahl der ersten bzw. zweiten erkundeten
+Handlung in jeder Modellfamilie im Mittel 119. Das gilt auch für
+eine feste erste Seite mit Wechsel nur nach offenem Erstversuch
+im Mittel über unabhängige H bei konstantem Ziel, aber beim
+Zielwechsel ist gesondert zu rechnen. Wer bei Erfolg direkt bleibt
+und bei Fehlschlag die geplante Seite wechselt, verfehlt im
+Wechselmodell beide Male nach einem ersten Fehler. Mittel dann
+118,5 statt 119. Bei konstantem Ziel sind es 119,5 statt 119
+(ein später geretteter Fehler in der Hälfte der Fälle).
+D gewinnt stabil 1 je Pfad gegen konstante Pläne, 0,5 gegen den
+rettenden Wechsel. Gegenläufig verliert D 1 bzw. 1,5. Bei rein
+zufälliger konstanter Zielseite verliert D 0,5 gegen den Wechsel.
+Vergleich über die ganze Geschichte ohne Erkundung mit stets N
+oder stets G in beiden Konten und am Test ändert die Erwerbsbasis
+um +1 für die passende und −1 für die andere H-Seite. Im fairen
+Mittel heben sich diese Kosten auf. Allgemein ist der Vorsprung
+gegen testweise stets N bei gleicher Erwerbspolitik zweimal die
+Masse stabiler H=1 minus zweimal die Masse gegenläufiger H=1.
+Einzelne schädliche Fortsetzungen sind damit ausdrücklich enthalten.
+
+Die gepoolte Trefferzahl sieben und die Zahl späterer Treffer vier
+sind konstant. Handlungsbezogene Trefferhäufigkeit bei gleicher
+Exposition ist exakt D. Die letzte erfolgreich abgeschlossene
+Kontohandlung ist die zweite, also reihenfolgeabhängig. Dagegen
+lösen die letzte erfolgreiche Seite im Konto, das bessere Sofortkonto,
+die R-Stärke und schon der erste erfolgreiche db-Ort diese Familie
+ebenfalls. Die späteren Erträge sind hier absichtlich gleich. Ein
+isolierter Nutzen gerade der Spätkomponente folgt nicht. Auch die
+letzte freie Seite vor lb ist stets 3 und als alleinige Regel schwächer.
+
+5  Verdeckte Angebote und Grenze
+Gleiche Dichte beseitigt keine Auswahlverzerrung. Bei den beiden
+ersten freien Zugriffen jedes Kontos liegt die Seite H vor. Der
+erste Fehlzugriff bleibt lokal leer, der folgende Fund macht die
+unbekannte frühere Seite nicht rückwirkend sichtbar. Als enge
+Kontrolle in beiden Erwerbsfenstern das erste Angebot auf die
+jeweils andere Seite als H legen und das zweite auf H belassen,
+vorab für beide Reihenfolgen gleich. Bei anfänglich passender Wahl
+gegen H jetzt leer, Prüfwechsel trifft beim zweiten Zugriff auf
+der Gegenseite von H ebenfalls nicht. Bei anfänglich anderer Wahl
+zuerst Vollfund, dann direkte Leere. Damit ändern sich bereits
+Abschlusszeiten, Zellen und möglicherweise Vergleichbarkeit. Keine
+Übertragung der obigen Bilanz auf diesen Fall. Noch enger kann man
+eine einzelne Leere am ungewählten Ort von einem leeren Takt auf
+einen anderen ungewählten Zugriff verschieben. Beispielsweise vor
+der ersten Kontochance an 326 oder 330, beide bei gleichem Prüfbit,
+je ein Zusatzangebot nur gegenüber der vorab festgelegten Wahl.
+Beide Varianten haben dieselbe erhöhte Dichte und identische eigene
+Daten. Ohne erneuten Zugang ist der Unterschied unidentifizierbar.
+Die Auswertung darf H kennen, D erhält nur die eigenen Funde.
+
+6  Begrenzte mechanische Prüfung
+Vier stabile Pfade H mal Reihenfolge zu je 543 Kontakten. Vor 526
+D und T passiv auf Übereinstimmung prüfen. Auf einem H=1-Pfad
+nach Messung 517 vor Angebot nur D gegen real erworbenes −1
+tauschen, sofortiger Rücktausch auf zweiter Kopie, spät vor 526
+bei erhaltenen Kanten auf dritter. Erwartet 3,1,1 statt Original 1.
+Je zehn, zehn und ein Kontakt. Insgesamt 2193 Kontakte, 6579
+Integrationen. Ausgangsgleichheit, Markierung durch frühere eigene
+Wiederholung, Fenstergrenzen, freie Zugriffe, R, Angebote, Altlast,
+Kanten, Delta, Scores und Margen prüfen. Für schädliche Umkehr
+vier zusätzliche Hauptpfade, insgesamt 4365 Kontakte und 13095
+Integrationen. Ohne die drei zusätzlichen Wiederholungen und die
+lokale Eingrenzung ist der obige Versuch nicht ausführbar wie
+bilanziert. Keine Implementierung, Ausführung oder Buchung.

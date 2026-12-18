@@ -1,0 +1,54 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-10-EINMAL
+Workflow d30fa6ce-02ce-4c73-b539-533ca4756d5f
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG09 Abschnitte 2,3,5
+
+Einmalige Buchung workspace/docs/gruppierung10 von 0 auf 8388608 Byte
+inklusive temporärer Dateien und 1 MiB Abschlussreserve. Kein früherer
+Eintrag, Versuch oder Verbrauch für 10 gefunden. Frei 230527406080 Byte,
+vor Start und Schreibblöcken prüfen. Nur referenzieren. 08 verbraucht
+(35040 Integrationen, 90 s, 256 MiB, 8 MiB). Keine Umbuchung.
+Isolierter Forschungscode im bisherigen Rahmen. Keine Übernahme.
+
+Hypothese: Zwei fremde Schreibvorgänge erlauben bei voller Beobachtung
+sowohl sichere Bindung als auch sichere Trennung. Ein unbeobachteter
+Schreibwert kann dieselbe scheinbare Bindung vortäuschen. In 08 Zeile
+186 bleibt ein unvollständiges A im lokalen Speicher unberücksichtigt.
+Das berührt die dort vollständig gemessenen A nicht.
+
+Einmal die vier Varianten aus 09 Abschnitt 5 und zwei Lückenvarianten
+in derselben Matrix. Letztere sind Kopien der Welttypen drei und vier
+mit tatsächlich geschriebenem c=−a, aber fehlendem zweitem Zeichen
+bei A(k). Gleiches sichtbares Erstzeichen in beiden Welten, kein
+Wiederangebot. Kein Zugriff auf Ausfallgrund oder wahren Schreibwert.
+Alle T aus Gruppenwerten erzeugen. l separat. Kein Anfangswert im Lerner.
+Beide Orte, sechs Varianten, a und b unabhängig ±, je zwei isolierte
+Endzeichen. 48 Geschichten, 96 Endangebote. Günstige Suche wie 08,
+unveränderter Sensor 4+2. Keine zusätzliche Diagnose.
+
+Aktiv nur die lokale 68-Bit-Tabelle je Ort aus 09 Abschnitt 2.
+Kein Zugriff auf Position, Plan, Geschichte oder Welt. A auch bei
+unbekanntem Produkt verarbeiten. Keine Prognose als Messung verbuchen.
+Beziehung ij nach Diagnose und Zielprognose vor zweitem Zugriff sichern.
+Je Ort Varianten 1 und 2 je acht richtige feste Treffer (Bindung bzw.
+Trennung), Varianten 3–4 und 5–6 je 16 Enthaltungen mit je acht
+Ersatztreffern bei fester Phasenadresse. Keine falsche Festlegung.
+Je offenem Weltenpaar Messungen, vollständigen zugänglichen Vorzustand
+und Adresse auf Gleichheit bei entgegengesetzten Zielen prüfen.
+Fehlorte, Ausfälle, unmittelbare und spätere Treffer separat zählen.
+Passiv 07 mit Sperre, 08 original einschließlich Null-A-Verhalten,
+einfache Vergleichstabelle und 15 Aufteilungen mit unbekannten Werten.
+Prüfe insbesondere falsche Bindungen bei 08. Keine Gleichsetzung
+passiver Adressen mit aktiven Folgeprozessen. Keine Hochrechnung auf
+freie Ströme, Emergenz oder besondere Feldleistung.
+
+48 × maximal 90 Kontakte × 3 = höchstens 12960 Integrationen.
+Gegenüber Vorschlag 32 Geschichten zusätzlich 16 für die Lückenfrage.
+Nach 08 rund 13 s erwartet. 60 s ab Prozessstart, intern 55 s,
+256 MiB Prozessspitze, ein serieller Worker und Rechenthread. Kontrolle
+nach jeder Integration, je Zweig und bis Abschluss. Messzwischenräume
+und Prozessauslauf bleiben unsicher. Vor Lauf Plan, Matrix, Quellhashes
+und exklusive Verbrauchsmarke sichern. Bei unklarer Zuordnung oder
+Vorverbrauch kein Start. Bei Informationsleck, Zusatzmessung, Vertrags-,
+Kopier-, Integritäts- oder Grenzfehler, nicht endlichen Werten, negativer
+Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände
+bewahren. Fachliche Abweichungen berichten. Keine Nachziehung oder Serie.

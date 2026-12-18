@@ -1,0 +1,112 @@
+DEC-MERKMALSVERKNUEPFUNG-17 | fb0f1cf4-4e15-46fb-9320-9bf944ce08bd
+Analytische Gegenprobe, keine Ausführung
+
+1. Ausgang und Konstruktion
+docs/MERKMAL13.txt §§3–5, MERKMAL15.txt §3, merkmal16/PLAN.txt und
+README.txt sowie tests/research_merkmal16.py (scene, memory, hint,
+step16) abgeglichen. In 16 reproduzierte gap alle 2528 Entscheidungen.
+Die Halbfraktion koppelte die Ersatzwahl an die Welt. Hier alle Faktoren
+kreuzen. Keine Änderung von Raten, Auswahl oder gemeinsamer Kapazität.
+
+E ist XY oder XZ, F der andere Pfad mit konstanter Relation r.
+A=.1, Einheiten 1/256, X zuerst bei direkten Paaren. Phase (j+k) mod 4,
+Beginn k=−4−j, j=1,3. Ziel nur j. Vor −4 Doppelnull. k=−4,0,4,8
+sucht regulär j und erreicht bei d=(−1,−1,+1,+1)[Phase] das zweite
+Zeichen −. Für Relation v dazu X=−v. Keine erzwungene Adresse.
+Zwei Geschichten s=±1 bei sonst festem Schlüssel. Umweltrelationen
+und Werte vorab extern festgelegt, ohne Auslesen des Feldzustands.
+
+k             −4      0       4       5       7       8       9
+Paar           E      E       E       E       F       E       YZ/ZY
+Relation      −s      s       t       t       r      −t       w*t*r
+zweiter Wert  −1     −1      −1      t*m     −1      −1       w*t*r*m
+
+k5 X=m, k7 X=−r. F bisher unbekannt, die reguläre Ersatzwahl bei
+k7 erreicht −1 in beiden Spiegelungen. k9 erstes Zeichen m am
+E-Außenrezeptor, zweites am F-Außenrezeptor. Die übrigen Gelegenheiten
+bis k8 ohne Paar. Bei k1 und k3 je einmal nur X=m und einmal beide
+fehlend, Reihenfolge durch unabhängiges l vertauscht. Sonst Doppelnull.
+Die Phasen liefern Zugänglichkeit, keine Antwort für k9. Beide s haben
+dieselben letzten drei E-Paare k4,5,8 mit 2 und 6 Kontaktdauern Abstand,
+dieselben Einzelwerte als Multimenge und dieselben vollständigen
+Paarhäufigkeiten, auch wenn s variiert. F wird gleich erworben. Zwei
+verschiedene ältere Paare sind das Minimum bei gleicher Multimenge.
+Kein Anspruch auf die kürzeste mögliche Uhrzeit.
+
+2. Bedingter mechanischer Nachweis
+b=exp(−.15), c=exp(−.1), A0=1−exp(−.2). Pro Beitrag verbleiben nach n
+Kontakten H(n)=b^n+(1−b)(c^n−b^n)/(c−b) einschließlich Refraktärlast.
+Wie 13/15 je Paar gk=A0[1−Ortslast−Σ gi H(2(k−i)−1)] für i<k.
+Höchstens sieben nichtleere Kontakte bis k8, Ortslast konservativ
+0 bis .002 wie 13, ausreichende freie Kapazität für Orts- und Paarangebot.
+Intervallfortschreibung mit gegenüberliegenden Vorgrenzen ergibt
+k−4 [.18090,.18127], 0 [.15419,.15462], 4 [.14245,.14291],
+5 [.12128,.12182], 7 [.11125,.11185], 8 [.09827,.09896].
+Gleiche Erwerbszeiten, keine Gleichsetzung unbekannter Ortslasten.
+Bei k4 dominiert g4 selbst die Summe der gealterten alten Beträge
+(.15462 b^8 + .18127 b^16 < .063). Daher k5 regulär t im Feld,
+ebenso last, exp und gap bei letzten Abständen über vier Kontakten.
+Bei k8 folgt aus den ungerundeten Grenzen
+D8=s(g0 b^16−g−4 b^24)+t(g4 b^8+g5 b^6−g8).
+Für s=t liegt tD8 in [.00230,.00338], für s=−t in [−.01582,−.01474].
+k9 vor Detail daher sign(D_E)=s, |D_E|>.00197, |D_F|>.070
+(g7 b³), Produktbetrag >.000137. Eine Null der jüngsten gemeinsamen
+Summe ist nicht erforderlich. Gleiche Alterung beider Teilkonten.
+Ohne ältere E-Beiträge im Decoder bleibt stets −t. Kontrollrechnung
+nur lesend, T,U und Ortslast nicht rückwirkend verändern.
+
+Last und gap wählen −t, weil Abstand 6. Exp hat in t-Richtung
+b^8+b^6−1 ± (b^16−b^24) < −.22. Gesamtmehrheit wählt t (3:2).
+Keines dieser Modelle trennt die Geschichten. Die viertletzte Relation
+allein liefert aber exakt s, auch ein Speicher der ersten invertierten
+Relation genügt. Kein Beleg einer spezifischen Ressourcenüberlegenheit.
+
+Mindestens eines der ersten zwei Suchpaare hat Betrag der Summe 2/256,
+begründet also einen Ortsvorsprung bei positivem Hinweisgradienten.
+Der Gegenort erhält keine nichtleeren Werte. Der Zeitpunkt ist verschieden.
+Schnelle Aktivierung und gerichtete Last dürfen daher nicht als identisch
+gelten. Vor k5,7,9 eigene Ortswahl und Reserve, T,U,f,g, beide D und
+Aktivierung protokollieren. Nach Ortswahl bei festem sichtbarem Wert
+Decoder zusätzlich mit gleicher schneller Aktivierung prüfen (memory
+verwendet sie nicht), je Teilpfad sperren. Nur echte Zugriffe zählen.
+Verfehlte Präfixe im Nenner behalten, gemeinsame Dreierfolge gesondert
+prüfen. Erreichbarkeit über Suchkontakte und korrekte Fokusprognose
+begründet, numerische Ortsreserve und realer Abruf noch ungeprüft.
+
+3. Getrennte Nutzenaussage und Umfang
+w=+1 bedeutet Einzelabweichung bei k8 mit Rückkehr zu t, w=−1
+dauerhafte Umkehr bis einschließlich k16. Bei s=t ist dies der stabile
+Altpfad seit k0, bei s=−t bestand bereits eine frühere Änderung bei k4.
+Primär k9 tatsächlich gelesene zweite Werte je w,s*t,j gegen last,
+gap, exp, getrennte Paarerinnerungen ohne Verkettung und Gesamtmehrheit.
+Bei vollständigem Präfix trifft das Feld genau für w=s*t, last/gap/exp
+für w=−1, Mehrheit für w=+1. Damit Mehrertrag nach Ausnahme bei s=t
+und symmetrischer Schaden bei Umkehr. Bei s=−t Gleichstand mit last.
+Ohne Annahmen über Umweltpersistenz kein allgemeiner Gewinn. Der
+mechanische Test verlangt gegensätzliche Prognosen bei gemeinsamem
+Suffix. Ein Nutzennachweis verlangt zusätzlich positive reale Differenz
+je Spiegelung in der vorab benannten Teilwelt, alle Kosten getrennt.
+
+Fortsetzung wie 15/16. k11,12,16 E direkt, k12 zweites Detail je nach
+Ausfallbit fehlend, k13 indirekt rückwärts, k15 F direkt. Ab k17 t
+wiederherstellen. k17,21,25 indirekt vorwärts/rückwärts/vorwärts,
+k19,20,23,24 E direkt. Sichtbar m außer k16,24 mit −m. Gegensuchen
+am falschen Ort, dort Null. Eigene Historien, bei fehlender Prognose
+gleiche Ersatzwahl, Mehrheit bei Gleichstand Enthaltung. Unabhängige
+Suche wie 16, nur 4+2, Adresse vor Zugriff, niemals X erschließen und
+buchen. YZ nur als realer Ortskontrast. Zustand k11, echte Bestätigung,
+fehlendes Detail, Fehladresse, Ortsfehler, Erhalt F, Korrektur bis k16
+und Wiedererwerb bis k25 samt offenen Fällen getrennt zählen.
+
+Vollkreuzung j,E,s,t,r,m,l,w,Ausfall = 2^9=512 je Arm. Für festes
+j,E,s,t,r,l,w,Ausfall tauscht m die richtige k9-Adresse. Für festes m
+tauscht w sie ebenfalls. Suchzeichen − ist geometrisch bedingt und
+verrät w nicht. Lücken sind kontrolliert verschoben, nicht zufällig.
+Sechs Arme inklusive Feld ergeben 3072 Fortsetzungen. Je 128 Präfixe
+bis k8 je Arm, im Mittel 15 Gelegenheiten, dann je vier Zweige à 17.
+6×128×(15+4×17)=63744 Gelegenheiten, 191232 Integrationen mit passiv.
+Aus 16 linear ca. 185 s und 11,5 MB komprimierte Rohdaten. Vorschlag
+separate Freigabe 300 s, 256 MiB, 32 MiB Dateien, seriell, ein Thread,
+gleiche Abbruchprüfungen wie 16. Peak bisher 42,1 MiB, keine Garantie.
+Nur analytische Arbeit und wenige skalare Intervallrechnungen, null neue
+Feldintegrationen oder Ziehungen. Keine Ausführung oder Übernahme.

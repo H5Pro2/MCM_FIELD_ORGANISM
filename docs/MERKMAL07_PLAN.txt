@@ -1,0 +1,43 @@
+DEC-MERKMALSVERKNUEPFUNG-07-EINMAL | 1f898d8c-399d-4cec-afe3-39d352a4c00d
+Vorab. Erwartung soll bei stabiler Beziehung mehr tatsächlich gemessene
+zweite Details je 128 Gelegenheiten je Orientierung liefern als beide
+Kontrollen. Strikt mehr in beiden Spiegelungen, gleiche Budgetprüfung,
+Gewinn muss an vorab protokollierter Adresse liegen. Keine Inferenz.
+
+Matrix in tests/research_merkmal07.py, matrix() in Produktreihenfolge.
+Je Fall j=1,3, s und o je -1,+1. k=0..31, A=.1, Maßeinheit 1/256.
+x=o*(-1)^(floor(k/4)+floor(k/8)+k mod 2), y=s*x. stable unverändert,
+except nur k16 invertiert, switch ab 16 invertiert, ind invertiert in
+8..23 (orthogonale binäre Kreuzung pro Phase, keine Zufallsunabhängigkeit
+über die Zeit), loss 8..11 beide und 20..23 nur y abwesend.
+Vorzeichenumkehr o paart die Reihenfolgen und gleicht auch die Ausnahme
+je Phase aus. Beide Plätze existieren am Ziel, d=(2-j)*sign(y) trägt y,
+der andere gültige Null. Falscher Ort liefert zwei gültige Nullen.
+Keine ungültigen Sensorkontakte simuliert. Nur der Szenengenerator
+kennt j und y. Die Auslese nutzt den selbst gewählten Ort i statt j.
+
+Statische Prüfung. prepare mit vier Grundwerten, passiver Zwilling ohne
+Außenmessung und focus gemäß 19. receive ruft Slot 0 und 1 in Reihenfolge.
+get prüft Ort und Einmaligkeit. Nach x protokolliert select die Adresse
+vor Slot 1. Nur beide gelesenen Werte gehen an joint aus 02. Alle Arme
+führen dasselbe Feld separat, nur die Verwendung zur zweiten Wahl variiert.
+Phasen 1,3 suchen wie räumlich links/rechts auch innen -,+, damit bleibt
+Gegenbeleg möglich, ohne ihn zu garantieren. Fokus 0,2 nutzt (2-i)*p,
+bei Enthaltung -,+ wie cut. Balanced ist feste Gegenfolge +,- im Fokus.
+field und cut wie 06, last und fourth letzte bzw. viertletzte vollständige
+gemessene Relation je Ort, exp je Ort E'=B²E+sign(xy) bei Wahl, sonst
+nur Alterung. Alle mit x verknüpft. Kein Lernen aus Vorhersagen.
+
+Primär Treffer y gemessen ungleich null, Nenner einschließlich Ausfall.
+Bericht je Arm und Fall, k0..7 und 8..31, Suche/Fokus, erste Bestätigung,
+falsche und fehlende Prognosen bei x und vorhandenem y, verfehlte
+Gegenbelege nach Wechsel, erste neue Bestätigung und erster richtiger
+prognosegeleiteter Fokus ab 16 (einsbasiert, unerreicht separat).
+Vergleich gepaarter Adressen und Gewinne. Rotierende Armfolge ab n mod 6.
+Zeit inklusive Kontrollen und Protokoll, kumulativer Prozesspeak.
+40*6*32*3=23040 Integrationen, je Arm 3840. Ein Worker und Rechenthread,
+178 s intern von 180, 256 MiB. inspect bei Hinweis und Detail, guard
+passiv und nach jedem Arm. Messpunkte lassen Zwischenzeiten offen.
+Exklusives Verzeichnis und Quellenhashes vor Verbrauch. Abbruch ohne
+Ersatz bei Vertrags-, Zugriffs- oder Budgetfehler, nichtendlich, negativ,
+Bilanzrest über 1e-12. Keine weiteren Versuche.

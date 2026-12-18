@@ -1,0 +1,144 @@
+DEC-SCHLUSSFOLGERUNGEN-19 | f416b1c6-6cfc-4dcb-8633-d10f0d0c664f
+Analytische Gegenprobe zu SCHLUSS18. Keine Ausführung.
+
+1. Vier Lagen und zwei getrennte informative Kontakte
+Wie 18 gilt U mit erworbenen a,b. F=a XOR x1 XOR x2 x3,
+G=b XOR x2 XOR x5. R=F XOR G. In der Tabelle feste Offsets
+b bei G bzw. a XOR b bei R abgezogen. z1 bis z9 in Messreihenfolge,
+Alter i=(n+r) mod 5. Wort z(5−i)..z(9−i), G ohne b gleich
+z(6−i) XOR z(9−i). Nur externe Notation, n zählt sichtbare Pulse.
+Die Lage r wird niemals übergeben. Auslenkungen und Neutralwert wie 18.
+
+n      Neunerfenster    Pfad   Spalten r=0 1 2 3 4
+0      000011000        XZ               1 1 0 1 1
+10 m0  000011111        XZ               0 0 1 1 1
+10 m1  000000011        XZ               1 1 0 0 0
+21 k0  000010110        XZ               0 1 0 1 0
+21 k1  000001010        XZ               1 0 1 0 1
+35     100100000        YZ               0 1 1 0 1
+
+Kontrolle der letzten Zeile: für Alter 0..4 lauten die Wörter
+00000,10000,01000,00100,10010. Die Produktbits sind 0,1,1,0,1.
+Vor der Zeile 0 zehn Pulse einschließlich dieses Fensters. Danach
+jeweils 1,2,5 Füllpulse vor den nächsten Fenstern. Alle Füllzeichen
+etwa alternierend ab 0. Die Lage bei 0 entspricht der Anfangslage.
+Die erste reale 1 schließt Lage 2 aus. Kein Ausschluss per Plan.
+Bei fehlender Eingangsmessung kann 2 mit 4 zusammenfallen, die
+Phasen sind dann verschieden trotz hier gleicher Zielrichtung.
+
+Für r=0,1,3,4 ergeben sich ohne Masken die Codes uv=00,01,11,10.
+Die gemessenen Bits sind p=u XOR m und q=v XOR k. Ziel u XOR v.
+m,k sind nur Bezeichnungen der äußeren Pulsfolgen. Der Entscheider
+wertet die erworbenen Funktionen auf den tatsächlichen Fenstern aus.
+Beispiel m=k=0, r=0 gegen 1: gleiches erstes Fenster und Produkt
+bei 0 und 10, identische gesamte Pulsfolge und gleiches Endfenster.
+Erst das spätere Vollpaar bei 21 verlangt entgegengesetzte Adressen
+bei gleichem sichtbarem Y. Umgekehrt bei r=0 gegen 4 und m=0 gegen
+1, k=0, sind sogar sämtliche Produkte identisch, das Ziel wechselt.
+Analog r=0 gegen 1 mit k=0 gegen 1 bei festem m.
+
+2. Exakter Ausgleich im Kern
+Vier Lagen × zwei m × zwei k. Bei festem m,k und entweder p oder q
+bleiben genau zwei Lagen mit gegensätzlichem R. Das gilt sogar mit
+Kenntnis aller Pulse. Bei festen p,q bleiben über die vier Masken
+zwei Ziele jeder Richtung. Auch beide Produkte mit nur einem der
+zwei variablen Fenster reichen nicht. Damit höchstens 8/16 richtige
+Zielrichtungen für die enge Tabelle aus 18, jede Einzelmessung,
+reine Produktfolgen, Produktwechsel, Pulszähler, Pausentrennung,
+gleitendes Fenster und jedes pulsbasierte Endurteil ohne Produkte.
+Die erste konstante Messung allein verrät ebenfalls kein Ziel.
+Gemeinsame Auswertung führt von fünf über vier und zwei auf eine
+Lage. Fehlt eines der beiden variablen Vollpaare, exakt zwei mit
+entgegengesetztem Ziel. Nie eine Null als Vollpaar behandeln.
+Vier Lagen sind minimal für zwei binäre, gemeinsam eindeutige
+Beobachtungen mit beiden Zielrichtungen in jeder Zeile und Spalte
+bei festen Fenstern. Für den stärkeren Test gegen beide Produkte
+plus jeweils ein Fenster werden beide unabhängigen Masken gekreuzt.
+Für bloße Produktfolgen würde bereits eine Maske genügen.
+
+Stärkste Einschränkung: die kurze Rechnung p XOR q XOR m XOR k
+erklärt den Kernerfolg vollständig. Selbst die Fensterunterscheidung
+geht hier mit nur einem geeigneten Pulsbit je Fenster (jeweils z5).
+Eine Tabelle beider Kontakte oder explizite Kandidaten reichen.
+Der Nachweis betrifft die Notwendigkeit gemeinsamer Information,
+nicht eine einzigartige Mechanik oder Erwerb der Gruppenlänge.
+
+3. Übergänge und Schutz
+Unbekannter Start als separater Transfer mit nur der erworbenen
+Inhaltsbasis, alle fünf Phasen offen. Für den fortlaufenden Test
+nach 320 Erwerbspulsen zwölf sichtbare Pulse wie 18, die letzten
+neun 000011000. Nominal 2. Ein verlorener echter Puls vor diesen
+neun ergibt 3, ein zusätzlich sichtbarer 1 als Lage (Zusatzpuls
+beliebigen Zeichens). Wie 18 identische sichtbare Zeitpunkte durch
+verdeckten Ausfall im ersten Zwischenraum oder überzählige zweite
+Auslenkung. Ohne Störung gleiche sichtbare Spur mit langer Pause.
+Das direkte Produkt nach zwölf Pulsen ist 1 bei beiden Störungen,
+0 ohne Fehler. Nur bei tatsächlich gemessenem Widerspruch Phase
+öffnen, Konflikt nicht wiederverwenden, neun frische Pulse abwarten.
+Die zehn weiteren Pulse bis Zeile 0 ändern den Versatz nicht.
+Kein Reset bei Stille. Die stabile Lage 2 bleibt durchgehend passend.
+Keine verborgene Trennung am Übergang. Bei fehlendem Widerspruch
+keine garantierte Entdeckung. Ein vollständig maskierter Verlauf
+kann alle drei Vorgeschichten erhalten.
+
+Bei genau einem Fehler bekannter Altphase sind nur zwei Nachbarn
+möglich. Jede trennende Einzelmessung identifiziert dann die Lage,
+hier bereits p mit m. Ein Zwang zu zwei informativen Kontakten ist
+unter dieser Zusatzannahme unmöglich. Deshalb den Störungstest
+getrennt vom Kern werten. Der allgemeinere Fünflagenfilter ohne
+diese Annahme wird erst bei 21 eindeutig. Alte Basis unverändert
+versiegeln, Diagnose nur durch vollständige direkte Paare. Bei
+Dissens Enthaltung und regulärer Ersatz, leere Menge sperren.
+Kein Inhaltslernen im Transfer. Nach jeder Messung Basis vergleichen.
+
+4. Zugriffs- und Zeitkontrolle
+Zwischen sichtbaren Pulsen abwechselnd ein und zwei neutrale Kontakte.
+Weitere 16 neutrale Kontakte nach dem dritten sichtbaren Puls jedes
+Stroms und nach dem siebten Puls ab Zeile 0, auch ohne Störung.
+Jede XZ-Zeile und der etwaige Konfliktkontakt erhalten den nächsten
+strikt folgenden Suchplatz j und denselben vier Kontakte später,
+dazwischen keine Pulse. X zuerst positiv, dann negativ. Fehlende
+Zeile durch beide zweiten Werte null, ohne Verschieben der Zeiten.
+Endkontakt nächster gerader Fokus, zwei getrennte Y-Vorzeichen.
+Sonst Details leer. Alle Kontakte kosten regulär 4+2. Beide Orte
+getrennt. Die Suchhälfte mit negativem Z verrät genau das jeweilige
+Produkt einschließlich b. Beide Hälften zusammen über alle Zeilen
+verraten daher nur die bereits balancierte Produktfolge. Die zweite
+Hälfte ist keine unabhängige Wiederholung. Zeitpunkt der ersten
+Eindeutigkeit innerhalb des Doppels kann um vier Kontakte variieren.
+Angebotszeiten, Pausen, Pfade, erste Zeichen, Länge und fehlende
+Zeile sind je Kernvergleich gleich oder vollständig gekreuzt.
+Sie können Diagnoseplätze markieren, keine Zielrichtung bestimmen.
+Keine Wertung nur erfolgreicher Orte. Ein interner Zustand, der
+frühere Produkte mit Pulsen verbindet, ist keine Einzelkontrolle.
+
+5. Kleine symmetrische Option
+Zwei frische Präfixe j=1,3, U und a=b=0 fest, je 768 Kontakte wie 14.
+Je Ort 16 vollständige Starts und je 16 ohne p bzw. ohne q,
+8 Störungen (1,3 × vier Masken), 4 stabile Pausen (2 × vier Masken,
+hier bezeichnet 2 allein die Lage). 60 Geschichten je Ort, je zwei
+Y-Endzeichen, 240 Endangebote. Nur ein aktiver Filter, alle Kontrollen
+passiv vor Empfang auf demselben Ort. Vollkopie je Fortsetzung,
+identische Zustände bis unmittelbar vor Endzeichen einmal führen
+und versiegeln. Keine Übernahme zwischen Geschwistern. Minimaler
+Umfang unter dieser Spiegelung und den beiden einzelnen Auslassungen,
+keine Behauptung absoluter Minimalität.
+
+Je Ort ideal 32/32 reale Endtreffer im vollständigen Kern gegen
+höchstens 16/32 je Einzelkontrolle. Je Lückentyp 32 Enthaltungen,
+16 Ersatztreffer bei gleicher Ortswahl. Störungen 16/16, Pause 8/8.
+Bei vollständiger Diagnose keine falsche feste Antwort erwartet.
+Eindeutigkeit 21 Pulse nach Eingang, 31 ab Transferbeginn, bei
+Störungen 31 nach gemessenem Konflikt. Direkte Zweittreffer je
+Geschichte 3 im Kern, 2 bei Lücke, 4 bei Störung oder Pause.
+Gesondert tatsächliche Kontakte bis Eindeutigkeit, nie erreichte
+Fälle, Ortsfehler, Ersatztreffer, falsche Festlegungen und Schutz
+ausweisen. Keine Überlegenheit gegen gemeinsame XOR-Regel erwarten.
+Je Strom wie 18 höchstens 22 Zusatzbits zur Basis. Maximal 57 Pulse
+×3 +32 Pause +4×8 Suchaufschub +4 Fokus =239, konservativ 240.
+Mit geteiltem Endpräfix höchstens 3×(1536+120×241)=91368
+Integrationen (eine zusätzliche Endmessung je Geschichte).
+Linear nach 14 etwa 93 s, 2,7 MB. Vorschlag 240 s, 256 MiB Peak,
+16 MiB inkl. 2 Reserve, seriell. Abbruch ohne Ersatz bei Leck,
+Zusatzkontakt, Kopier-, Integritäts-, Budgetfehler, nicht endlich,
+negativ oder Bilanzrest über 1e-12. Keine Freigabe oder Ausführung.

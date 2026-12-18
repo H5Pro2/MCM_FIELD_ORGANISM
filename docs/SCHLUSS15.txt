@@ -1,0 +1,145 @@
+DEC-SCHLUSSFOLGERUNGEN-15 | b43b18bd-ec1f-4fb4-9f05-e0a14f853aa9
+Analytische Gegenprobe. Keine Ziehung oder Integration.
+
+1. Zugang
+SCHLUSS13 Abschnitt 2 erlaubt nach einem Widerspruch auf einem
+Zweierwort genau diesen Term oder eine Ausnahme. In schluss14
+(PLAN, README, analysis) waren 224 Erstbelege durch die Angebote
+begünstigt, danach 32 Wechsel mit zwei und 160 mit drei Zusatzpaaren
+geklärt. research_schluss14.choose verwendet direkt link, keine
+Polynomwahl. Phasen 1,3 suchen am entsprechenden Ort das negative
+Zeichen, 0,2 wählen nach Feldwerten. Nur der zweite Slot am gewählten
+Ort ist disponibel. merkmal22 fand 949 reine Adressfälle unter 1446
+offenen und 707/708 Korrekturen bei Suche. In merkmal25 ergab die
+Warnung im Wechsel insgesamt Gleichstand und indirekt −1. Keine
+Wiederaufnahme. Eine echte Inkonsistenz ist ein anderes Signal.
+
+2. Exaktes Angebotsmodell, ausdrücklich kein gemessener Feldparameter
+Je Gelegenheit vollständige fünf Pulse wie 14. Neutraler Vorlauf
+0 bis 3 Kontakte gleichverteilt unabhängig vor jedem 12er Block,
+Angebot bei 10. Damit Phase unabhängig gleichverteilt. Fester Ort
+j=1 oder 3. Jeweils unabhängig direkte XY,XZ mit je 1/4, sonst YZ
+oder ZY je 1/4. Direkt Wörter 12 oder 34 gleich häufig, indirekt
+125 oder 345 gleich häufig (Positionsnotation). Faire erste Zeichen,
+erstes sichtbar mit 0,8, zweites unabhängig mit 0,75. Extern unbekannt
+wechselt ein Term 12 oder 34 einer Kante dauerhaft. Alternativ ein
+einziges invertiertes direktes Angebot, danach stabil, oder durchweg
+stabil. Der Entscheider erfährt keine dieser Größen. Volle Altbasis.
+Alle Wörter und Lücken unabhängig über Zeit. Für die Zahlen zusätzlich
+iid Fokus-Ortstreffer q=0,75 als Rechenfall. Tatsächlicher Fokus
+kann von Spur und Vergangenheit abhängen. q dann bedingt ansetzen,
+keine Übertragung geometrischer Zeiten aus bloßer mittlerer Quote.
+Direkter Referenzfokus folgt dem alten erworbenen Polynom bis zur
+Korrektur, indirekt bei Dissens Phasenersatz, nach Klärung Konsens.
+Dies ist eine explizite Vergleichsauslese. Für unverändertes link
+muss dessen reale Gegenwahlrate separat berücksichtigt werden.
+
+Erster Gegenbeleg. Von 1 entfallen 0,75 auf andere Pfade, 0,125
+auf ungeeignetes Wort. Von 0,125 scheitern 0,046875 am Ort
+(1/4 falsche Suchphase plus 1/8 falscher Fokus), 0,015625 am ersten
+und 0,015625 am zweiten Detail in dieser Reihenfolge. Von 0,046875
+voll verfügbaren Paaren blockieren Suche 0,009375 und Altwahl
+d=0,028125. Erfolg allein durch Suche s=0,009375.
+Damit s=(1/4)(1/2)(1/4)(0,8)(0,75)(1/2). Je Suchphase bedingt
+2s. Allgemein p=s+0,0375 q b mit b als Gegenwahlanteil bei
+geeignetem Fokus (einschließlich Ersatz), b=0 alt, 1/2 blind,
+1 immer gegen. Für link ist b weder sicher null noch aus 14 unter
+diesen Angeboten messbar. Bei wechselnden bedingten Gefahren p_k
+gilt P(T>n)=Produkt(1−p_k) mit Konditionierung auf bisheriges
+Ausbleiben. Die Suche liefert auch ohne q eine obere mittlere
+Wartegrenze 1/s. Bei stabiler Wahrheit kostet blinde Hälfte über
+alle direkten Foki je Angebot 0,5×0,5×q×0,8×0,75/2=0,05625
+Treffer, immer gegen 0,1125. Bei Dauerwechsel vor Entdeckung ist
+nur ein Viertel davon Gewinn, drei Viertel Verlust. Bei einzelner
+Inversion an genau einem direkten Angebot wechselt der dortige
+Kostenterm in Gewinn, danach gelten wieder die stabilen Kosten.
+Für diese eine direkte Ausnahme wird der Widerspruch mit 8p gesehen
+(festes direktes Ereignis statt 1/8 sensitiver Angebote),
+sonst nie. Eine bloße Lücke erzeugt keinen. Vor Konflikt gibt es
+bei symmetrisch unbekannter Kante und Term keine bevorzugte direkte
+Kombination allein aus der Kandidatenstruktur.
+
+3. Nach einem echten Konflikt
+Auf betroffenem Pfad und Zweierwort trennen beide Slots bei Volltreffer
+Ausnahme und Wechsel vollständig. Anderswo stimmen beide Kandidaten
+überein. YZ darf keine direkte Gleichung liefern. Bei bedingter Masse
+r für das geprüfte Zeichen liefert der Slot mit Verfügbarkeit a die
+Trefferchance ar und Information h(ar)−r h(a) Bit (binäre Entropie,
+sichtbarer erster Wert, unabhängiger Ausfall). Nach Null bleibt die
+Masse r(1−a)/(1−ar). Bei a=0,75 und r=0,25 bzw. 0,75 etwa 0,494
+bzw. 0,380 Bit. Beide Adressen sind bei r=1/2 gleich informativ,
+bei a=1 ebenso. Ohne Ausfallmodell keine eindeutige Gewichtung.
+Keine Null als Gleichung oder Ausschluss. Weder Prior noch Ausfallrate
+werden dem Entscheider zur Verfügung gestellt.
+
+Kleinste lokale Gegenprobe L nur bei der unmittelbar nächsten
+Angebotsgelegenheit nach Konflikt (erkennbar am neuen Pulswort).
+Nur bei direktem Fokus der Konfliktkante mit erstem Zeichen und
+Dissens den Gegenpol zur Altregel wählen. Sonst alt. B als
+Mengenkontrolle im selben Fenster und auf derselben Kante bei
+positivem erstem Zeichen unabhängig vom Wort gegen, sonst alt.
+Beide prüfen bedingt auf Konflikt im Mittel 0,0375 mal, keine
+Ersatzprüfung. B ist innerhalb dieses gemeinsamen Risikofensters
+inhaltsblind bezüglich der Diagnose, benötigt ebenfalls den Auslöser.
+Vollständig erfahrungsfreie Kontrolle zusätzlich an einem vorab
+unabhängigen Angebot auf vorab fairer Kante mit derselben Zeichenregel,
+gleiche Rate je angesetztem Fenster, vor Konflikt kein gezielter
+Vorteil. Bei nie ausgelöstem L keine Gleichheit der Gesamtzahlen
+behaupten. Nach dem Fenster überall Referenzwahl. Kein Warnzähler.
+Bei rein stabiler Geschichte L und B nie aktiv, unabhängiger Termin
+kostet 0,028125 je angesetztem Termin. Bei Einzelabweichung vor
+dem Auslöser keine weitere Ausnahme in der Nachgeschichte.
+
+4. Endliche Bilanz
+Für geometrische Gefahr p gilt E=1/p und P bis n=1−(1−p)^n.
+Erster Wechselbeleg unter alt, blind halb, immer gegen mit obigem p.
+Danach Referenz zur eindeutigen Klärung bei Wechsel mit s, bei
+Ausnahme mit s+d. Für L bzw. B am ersten Folgeschritt bei Wechsel
+p1=s+d bzw. s+d/2, bei Ausnahme s bzw. s+d/2. Danach Gefahr p0
+wie Referenz. E nach Erstbeleg 1+(1−p1)/p0, bis n≥1 geklärt mit
+1−(1−p1)(1−p0)^(n−1). Gesamtzeit bei Wechsel plus 1/s im Mittel
+bei gemeinsamem Altstart. Gesamtwahrscheinlichkeit bis n als Summe
+über t=1..n−1 von s(1−s)^(t−1) mal Klärung bis n−t.
+Zwei Sucherfolge allein ergeben 1−(1−s)^n−ns(1−s)^(n−1).
+Erstbeleg alt/blind halb/immer gegen im Mittel 106,67/42,67/26,67
+Angebote, bis 64 mit 45,27/78,08/91,34 Prozent. Gesamt bei Altstart
+Referenz/B/L 213,33/211,83/210,33 Angebote bis Wechselkorrektur.
+
+Für weitere 64 Angebote nach dem Prüfschritt ist R(p)=[1−(1−p)^64]/p
+die erwartete Zahl noch offener Schritte, falls keine Klärung dort.
+Geklärt gegen offen gewinnt bei Wechsel je Schritt d direkt und d
+indirekt (doppelte Angebotsrate, halbe Ersatzfehler), bei Ausnahme
+nur d indirekt. Andere Ziele und andere Kante bleiben geschützt.
+Somit L minus Referenz bei Wechsel d+d×2d R(s), bei Ausnahme
+−d−d² R(s+d). L minus B bei Wechsel d+(d/2)×2d R(s), bei Ausnahme
+0−(d/2)×d R(s+d). B verliert im Wechsel auf dem irrelevanten Wort
+so viel wie es auf dem relevanten gewinnt. Bei Ausnahme verlieren
+beide sofort d. Netto Wechsel/Ausnahme gegenüber Referenz
++0,10452/−0,04739 Treffer, gegenüber B +0,06632/−0,00963.
+Diese Zahlen sind bedingt auf Erstbeleg. Im festen
+Gesamthorizont mit dessen Zeitverteilung gewichten und 64 durch
+Restzeit ersetzen. Keine kausale Fortschreibung bei abweichenden
+Ortsverläufen. Vor Erstbeleg eine falsche feste indirekte Richtung
+auf der Hälfte der indirekten Wörter bei Wechsel, danach dort offen
+bis Klärung. Keine falsche feste Antwort nach Konflikt im Modell.
+Weitere Fehler oder mehrfacher Wechsel brechen diese Garantie.
+
+5. Begrenzte Option
+16 Präfixe wie 14, je vier Dauerwechsel, stabil und eine einmalige
+Inversion am ersten direkten Angebot. Je 128 unabhängige Angebote
+pro Fortsetzung, außen gepaart über fünf eigene Arme Referenz, L, B,
+unabhängiger Einzeltermin (erster Angebotsschritt, Kante über Präfixe
+balanciert), unverändertes link direkt. Alle mit regulärer Suche und
+gleicher indirekter Diagnose. Je Arm eigene Kopie des gemeinsamen
+Erwerbszustands. Höchstens 3×16×(768+6×5×128×15)=2801664
+Integrationen, linear aus 14 ca. 2840 s, 81 MB, seriell gestreamt
+mit neu zu prüfenden 256 MiB Peak. Keine Freigabe. Zusätzlicher
+lokaler Zustand ein Fensterbit zur Diagnose aus 14. Vor Zugriff
+festlegen, nur gemessene Vollpaare. Gesamt-, Direkt- und indirekte
+Treffer, Kosten je Prüfung, offene Zeiten, Ersatz, Fehlfestlegungen,
+Gegenkante und Ortsabweichungen je Welt, alle Angebote zählen.
+Abbruch ohne Ersatz bei Leck, Zusatzkontakt, Kopier-, Budget- oder
+Integritätsfehler, nicht endlich, negativ oder Rest über 1e-12.
+Kleine Matrix nur Funktionsprüfung. Wegen sehr kleiner erwarteter
+Unterschiede keine Leistungsserie empfohlen. Erst reale bedingte
+Orts- und Adressabdeckung prüfen. Keine Architekturentscheidung.

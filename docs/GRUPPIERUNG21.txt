@@ -1,0 +1,187 @@
+DEC-GRUPPIERUNG-21 | 22c9efdb-92f2-48c7-860b-288cc675a510
+Analytische Gegenprobe, keine Ausführung.
+
+1. Tatsächlich verfügbare Information
+Wie 18–20 ist ein Fall die Zeit vom vollständig gemessenen
+Widerspruch bis zur ersten vollen trennenden Rückmessung. Die alte
+Achse a und Alternative b aus N,B bleiben möglich. U ist der am
+Widerspruch gemessene B-Übergang. E bedeutet a bleibt, W bedeutet
+b gilt. Das aktuelle E/W muss bis zur Klärung konstant bleiben.
+Erst danach kann ein weiterer Widerspruch einen neuen Fall eröffnen.
+Die Häufigkeit von W für jedes U darf sich unabhängig ändern.
+Ohne solche zeitliche Mindeststabilität sind ein späterer Wechsel
+und ein schon anfangs anderes Ergebnis nicht unterscheidbar.
+
+gruppierung20/analysis.json und README belegen je Ort 16 Klärungen
+aus 24 Erwerbsproben unter günstiger Sicht. research_gruppierung20.py,
+update und forecast, setzt nach Null retry. Bei beiden Differenzen
+vom Betrag zwei folgt Phasenersatz, keine dauernde Wiederholung
+der bevorzugten Seite. Bei fairen unabhängigen Erstzeichen f ist
+damit je weiterer Gelegenheit q/2 Vollchance bei Sicht q. Bei
+festem falschem Vorzeichen der Ersatzadresse kann sie null sein.
+Nach einer bestätigten Umkehr fällt der Betrag von zwei auf eins,
+damit schaltet 20 auch für den anderen Kontext auf Exploration.
+Dessen Zähler bleibt erhalten, seine Nutzung ist vorübergehend
+eingeschränkt. Drei gegenteilige Buchungen drehen das Vorzeichen,
+vier erreichen die umgekehrte Sättigung. Bei ungesättigten Zellen
+bleibt retry nach Null gesetzt, die zweite Seitenwahl wird dann
+wiederholt. Auch hier ist Blockade möglich.
+
+Konkrete Blockade. Nach gelerntem E folgt tatsächlich W. Für jeden
+frischen Konflikt mit z_a=−z_b wähle im äußeren Vergleichsstrom
+f=(2−Ort) d_phase z_a. Die Phase ist aus dem Kontakttakt vorab
+bestimmbar. Bei richtigem Ort adressiert die Phase stets a.
+In der stabilen Gegenwelt exakt dieselben f verwenden. Keine
+Zielinformation im Erstzeichen. Jeder Zugriff auf a liefert in
+der W-Welt Null, auch bei voller Sicht. Reine Bestätigungswahl
+und hier auch gesättigte Regel 20 bleiben offen. Dieselbe sichtbare
+Geschichte kann bei E und durchgehend fehlendem Detail entstehen.
+Ein neuer voller b-Treffer trennt beide. Dieser Vergleich ist ein
+Grenzfall, keine Häufigkeitsaussage über normale Erstzeichen.
+
+2. Zwei unabhängige Erfahrungen
+Vier erreichbare, vollständig geklärte Fälle mit U=+,+,−,−.
+Geschichte I hat E,E,E,E und II hat W,W,E,E. Anfang jeweils N,
+nach zwei W wieder N, letztes Paar in beiden (−,E). In beiden
+ist auch der gesamte jüngste Minus-Erwerb gleich. Bei neuem +
+und genau gleicher Folge bis zur Wahl ist a in I und b in II
+begründet. Bei − in beiden a. Eine globale Komplementregel wählt
+bei + immer b und verfehlt I. Ein einziges globales letztes Paar
+kann bei gleich gewichteten I und II höchstens eine der beiden
+Plus-Entscheidungen treffen. Die ungleichen W-Summen erlauben
+noch eine globale Abkürzung. Deshalb zusätzlich E,E,W,W und
+W,W,W,W mit gleichem letzten (−,W) kreuzen. Über die vier Welten
+sind beide Kontexte unabhängig. Auch gleiche Summe zwei W verlangt
+je nach Verteilung verschiedene Plus-Wahlen. Eine Tabelle mit
+letztem bestätigtem Ausgang je U reicht bei Determinismus völlig.
+
+Erreichbarkeit wie 19. Trigger (−,+,−) in a,b,C mit gemessenem +,
+Probe (+,−,+), nächster frischer Konflikt (−,+,+), jeweils neue
+drei A und B,C. Vor dem Erwerb saubere Grundzuordnung wie 20.
+Für alle vier Welten dieselben anfangs wechselnden Seiten a,b,a,b.
+Nach Null andere Seite am nächsten erreichten Konflikt. Bei Sicht
+auf der passenden Seite ergeben sich vier volle Erst- oder spätere
+Treffer, zusammen sechs Proben, da je U einmal jede Startseite.
+Dies ist eine mögliche Erwerbsgeschichte, keine garantierte
+Vollständigkeit. Keine Doppelangebote zur Klärung. Bei Lücken
+keine vorgetäuschte Buchung und kein Überspringen offener Fälle.
+
+3. Kleine lokale Selbstkorrektur
+Pro U merke unbekannt, E oder W. Nach Erwerb prüfe zunächst die
+zuletzt bestätigte Seite P. Zwei fehlende Werte an tatsächlich
+erreichten, trennenden P-Proben lassen die nächste Probe auf
+Gegenseite G gehen. Nach deren Fehlschlag wieder bei P beginnen.
+Bleibt ein Fall offen, entsteht die Folge P,P,G,P,P,G,... nur
+über seine eigenen Konflikte. Nach Volltreffer Fall schließen,
+nur dessen U mit dem gemessenen Ausgang überschreiben. Einstimmige
+Zeilen, fehlendes f, Fehlorte und fehlende Quellen zählen nicht.
+Bei unbekanntem Kontext genügt wechselnde Suche. Kein Wechsel
+des gespeicherten Wertes aus Null. Der Zähler betrifft nur die
+Messung, die offene Achsenmenge den Zusammenhang. Ein identischer
+Automat mit drei Suchzuständen oder eine Tabelle ist gleichwertig.
+In der dauernd offenen Situation ist dies selbst ein periodischer
+Plan. Neu gegenüber einem globalen Takt ist nur die Bindung an
+eigene Fehlschläge und der Neustart nach tatsächlicher Klärung.
+
+23 Bit aus 17, U und zwei Bit alte Achse, zweimal zwei Bit für
+die Kontextwerte, zwei Bit für den offenen Versuch und ein Bit
+für die alternierende Erstsuche ergeben 33 Bit je Ort. Bei Wunsch
+nach zwei Erwerbsbelegen je U stattdessen zwei fünfwertige Zellen
+(unbekannt, E/W einmal, E/W bestätigt) in fünf Bits, zusammen 34.
+Für die Vierer-Erwerbsgeschichten beide Erstseiten je U durch
+ersten und zweiten lokalen Erwerbsstand bestimmen, dann entfällt
+das Startbit. Die Richtungsänderung nach Erwerb erfolgt hier bei
+einem echten Gegenbeleg. Eine einmalige echte E/W-Ausnahme würde
+ebenfalls umschalten und bei Wiederkehr erneut Korrektur erfordern.
+Bei bloßem Sensorausfall gibt es keine solche falsche Änderung.
+
+Bei stationär deterministischem Ausgang und unabhängiger Sicht
+q=0,8 hat eine Folge von k Nullwerten an P Wahrscheinlichkeit
+0,2^k bei P und 1 bei G. Bei vorheriger Umkehrchance 0,1 liegt
+die bedingte G-Chance nach einer Null bei 0,357 und nach zwei
+bei 0,735. Daher ist die zweite Schwelle für die nächste einzelne
+Trefferchance plausibel. Allgemein G bevorzugen bei
+w>(1−w)(1−q)^k. Kein Nachweis eines optimalen Langzeitplans.
+Bei unbekannt korrelierten Ausfällen fehlt diese Kalibrierung.
+Bei w=0 rechtfertigt die Rechnung keinen Wechsel. Bei fehlender
+Sicht beider Seiten ist Korrektur unmöglich. Bei stochastischen
+Ausgängen zählt eine Vollmessung nur für den jetzigen Fall.
+
+4. Quantitative Kosten
+Dauer bis erste volle Klärung in erreichten Konflikten. Pro
+offenem Fall stationäres P oder G, unabhängige Sicht q, r=1−q.
+Bei P überlebt der Fall die ersten zwei Proben mit r und r²,
+den ganzen Zyklus mit r². Bei G nur jede dritte Probe passend.
+Mittel P=(1+r+r²)/(1−r²)=1,2917 und G=3/q=3,75.
+Erwartete unnötige G-Proben bei P r²/(1−r²)=1/24, keine
+Fehlumschaltung. Bei G im Mittel 1/q Gegenprüfungen, davon eine
+erfolgreich, und 2/q verfehlte P-Zugriffe. Nach Klärung wieder
+volle Nutzung sofort, kein periodischer Opferkontakt bei voller
+Sicht. Ein einzelner isolierter Ausfall an P kostet genau einen
+Kontakt zusätzlich, kein G-Versuch. Nach Umkehr oder Rückkehr
+bei voller Sicht jeweils zwei Fehlzugriffe und Treffer am dritten
+Konflikt. Unbeteiligtes U bleibt einschließlich seiner Nutzung
+unverändert, kann aber während eines offenen Falls am selben Ort
+nicht als neuer Fall begonnen werden.
+
+Vergleich bei gleicher nomineller G-Rate 1/3 je offenem Versuch
+                              P wahr       G wahr
+Globaler Takt PPG, Phase fair  1,6806        2,75
+Unabhängig G mit 1/3           1,875         3,75
+Eigener Nullzähler             1,2917        3,75
+20 gesättigt, f fair           1,5           3,5
+Nur P                          1,25          unendlich
+
+Globaler Takt bei P aus den drei Restfolgen PPG, PGP, GPP.
+Mittel der Zähler 1+r+r², 1+2r, 2+r geteilt durch 1−r²
+ergibt 1,6806. Bei G erste passende Position im Mittel zwei,
+plus 3r/q. Unabhängig geometrisch. Regel 20 erste P-Probe,
+danach erwartete 2/q bei Null. Gegen den globalen Takt spart
+lokal bei P 7/18, verliert bei G einen Kontakt. Bei G-Anteil
+unter 7/25 ist lokal im Mittel schneller. Gegen unabhängige
+Wahl bei P schneller, bei G gleich. Gleiche Planrate garantiert
+keine gleiche realisierte Anzahl vor Stopp. Erwartete G-Zahlen
+bei P für global und unabhängig sind jeweilige Dauer minus 1/q,
+also 31/72 und 5/8. Bei G brauchen alle drei im Mittel 1/q.
+Unabhängige Häufigkeitstabellen ohne aktive Überprüfung blockieren
+bei deterministischer falscher Seite. Mit derselben Prüfung und
+ungekürzter Mehrheit brauchen sie nach n gleichlautenden früheren
+Belegen n+1 bestätigte Gegenfälle für eine strikte neue Mehrheit.
+Eine Tabelle mit letztem Wert je U und demselben Zähler zieht gleich.
+
+5. Kleiner deterministischer Nutzennachweis
+Nur bei tatsächlich erreichter Gelegenheit. Volle Sicht außer
+einem bezeichneten isolierten Ausfall. Je Vergleich drei frische
+Konflikte, nach Klärung auf der bestätigten Achse weiter messen.
+Bei unverändertem P drei Treffer, bei Ausfall am ersten zwei,
+bei Umkehr auf G ein Treffer statt null bei Blockade. Zwei weitere
+trennende Zugriffe danach liefern nach Klärung zwei feste Treffer,
+bei Blockade null unter der in 1 beschriebenen Phasenfolge.
+Damit 5,4,3 statt 5,4,0. Keine erfundenen passiven Felderträge.
+Bei fairen gespiegelten Ersatzadressen ohne Rückfluss wäre der
+letzte Vorteil nur ein späterer Treffer statt zwei. Bei einer
+neuen bestätigten Verdachtslage desselben U trifft die gelernte
+Wahl sofort statt erneuter zwei Fehlversuche. Rückkehr spiegelbildlich.
+Eine feste Gegenprüfung gleich am ersten Platz gewinnt bei Wechsel,
+verliert bei Stabilität. Kein genereller Vorteil. Bei dauernd
+offenem Fall endet auch die Möglichkeit, spätere E/W-Fälle sauber
+zuzuordnen. Kein Vergleich mit heimlich zurückgesetztem Lerner.
+
+Vorschlag für eine begrenzte Prüfung dieser Selbstkorrektur
+an beiden Orten. Je I und II wie Abschnitt 2, anschließend + stabil,
++ mit Einzelausfall, + umgekehrt, + weiter umgekehrt, − unverändert,
++ zurück. Je Fall ein günstiger einzelner Trigger und drei neue
+Fokusvergleiche, kein erzwungenes zweites Zeichenpaar. Nach Auflösung
+restliche Vergleiche konsistent zur aktuellen Achse. Beide Welten
+verwenden dieselben relativen Rollen. Beim Wechsel der bestätigten
+Grundachse die nächsten Produkte nach der neuen Achse erzeugen.
+Bei offen gebliebenem Fall keinen künstlichen Neustart erlauben.
+Protokolliere vor jeder Probe Maske, beide Kontextzellen, Versuch,
+Adresse und Volltreffer. Takt und unabhängige Wahl nur als bedingte
+Rechnung, keine behaupteten Feldfortsetzungen. Vier Geschichten,
+je 4×84 Grundkontakte plus höchstens (10+6×4)×80 Kontakte,
+maximal 36672 Integrationen. Planwert 90 s seriell, 256 MiB,
+8 MiB inkl. Reserve. 4+2 unverändert. Fehlorte, Lecks, unerwartete
+Lücken und Vertragsfehler gesondert sichern. Keine Buchung oder
+Ausführung. Übertragbar ist die Korrektur unter erreichbaren
+Gegenbelegen, keine Garantie für unbekannte Ausfallprozesse.

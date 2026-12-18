@@ -1,0 +1,147 @@
+DEC-SCHLUSSFOLGERUNGEN-27 | 0e023b8e-65a2-4c90-9e95-750cedea8193
+Analytische Gegenprobe zur Wahl der Belegart
+
+1. Messvertrag
+SCHLUSS24 zeigt die Grenze ungeprüfter Übertragung. SCHLUSS25 und
+schluss26/README belegen für denselben Pfad einen Vorteil wiederholter
+Treffer, gegenüber AB keinen späteren YZ-Gewinn. In
+tests/research_merkmal08.sensor codieren ±1 das Vorzeichen desselben
+zweiten Werts. research_schluss26.run/choose erhält den Pfad von außen.
+Dort ist die folgende Entscheidung unmöglich.
+
+Kleinste Änderung für die Gegenprobe: Nur am Konkurrenzkontakt
+am bereits gewählten Ort Slot −1 für Y, +1 für Z statt Vorzeichen
+reservieren. Jeder liefert seinen vorzeichenbehafteten Einzelwert
+oder null bei Ausfall. Zuvor wie bisher X an 0. Nur einen Slot
+verbindlich wählen, keine Vorschau, Summe oder Rückmeldung des
+anderen. Zweiter Wert genau einmal mit X an receive übergeben.
+Die bestehende Summe der beiden gelesenen Werte bleibt zulässig.
+Pfad für advance ausschließlich aus der eigenen Wahl. Übrige
+Kontakte einschließlich YZ behalten die alte gespiegelte Adressierung.
+Vier Grundwerte und zwei Detailwerte, kein Ortswechsel. Vorgegeben
+sind feste Rezeptorbedeutung, erkennbares Wahlformat und zwei
+gleichzeitig verfügbare Merkmale. Das erhöht die Information je
+erfolgreichem Zugriff: der gewählte Rezeptor meldet beide Vorzeichen.
+Daher kein Vergleich absoluter Leistung mit 26. Alternative bei
+strikter Polaritätstrennung wären vier zweite Adressen (Pfad,Zeichen)
+mit nur einem Abruf. Nicht mit der folgenden Rechnung vermischen.
+
+2. Erlernbare lokale Unterscheidung
+Produkte als Bits, Minus ist 1. In einer Situation gilt zunächst
+XY=A, XZ=B, beide unabhängig fair und je Situation frisch.
+Ein späterer Zustand desselben Vorgangs hat je Pfad entweder
+denselben Produktwert oder eine feste, zunächst unbekannte Konstante
+c bzw. d. Diese Familie und die Zuordnung früher/später sind
+Vorannahmen. Ein sichtbarer Grundpuls markiert die frühere Situation,
+ein anderer die spätere, für alle Welten gleich. Keine Kennung
+für Persistenz, zukünftige Werte oder später angebotenen Pfad.
+Nur der nächste Übergang zählt, keine Kenntnis des Abrufzeitpunkts.
+Bei unbekannter Zugehörigkeit selbst ist diese Konstruktion unzureichend.
+
+Vorgeschichte: Für jeden Pfad einmal früher 0 und einmal früher 1
+tatsächlich messen, dazu jeweils später den direkten Wert desselben
+Pfades. Die vier Übergänge dürfen getrennt sein. Spätfolge 01
+identifiziert Erhalt, 00 bzw. 11 eine Konstante. Ein einziges
+gleiches Wertepaar trennt Erhalt und passende Konstante nicht.
+Die letzte Trainingsmessung kann durch Reihenfolge und Vorzeichen
+in beiden Welten identisch sein. Beispiel c=d=1, Reihenfolge 0,1
+je Pfad. Letzte Produkte immer 1, letzter Pfad immer XZ. Nur frühere
+Ergebnisse wechseln. Keine YZ-Erfahrung im Erwerb. Bei unvollständiger
+Vorgeschichte alle vereinbaren Abbildungen erhalten. Kein Eintragen
+ungelesener Werte. Wechsel der Abbildung nach Erwerb nicht abgedeckt.
+
+Welt Y erhält XY und setzt XZ auf d, Welt Z setzt XY auf c und
+erhält XZ. Beide Alternativen haben aktuell ein Bit Unsicherheit.
+Erstes X fair, deshalb verrät es kein Produkt. Für aktuellen
+Konkurrenzkontakt gleiche unabhängige Sicht s, lokal unbekannt,
+erster Wert sichtbar. Wähle die Beziehung, deren Messung die
+Unsicherheit des späteren PAARS (F,G) am meisten reduziert.
+Keine Mitteilung, ob später XY, XZ, YZ oder gar nichts gefragt wird.
+In Y gewinnt der Y-Slot im Mittel s Bit, Z null, in Z umgekehrt.
+Die unbekannte gemeinsame Ausfallrate kürzt sich im Rangvergleich.
+Auch ein späteres zufällig angebotenes direktes Detail profitiert
+bei gleicher Gewichtung beider Pfade in der Hälfte der Fälle.
+Extern geprüft wird der erste YZ-Abruf. R=A XOR d bzw. c XOR B.
+Sichtbares Y durch unabhängig faires späteres X ausbalancieren.
+Der Entscheid vor der zweiten Messung benötigt weder Y noch R.
+
+3. Bilanz je Wahl plus einem tatsächlich angebotenen YZ-Fokus
+Bedingt auf beide richtigen Orte und vollständige spätere Sicht.
+q sei Anteil richtiger Pfadwahlen. Direkter Treffer s, verdrängter
+erwarteter unmittelbarer Mehrwert null. Bei unabhängigen Ausfällen
+ist in s(1−s) nur der verworfene Slot sichtbar und ebenso oft
+nur der gewählte. Beide gleichzeitig lesen wäre ein Budgetverstoß.
+Feste korrekte Folgerung qs, falsche feste 0, Enthaltung 1−qs,
+Ersatztreffer (1−qs)/2, Gesamt s+(1+qs)/2. Bei späterer Sicht z
+nur zweiten Summanden mit z multiplizieren, sofern unabhängig.
+Bei s=1/2 und gleich vielen Welten:
+Wahl                             q   direkt fest offen Ersatz gesamt
+erworbener Nutzen                1    ,5    ,5   ,5    ,25   1,25
+feste Präferenz Y oder Z        ,5    ,5    ,25  ,75   ,375  1,125
+blind je zur Hälfte             ,5    ,5    ,25  ,75   ,375  1,125
+letzten Erfolg halten           ,5    ,5    ,25  ,75   ,375  1,125
+Einzelunsicherheit, neutral     ,5    ,5    ,25  ,75   ,375  1,125
+wähle den früher variablen
+Spätpfad                         1    ,5    ,5   ,5    ,25   1,25
+Die Übertragung von 26 auf Pfade hält den zuletzt erfolgreich
+gemessenen Pfad oder wechselt bei Null. Den Abschlusskontakt bei
+beiden Welten gleich gestalten. Auch eine konstante physische
+Präferenz oder ein unabhängiger Wechsel bringt dann keine Zuordnung.
+Wer stattdessen jede gelesene Beziehung als fortbestehend behauptet
+und die andere durch eine feste Vermutung ersetzt, liegt bei
+unbrauchbarer Wahl zur Hälfte falsch, bei passenden Konstanten
+auf der brauchbaren Seite also s(1−q)/2 falsche feste Antworten.
+Keine falsche Sicherheit für korrekt gefilterte bekannte Abbildungen.
+
+Grenze: Bleiben beide unabhängigen Produkte erhalten, so gilt
+P(A XOR B=1 | A)=P(A XOR B=1 | B)=1/2. Jede Einzelmessung
+reduziert zwar die Unsicherheit des späteren Paars, aber liefert
+null Bit über R. Alle enthalten sich, Gesamt s+1/2. Ein weiterer
+wirklicher Beleg des fehlenden Pfads oder der Parität wäre nötig.
+Bei zwei Konstanten ist R schon vorher bestimmt, Gesamt s+1.
+Bei wechselnden Ausfallraten, ungleich verteilten späteren Aufgaben
+oder gebrochener Persistenz keine allgemeine Ranggarantie.
+
+4. Kleine deterministische Option
+Je Ort vier Hauptpräfixe (Y/Z × konstantes Bit 0/1) und ein
+Grenzpräfix mit beiden erhalten. Vier Trainingsübergänge, XY0,XY1,
+dann beide XZ-Beispiele in der unten festgelegten Reihenfolge
+(Grenzpräfix XZ0,XZ1). Früh und spät je Suchdoppel wie 24
+mit X=+,−, kein Wechsel der Beziehung innerhalb des Doppels.
+Ein gemeinsamer Puls vor jeder Hälfte des Übergangs, z.B. 0,075
+früh und 0,125 spät, sonst neutral. Letztes vollständiges Paar XZ,
+zuletzt angebotenes Zeichen X=−, spätes XZ im Y-Fall je nach d
+unterschiedlich. Deshalb für identischen letzten Erfolg Reihenfolge
+der beiden XZ-Trainingsbeispiele in BEIDEN Welten desselben
+Konstantenbits so setzen, dass dessen letzter früherer Wert diesem
+Bit entspricht (bei 0 also 1,0). Diese Reihenfolge verrät höchstens
+den balancierten Konstantenwert, nie den nützlichen Pfad. Spätfolge
+zur Diagnose stets nach tatsächlich gemessenem frühen Bit sortieren.
+
+Je Präfix A,B vollständig kreuzen und vier Sichtmasken 00,01,10,11.
+X am Wahlkontakt fest positiv genügt, weil A,B beide Zeichen kreuzen.
+Je einmal Y und Z aktiv aus derselben versiegelten Vorgeschichte
+bis zum Ende fortsetzen. Die vor Zugriff aus der Vorgeschichte
+festgelegten Verfahren wählen nur den passenden vollständigen Zweig.
+Blind exakt hälftig mischen. Zwei isolierte Endzeichen aus Kopien.
+Keine Übernahme zwischen Armen. 10 Präfixe, 160 äußere Situationen,
+320 Pfadfortsetzungen, 640 Endangebote. Je Ort 64 Hauptsituationen
+mit je 32 Wahlen jedes Pfades für Nutzen und blinde Mischung.
+Über beide Endzeichen je Verfahren je Ort 128 Hauptangebote, ideal
+64 feste plus 32 Ersatztreffer gegen 32 feste plus 48 Ersatztreffer,
+direkt 32/64 je Verfahren. Grenzfall je Ort 32 Enthaltungen und
+16 Ersatztreffer. Fehlorte und fehlende Trainingspaare mitzählen.
+Je Pfad zwei ternäre Spätwerte plus offenes frühes Bit mit Gültigkeit,
+höchstens 12 Bit für beide Pfade plus aktuelles Paar und Zustandsphase.
+Bis 8×10=80 Kontakte pro Präfix (Puls, nächste Suchphase, Wiederholung
+vier Kontakte später), bis 12 je Fortsetzung inklusive beider Enden
+(Puls, nächster Fokus je Stufe, zweites Ende kopiert). Höchstens
+13920 Integrationen, linear nach 26 ca. 15 s, unter 1 MB geschätzt.
+Seriell Vorschlag 90 s, 256 MiB, 8 MiB inkl. 1 Reserve. Abbruch
+ohne Ersatz bei Leck, Zusatzmessung, Kopier-, Budget-, Integritäts-
+fehler, nicht endlich, negativ oder Rest über 1e-12.
+
+Erkenntnisgewinn wäre die Wahl einer Belegart bei gleichem Sofortertrag.
+Die einfache Spätwerttabelle erklärt alles. Kein Nachweis allgemeiner
+Planung, autonomer Segmentierung oder unveränderter Rezeptorfunktion.
+Keine Umsetzung oder Buchung.

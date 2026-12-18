@@ -1,0 +1,21 @@
+17.12.2026 | Projektleitung | DEC-MERKMALSVERKNUEPFUNG-23-EINMAL
+Workflow 4b55acd3-66ed-4f18-9fbd-5ca20424acc4
+Lauf 2db1e0e4-e302-47dd-8d50-1a3dae8aaca9 | merkmal22/README.txt §5
+
+Einmalige Buchung für workspace/docs/merkmal23 von 0 auf 16777216 Byte
+inklusive temporärer Dateien und 1 MiB Abschlussreserve. Kein Vorverbrauch
+oder Eintrag für 23 gefunden. Freier Platz 229209509888 Byte. Vor Start
+und Schreibblöcken prüfen. Nur referenzieren. Keine Umbuchung aus 21.
+
+Nur deterministische Gegenprobe. 96 Szenen mal vier Verfahren mal maximal
+32 Gelegenheiten mal drei Integrationen ergibt höchstens 36864 Integrationen.
+Aus 20 rund 37 s und 1,1 MB Armblöcke, Reserve für Zustandsprotokolle,
+Kontrollen und Rücklese. Hauptlauf 21 verbraucht (4200 s, 256 MiB).
+Neuer Einmallauf 120 s, intern 115 s, 256 MiB Prozessspitze, ein serieller
+Worker und Rechenthread. Zeit und Speicher nach jeder Integration, je Arm
+und bis zum Abschluss prüfen. Keine Garantie zwischen Messpunkten oder
+beim Auslauf. Vor erster Integration exklusive Verbrauchsmarke und Hashes.
+Bei Vorverbrauch kein Start. Bei Grenz-, Zugriffs-, Vertrags- oder
+Integritätsfehler, nicht endlichen Werten, negativer Ressource oder
+Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände erhalten.
+Kein statistischer Nachweis, keine automatische Übernahme.

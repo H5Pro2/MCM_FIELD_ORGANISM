@@ -1,0 +1,143 @@
+DEC-AUSWAHL-01 | 14234b45-7ffd-4b33-9b80-f2fc3e2c78ad
+Analytische Vorhersage. Keine Messung, Implementierung oder Buchung.
+
+1. Anschluss und angenommene Regel
+MCMKI_ZIELBILD_UND_FORTSETZUNG_20261029 E/F verlangt die Rückwirkung
+erhaltener Erfahrung auf die nächste Wahrnehmung bei gleichem Budget.
+Hier nur Detailadresse, noch keine freie Blickposition oder Verweildauer.
+Originale jeweils docs/gruppierungNN/README.txt. In 10 ergab die alte
+08-Auslese je Ort acht falsche Festlegungen, die einfache Tabelle null.
+In 20 waren nur 16/24 Fokusproben im Strategieerwerb voll. In 26
+standen 139/280 Vollbelege und neun sichtbare Fehler vor Sperren den
+28/28 Endtreffern gegenüber. In 30 genügten bei 128/128 Endtreffern
+ein Bit und Vorwissen. Daher den ganzen Strom zählen, Null offenlassen
+und die einfachste Tabelle mitführen.
+
+Annahme für diese Gegenprobe ist ein ortsfester, rauschfreier Kopierbezug.
+Bei einem Kontakt der Richtung r gilt für das Zielprodukt der jüngste
+Wert einer anderen Richtung. Welche, ist unbekannt. Für die geprüften
+T-Kontakte kopiert P jeweils A, Q jeweils B. A und B schwanken frei.
+Diese Annahme gilt für T, keine Pflicht zur Vorhersagbarkeit aller Quellen.
+Vorzeichenumkehr, willkürlicher Verzug und Wechsel sind nicht mitgeprüft.
+
+Erzeugung. Bei jedem nichtleeren Kontakt r alle anderen lokal schon
+gesehenen Richtungen mit bekanntem jüngstem Produkt als mögliche
+Vorgänger betrachten. Keine Liste bestimmter Vergleichszeitpunkte.
+Auswahl. Nur nach vollem Produkt die vorher verfügbaren Werte mit
+diesem vergleichen. Pro geordnetem Paar unbekannt, passend oder
+widerlegt führen. Widerspruch sperrt, kein Schluss aus Null. Bei
+bekannter Richtung mit fehlendem Detail ihren aktuellen Wert entwerten.
+Nutzung. Genau einen bestätigten Kandidaten bei allen übrigen widerlegt
+und vollständigen Quellen für die nächste Wahl verwenden. Sonst offen
+und Ersatzadresse. Bei neu auftauchender Quelle wieder offen prüfen.
+Das ist eine programmierte allgemeine Vergleichsregel. Die konkrete
+Kante entsteht aus Messungen. Bei drei aktiven Richtungen genügen
+3×2 Bits für unbekannt/−/+ und 6×2 für Paarstände, bei vier 32 Bits
+mit zusätzlichem Zustand für gesehen, aber lückenhaft. Nur auf
+bisher beobachtete Quellen bezogen. Keine Garantie gegen unbemerkte
+Veränderung. Kein autonomer Nachweis der Erzeugung durch das Feld.
+
+2. Kleinste Trennung und kontrollierte Fassung
+A=XY, B=YX, T=YZ. Zeichen hinter Buchstaben sind lokal gemessene
+Produkte. Fragezeichen bezeichnet nur die von außen bewertete Wahl.
+P   A+ B− B+ A− T− B+ A+ B− T?
+Q   A− B+ B− A+ T− B+ A+ B− T?
+Die beiden A/B-Verläufe sind verschränkt. Gleiche Richtung zu jedem
+Zeitpunkt, gleiche Einzelhäufigkeiten sogar je Richtung, identische
+letzte vier vollständige Beobachtungen. Vor Kontakt 5 sind beide
+Kopierbezüge mit jeder der beiden Quellgeschichten vereinbar.
+Bei 5 sind die letzten Werte in P (−,+), in Q (+,−). Erst der volle
+zweite Zugriff bei 5 bestätigt A bzw. B. Danach wird dieser Bezug
+ohne Abschnittssignal auf die neuen Werte (+,−) angewandt. Bei 9
+verlangt P das Produkt +, Q das Produkt −. Der Lerner arbeitet bei
+jedem Kontakt gleich weiter. Die Nummern gehören nur zur Auswertung.
+
+Minimal innerhalb des Zweiquellenmodells sind zwei verschiedene
+bekannte Werte und eine volle Folge, also drei informative Kontakte.
+Ein Bit (welche Quelle stimmte überein) reicht bei zwei bekannten
+Alternativen zusätzlich zu den aktuellen Werten. Zwei Endantworten
+bei gleichem Suffix verlangen zwei unterscheidbare Zustände. Für
+gleiche Häufigkeiten pro Quelle bei vertauschten letzten Werten sind
+zwei Kontakte je Quelle nötig, daher hier frühestens Nummer 5.
+In den zwei ausgeschriebenen Zeilen allein verrät schon das erste
+A-Zeichen die Zeile. Das ist keine frühzeitige Bestätigung.
+
+Deshalb als kleinste gekreuzte Kontrolle zusätzlich beide Zeilen bis
+einschließlich 5 im Produkt negieren, Suffix unverändert. Damit kommt
+jede A/B-Vorgeschichte mit beiden Gesetzen vor. T allein und jede
+einzelne frühe Quelle allein reichen nicht. Bei positiven T-Produkten
+das Erstzeichen f=−, sonst f=+ setzen, so dass bei 5 jeweils die
+Suchadresse den Wert − liefert. Damit verrät f bei Kenntnis dieses
+Angebots das T-Produkt. Diese Abkürzung ausdrücklich mitprüfen.
+Strengere Gegenkontrolle bei gleichem f=+ das positive Detail nur
+auf der anderen Adresse anbieten. Dann fehlt auf der Suchadresse
+der Beleg. Kein Umetikettieren der Null. Für den Nachweis der
+Detailabhängigkeit zusätzlich bei identischen Erstzeichen und gleicher
+Quellgeschichte ein wirklich leeres T-Detail einstreuen und die
+Änderung der Kante kontrollieren. Die Hauptzeilen brauchen keine
+Gegenabfrage, Wiederholung oder garantierten Suchdoppel.
+
+3. Erreichbarkeit und Kosten
+Wie in 30 örtlicher Sensor 4+2. Am Ort j=1 oder 3 misst Adresse
+(2−j)y das angebotene zweite Zeichen y. Auf regulären Suchphasen
+j mit Adresse j−2 die Quellen als (−Produkt,−1) anbieten. T bei 5
+ebenfalls auf Suchphase, bei 9 unmittelbar nach der letzten Quelle
+auf gerader Fokusphase mit f=+ und y=Zielprodukt. Wahl (2−j) f mal
+Prognose. Beide T-Eingänge bis zur jeweiligen Wahl paarweise gleich.
+Die Quellenerstzeichen reichen bei bekanntem Angebot zur Rekonstruktion
+der Produkte. Kein Nachweis, dass beide Zeichen informationell nötig
+sind. In der aktiven Regel nur vollständige Produkte verwenden.
+
+Die neun Positionen sind Quellereignisse. Acht Suchgelegenheiten bei
+j,j+4,...,j+28, Fokus bei j+29 ab Rechentakt null, dazwischen leer.
+Leertakte bewegen den Feldzustand, liefern keine neuen Produkte.
+Pro Geschichte j+30 Kontakte, also 31 oder 33, je drei Integrationen.
+Gerade Phase garantiert den Ort nicht. Nach 30 ist der Zugang über
+den letzten Quellkontakt plausibel, für diese Folgen ungemessen.
+Fehlort als verlorene Gelegenheit ausweisen und die Paarung abbrechen.
+Keine Auswahl passender Fortsetzungen. Die Zeitstruktur begünstigt
+den letzten Abruf und markiert die Wahlmöglichkeit, verrät bei
+paarweiser Gleichheit keine Seite. Der Lerner erhält weder Lernphase
+noch Vergleichsfolge. Alle Richtungen werden fortlaufend verarbeitet.
+
+Soll je Grundpaar bei gleichem Suchzugang 16/16 volle Suchdetails,
+darunter zwei T-Ersatztreffer ohne feste Vorhersage. Danach gelernt
+2/2 fest, zusammen 18/18 nichtleere Gelegenheiten. Jüngstes B,
+letztes T, feste Richtung, feste Adresse, erfahrungsunabhängiger
+Wechsel gleicher Startlage und Frischstart mit gleichem Suffix
+je 1/2 am Ende, zusammen 17/18 bei vollständiger Suche. Bei offenem
+Frischstart ein Ersatztreffer. Bei anderer Suchwahl eigene Zustände
+führen, insbesondere kann ein verfehltes T die spätere Auswahl kosten.
+Ein Vorzeichen-Nachhall mit je Kontakt weniger als halber Restwirkung
+folgt dem jüngsten Wert und trifft ebenfalls 1/2. Beliebige reell
+präzise Nachhallwerte können Geschichte kodieren. Keine universelle
+Schranke dafür. Eine einfache gelernte Tabelle erreicht 18/18.
+Auch ein fest verdrahteter Vergleich der letzten A-Probe vor T mit
+T und Auswahl A bei Gleichheit, sonst B, reicht in dieser Familie.
+Kein Vorteil gegenüber dieser Einbitlösung. Vier gekreuzte Geschichten
+an beiden Orten je Verfahren kosten 256 Kontakte, 768 Integrationen.
+Die Zahlen sind bedingte Rechnungen, keine passiven Felderträge.
+
+4. Grenze und Prüfbedingungen
+Bei derselben Quellgeschichte A+ B− B+ A− und tatsächlich fehlendem
+T-Detail in beiden Welten, danach gleichem Suffix B+ A+ B−, bleiben
+alle zugänglichen Zeichen und Handlungen bis zur Wahl identisch.
+Beide Kopiergesetze erlauben entgegengesetzte Ziele. Auch vollständige
+Folgen bei jeweils gleichen Quellenwerten trennen nie. Eine einzige
+volle Folge bei gegensätzlichen Werten genügt unter den Annahmen.
+Ohne Kopiervorgabe könnte auch die invertierte andere Quelle passen.
+Dann braucht es zusätzlich eine volle Folge bei gleichen Werten.
+
+Vor einer möglichen Probe je Verfahren gleicher Speicherrahmen und
+eigener kontinuierlicher Pfad. Vor der Wahl Quelle, Zugriff, Ergebnis,
+Kandidaten und Adresse sichern. Als Transferkontrolle A/B-Reihenfolge
+im Suffix und Abstände unabhängig variieren, End-f spiegeln, weitere
+Quellenwechsel und unangekündigte Gesetzeswechsel zurückhalten.
+Die Kernprobe misst Erstwahl, keine Umstellungsdauer. Bei identischen
+aktuellen Quellen nur den erworbenen Beziehungszustand zwischen P/Q
+tauschen, erwartet werden zwei gekippte Adressen. Entzug ergibt zwei
+offene Antworten. Dies prüft zunächst nur Tabellennutzung. Ein eigener
+Feldbeitrag erfordert eine gesondert identifizierte Feldnachwirkung
+und deren gezielte Veränderung bei gleichem Zugang. Bei unerwarteten
+Hinweisen, zusätzlicher Messung oder fehlender Paarbarkeit keine
+Trennaussage. Keine Freigabe oder Versuchsausführung.

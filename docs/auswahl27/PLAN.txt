@@ -1,0 +1,10 @@
+DEC-AUSWAHL-27-EINMAL | 38bb71d8-9b29-4435-8198-22aec120a100
+Gemäß ../AUSWAHL27_ENTSCHEIDUNG.txt und ../AUSWAHL26.txt.
+Je 1288 logische Kontakte. Lokal 276, global und fest 268, einzeln 276.
+Bei 142 lokal 8 gegen je 4. Eingriffe 142 Ort 3 statt 1, 158 Ort 1 statt 3.
+16 Präfixe je 129, 32 Fortsetzungen je 32, sechs Kopien mit zehn Kontakten.
+3098 Kontakte, 9294 Integrationen, 4+2 seriell. 30 s ab Prozessstart,
+25 s intern, 256 MiB Spitze, 20 MiB inkl. 2 MiB Reserve. Stopps gemäß
+Entscheidung, Bilanzrest max 1e-12. G>0,01, Spreizung <0,01, Zulassung
+eins, Margen bis 1e-12 offen. Kontrollen je Integration und Zweig bis
+Abschluss mit unsicheren Zwischenräumen und Auslauf.

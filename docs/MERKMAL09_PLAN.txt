@@ -1,0 +1,69 @@
+DEC-MERKMALSVERKNUEPFUNG-09 | 8cd2c717-7c6e-4233-8981-591b7803e501
+Vorregistrierung. Nur der technische Test unten ist freigegeben.
+Ältere Beiträge könnten bei stabiler Beziehung Ausnahmen abfangen,
+bei Wechsel Anpassung verzögern. Variable Zulassung kann die Rangfolge
+gegen die exponentielle Summe ändern. Keine gerichtete Vorentscheidung.
+
+Hauptplan in tests/research_merkmal09.py, design, events, trial, compare.
+00,01,10,11 kodieren Wechsel 0/5% und Ausfall 0/25%. Je 48 unabhängige
+Verläufe je j=1,3 und Anfangsrelation ±1, insgesamt 192 pro Zelle.
+Vor jeder Gelegenheit inklusive erster Wechsel, dann unabhängige 10%
+Abweichung, dann unabhängiger Ausfall nur von y. x fair ±1. Adresse und
+Suchphase haben keinen Einfluss. Nullkontrolle 8 je Schicht, Relation
+jedes Mal fair unabhängig, kein Ausfall. SHA256 wie events mit fester
+Domäne MV09-20261217-8cd2c717 und getrennten Labels je Zelle, j,s,n,k.
+Erste 64 Bit, Rundung der Wahrscheinlichkeit unter 2^-64. Ganze Folge
+vor den Armen erzeugen. Keine alten Folgen, Ersatz- oder Zwischenziehung.
+Je 64 Erwerb (16 Phasenzyklen) und 256 Wertung ohne Reset (64 Zyklen,
+bei Wechsel im Mittel 12,8 Wechsel). Die 32 Nullverläufe sind deskriptiv.
+Alle 800 Verläufe field,last,exp. Zusätzlich cut,balanced,fourth bei
+n=0..7 jeder Schicht. Nur dort gepaart sekundär vergleichen. Reduziert
+Integrationen von 4608000 auf 2764800 ohne Verlust primärer Paare.
+Sekundäre Vergleiche je Hauptzelle nur 32 Paare, entsprechend unpräziser.
+
+Primär Treffer je 256 einschließlich aller Fehlwahlen und Ausfälle.
+Feld minus last und exp. Je Vergleich Mittel der vier Schichtmittel der
+Verlaufsdifferenzen, SE=sqrt(sum(s_h²/48))/4. Zweiseitig Bonferroni
+95% Familie, je 99,375%, t(47) konservative Freiheitsgrade, Näherung
+bei unabhängigen Verläufen, keine exakte Garantie bei seltenen Differenzen.
+Intervall ganz über/unter 0 Vorteil/Nachteil, sonst offen. Praktisch separat
+strikt innerhalb ±.005 gleichwertig, vollständig über +.005 bzw. unter
+-.005 relevanter Gewinn/Verlust, sonst offen. Bei SE=0 beide offen.
+Alle acht gemeinsam erst nach Vollständigkeit. Keine Erfolgsselektion.
+Bei SD 1/2/3/5 Prozentpunkten Halbbreite ca. .21/.41/.62/1.03 Punkte.
+Planungsziel bis .42 bei SD 2 und 80% Teststärke für ca. .81 Punkte bei
+SD 3 (Normalnäherung). 192 als kleinster 32er-Block dafür, 160 hätte
+ca. .46 bei SD 2. Gleichwertigkeit bei SD 3 oft unentscheidbar. Keine
+Streuung aus 08 abgeleitet. Keine nachträgliche Erweiterung.
+
+Mechanische Auswertung pro Arm getrennt für beide Fenster. Ortsfehler,
+Ausfall am richtigen Ort, falsche zweite Adresse und Treffer partitionieren
+alle Gelegenheiten. Zusätzlich alle Ausfälle und vorhandene y unabhängig
+vom Ort. Fokus/Suche getrennt, Fehler nur mit x und vorhandenem y,
+Enthaltung mit x. Abweichung und Wechsel separat samt Überschneidungen,
+je gesehen/ungesehen, nie aus dem primären Nenner entfernen. Wechsel ab
+Ereignis bis vor nächstem oder Ende, erste gleichgerichtete Bestätigung
+und erster passend prognostizierter Fokus getrennt, Zeit = Index minus
+Start +1, null rechtszensiert, Länge und Zensurgrund aus Ende ableiten.
+Auch ohne Bestätigung zählen. Diagnose wie 08 besonders j3,s=-1 gegen
+andere Schichten. Bei vollständigem x=-y prüfen dq=q_neu-B*q_vor gegen
+null trotz g>0, Fokusgleichstände und weitere Adressen berichten. Seit
+letzter eigener Bestätigung 2,4,6,8,>8 Kontakte, Gelegenheiten und echte
+Folgepaare separat, erstes Paar ohne Abstand. Endogene Abstände erlauben
+keine kausale Schätzung. Such-/Fokusnenner je halbes Fenster.
+
+Technik-Einmal. Acht mix (j,s,n=0,1 im Produkt), je 32, Wechsel k11,23,
+Abweichung 5,13,23,29, Ausfall 8,9,13,18,26. x gemäß events(fixture=True),
+bei k=j gezielte Suchbestätigung. Vier Nullfixtures je 16, alle vier Paare
+pro Phase. Erste acht Erwerb. Alle sechs Arme. 320*6*3=5760 Integrationen.
+Statik geprüft an Matrix, Vorquellenhashes und Schnittstellen. Vier
+Grundmessungen, passiver Zwilling, eigene Phasen. sensor/select aus 08,
+Commit vor zweitem Zugriff. Nur x,y an joint, Ereignisflags erst extern
+bewerten. Je Arm neuer Zustand. Prüfe Nenner und Paarzugriff, getrennte
+Entscheidungen sowie Testvektor viermal (0,.04) mit d=.02, SE=.01 und
+t(1)=tan(.99375*pi/2). Keine inferenzielle Deutung der Funktionszahlen.
+Exklusive Matrix und Verbrauch vor erster Integration. Ein serieller
+Worker und Rechenthread. inspect und guard nach jeder Integration und Arm,
+118 s intern von 120, Peak unter 256 MiB. Zwischenzeiten bleiben offen.
+Bei Zugriffs-, Vertrags- oder Grenzfehler, nichtendlich, negativ oder
+Bilanzrest über 1e-12 Abbruch, keine Wiederholung. Keine Zufallsziehung.

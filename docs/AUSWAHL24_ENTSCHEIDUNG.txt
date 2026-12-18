@@ -1,0 +1,68 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-24-EINMAL
+Workflow 08d4af18-db9b-44c5-bde2-43ce05d5d508
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte vollständige Gegenprobe gemäß AUSWAHL23.txt.
+21 verbraucht, 22 und 23 analytisch. Keine Buchung oder Ausführung
+für 24 gefunden. Einmalige Buchung workspace/docs/auswahl24 von 0 auf
+10485760 Byte einschließlich temporärer Dateien und 1 MiB Reserve für
+Abschluss. 21 brauchte rund 7,9 MB für 2693 Kontakte. Hier 1523 mit
+zusätzlicher Protokollierung direkter und gemeinsamer Zellen. Frei
+228444577792 Byte, vor Start und Schreibblöcken prüfen. Nur referenzieren.
+
+Ziel: Verändert eine aus Vollfunden erworbene Gruppierung die erste
+Wahl bei einer noch unbelegten Kombination? Vollständige Matrix aus
+23 Abschnitte 2–5, vier eigene Pfade je Arm ab leerem Ring 0–188
+ohne Reset. Keine zusätzliche Kurzprobe. Gruppierung 33 logische Bits
+gegen Einzelzellen 29 Bits mit gleicher Prüfung, Anfangsvermutung
+und Kantenbildung ohne Übertrag. Spalten-IDs online aus beobachteten
+Bedingungen anlegen, Vergleichsspalte erst durch direkten Vollbeleg
+bestimmen. Keine feste Partnerliste, Gruppenzuordnung, Zeit-, Ziel-,
+Zeilen- oder Weltinformation im Lernpfad. Nur eigene Vollfunde als
+direkte Evidenz, keine Bestätigung aus Leere oder eigener Prognose.
+Sensor 4+2, Phase, Differenzfokus, Zulassung und Lasten unverändert.
+Keine Änderungen gemeinsamer Module.
+
+Primär realer Gesamtgewinn einschließlich Erwerb (Prognose 116/756
+gegen 112/756) und erste Wahl bei cb vor jeder direkten cb-Evidenz
+bei 158. I Umkehr, II Umkehr, I gleich, II gleich: erwartet 3,1,1,3
+mit 4/4 Treffern gegen stets 1 mit 2/4. Bis 158 einschließlich
+96/636 gegen 94/636 nur Teilbilanz. Zweite Chance und d'b getrennt,
+kein zweiter unabhängiger Ersttransfer. Je Welt direkte Belege,
+Gruppenbildung, Schreib- und Lesequelle, Sperren, Fenster, Prüfbit,
+Rohwerte, Angebot, Zulassung, Mittel, Kanten, Delta, Gradienten,
+Phase, Scores, Abstand, Ort und Treffer sichern. Zulassung eins,
+min G>0,01, relative Spreizung <0,01 prüfen. Gleichstände und Margen
+bis 1e-12 offen ausweisen. Keine Kausalaussage bei ungesicherter
+Marge oder abweichender Vorgeschichte innerhalb eines Eingriffs.
+
+I Umkehr, Gruppenarm: je Kopie 157–158 nach Messung 157 nur den
+Leseverweis von c vor Angebot umlenken bzw. sofort zurücktauschen.
+Eigene Zelle offen, Inhalte, Prüfbit und übrige Ausgangsgrößen gleich.
+Erwartet 1 statt 3 bzw. exakte Reproduktion. Späte Kopie nur 158,
+bei erhaltenen Kanten Verweis vor Wahl umlenken, weiterhin 3.
+
+Zusätzliche Negativkontrolle I Umkehr je Arm als eigene Kopie vor
+158 bis 160. Allein cb bei beiden Chancen auf Ort 1 legen. Identische
+Vorgeschichte zum jeweiligen Original, erster Zugriff unverändert.
+Erwartet Übertragungsfehler der Gruppe, Einzelzelle trifft. Erst
+nach tatsächlichem widersprechendem Vollfund gemeinsame b-Nutzung
+sperren, ab und cb getrennt erhalten, andere Gruppe schützen.
+Zweite Wahl und Sperrzeitpunkt protokollieren. Kein Schluss auf
+spätere Sperrwirkung ohne Folgezugriff. Kopien separat ausweisen.
+Gleich-/Umkehrbit, Ankertabelle und vorbereitete Partitionen analytisch
+abgrenzen. Gemeinsame Fortsetzung und Zweierfenster sind Vorgaben.
+
+Neue Grenzen ab null: 756+756+5+6=1523 Kontakte, 4569 Integrationen.
+21 brauchte 10,284 s für 2693 Kontakte. Wie dort 30 s ab Start,
+intern 25 s, 256 MiB Prozessspitze, ein serieller Worker und Rechenthread.
+Kontrollen nach jeder Integration, je Zweig und bis Abschluss.
+Zwischenräume und Auslauf unsicher. Vorab ohne Integration Matrix,
+Phasen, Sensor, Kopien, Eingriffszeitpunkt, Zellzugriffe und JSON
+prüfen. Kein Start bei Vorverbrauch, unklarer Zuordnung oder
+Vorprüffehler. Quellhashes und exklusive Verbrauchsmarke vor erster
+Integration, Messende vor Auswertung sichern. Bei Leck, Zusatzmessung,
+unzulässigem Update, Vertrags-, Kopier-, Integritäts- oder Grenzfehler,
+negativer Ressource, nicht endlichen Werten oder Bilanzrest über 1e-12
+abbrechen und Teilstände bewahren. Prognoseabweichungen erhalten.
+Keine Wiederholung, Nachjustierung, Nachziehung oder Architekturübernahme.

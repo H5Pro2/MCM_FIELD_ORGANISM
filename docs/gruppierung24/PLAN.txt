@@ -1,0 +1,15 @@
+DEC-GRUPPIERUNG-24-EINMAL | adedf4a5-29e9-4943-b0cf-468531009105
+Nur Referenz GRUPPIERUNG24_ENTSCHEIDUNG. 16 Präfixe je 32 Zweige,
+1024 Endangebote. 4+2, 137 lokale Bits. T mit f=−A neu. Vorrechnung
+8+8 sichtbar und alle 14 Fremdpaare orthogonal je Welt, Generator
+prüft erneut vor Verbrauch. Soll je Ort acht korrekte Verweise und
+512 feste Endtreffer. Identische Kopie, Sperre 512 offen 256 Ersatz,
+Umkehr 512 Adresswechsel, zweiter Endpunkt gegen A neu 256 richtig.
+Position gemäß gelernter Erwerbsreihenfolge, feste Paarachse 0,5
+mit und ohne passende Polarität, alle Kontrollen vor Endwert.
+101376 Integrationen, ein Worker und Rechenthread. 205 intern
+von 210 s, 256 MiB Spitze, 16 MiB inkl. 2 Reserve. Messpunkte je
+Integration, Zweig und Abschluss. Auslauf und Zwischenräume unsicher.
+Bei Leck, Fehlort, Pflichtlücke, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlich, negativ oder Rest über
+1e-12 Abbruch ohne Ersatz. Teilstände bewahren. Keine Nachziehung.

@@ -1,0 +1,23 @@
+17.12.2026 | Projektleitung | DEC-MERKMALSVERKNUEPFUNG-20-TECHNIK
+Workflow e46b4c0a-0d4a-4b2d-8d24-24dca3eca518
+Lauf 2db1e0e4-e302-47dd-8d50-1a3dae8aaca9 | MERKMAL19_PLAN.txt
+
+Einmalige Buchung für workspace/docs/merkmal20 von 0 auf 8388608 Byte
+einschließlich temporärer Dateien und 1 MiB Abschlussreserve. Kein
+Vorverbrauch und keine Buchung für 20 gefunden. Freier Platz bei Prüfung
+229356605440 Byte. Vor Start und vor Schreibblöcken erneut prüfen.
+Im Manifest nur referenzieren. Keine Umbuchung aus 18. Die Hauptserie
+und ihr vorgeschlagener Belegrahmen bleiben ungebucht und gesperrt.
+
+Nur Techniktest. Vier feste Testfolgen mal sieben Arme mal 320 Gelegenheiten
+mal drei Integrationen ergeben 26880 Integrationen. Nach 18 ca. 26 s und
+1,7 MB komprimierte Daten, zusätzlich Prüfungen, Auswertung und Protokolle.
+18 verbraucht mit Grenze 300 s und 256 MiB. Neuer separater Test 120 s
+(intern 115 s), 256 MiB Prozessspitze, ein serieller Worker und Rechenthread.
+Zeit und Speicher nach jeder Integration, je Arm und zum Abschluss prüfen.
+Zwischen Messpunkten und beim Prozessauslauf keine lückenlose Garantie.
+Exklusive Verbrauchsmarke vor erster Integration. Keine Hauptschlüssel
+oder Hauptfolgen erzeugen. Bei Vorverbrauch kein Start. Bei Grenz-, Zugriffs-,
+Vertrags- oder Integritätsfehler, nicht endlichen Werten, negativer Ressource
+oder Bilanzrest über 1e-12 abbrechen, Teilstände erhalten, kein Ersatz.
+Nur technische Eignung bewerten. Keine Leistungsbestätigung oder Übernahme.

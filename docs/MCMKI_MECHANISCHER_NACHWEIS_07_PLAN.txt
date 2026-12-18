@@ -1,0 +1,51 @@
+DEC-MECHANISCHERNACHWEIS-07 | 42e218ac-d35e-4128-90bf-97a7b4290f32
+Vorregistrierung. Keine Freigabe zur Hauptausführung.
+
+Funktionstest einmalig mit zwei getrennten 16er-Blöcken je Verfahren.
+Hinweise AACACCACCAACACCA. Ziele BDDDBBBDBDDBDDBB, Position n mod 2
+ab n=0. Block zwei ersetzt n=0,5,9,14 durch Ausfälle. Kaltstart je Block.
+Keine Zufallsziehung. Genau vier Grundwerte und zwei adressierte Abrufe.
+Erster Fokus B, S1 B, S2 D, Gleichstand B. Nach erster gültiger Null
+bei C (n=2) muss im ersten Block I auf D schließen, P bleibt leer.
+Im zweiten Block I=P durchgehend. Abbruch beim ersten Vertragsfehler,
+Bilanzfehler >1e-12, nicht endlichen Werten oder negativer freier Ressource.
+Keine Wiederholung. Zeit je Verfahren inklusive Beobachtung und Kontrolle,
+Prozessspitze separat. Keine Wirksamkeitsaussage aus Funktionsdaten.
+
+Hauptplan nach gesonderter Freigabe. Unabhängige vollständige Feldstarts,
+vier Zellen p=.75/.90 gekreuzt mit e=0/.25. Je Zelle 256 unabhängige
+Verläufe, je 128 je Orientierung. Kontrollen p=.5 und 1 bei e=0 je
+32 Verläufe, beide Orientierungen gleich häufig. Je Verlauf 64 Gelegenheiten
+Erwerbsbeginn, danach 256 primär, ohne Rücksetzung. Keine Zwischenentscheidungen.
+Vor Start Seedliste und Softwarestand fixieren, PCG64 mit separaten
+SeedSequence-Kindern pro Zelle und Verlauf. Pro Gelegenheit vier unabhängige
+Ziehungen für A/C (fair), bevorzugt/alternativ, Ausfall und Position (fair),
+auch bei Ausfall. Unveränderte Folge für alle Verfahren. B/D als bevorzugte
+Orte von A/C, gespiegelt D/B. Hinweis .1, Detail 2/255, T=.5, RK4 256.
+Nur Detailerwerb, keine rückgerichteten Hinweisangebote. Kein Wahrheitszugriff
+vor Wahl. P aktualisiert nur bei Treffer, I auch nach Null nur falls e=0.
+Ausgeglichene Fokusse B,D und abgetrennter Zufluss mit Gleichstand B.
+
+Primär 8 zweiseitige Kontraste Feld minus P und I je Hauptzelle auf
+Gesamttreffern/256. Gewichtet je Orientierung 1/2. Gepaarte Differenz
+je Verlauf, keine Behandlung von Kontakten als unabhängige Stichproben.
+SE²=sum(s²_h/n_h)/4, Welch-Freiheitsgrade (sum v_h)²/sum(v_h²/(n_h-1)),
+v_h=s²_h/n_h. Bonferroni-t-Intervalle mit Einzeldeckung 99.375 Prozent,
+Familienniveau näherungsweise 95 Prozent. Bei SE=0 keine inferenzielle
+Entscheidung. Untergrenze >0 Vorteil, Obergrenze <0 Nachteil, sonst offen.
+Praktische Äquivalenz separat nur bei ganzem Intervall innerhalb ±0.005.
+Beide Einzelkontrollen müssen für gemeinsamen Vorteil übertroffen werden.
+Keine Selektion von Orientierungen, Fenstern oder Verläufen. Bei Fehler
+gesamte Auswertung sperren, keine Ersatzziehungen.
+
+Deskriptiv je Fenster und Orientierung Fokus, Suche, Treffer/alle und
+Treffer/vorhandene (Summenquotient, leer undefiniert), Feld minus ausgeglichen
+und abgetrennt, Kontrollzellen und Spiegelunterschiede. Bei e>0 I=P prüfen.
+Nur Zähler, laufende Mittelwerte und M2 je Stratum, Seeds und Abschlusswerte
+je Verlauf sichern. Keine vollständigen Feldhistorien erforderlich.
+
+Planungsannahme SD der gepaarten 256er-Differenz .02, unbestätigt.
+Normalapproximation n=(2.735+0.842)² SD²/.005² je Hauptzelle für
+80 Prozent marginale Power. Bei SD .01/.02/.04 ca. 52/205/819.
+256 deckt etwa SD .022 ab, keine Garantie gemeinsamer Teststärke.
+Analytischer Bezug .508 Prozentpunkte laut unabhängiger Abschlussprüfung.

@@ -1,0 +1,61 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-09-EINMAL
+Workflow 34c92b27-c408-4e61-bb36-ca834c0a35b3
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte Gegenprobe aus AUSWAHL07 und AUSWAHL08.
+Zusätzlich Verträglichkeit der neuen Kopplung mit den sechs bekannten
+Fällen prüfen, weil frühere Aktivierung auch falsche Kanten stärken kann.
+04 und 06 verbraucht, 07 und 08 analytisch. Keine frühere Buchung
+oder Ausführung für 09 gefunden. Einmalige Buchung workspace/docs/auswahl09
+von 0 auf 2097152 Byte einschließlich temporärer Dateien und 256 KiB
+Abschlussreserve für Zustände, Eingriffe und Vergleichsnachweise.
+Nur referenzieren. Frei 231170232320 Byte, vor Start und Schreibblöcken
+prüfen. Isolierter Forschungscode im bisherigen Rahmen. Keine Umbuchung.
+
+Nur im isolierten Versuchsarm den Term aus 08 Abschnitt 1 bei vollem
+Paar mit festem Gamma 1/2 ergänzen. Aktivierung vor prepare, getrennte
+positive Anteile, aktueller Differenzfokus unverändert. Kein Eingriff
+in gemeinsame Module, keine Zusatzgeschichte, Kennung, Zielinformation,
+feste Verzögerung oder Nachjustierung. Numerischer 4+2-Zugang wie 06.
+Ressourcenvertrag, Phasen, Suchorte und Adressen unverändert.
+
+Kern gemäß 07 Abschnitt 2 und 08 Abschnitt 4. Je vier eigene Pfade
+P0,P2,Q0,Q2 im unveränderten und erweiterten Feld. Ziele 3,1,1,3.
+Je 24 leere Gelegenheiten und acht volle Suchtreffer. Bestand erwartet
+3,1,3,1 mit Gleichständen bei Quelle 2, zusammen 10/36. Erweiterung
+3,1,3,3 mit robusten Abständen, 11/36. Q0 als erwarteten Fehler zählen.
+Vor 2 und 6 auf derselben Kopie nur Aktivierungen 0 und 2 tauschen.
+Erwartet Bestand ohne robuste Änderung, erweitert 3,3,3,1. Separate
+Kopie mit sofortigem Rücktausch vor beiden Schritten muss Original
+reproduzieren. Separat nur vor 8 tauschen, keine robuste Wahländerung.
+Kopien getrennt zählen. Primär den Weg von Voraktivierung über
+gerichteten Zuwachs zur späteren Ortswahl und den realen Ertrag prüfen.
+Je Kontakt d, Rest der Näherung aus 08, Delta, Angebotsanteile,
+Zulassung, Kanten, freie und gebundene Mittel, Phasen, Scores, Abstand,
+Ort, Adresse und tatsächliche Details sichern. Exakte Gleichstände und
+Beträge bis 1e-12 getrennt kennzeichnen. Reale Treffer mitzählen.
+Vorquellenbit, Tabelle (12/36), Nachhall und Abkürzungen nur analytisch.
+
+Nur mit Gamma 1/2 zusätzlich vier vollständige Geschichten aus der
+Matrix 04 einschließlich gemeinsamem U bei 9 und zwei aus 06 gemäß
+dortiger Matrix. Keine früheren Verfahren oder Eingriffe wiederholen.
+Gegen gesicherte Originaldaten vergleichen. Erwartet 24/44 und 8/18.
+Alle sechs Endorte, Abstände und etwaige Verluste einzeln berichten.
+Keine Verrechnung mit dem Kerngewinn. Keine Übernahme oder Aussage
+über gelernte Verzögerungen, freie Strukturbildung oder Überlegenheit.
+
+Neue Grenzen für 09 ab null. Kern 192 Kontakte plus 44 und 18 für
+Verträglichkeit, maximal 254 Kontakte und 762 Integrationen. 06 hatte
+30 s, 256 MiB und 2 MiB bei 318 Integrationen in 1,186 s. Für 09
+30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze, ein serieller
+Worker und Rechenthread. Kontrolle nach jeder Integration, je Zweig
+und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vorab ohne Integration Matrizen, Sicht, Phasen, Kopierweg, Außenregel,
+JSON-Rücklesen und Platz prüfen. Quellhashes und exklusive Verbrauchsmarke
+vor erster Integration sichern. Kein Start bei unklarer Zuordnung,
+Vorverbrauch oder Vorprüffehler. Messende vor Auswertung sichern.
+Bei Leck, Pflichtlücke, Zusatzmessung, unzulässiger Zustandsänderung,
+Kopier-, Vertrags-, Integritäts- oder Grenzfehler, negativer Ressource,
+nicht endlichen Werten oder Bilanzrest über 1e-12 abbrechen und
+Teilstände bewahren. Fachliche Abweichungen vollständig berichten.
+Keine Nachziehung, Wiederholung oder automatische Anschlussserie.

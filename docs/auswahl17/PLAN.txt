@@ -1,0 +1,15 @@
+DEC-AUSWAHL-17-EINMAL | 5e700bc4-f04f-4a5e-9513-d5f62f145cf7
+Buchung und Stopps gemäß ../AUSWAHL17_ENTSCHEIDUNG.txt.
+Nur nach exaktem Nullintegrationsnachweis. Aus 51 half und 52 before,
+51 after/post als Gegenprüfung. 104 abgeschlossene Halbschritte,
+Nachbild unverändert. Gemeinsames Präfix 52–58 und Messung 59 exakt.
+60 Erstfund Ort 1 S=12, 64 Ort 1 ohne weiteren E-Fund dazwischen,
+Schutz beide 3, Entzug 64 Ort 3. Abstände über 1e-12, Spreizung
+unter 0,005, G>0,01, Gesamtbestand unter 3,86 Kappa. Hauptpfade
+8/13 gegen 6/13. Ausfall 2/4 gegen 3/4. 7+12+4+2 Kontakte,
+75 Integrationen, 4+2. 25 s intern, 30 s ab Start, seriell,
+256 MiB Spitze, 1 MiB inkl. 256 KiB Reserve. Messpunkte je
+Integration und Zweig bis Abschluss, Zwischenräume und Auslauf unsicher.
+Bei Leck, Präfixabweichung, Zusatzmessung, Update-, Kopie-, Vertrags-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen
+Werten oder Bilanzrest über 1e-12 abbrechen. Keine Wiederholung.

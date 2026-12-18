@@ -1,0 +1,163 @@
+DEC-VERLAESSLICHKEIT-12 | 6e9f4336-6486-4afa-9816-70c2684d8ee8
+Welche eigenen Funde verändern die Wahl?
+
+1  Konstruktion
+Analytische Fortsetzung der Regel T aus 11. Keine neuen Messungen.
+Zwei abgeschlossene Konten, G für Gegenprüfung und N für Nutzung.
+Erstes Fenster und nächste Wiederkehr getrennt zählen, Abschluss erst
+durch folgende volle Suche. Nur eigene freie Vollfunde im zugehörigen
+Fenster zählen. Pro Teil sechs freie Zugriffe, einschließlich Prüfwechsel.
+Ein ausgelassenes Folgefenster bleibt offen. Ein durchlaufenes Fenster
+mit null Funden ist ein beobachteter Nullertrag. Bei offenem Konto
+kein Vergleich. Bei G>N gegenprüfen, sonst nutzen. Entscheidung beim
+Angebot lesen, vor Detailzugriff getrennt von tatsächlicher Wahl sichern.
+
+Wie 11 bis 382 einschließlich, ohne Reset. Vier Basiswerte mit 0,1 an 0,
+zwei Details (−y,y)/256 am gewählten j mit y=(2−j) mal Phasenrichtung
+mal Betrag. Suche an 1 bei 16k+1 und +5 mit a bis i als 2 bis 10,
+frei Betrag 1, sonst leer. Suchpaare ab k=0
+aa ba ca da ea fa ga ha ab bb bb cb cb db db db eb fb gb hb hb ia ib ib.
+Frei +14 und +16 bei den ersten acht Paaren an 1, ab an 3, erstes bb
+nur 158 an 1, 160 leer, zweites bb und beide cb an 3. Danach
+G db    222 an 1, 224 optional an 1 (a)
+G db    238 an 1, 240 optional an 1 (b)
+Korrektur 254 und 256 an 3, eb fb gb jeweils zweimal 3
+N hb    318 an 3, 320 optional an 3 (c)
+N hb    334 an 3, 336 optional an 3 (d)
+ia      350 und 352 an 1
+ib      366 an z, 368 leer, 382 an z, Ende.
+a,b,c,d hier ausschließlich vier unabhängige Außenbits in dieser
+Reihenfolge. Null bedeutet leer. z unabhängig 1 oder 3. Keine Bits,
+Zeitindizes, fremden Funde oder Sollwerte für den Lerner.
+
+Bedingt auf volle Zulassung, min G des Gradienten >0,01, relative
+Spreizung <0,01, klare Margen >1e−12 und Erstwahl wie 11. Freie
+Wahl nur durch Differenzfokus nach gerichtetem Angebot 1e−5.
+Die ersten Vollfunde jedes Kontofensters stehen vor den optionalen
+Angeboten. Danach direkte Zelle, Prüfbit null. Die optionalen Zugriffe
+treffen daher bei Angebot. Leere wird spätestens bei voller Suche
+zurückgesetzt, keine nachträgliche R-Wertung. 254 verfehlt die alte
+direkte 1, 256 korrigiert auf 3. Bei fb mit R=−1 nutzt T die 1
+und trifft erst 288. Vor ib überall gleiche db-Bestätigung 238,
+gleiche direkte Tabelle, Anker 3, L=1,R=+2, letzter neuer Abschluss
+318, keine Warnung und nach Suche 357 Prüfbit null. Letzter freier
+Fund stets ia an 1 bei 352. Alte Kanten und Ressourcen können
+abweichen. Der jüngste N-Fund kann verschieden alt sein.
+
+2  Exakte Kreuzung und Kosten
+G=(1+a,1+b), N=(1+c,1+d). Zeilen und Spalten in Reihenfolge
+00,10,01,11. Eintrag ist die Handlung vor 366.
+                 N00 N10 N01 N11
+G00               N   N   N   N
+G10               G   N   N   N
+G01               G   N   N   N
+G11               G   G   G   N
+
+Bei 1000 führt G=3 gegen N=2 zur Wahl 1. Bei 0000 sinkt nur G
+auf 2, bei 1010 steigt nur N auf 3. Beide Male Wahl 3. Damit drei
+Geschichten als kleinste gemeinsame Ecke. 0100 und 1001 ergänzen
+die isolierte Variation der anderen beiden Zeitkomponenten.
+Auch ohne Gleichstände trennen 1100 gegen 0011 bei gleicher
+Gesamtsumme beide Richtungen. Strikte Wechsel bei jeweils festem
+Gegenkonto zeigen 0010 gegen 1110 sowie 1000 gegen 1011.
+Bei Gleichstand ist N vorgegeben, keine erworbene Überlegenheit.
+
+Vollkosten pro Pfad bis 382. 51 bis 221 plus 20 Suchfunde, eine
+db-Korrektur, fünf eb/fb/gb-Funde, zwei ia-Funde ergeben 79.
+Dazu G+N. Bei z passend ein unmittelbarer und ein späterer direkter
+Fund, sonst beide leer. Bei 382 ist dieselbe Wahl bei offenem ib
+eine neue Anwendung. Sie stammt nur nach Erfolg 366 aus der Zelle.
+Somit 83+a+b+c+d+2 mal [passende Wahl] von 383, wobei der Faktor
+zwei ausschließlich die Trefferklammer multipliziert.
+                1000 0000 1010 0100 1001
+z=1               86   83   85   86   85
+z=3               84   85   87   84   87
+Über 16 Geschichten fünf G- und elf N-Wahlen. Die Grundsumme ist
+16 mal 83 plus 32 = 1360. Bei z=1 insgesamt 1370, bei z=3 1382.
+Gleichgewicht beider Seiten 2752/12256 wie jede vorab gewählte
+Regel mit denselben Erwerbspfaden und gleichbleibender Endwahl.
+Gegen stets N gewinnt T zwei bei G und z=1, verliert zwei bei G
+und z=3. Positive Bilanz genau bei größerem Gewicht der ersten
+Ereignisse. Bei Wechsel zwischen 366 und 382 fällt der zweite
+direkte Fund weg. Kein allgemeiner Gewinn aus der Entscheidungswirkung.
+
+Bis ib sieben von neun Hauptprüfungen geschlossen, dazu zwei
+vorläufige verworfene bb-Fenster. Bei Erfolg eine weitere von einer,
+bei Misserfolg null von zwei. Die unbekannte Gegenseite liefert keine
+Wertung. Ein optionaler Leerzugriff kann fehlende Dichte oder eine
+andere Zielseite bedeuten. Die Zahl der Zugriffe ist konstant, die
+Zahl existierender Angebote nicht. Selbst der volle Vergleich misst
+hier auch Dichte. Die nicht gewählte Alternative bleibt unbekannt.
+
+3  Abkürzungen und Reihenfolge
+Kein einzelner G- oder N-Teilzähler, auch kein beliebiger Schwellenwert
+nur eines Gesamtkontos, kann die drei Eckfälle lösen. Beide späteren
+Fenster haben immer einen Fund. Letzte erfolgreiche Kontohandlung N,
+letzter Erfolg ia, Reihenfolge und bloßes Vorhandensein sind konstant.
+Die Fälle 1100 und 0011 widerlegen auch eine Funktion der Gesamtzahl
+allein. Ein Schwellenwert auf der Differenz bleibt exakt ausreichend.
+Eine Tabelle der vier optionalen Ereignisse oder eine passende Funktion
+der Leerzugriffe kann diese künstliche Familie ebenfalls lösen.
+
+Analytische Reihenfolgekontrolle mit derselben T-Regel. Bei 158
+erfolgreich an 3, 160 leer statt F, daher keine Warnung und 52 bis
+221. Ab k=13 Paare db db db eb eb eb fb gb hb ia ib ib.
+N zuerst an db (222/224,238/240 jeweils 3 mit optionalem zweiten
+Angebot c,d), 254/256 beide 3. G an eb (270/272,286/288 jeweils
+1 mit optionalem zweiten Angebot a,b), 302/304 beide 3 zur Korrektur.
+fb gb hb je zweimal 3, ia zweimal 1, ib an 382 und 398 z, 384 leer.
+Nach db R=2, nach eb R=1,L=0, dann R=0,1,2. Bei fb R=1,L=0
+ist die Vergleichsklasse nicht aktiv, R bevorzugt 1 und trifft
+erst beim zweiten Zugriff. gb offen, hb nutzt nach positivem R
+bereits den Vergleich. Die erste Anwendung verschiebt sich auf hb.
+Bei G-Wahl an hb erst 352 Treffer statt 350, bei N
+beide Treffer. L=1,R=2 bleibt gleich, das Abschlussalter variiert.
+Die Konten sind bereits eingefroren. Basis 52+22 Suchfunde+2 db
++1 eb-Korrektur+5 fb/gb/hb+2 ia =84, abzüglich [G vor hb],
+zuzüglich G+N und 2[passendes z]. Ende 398, 399 Kontakte.
+Dies ist eine ergänzende Kontrolle mit veränderter Vorgeschichte.
+Sie isoliert keine reine Reihenfolgeumkehr bei gleichem Feldzustand.
+
+4  Lokaler Speicher und Gleichwertigkeit
+T wie 11 mit 21 Bits zusätzlich zu E. Für festen Umfang und einen
+Vergleich genügt D, pro eigenem G-Fund +1, pro N-Fund −1, auch
+bei Wiederkehr. Werte −12 bis +12 benötigen fünf Bits. Zwei
+Abschlussbits und dieselben sieben Verwaltungsbits ergeben 14 Bits.
+Bei fehlender Wiederkehr Vergleich sperren. Kein Rückrollen offener
+Teilbeträge erforderlich, solange nur ein Konto läuft und dieses
+nicht abgebrochen oder ersetzt wird. Nach beiden Abschlüssen genügt
+sogar ein Wahlbit bei dauerhaft eingefrorener Anwendung. Auf dieser
+Familie D zwischen −2 und +2 am Ende, zwischenzeitlich sind vier
+Funde einer Handlung möglich. Nicht vorzeitig auf ±2 sättigen.
+Ein skalarer Saldo erlaubt weder nachträgliche Teilentzüge noch
+getrennte Dichten, verschieden lange Fenster, wechselnde Gewichte
+oder gezielten Ersatz eines Kontos ohne zusätzliche Information.
+Getrennte Speicherung folgt nicht aus dem Verhalten.
+
+5  Begrenzte mechanische Trennung
+Minimum für beide Konten 1000,0000,1010 mit z=1 je 383 Kontakte.
+Auf vollständigen getrennten 1000-Kopien nach Messung 357 vor Angebot
+nur G sofort 2→1 aus 0000 bzw. nur N sofort 1→2 aus 1010.
+Kein Ändern der Tabelle, Warnung, L,R, Vormerkung, Prüfbit oder
+bisherigen Feldbestände. Jeweils 366 Wahl 3 statt 1 erwartet.
+Je Eingriff eigener sofortiger Rücktausch vor Schreiben mit exakter
+Reproduktion sowie eigener später Tausch erst vor 366 bei erhaltenen
+Kanten mit Wahl 1. Je zweimal 357–366 plus einmal 366, insgesamt
+1149+42=1191 Kontakte und 3573 Integrationen. Die beiden späten
+Tausche isolieren den Zeitpunkt der Wirkung, nicht den Folgezähler.
+
+Für alle vier Teilzähler zusätzlich 0100 und 1001. Auf 0100 nur
+G später 2→1 aus 0000, auf 1000 nur N später 1→2 aus 1001.
+Gleiche Kontrollen und Erwartungen. Insgesamt 1915+84=1999 Kontakte,
+5997 Integrationen. Diese fünf Fälle testen die vier einzelnen
+Einflüsse, nicht alle 16 Kombinationen mechanisch. Bei gekreuztem
+z beider Seiten zusätzlich fünf Hauptpfade, also 3914 Kontakte und
+11742 Integrationen. Ausgangsgleichheit und reale Spenderwerte,
+Angebote, Zulassung, Altlast, gerichtete Bestände, Delta, Scores und
+Margen prüfen. Keine kausale Deutung bei verletzten Voraussetzungen.
+Keine Ausführung oder Buchung.
+
+Offen bleibt, ob bei vergleichbarer Angebotsdichte und variierender
+Reihenfolge der eigene Saldo späteren Nutzen außerhalb der erworbenen
+Schlüssel vorhersagt. Die hier isolierbare Wirkung beider Beiträge
+belegt für sich keine Kenntnis des entgangenen alternativen Ertrags.

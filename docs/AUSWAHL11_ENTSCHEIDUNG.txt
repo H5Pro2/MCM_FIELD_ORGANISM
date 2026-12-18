@@ -1,0 +1,69 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-11-EINMAL
+Workflow 74d08030-be5d-45af-a010-79e7bebe405f
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte Vergleichsmessung gemäß AUSWAHL10.txt §§ 2–5.
+Ziel ist ein Referenzwert für die Auswahl zwischen zwei vorgegebenen
+Spuren unter selektiver Sicht. Der neue Entscheider ersetzt bei zwei
+Spuren die freie Ortswahl. Der Versuch kann daher keinen feldinternen
+Erwerb einer Verzögerungsregel nachweisen. Der Ertrag von 09 und
+Ermüdung auf eigenen Pfaden ist offen und nicht durch 24/32 begrenzt.
+
+09 verbraucht (762 Integrationen, 30 s, 256 MiB, 2 MiB), 10 analytisch.
+Keine frühere Buchung oder Ausführung für 11 gefunden. Einmalige
+Buchung workspace/docs/auswahl11 von 0 auf 2097152 Byte einschließlich
+temporärer Dateien und 256 KiB Abschlussreserve für Pfade, Eingriffe
+und Auswertung. Nur referenzieren. Frei 231173746688 Byte, vor Start
+und Schreibblöcken prüfen. Isolierter Forschungscode im bisherigen
+Rahmen. Keine Änderung gemeinsamer Module oder Architekturübernahme.
+
+Zwei fortlaufende Geschichten A und B, je 39 Kontakte pro Arm.
+Quellen, Suchphasen, Lücke, Zielwechsel und Außenangebote gemäß 10.
+Kein Rücksetzen. Drei eigene Pfade je Welt mit Kopplung 09 Gamma 1/2.
+Freie Wahl durch 09, durch größte freie lokale Kapazität nach Hinweis
+vor Detail (einschließlich aller lokalen und anteiligen Kantenlasten,
+Gleichstand Ort 1) oder durch Zusatzregel 10. Numerischer 4+2-Zugang.
+Aktiv nur eigene Messungen und Handlungen, keine Welt, Taktposition,
+Sollseite, Wechselkennung, Phasenblocknummer oder Sicht des Gegenorts.
+Spuren nur bei voller Suche fortschreiben. Vor zwei Spuren Fokus 09.
+S und D nur bei vollem freien Fund mit zwei Spuren aktualisieren.
+Leere darf lediglich das zugehörige Prüfbit bei bekannter Stimme
+umschalten. Gegenwahl relativ zur dann aktuellen Prognose. Offene
+Stimme wählt 3. Neun logische Zusatzbits am Konkurrenzpunkt, keine
+zusätzliche Kontaktuhr. Kosten und physische Modellgrenze ausweisen.
+
+Primär im Zusatzarm A 30/39 und B 31/39 einschließlich 17 Suchtreffern
+je Welt, zusammen 27/32 freie Treffer und 61/78 insgesamt. Je Vierer
+A 3,4,3,3 und B 4,4,3,3. Erste Fehlwahl, Gegenprüfung, bestätigter
+D-Wechsel und Rückkehr einzeln belegen. Keine Umdeutung eines Ausfalls
+als Gegenbeleg. Bei der verlängerten Konfliktwahl A1 und B3 erwarten.
+Je Welt nur dort zwei Einzelkopien vor Wahl mit D-Inversion bzw.
+sofortigem Rücktausch. Erwartet zwei Fehler bzw. zwei Originaltreffer.
+Andere Zustände unverändert prüfen. Auf identischem Feldzustand beide
+D-Varianten auch skalar auslesen. Kopien nicht zum Hauptertrag zählen.
+
+Für alle Arme tatsächliche Wahl, Phase, Lasten, freie Mittel,
+Detailwerte, Treffer, Ausfälle, Abstände und soweit vorhanden Spuren,
+Stimmen und Prüfbits vor und nach jedem Kontakt sichern. Vorhersage,
+Prüfwahl und Ersatzwahl unterscheiden. Gleichstände und Abstände bis
+1e-12 kennzeichnen. Feste Pläne, Einbitabkürzung mit bekannter Polarität
+und äquivalente Tabelle analytisch abgrenzen. Prüfen, ob ein bloßes
+Wechseln nach Fehlschlag dieselben Handlungen erklären kann. Keine
+passiven Felderträge. Lücke prüft Ereignisspeicherung. Zeitplan,
+Eindeutigkeit des Zielorts und Wiederholung der Zeichenfolge begrenzen
+die Aussage. Keine Nachjustierung oder allgemeine Vorteilsbehauptung.
+
+Für 11 ab null höchstens 234 Haupt- und vier Kopienkontakte, insgesamt
+238 Kontakte und 714 Integrationen. 09 benötigte für ähnlichen Umfang
+1,827 s. 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vorab ohne Integration Außenfolge, Phasen, Sicht, Sollübergänge,
+Kopien und JSON-Rücklesen unabhängig prüfen. Kein Start bei unklarer
+Zuordnung, Vorverbrauch oder Vorprüffehler. Quellhashes und exklusive
+Verbrauchsmarke vor erster Integration, Messende vor Auswertung sichern.
+Bei Leck, Pflichtlücke, Zusatzmessung, unzulässigem Update, Kopier-,
+Vertrags-, Integritäts- oder Grenzfehler, negativer Ressource, nicht
+endlichen Werten oder Bilanzrest über 1e-12 abbrechen und Teilstände
+bewahren. Fachliche Fehlwahlen zählen. Keine Wiederholung, Nachziehung
+oder automatische Anschlussserie.

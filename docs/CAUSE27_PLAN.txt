@@ -1,0 +1,32 @@
+DEC-MECHANISCHERNACHWEIS-27 | 9c988efe-12e7-4ca2-bfb7-3e21bd123b80
+Vorab. q unmittelbar vor Detail, b=exp(-.15), strikter lokaler Altfluss,
+E>0 und gültige Doppelnull am alten j. Ohne Erwerb Alt nach Detail b qj,
+mit Z b² qj, Konkurrenz b qk. Bei b<qk/qj<1 zusätzliche Umkehr,
+darunter zunächst kleinere positive Reserve, Gleichheit Adressregel.
+m tatsächliche Abwertungen desselben Favoriten geben relativ b^m,
+nur solange die Tore öffnen. Spätere Gefälle können die Rangfolge ändern.
+X=(1-b)bqj in R derselben Kante, Endlast und freier Anteil gleich.
+Exakte Folge tests/research_cause27.py. 16+a Paare AC ab leerem Feld,
+A nach a=1/3, C zum anderen Ort, Betrag .19 und 4/255. Danach A und
+erzwungene Suchphase C zum Konkurrenten, Betrag .05/.17/.19/.20,
+4/255. Bei vier Kontakten Abstand und drei jüngsten Treffern etwa
+1.12 Alt in regulären Gewinneinheiten. Konkurrenz etwa .26/.89/1/1.05
+vor Division durch Alt, also schwach, Serienbereich und knapper Vorsprung.
+Einzelausfall nach zusätzlichem schwachen C (.025,1/255) auf alter Suche,
+Doppelausfall ab Fokus und dann alte Suche. Sofortige C-Wiederholungen.
+Vergleich identischer Snapshots, Z normal, first nur erste X unterdrückt,
+all beide unterdrückt. Primär Eingriff am ersten Ausfall, später reguläre
+eigene Rückwirkung. Unterdrückung ausschließlich nach Integration und
+regulärer Buchung. Auch fehlend und verborgen am Einzelausfall aus gleichem
+Zustand. Anschließend je 12 CA-Paare stabil, Wechsel, einmal Gegenort
+oder stabil nach vier Basisnullkontakten ohne Detail und Phasenschritt.
+Erholung erste danach durchgehend richtige Fokuswahl mit mindestens
+zwei verbleibenden F, bei Ausnahme ab C2. Gewinne und Verluste gegen
+Sperre paarweise, keine Häufigkeitsschätzung. Vier Grundwerte und zwei
+gebundene Detailwerte außer fehlend und Ruhe. q in AB AD CB CD, R in
+Kantenfolge. candidate nur bei cut=false gebucht. Messpunkte je Integration,
+ein Thread, 298 s intern, 300 s maximal, 256 MiB Peak, keine Garantie
+zwischen Prüfungen. Exklusiver Marker, DLL- und Threadprüfung via c.setup.
+(72+8*(2+1+2+2+6+5*4*24))*3 + 8*5*4 = 12208 Integrationen.
+Abbruch bei Vertragsfehler, nichtendlich, unzulässiger Umbuchung,
+negativer Ressource, Bilanzrest >1e-12 oder Grenzverletzung. Kein Neustart.

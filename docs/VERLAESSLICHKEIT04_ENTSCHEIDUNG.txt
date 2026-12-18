@@ -1,0 +1,59 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-04-EINMAL
+Workflow 0b9deef5-d84d-4c28-97a2-78716b76c4b7
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+01–03 analytisch. Für 04 keine Buchung, Umsetzung oder Ausführung
+gefunden. Einmalige Buchung für workspace/docs/verlaesslichkeit04
+von 0 auf 16777216 Byte einschließlich temporärer Dateien und 2 MiB
+Abschlussreserve. Nur referenzieren. Frei 228385959936 Byte, vor
+Start und Schreibblöcken prüfen. AUSWAHL29 verbrauchte 14512823 Byte
+und 18,785 s bei 4492 Kontakten. Proportional hier rund 6,9 MB und
+8,9 s, Reserve für zusätzliche Prüfprotokolle. Alte Läufe verbraucht.
+
+Nur isoliert tests/research_verlaesslichkeit04.py und obige Belege.
+Einmal alle sechs Pfade S,A,K,s,a,k nach VERLAESSLICHKEIT03.txt
+Abschnitte 1–4 mit R gemäß 02, je 0–352 ab frischem Anfang, ohne
+Reset innerhalb des Pfads. Spiegel in umgekehrter Wertreihenfolge.
+S vor Eingriffen sichern, A-Wert aus realem Abschluss vor Wahl 350.
+Nur in S zwei Kopien ab 349 für frühen Tausch +3 gegen −1 nach
+Messung vor Angebot und sofortigen Rücktausch vor Schreiben im
+zweiten Zweig, eine ab 350 für späten Tausch bei erhaltenen Kanten.
+Nur R ändern. Vollständige Ausgangsgleichheit vor Eingriff prüfen,
+L, Vormerkung, ursprüngliche Prognose und andere Zustände bewahren.
+Bei fehlender Voraussetzung keine Ersatzeingriffe. Erwartet in S
+Original 3, früh 1, Rücktausch exakt Original, spät 3. Kausalaussage
+nur mit gesichertem Weg Angebot, Zulassung, Kante, Differenz, Wahl
+und eindeutigen Abständen über 1e−12. Keine weiteren Feldarme.
+
+4+2, Phase, Differenzfokus, Bilanz, Zweierfenster, direkter Vorrang
+und Prüfwechsel gemäß 03. Keine Zeit-, Ziel-, Welt-, Gegenort- oder
+Prüffolgeninformation im Lerner. Vor Messung Grundprognose, Urteil,
+Ersatzhandlung und Wahl separat sichern. Nur erster eigener freier
+Vollfund zur offenen Vormerkung vor direktem Schreiben bewertet diese.
+Keine Wertung aus Leere, Wiederholung oder eigener Vorhersage.
+Prüfalter, L, R, Rohwerte, Belegzugang, Zellen, Phase, Prüfbit,
+Altlast, Angebote, Zulassung, Ressourcen, Gradienten, Kanten, Delta,
+Scores und Margen nachvollziehbar sichern. Bedingungen aus 03 prüfen.
+
+Primär sechs Erstwahlen bei 350 (3,1,1,1,3,3) und isolierter Eingriff.
+Alle 42 Prüfgelegenheiten, bestimmte Urteile (erwartet 16 richtig
+von 26), 16 Ersatzhandlungen und offene Fälle getrennt ausweisen.
+Gesamtprognose 486/2118 inklusive aller Kosten, je Pfad aufschlüsseln.
+Abweichungen und Gleichstände erhalten. Übergangszählung passiv vor
+jeder Prognose auf Gleichheit prüfen. Alter plus L und kombinierte
+Positionen als Abkürzungen bewerten. Andere Verfahren aus 03 bleiben
+analytisch. Keine gemessene Überlegenheit oder Kalibrierung ableiten.
+
+Neue Obergrenze ab null 6 × 353 + 5 = 2123 Kontakte, 6369 Integrationen.
+Wie AUSWAHL29 maximal 30 s ab Prozessstart, intern 25 s, 256 MiB
+Prozessspitze, ein serieller Worker und ein Rechenthread. Kontrolle
+nach jeder Integration, je Pfad und bis Abschluss. Messzwischenräume
+und Prozessauslauf bleiben ungesichert. Vorab ohne Integration Zuordnung,
+Vorverbrauch, Matrix, Phasen, Sensor, Aktualisierung, Kopien und JSON
+prüfen. Bei Unklarheit oder Vorprüffehler kein Start. Quellhashes und
+exklusive Verbrauchsmarke vor erster Integration. Messende vor Auswertung
+sichern. Bei Leck, Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen Werten
+oder Bilanzrest über 1e−12 abbrechen und Teilstände bewahren. Keine
+Nachjustierung, Wiederholung, Nachziehung, Änderung gemeinsamer Module,
+Altbelege oder Architekturübernahme.

@@ -1,0 +1,145 @@
+DEC-MECHANISCHERNACHWEIS-23 | 692b5ba0-e81a-4f97-ad65-2cd304b42b97
+Lesende Sekundärauswertung und analytische Gegenhypothesen. Keine
+Feldintegration, Zufallsziehung, Regelimplementierung oder Neufreigabe.
+
+1. Beobachtbarkeit
+shift22/rows.jsonl SHA256 laut complete.json und erneuter Prüfung
+aeef7b3c5f519fb1f5d0ae636c7381a7c5d998563c6ffe822848927c4d92ad44.
+Vor der Wahl liegen eigene Vorbestände, aktuelle Antwort relativ zur
+passiven Entwicklung, beide lokalen Scores und die Phase vor. Danach
+liegen zwei Werte am gewählten Ort vor. Der andere Ort ist ungemessen.
+research_detail_loop.receive übergibt den Summenkontrast nur an der
+gewählten Adresse. Eine gültige Null koppelt und dämpft dort, fehlende
+Messung bewirkt keinen Detailterm. Bei genau einem positiven oder
+negativen Detail ohne Ausfall wie in 22 ist Ziel=Wahl äquivalent zu
+einem Treffer, sonst sind beide abgerufenen Werte null. Nur diese
+beiden beobachtbaren Kategorien wurden aus der gespeicherten Wahl und
+dem Istziel abgeleitet. Ungewählte Werte wurden keinem Arm zugeschrieben.
+Weder Vorzeichen noch Betrag, Slot, zugelassener Erwerbsbeitrag oder
+vollständige Ressourcen sind in diesen Zeilen direkt protokolliert.
+Keine Rekonstruktion einer geänderten Feldgeschichte.
+
+Eine Null erlaubt unter dem Vertrag von 22 einen logischen Gegenortschluss
+nur für die entsprechende Kontrolle. Der Feldpfad erzeugt daraus keinen
+Gegenerwerb. Bei möglichem Ausfall sind verborgener Gegenkontrast und
+vollständiges Fehlen am Messort ununterscheidbar. Bei mehreren positiven
+und negativen Komponenten könnte sogar deren Summe verschwinden.
+Eine Doppelnull muss gegebenenfalls vor der Summierung geprüft werden.
+Eine gemessene Gegenbestätigung belegt einen aktuellen Kontrast am anderen
+Ort. Ausnahme und Wechsel sind beim ersten Kontakt ununterscheidbar.
+Mehrere Widersprüche erhöhen mögliche Evidenz, beweisen keinen Wechsel.
+
+2. Zuordnung der Verluste
+Wie 22 nur C im Hauptfenster ab Index 64, Alter 1 bis 4 einschließlich,
+Neubeginn bei jedem tatsächlichen Wechsel, einschließlich vor Index 64
+begonnener Abschnitte. Initiale Referenz je Arm vor erster Messung des
+Abschnitts eingefroren, auch in Suchphasen. F = größerer Score B/D,
+L = letzter eigener Treffer, I = letzter aus eigener vollständiger Messung
+erschlossener Ort. L und I seit Kaltstart fortgeschrieben. Fokuswahl gegen
+Protokoll geprüft. Keine fehlende Referenz unter den gezählten Verlusten.
+Wechselmarker und Einfrieren dienen nur der rückblickenden Auswertung.
+Vor jeder Wahl prüfen, welche Ereignisse seit Abschnittsbeginn schon
+vorlagen. Z = gültige Doppelnull am Referenzort. G = echter Treffer am
+anderen Ort. Erst NACH Zählung des aktuellen Verlustes Kennzeichen ergänzen.
+Bei neuer Änderung beide Kennzeichen zurücksetzen. Beide umfasst jede
+Reihenfolge. Befunde einschließlich tatsächlicher Ausnahmen und Suchfehler.
+
+Rate  Arm   kein   nur Z   nur G  beide  gesamt
+1     F      134     120      46    101    401
+5     F      639     464     170    367   1640
+12,5  F     1678     923     364    603   3568
+1     L      134     110      49     41    334
+5     L      629     467     199    159   1454
+12,5  L     1657     950     393    301   3301
+1     I      134      44      47     47    272
+5     I      638     258     179    180   1255
+12,5  I     1623     591     386    371   2971
+F gesamt   2451    1507     580   1071   5609
+Anteile   43,70%  26,87%  10,34% 19,09%. Nach irgendeinem G 1651
+(29,44%), nach irgendeinem Z 2578 (45,96%), Überschneidung 1071.
+F nur Fokus 1281 / 878 / 363 / 512 von 3034. Die 2575 Suchverluste
+sind bei festem Suchplan nicht direkt durch eine andere Rangfolge heilbar.
+Keine Zahl ist eine Schätzung kausal vermeidbarer Fehler. Gepoolte
+Verluste gewichten häufige Wechsel stärker. Vorherige Episoden können
+den aktuellen Bestand bereits geprägt haben.
+
+Robustheit. Bei laufend aktualisiertem Scorefavoriten am jeweiligen
+Beobachtungszeitpunkt 2451 / 1507 / 560 / 1091. Gegen den tatsächlich
+früher bevorzugten äußeren Ort als reine Umweltdiagnose dagegen
+2092 / 1489 / 895 / 1133. In 784 Verlustfällen stimmte der anfängliche
+Feldfavorit nicht mit der alten äußeren Zuordnung überein. Daher ist
+der äußere Wechsel kein hinreichender lokaler Auslöser.
+Im gesamten C-Hauptfenster gegenüber dem jeweils aktuellen Scorefavoriten
+8637 Z und 4070 G. Davon 2803 Z und 1066 G bei Einzelabweichung ohne
+gleichzeitigen Wechsel. Das sind reale Risiken, keine bewiesenen
+Fehlabbauzahlen. Auch ohne aktuellen Wechsel kann noch Anpassung laufen.
+
+3. Bilanz und lokale Alternativen
+research_shared19._delta_resources und research_directed_detail.RATES,
+dynamic_substrate_dts1_step.py Zeilen 303–372. T=0,5, b=exp(-0,3T)
+=0,860708, u=1-b, r=1-exp(-0,2T). g_ij ist tatsächlich zugelassene
+Neubildung nach bisheriger Normierung, mit Faktor 1-exp(-0,4T),
+lokalem Vorsprung E_ij aus |delta|, gemessenem |d_j| und freier Kapazität.
+q unmittelbar vor Detail. Für beide Vorschläge allein am Detailende
+q'_ij=b q_ij+g_ij-X_ij. Pro ungerichteter Kante mit Q=q_ij+q_ji
+R'=(1-r)R+u Q+X_ij+X_ji. 0<=X_ij<=b q_ij. Folglich bleibt
+Q'+R'=Q+R+g_ij+g_ji-r R. Beide Enden tragen je die Hälfte, freie
+Kapazität wie bisher im selben Schritt. Kein sofortiges Recycling,
+kein zweites Engagement, nur spätere Wiedergewinnung. Keine Rückwirkung
+auf die laufende Integration. Spätere Ressourcen und Flüsse können sich
+ändern. Der zusätzliche Umsatz ist eine neue Hypothese, keine zwingende
+Folge der bisherigen Gleichungen.
+
+Z-Variante. Für gültige vollständige Doppelnull an j, E_ij>0 und
+strikt bevorzugten gerichteten Beitrag i nach j im aktuellen Hinweis
+X_ij=u b q_ij, sonst null. Vergleich der beiden ausgehenden Beiträge
+desselben i nach der vorhandenen symmetrischen Gefälleformel. Zusätzliche
+gleich lange natürliche Umsatzwirkung nur auf Überlebende, kein Zähler.
+Bei m solchen Ereignissen zusätzlicher Faktor b^m für diesen Altanteil.
+Wirkt früh, kann ohne positive Konkurrenz eine streng positive alleinige
+Bindung aber nie in endlicher Zeit umkehren. Bei richtiger Präferenz und
+Ausfallwahrscheinlichkeit e beträgt P(Null|Messung dort)=e+(1-e)*0,1.
+Bei e=0,25 also 32,5% statt 10%. Systematischer Abbau bei Sensorausfall,
+auch schwächste positive Beteiligung öffnet das volle Tor. Bei Ruhe ohne
+Detail oder identischer passiver und realer Antwort kein Tor. Bei starkem
+Rauschen nahe null fehlt eine verlässliche Gültigkeitsgrenze.
+
+G-Variante, bevorzugter Prüfgegenstand. Am gemeinsamen Ausgang i bei
+tatsächlich zugelassenem g_ik>0 am Konkurrenten k und streng größerem
+vorherigem gerichteten Hinweisbeitrag zu j als zu k
+X_ij=min(u b q_ij, g_ik), sonst null. Im Ring genau ein anderer Nachbar.
+Keine Ausbreitung auf andere Quellen desselben Zielorts. Das lokale
+Zulassungsergebnis muss am Ausgang für beide Kanten zugänglich sein.
+Transienter Vergleich und gemeinsame Buchung, kein neuer dauerhafter
+Zustand oder freier Zahlenparameter. Bei fehlender Messung, Null, Ruhe,
+erschöpfter Kapazität oder E=0 exakt kein Zusatzumsatz. Schwacher realer
+Erwerb begrenzt den Eingriff. Keine Annahme bekannter Wechselhäufigkeit.
+
+Bei gleichen nachfolgenden Gefällen und nur neuem g_ik sinkt die Differenz
+alt minus neu von b(q_ij-q_ik)-g_ik um X. Ein strikter Rangwechsel wird
+zusätzlich möglich, wenn 0 < b(q_ij-q_ik)-g_ik < X. Beispiel in Einheiten
+einer kleinen Belegung b q_alt=1, b q_neu=0, g=.9, X=.139292.
+Alt bleibt ohne Eingriff vorn, mit Eingriff gewinnt neu. Dasselbe Beispiel
+ist bei Einzelabweichung ein Schaden. Bei g=.2 bleibt alt mit .860708
+gegen .2 vorn. Allgemein genügt b(q_alt-q_neu)>2g für Erhalt bei gleicher
+Gefällewirkung. Bei ungleichen Gefällen zählt die gewichtete Differenz,
+kein garantierter späterer Fokuswechsel. Mehrfache echte G können den
+Vorsprung schrittweise abbauen. Die Regel kann weder ein verborgenes
+Detail nachholen noch eine ungünstige Suchphase ändern. Starke einzelne
+Kontraste können schwache ältere Erfahrungen verdrängen. Keine allgemeine
+Trennung von Ausnahme und Wechsel aus identischer Messgeschichte möglich.
+
+4. Entscheidung
+G ist als begrenzter lokaler Ansatz mechanisch tragfähig, sein Nettonutzen
+ist offen. Z bleibt als frühe, ausfallanfällige Gegenhypothese getrennt.
+Die Verknüpfung von Altbestand und früherer Wahrnehmungsleistung in main17
+und die Gegenbeispiele in switch21 rechtfertigen keinen pauschalen Abbau.
+Für eine spätere separat freigegebene Prüfung unverändert gegen Z und G
+einzeln, stationär und mit wechselnder C-Präferenz, beide Gedächtnisse,
+Spiegelung, gleiche Außenfolgen und eigenes Messbudget. Einmalige und
+wiederholte gemessene Ausnahmen gegen identischen Beginn dauerhafter
+Änderung, fehlend/Null/Ausfall/Ruhe, schwach nach stark, Wiedererwerb,
+A-Erhalt und unterbrochene Zusatzbuchung kontrollieren. Alle Abschnitte
+inklusive Zensierung, getrennte Fokus- und Suchverluste, falscher Abbau,
+R, freie Kapazität, spätere Zulassung, Reserve und technische Kosten prüfen.
+Kein Rückschluss auf veränderte Trefferquoten aus den alten Messpfaden.

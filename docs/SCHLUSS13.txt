@@ -1,0 +1,189 @@
+DEC-SCHLUSSFOLGERUNGEN-13 | 8ec56f43-8614-475d-9e44-927b03320b75
+17.12.2026 | Analytische Gegenprobe, keine neue Ausführung
+SCHLUSS11 und schluss12/README, analysis.json belegen für 16 Präfixe
+die vollständige Basis und 1024/1024 richtige Übertragungen bei quad.
+Diese statische Evidenz enthält keine Beobachtung nach einem Wechsel.
+
+1. Abgrenzung der Welten
+Wie 11 über GF(2), F=a+x1+x2x3 oder a+x1+x3x4, G=b+x2+x5.
+Nach vollständigem Erwerb gleiche Vorgeschichte. Eine unbekannte
+Kante H aus F,G ändert sich dauerhaft zu H+x_i x_j. Die anderen
+15 Koeffizienten und die zweite Kante bleiben. Einschließlich Löschen
+eines vorhandenen Terms liegen alle Einzelschritte außerhalb U/V,
+denn U und V unterscheiden sich in zwei Wechselwirkungstermen.
+Der Entscheider kennt nur die erworbene Lösung. Er kennt weder
+Zeitpunkt noch Kante noch Term. Starke Modellannahme für die Diagnose:
+entweder genau eine fehlerhafte vollständige Paarbeobachtung und dann
+wieder fehlerfrei, oder ein einziger dauerhafter Termwechsel ohne
+zusätzlichen Messfehler, oder unverändert mit Ausfall. Fehlende Werte
+sind nie Gleichungen. Keine periodische Rücksetzung.
+
+Notation 1234 = Einsen an Position 1 bis 4, sonst Null. Bei gleicher
+erster Messung u und gewähltem altem Slot kann die zweite Antwort
+sowohl bei umgedrehtem Ziel (Ausnahme oder Dauerwechsel) als auch
+bei fehlendem Detail im stabilen Fall null sein. Gleicher lokaler
+Verlauf einschließlich Summen, Aktivierung und Ressourcen bis dahin.
+Nach real gemessenem Gegenzeichen sind nur Ausnahme und Wechsel
+identisch. Ein fehlender Wert ist dann unterscheidbar. Drei identische
+lokale Geschichten und gleichzeitig ein vollständig beobachteter
+Widerspruch nur in zwei davon wären unmöglich. Auch bei voller Sicht
+des Gegenzeichens ist die Dauerhaftigkeit zunächst nicht erkennbar.
+Bei einer Ausnahme nur im Sensor ist das gemessene Zeichen gestört,
+nicht notwendig die latente Beziehung. Bewertet wird getrennt.
+
+2. Minimale Diagnose und Informationsweg
+Mit vollständigem direktem Paar auf Wort W berechne extern oder lokal
+das Residuum r=gemessenes Produktbit XOR bisheriger H(W). Die alte
+Antwort wird nur verglichen. r ist keine neue äußere Beobachtung.
+Erstes r=1 bei W=1234 lässt die sechs Zweiermengen von W als mögliche
+Änderungen zu. Terme mit 5 sind schon durch diese Messung ausgeschlossen.
+Eine Einzelabweichung bleibt siebte Möglichkeit. Frühere Treffer dürfen
+mangels bekannter Wechselzeit keine neue Hypothese ausschließen.
+
+Drei weitere vollständige direkte Paare derselben Kante bei 234,134,124
+liefern relativ zur unveränderten alten Lösung die Signatur
+Ausnahme 000, 12 001, 13 010, 14 011, 23 100, 24 101, 34 110.
+Denn eine Zweiermenge wirkt genau bei vollständiger Inklusion. Alle
+sieben verschieden. Weniger als drei binäre Antworten können sieben
+Fälle selbst adaptiv nicht trennen. Das Minimum gilt nach diesem
+Erstwort und unter den genannten Alternativen. Nur Ausnahme gegen
+dauerhaft braucht eine weitere volle Wiederholung von 1234, die aber
+den Term nicht identifiziert. Bei einem Erstwort mit genau zwei Einsen
+reichen erster Widerspruch und eine Wiederholung für die gesamte
+Diagnose. Bei fünf Einsen sind zehn Terme plus Ausnahme möglich,
+mindestens vier weitere Antworten. Weglassen jeweils einer der ersten
+vier Positionen aus 12345 reicht (Nullstellen nennen die Endpunkte,
+ein fehlender zweiter Endpunkt ist 5). Bei einer ausgelassenen der drei
+Signaturmessungen passt z.B. ohne 124 sowohl 000 als auch 001.
+Nicht anhand der verstrichenen Zeit ergänzen. Unbegrenzte Ausfälle
+oder beliebige Fehlerfolgen schließen jede endliche Garantie aus.
+
+Für die obige Signatur verbleiben nach dem ersten Zusatzbit bei 0
+vier Möglichkeiten, bei 1 drei. Nach zwei Bits 00 sind Ausnahme/12,
+01 sind 13/14, 10 sind 23/24, 11 nur 34. Also eindeutige Korrektur
+für 34 nach zwei, sonst nach drei weiteren Vollpaaren. Rangwechsel
+und erste richtige spätere YZ-Wahl sind verschiedene Ereignisse.
+Ist beim ersten Widerspruch nur YZ gemessen, lokalisiert dies keine
+Kante. Für jeden Term erklären F- und G-Wechsel dieselben YZ-Daten.
+Erforderlich ist ein reales direktes Paar auf einer sensitiven
+Kombination. Die Diagnose hier startet bewusst an XY oder XZ.
+
+tests/research_schluss12.choose nutzt für direkte Angebote weiterhin
+die Feldprognose, nicht das Polynom. Ein Ausschluss des Gegenbelegs
+tritt genau dann ein, wenn der konkrete Fokus den alten Slot wählt,
+das erste Zeichen vorliegt und die neue Polarität gegenüberliegt.
+Dann erhält er trotz vorhandenem Ziel null. Bei tatsächlich anderer
+Vorwahl kein solcher Schluss. Bei festen ersten Zeichen und wiederholt
+gleicher Vorwahl ist dauerhafte Blockierung möglich. Frei ist nur die
+zweite Adresse am gewählten Ort, kein drittes Detail, kein Wunschwort
+und kein zweiter Zugriff. Eine Gegenwahl kostet bei stabiler verfügbarer
+Relation den sonst sicheren Treffer. Reguläre Suche an j=1,3 liest
+jeweils das negative zweite Zeichen. Zwei Angebote desselben Wortes
+mit X=+ und - an der passenden Suchphase ergeben unter gleichbleibender
+Relation und ohne Ausfall genau eine vollständige Messung, unabhängig
+von der Prognose. Das ist eine äußere Abdeckungsvorgabe, kein vom
+Entscheider garantierbarer Messplan. Die logischen Minima zählen volle
+Paare, nicht diese äußeren Versuche. Keine Reaktivierung der Nullwarnregel.
+
+3. Kleine lokale Reaktion
+Bei Widerspruch alte konsistente Basis erhalten, Kante markieren.
+Für jeden der fünf möglichen Termendpunkte zunächst nur Positionen
+in W zulassen. Nach weiteren r=1 auf Schnitt der aktiven Positionen
+beschränken, Ausnahme streichen. Bei r=0 alle Paare streichen, die
+gemeinsam im Wort liegen. Einfachste Implementationsbeschreibung ist
+eine Zehnbitmaske der Paare plus Ausnahmebit, Kantenbit und Aktivbit.
+Bei leerer Menge Modellkonflikt melden und keine erzwungene Reparatur.
+Nur Ausnahme übrig bedeutet Freigabe der alten Regel. Bei einem einzigen
+Term ausschließlich dessen Koeffizient kippen. Bei gespeicherten
+Basisgleichungen müssen konsistent die rechten Seiten um den Wert des
+Terms auf der jeweiligen Basiszeile transformiert werden, nicht
+widersprüchliche Zeilen weiter anhängen. Historische Belege unverändert
+und abgeleitete Modellkorrektur getrennt von neuen Messungen halten.
+Vorher nur dann festlegen, wenn alle Möglichkeiten für das aktuelle
+Wort dieselbe Parität ergeben. Sonst Enthaltung mit regulärer Ersatzwahl.
+Insbesondere bleiben Wörter mit höchstens einer Eins aus W geschützt.
+Die andere Kante wird nie überschrieben. Ohne ersten Widerspruch keine
+Änderung. Nach Abschluss Überwachung fortsetzen. Dieser Mechanismus ist
+funktional genau die einfache Einzelfehler-Kandidatenauswahl. Kein
+eigenständiger Feldvorteil. Eine noch engere Abkürzung dekodiert nur
+die obige Dreierfolge. Sie setzt bekannte Angebote und Reihenfolge voraus.
+13 Zusatzbits je Ort bei höchstens einem offenen Konflikt, zusätzlich
+zum alten Speicher (bis 544 Bit plus Spur). Ein Sperrfall lässt sich
+als aktive leere Maske darstellen. Keine kalibrierte Sicherheit.
+
+4. Unbekannte Übertragung und Gegenmodelle
+Neue Prüfmenge 125,135,145,235,245,345. Keine dieser sechs Kombinationen
+kam im Erwerb oder der Diagnose vor. Je dauerhaftem Wechsel kippt genau
+ein YZ-Ziel, alle fünf anderen bleiben richtig. Unverändertes Festhalten
+oder U/V bei Beibehaltung der zuletzt konsistenten alten Regel erwarten
+5/6 richtig, bei Ausnahme und Ausfall 6/6. Streng eliminierende U/V
+steht nach einem Gegenbeleg ohne Kandidaten da. Selbst ein erzwungener
+Wechsel U↔V invertiert stets zwei der sechs Prüfungen, nie genau eine.
+Letztes kontextfreies Paar je Kante liefert eine konstante Richtung,
+also je nach alter Regel und Wechsel auch zufällig gute Ergebnisse,
+keine sichere selektive Zuordnung. Exakter Vergleich durch Auszählen
+gegen R_alt auf den sechs Wörtern mit der einen Inversion. Letzte
+wortbezogene Beobachtung allein bleibt überall leer. Eine sofortige
+globale Inversion der betroffenen Kante nach erstem Widerspruch
+verfehlt bei dauerhaftem Wechsel fünf von sechs, bei Ausnahme alle
+sechs und schaltet unnötig um. Vollreset beider Inhaltsbasen ab erstem
+r=1 verliert die zweite Kante vollständig. Ohne erneutes Angebot dieser
+Kante keine eindeutige Übertragung. Bei ausgeglichenem u und festem
+Ersatzslot 3/6 im Mittel. Wiedererwerb einer vollständigen unbekannten
+Basis benötigt je Pfad 16 unabhängige Zeilen, nicht bloß 16 Kontakte.
+
+Selektiv ideal 6/6 ohne unnötige Umschaltung. Unmittelbar nach erstem
+Widerspruch sind alle sechs offen, 15 als zusätzliches Schutzwort
+ist alt gesichert (bereits bekannt). Bei neuem Schutzwort mit drei
+Einsen wären mindestens zwei aus W enthalten, daher hier unmöglich.
+Bei U/V-Altregel und möglicher beliebiger neuer quadratischer Regel
+reicht die Signatur nicht. Beispielsweise ist auf allen vier
+Diagnosewörtern x5=0. Eine weitere Änderung um x5 ist vollkommen
+unsichtbar und kehrt alle sechs Prüfungen um. Auch eine vorübergehende
+Störung über das ganze Fenster kann die Daueränderung imitieren.
+Der erste Gegenbeleg kann selbst nach vorangegangener Lücke verspätet
+auftreten. Ohne Stationaritätsannahme keine Zusage über spätere Dauer.
+
+5. Begrenzter Vorschlag, nur bei gesonderter Entscheidung
+Neuer Versuch mit frischem Erwerb wie 11, keine Wiederholung der
+damaligen Testmatrix. Fünf Pulse, P/Q wie 11, neutrale Restkontakte.
+16 Erwerbspräfixe j×U/V×a×b zu 64 Blöcken à 12. Je Präfix eigene
+Kopien für F oder G und acht Fortsetzungen (sechs Dauerwechsel,
+Einzelabweichung, fehlendes zweites Detail). Vor erstem Diagnoseblock
+noch kein Hinweis auf den Wechsel. Erster Block W=1234 auf 8+j,
+X so wählen, dass das alte zweite Zeichen + ist. Bei Ausnahme und
+Wechsel liegt - am Suchslot, bei Ausfall null. Diese Wahl ist eine
+bewusste Bedingung für den Erstbeleg. Bei fehlender Messung niemals
+Widerspruch vortäuschen. Danach 234,134,124 je zweimal X=±, P/Q,
+gleiche Suchphase. Keine Vorgabe des Zeitpunkts an die Auslese.
+Somit sieben Diagnoseblöcke. Vor jeder Ergänzung alle sechs Ziel- und
+Schutzprognosen rein lesend festhalten. Zusätzlich auf jeder ersten
+Suchgeschichte die blockierende alte Fokusadresse rein extern gegen
+die Gegenadresse rechnen. Keine Behauptung über echte Fokusblockierung
+aus einer vorab garantierten Suchaufnahme.
+
+Je Fortsetzung zwölf getrennte Prüfblöcke aus versiegeltem Zustand,
+sechs Wörter × beide u, YZ und ZY nach Vorzeichen, Fokusplatz 10,
+keine Rückwirkung. Diese Reduktion koppelt Zeichen und Leserichtung.
+Alle Kontrollen bis dahin mit identischem direktem Feldweg. Kleinste
+Sichtung nur selektive Regel aktiv, alle genannten Auslesen einschließlich
+Kandidaten, letzter, enger und Reset passiv vor Zugriff am selben Ort.
+Reset ausschließlich des Inhalts, nicht des Ortsfelds. Bei terminalem
+Einzelzugriff ist die alternative Trefferzahl extern exakt bestimmbar,
+keine alternative geschlossene Folge. Echte Treffer nur aktiv zählen.
+16×(64+16×19)×12×3=211968 Integrationen, nach 12 ca. 215 s und 6.4 MB,
+Vorschlag 420 s, 256 MiB, 24 MiB. Bei mehreren aktiven Armen entsprechend
+multiplizieren. Abbruch ohne Ersatz bei Leck, Zusatzmessung, Kopier-,
+Integritäts-, Budgetfehler, nicht endlich, negativ oder Rest >1e-12.
+
+Ideal je Dauerzweig 12 aktive gegen 10 rechnerische Haltetreffer.
+Je Ort und Kante strikt mehr als Festhalten und Neustart im Wechsel,
+keine Einbuße gegen Festhalten bei Ausnahme/Ausfall, keine unnötige
+Umschaltung, Gegenkante und fünf unveränderte Ziele erhalten. Alle
+Angebote und Fehlorte im Nenner. Richtige feste Antworten, falsche
+Sicherheit, Enthaltungen, Ersatztreffer, erster Widerspruch, Zeit bis
+Eindeutigkeit in Vollpaaren und äußeren Kontakten sowie offene Fälle
+getrennt ausweisen. Keine Überlegenheit gegenüber derselben Maskenlogik
+erwarten. Die Trennung von alten starren Regeln ist entscheidungswirksam,
+die zugrunde liegende Einzeländerungsannahme bleibt der zentrale Vorbehalt.
+Keine Implementierung, Integration, neue Serie oder Buchung.

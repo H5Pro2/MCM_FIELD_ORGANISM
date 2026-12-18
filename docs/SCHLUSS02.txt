@@ -1,0 +1,127 @@
+DEC-SCHLUSSFOLGERUNGEN-02 | b59788b7-a738-43f8-bc4f-729b84b5a8dd
+17.12.2026 | Nur analytische Planung
+
+1. Lokaler Versuch und Informationsgrenze
+Grundlage SCHLUSS01, MCMKI_SCHLUSSFOLGERUNGEN_20261217, tests/
+research_merkmal20.py hint, event, decide, armrun, research_merkmal08.py
+sensor und research_merkmal21.py execute. Nur angebotene YZ/ZY bei
+wirklich empfangenem erstem Zeichen u=±1 am gewählten Ort i zählen.
+Vor dem zweiten Zugriff ist die tatsächlich geprüfte Parität
+q=u(2-i)d für die festgelegte physische Adresse d=±1. Beim Treffer
+ist q=u mal gemessenes zweites Zeichen. Andernfalls liegt eine gemessene
+Null vor. Sie erhöht nur N_q, ein Treffer erhöht N_q und H_q. Weder
+Gegenwert noch Teilrelation eintragen. Bei erstem Wert null, fehlendem
+Zugriff oder anderer Paarung kein Versuch für diese Bilanz. Die alte
+Summenwirkung bleibt bestehen. Prognose und tatsächliche Wahl trennen,
+auch bei Enthaltung und Suche. Keine externe Ausfallmarke im Decoder.
+
+R=YZ vor Maskierung, p=P(R=+|u,Kontext). Hier ist X fair, die Fehler
+sind szenenweise frisch. Daher ist R von u unabhängig in beiden
+Leserichtungen. Poolen innerhalb eines Ortes ist hier zulässig bei
+gleicher Verfügbarkeit. Bei festem a,b aus SCHLUSS01 ist P(R=ab)
+in A 1, in B .4. Unsicherheit über ab bleibt bei eigener Schätzung.
+Für Prognose r ist die Zuverlässigkeit p bei r=+, sonst 1-p.
+Trefferchancen t+=s+ p und t-=s- (1-p), mit s als Verfügbarkeit
+bei richtiger Adresse. Ein Prüfversuch liefert nur ein Bernoulli-Ergebnis.
+Die Wahl darf von der Vergangenheit, aber bedingt auf den Kontext
+nicht von der aktuellen ungelesenen Realisierung abhängen.
+
+Bei bekanntem s_q>0 genügt t_q/s_q für die entsprechende Relation.
+Bei s=1 schließt eine Null die geprüfte Parität logisch aus, auch dann
+ist der Gegenwert nicht gemessen. Bei s<1 gilt für q=+ nach Null
+P(R=-|Null,q=+)=(1-p)/(1-s p), sofern Nenner positiv. Kein Automatismus.
+Bei unbekanntem gemeinsamem s>0 identifizieren beide Raten s=t++t-
+und p=t+/(t++t-). Eine Rate allein lässt z.B. .30=.75×.4=.375×.8
+zu. Ohne Treffer ist die empirische Normierung undefiniert. Bei
+unbekannten getrennten s_q bleibt nur t+ ≤ p ≤ 1-t-. Dieselben Raten
+(.30,.20) entstehen mit p=.4 und s=(.75,1/3) oder p=.6 und s=(.5,.5).
+Die beste Trefferwahl ist beide Male +, die richtige Mehrheitsprognose
+verschieden. Nur wenn das Intervall vollständig auf einer Seite von
+.5 liegt, ist die Richtung eindeutig (Grenzgleichheit erlaubt Bindung).
+
+Wichtig bei physischem Ausfall s_d allein. Dann kann man am selben d
+über beide u vergleichen, da u fair und R unabhängig ist. Die beiden
+bedingten Raten dort teilen s_d und lassen sich normieren. Bei nur
+einem d bleibt die Verfügbarkeit des anderen offen. Bei Ausfall auch
+abhängig von u, Richtung oder wahrer Parität gilt diese Rettung nicht
+allgemein. Kontext getrennt bilanzieren. Wenn schon die erste Maske
+informativ ist, gilt alles nur für sichtbare Fälle. Bei zeitlichem
+Wandel mischen kumulierte Quoten verschiedene Epochen. Keine Aussage
+über einen ungesehenen Wechsel oder die fehlerhafte X-Kante.
+
+2. Auswahl und unabhängige Suche
+Relativ zu ab prüfe in B die falsche Mehrheitsrichtung ab mit Anteil w.
+Unter Erfolgen entfallen .30w/(.30w+.45(1-w)) auf ab. Für w=.8
+sind das 8/11, obwohl nur .4 der Szenen passen. Konkret 80 Prüfungen
+mit 24 Treffern gegen 20 mit 9. Mehrheit 24:9 falsch, Quoten .30:.45
+richtig. Letzte Erinnerung bleibt nach jeder Null und jedem weiteren
+Treffer auf derselben Seite stehen, bis eine andere Adresse im Sinne
+von q erfolgreich ist. Ohne Exploration ist vollständige Blockierung
+möglich. Im bestehenden Kreis kann selbst bei allen Fokusorten richtig
+und festem ab-Fokus w=(2+.5)/3=5/6 im Erwartungsverhältnis entstehen.
+Adaptive Stichprobengrößen garantieren keine endliche Unverzerrtheit.
+Unter stationär frischen Szenen und unbeschränkt vielen Prüfungen
+beider Seiten konvergieren die getrennten Raten.
+
+Phase 1 wählt Ort 1,d=-1, Phase 3 Ort 3,d=+1. Beide prüfen das zweite
+Zeichen -1, also q=-u. Bei YZ ist u=Y, bei ZY u=Z. Pro Zielort in 320
+Gelegenheiten 80 passende Suchplätze, je 1/3×.9×.5=.15 Chance je q,
+also 12 je q, 6 je q und Richtung. P(kein Versuch je festem q)=
+.85^80=2.26e-6, je fester Richtung und q .925^80=.00196.
+Die Suche reicht für asymptotische Abdeckung im Modell, nicht für
+sichere Einzelentscheidungen. Bei je zwölf festen Versuchen beträgt
+die Standardabweichung des Ratendifferenzschätzers in B rund .195
+gegenüber .15 Signal. Früh k0–63 erst 2.4 Versuche je q im Mittel.
+Weder beide physischen Adressen noch beide q bei konstantem u sind
+durch Suche garantiert. Zahl der Versuche immer mitführen.
+
+3. Kleinster geschlossener Vergleichsvorschlag, keine Freigabe
+Fünf Arme je eigener fortlaufender Geschichte. Nur indirekte Auslese
+im Fokus ändern. Bei fehlender Erfahrung oder Gleichstand zurück zur
+X-Verkettung, bei deren Enthaltung bisherige Phasenwahl. Suche bleibt
+immer unverändert. Prognose vor Zugriff auch bei Suche protokollieren.
+Bisheriges Produkt ohne Zusatz. Letztes vollständiges Produkt (ein
+Dreizustand). Vorzeichen der Summe vollständiger Produkte (ein Zähler).
+Bilanz H+/N+ gegen H-/N- durch Kreuzprodukt erst bei beiden N>0.
+Als einfache fünfte Kontrolle dieselbe signierte Erfolgssumme allein
+aus regulärer Suche. Dort ist E[Beitrag je zulässiger Suche]=
+s(2p-1)/2. Sie trennt den Nutzen unverzerrter Angebote von dem der
+Nullbilanz, ohne weitere Gegenwahl. Kein spezieller Ressourcenvorteil
+aus einem Sieg gegen selektive Erfolgsmehrheit. Keine neue Feldkante.
+Je Ort und Arm alternativ 0, ein Byte, 2, 8 oder 2 Byte Nutzlast
+bei 16-Bit-Zählern für 320 Kontakte, ohne Verwaltungsdaten. O(1)
+Arbeit. Externe lokale Vergleichsspeicher, keine kostenlose Erweiterung
+der Feldkapazität. Keine XY/XZ-Buchung aus YZ, keine Eigenbestätigung.
+
+A,B wie SCHLUSS01 und neutral (00,01,10,11)=(.45,.25,.25,.05)
+mit gleichen .30 Rändern und fairer Parität. Je Welt beide Orte ×
+vier a,b × ein frischer Verlauf als minimale Funktionsmatrix. 24
+Umwelten × 5 Arme × 320 = 38400 Armgelegenheiten, 115200 Integrationen
+bei drei je Gelegenheit. Grob 112 s nach Runde 25, Planreserve 240 s,
+256 MiB, 16 MiB komprimierte Belege, seriell. Keine Präzisionsgarantie.
+Vor Ziehung eigene Domäne und Matrix sichern. Gleiche äußere Folge je
+Fünfergruppe, unabhängig zwischen Gruppen. Sechs Richtungen uniform,
+Masken .10/.25 unabhängig, keine garantierte Aufnahme. 4+2, keine
+Zusatzprüfung. Abbruch bei Zugriff-, Zuordnungs-, Ressourcenfehler,
+nicht endlichen Werten oder Bilanzrest über 1e-12. Kein Ersatz.
+
+Extern je Welt über alle 320 sowie 0–63/64–319. Primär echte zweite
+YZ/ZY-Treffer je angebotenem YZ/ZY einschließlich Orts- und Maskenverlust,
+zusätzlich direkte und gesamte Treffer je Gelegenheit. Prognose separat
+gegen latentes R bei sichtbarem u einschließlich ungelesener und
+ausgefallener Ziele, Fehler und Abdeckung, Enthaltung als halber Fehler
+zusätzlich zur getrennten Zählung. Auf identischer Basishistorie alle
+Auslesen vor Zugriff zusätzlich passiv vergleichen (keine Folgewirkung).
+Für Bilanz normiertes p bei positiver Summe und beiden N, sonst .5
+als externe neutrale Ersatzschätzung separat markieren. Brier gegen
+.5 und rohe Erfolgsquote H+/(H++H-) mit gleicher Leerregel, Kalibrierung
+in fünf festen gleich breiten Klassen, N und Trefferquoten je q und
+Suchphase melden. Trefferprognose H_q/N_q getrennt gegen tatsächliche
+Antwort bewerten, bei N_q=0 separat. Keine Generatorrate im Feld.
+Nur vertiefen, falls in B Bilanz sowohl weniger Prognoseverlust als
+auch mehr indirekte Treffer als Verkettung und beide reinen Gesamt-
+Erfolgserinnerungen zeigt, ohne Gesamtverlust gegen Verkettung in A.
+Bei Gleichwertigkeit der Suchsumme einfachere Erklärung priorisieren.
+Neutral ist Negativkontrolle mit erwarteter .5 Richtungsgenauigkeit,
+kein Sieg aus Zufallsschwankungen. Nur mechanische Sichtung, keine
+statistische Freigabe. Kein Lauf, keine Lernänderung.

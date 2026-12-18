@@ -1,0 +1,35 @@
+DEC-MERKMALSVERKNUEPFUNG-16-EINMAL | 1c6c03b0-fdce-4ace-a918-3061080abb34
+Vorab gemäß MERKMAL15 §3. Dessen Vollkreuzung ergäbe rechnerisch 256.
+Für 128 je Arm Halbfraktion mit m=a*b*(2-j)*(-1)^(P+e). Beide Masken
+gleich häufig je Ort, Erwerbsgruppe und Welt, Maskeneffekt mit höherer
+Interaktion vermengt. Schlüssel Arm,j=1/3,a,b=±1,P,e=0 XY/1 XZ,m.
+Pro Präfix alle vier Zweige (w=-1 Umkehr bis k16 oder +1 Ausnahme,
+missing=0/1 Ausfall k12). k=-j..8 gemeinsam gemäß 15, k0,5 X allein
+auf P, Gegenortsuche ab k9 mit betroffenem Paar am Ziel. k9,17,25 vom
+betroffenen Außenmerkmal zum anderen, k13,21 umgekehrt. Sonst wie 15.
+Eigene Historie pro Arm. link und separate lesen Feld, separate ohne
+indirekte Prognose. last letzte Relation, exp Summe der mit exp(-.15)
+je Kontakt gealterten Einheitsrelationen, gap letzte Relation außer
+bei drei verfügbaren Paaren derselben Kante mit zwei übereinstimmenden
+vor dem jüngsten und jüngstem Abstand <=4 Kontakte, dann vorletzte.
+Grenze aus Trennung 4/6 in 15. Gleiche Verkettung und Ersatzwahl wie 15.
+
+Primär k9 reale zweite Treffer je j,P,e,w gegen last und exp bei Q
+(e ungleich P) nach Ausnahme positiv je Spiegelung, Umkehr separat.
+P betroffen als Kontrolle, gap separat. k12-Zwillinge keine Replikate.
+Alle Gelegenheiten einschließlich Fehlorten. Direkt/indirekt, Suche,
+Ausfall, Fehladresse. Korrektur erste richtige betroffene Auslese nach
+Detail ab k8 für Folgewelt bis k16, k11 getrennt. Rückkehr ab k17,
+bereits richtig am Ende k16 separat. Erste echte passende Paarmessung
+separat, unerreicht offen. Erhalt andere Kante nach jedem Detail ab k8.
+Keine statistische Aussage.
+
+Statisch geprüft. hint und advance aus 14, vier Basiswerte, passive
+Nebenrechnung, receive liest 0 dann 1 über sensor aus 08. commit vor
+Zweitzugriff. YZ nur gemessene Summe mit Null für joint, kein Paar.
+Präfixvergleich, Schattenkonten, Bilanz, endliche Werte, freie Mittel,
+Sensor- und Hashprüfung. 5*32*(11+4*17)*3=37920 inklusive passiv.
+Ein Worker und Rechenthread. 178 s intern von 180, Peak <256 MiB,
+Kontrolle nach Integration und Zweig, keine lückenlose Zeitgarantie.
+Abbruch ohne Ersatz bei Vertrags-, Integritäts-, Zugriffs- und Budgetfehler,
+negativ, nicht endlich oder Bilanzrest >1e-12. Exklusive Marke vor Start.

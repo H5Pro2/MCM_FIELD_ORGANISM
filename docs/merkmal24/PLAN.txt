@@ -1,0 +1,34 @@
+Explorativ 85c85ac1-a7e2-475a-acd6-76df2239f7c3. Nur link aus 21,
+ab k0 einschließlich Erwerb. Wie 23 je gewähltem Ort und direkter
+Kante Stufen 0,1,2. Bei vorhandenem ersten Wert, Prognose und Fokus
+prüft Stufe 2 vor Zugriff, sonst zählt ein gültiger zweiter Nullwert.
+Reset bei vollständigem Paar auch in Suche oder nach Prüfung. Erste
+Prüfung je Verlauf maßgeblich. Spätere Markierungen nur Schattenzählung.
+Externer Einzelschritt +1 bei vorhandenem Gegenwert, −1 bei ursprünglichem
+Treffer, 0 bei Ausfall. Keine Fortrechnung des Feldes. Latente Orientierung
+nur in S,W, in N nur momentane Relation. E/F allein nachträgliche Schichtung.
+Wechsel am Kontakt und seit letztem echten Paar, aktuelle Abweichung
+und Ausfall getrennt einschließlich Überlappungen. Nächster vollständiger
+indirekter Fokus am Ort vor nächstem echten eigenen Kantenpaar als
+Exposition, keine tatsächlich geänderte Folge.
+
+Kontrolle A gleichverteilte einmalige Exploration am 1.–16. geeigneten
+direkten Fokus seit Beginn, exakter Erwartungswert über feste Rangpläne.
+Kein Nullsignal, 16 als frühe Teilmenge bei rund 96 direkten Fokusangeboten
+pro Verlauf. Nicht erreichte Ränge ungenutzt. Je Verlauf nur ein Eingriff
+je Alternativplan. Prüfquote berichten. Kein Vergleich mit Suchkontakten.
+B diagnostische Standardisierung im selben Verlauf über alle geeigneten
+Fokusgelegenheiten einschließlich Warnzeitpunkt, gleiches Gewicht je
+Verlauf. Gleiche Phase 0/2, bisherige Zahl echter Paare 1/2–4/5–9/10+,
+Abstand seit letzter Bestätigung 1–8/9–16/17–32/33+ Gelegenheiten.
+Einzelzellen ergeben Differenz null. C strenger gleiche Phase und exakt
+gleicher Abstand, gleiche Anzahlklasse über alle Verläufe derselben Welt.
+Zellmittel aller Kandidaten gegen ersten Warnwert, einschließlich eigener
+Zeile. Keine Nutzung der Nullen zur Auswahl innerhalb der Zelle.
+B/C retrospektive Vergleichsgrößen, keine online verfügbaren Strategien.
+Unsicherheit über ganze unabhängige Verläufe, bei C Zellmittel beim
+Weglassen eines Verlaufs neu bilden, isolierte Zellen ohne Fremdvergleich
+vorab aus C entfernen, nach Weglassen bei leerem Fremdvergleich eigene
+Zeile zulassen. Je Welt beschreibende 95%-Normalintervalle, keine
+bestätigende Mehrfachentscheidung. Zielgröße unmittelbarer Nettotreffer,
+Fehlorientierung separat. Keine Schwellenwahl oder Ergebnisoptimierung.

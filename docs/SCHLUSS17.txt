@@ -1,0 +1,153 @@
+DEC-SCHLUSSFOLGERUNGEN-17 | 8da24a1a-c052-4f83-a011-5e10f4d9b54d
+Analytische Gegenprobe, keine Messreihe.
+
+1. Welche Grenze bisher vorgegeben war
+SCHLUSS11, SCHLUSS16, schluss12 und schluss14 README sowie beide
+tests/research_schluss*.py (12 und 14), block und track. 0,1 ist
+neutral, 0,075 und 0,125 liefern Bits 0 und 1. track zählt vom
+leeren Start immer fünf Auslenkungen und hält das letzte volle Wort.
+In beiden Zeitmustern liegen Pulse bei 0,1,3,5,6 bzw. 0,2,3,4,6.
+Innen höchstens ein neutraler Kontakt, außen fünf bis zum nächsten
+Block. Schon zwei neutrale Kontakte verraten das Ende. Auch ein
+sichtbares Detail bei 9,10 oder 11 folgt dem vollständigen Wort
+ohne weiteren Puls. Das letzte Fünferfenster reicht dort aus.
+Diese Abkürzungen waren verfügbar, auch wenn track sie nicht nutzt.
+
+2. Veränderte äußere Bedingung
+Fortlaufender Pulsstrom. Für jede mögliche Lage gilt das zuletzt
+abgeschlossene disjunkte Wort bis zum nächsten Abschluss, auch
+mitten im Folgewort. Angebote unabhängig von den Grenzen an beliebigen
+Kontakten. Alle Pausenlängen auch innerhalb einer Gruppe zulassen,
+einschließlich längerer Unterbrechungen. Keine Taktinformation an
+den Entscheider außer den Messungen selbst. Nach langer Stille ohne
+Pulsverlust bleibt die Zuordnung erhalten. Die folgenden Positionen
+indizieren nur einen externen Zeugen, keine Auslesevorschrift.
+An allen übrigen Kontakten beide Detailwerte maskiert, gleicher
+Angebotsweg in allen konkurrierenden Welten. Zeitabstände, Pfade,
+erste Zeichen und Orte identisch halten. Jede Probe nutzt nur
+das übliche 4+2, keine freie Anforderung bestimmter Wörter.
+
+Aus voller alter Basis wie 11 zunächst a=b=0, U. XZ-Produktbit
+G=x2 XOR x5, XY-Bit F=x1 XOR x2 x3, YZ-Bit R=F XOR G.
+Ein Bit 1 bedeutet negatives Produkt. Auch V liefert unten dasselbe
+Endergebnis. Unbekannte Lage r=0..4, Alter des letzten Abschlusses
+nach n gesehenen Pulsen ist i=(n+r) mod 5. Aus den letzten neun
+Pulsen z1..z9 liest jede Hypothese z(5−i)..z(9−i). Folglich
+G=z(6−i) XOR z(9−i). Erst nach neun Pulsen alle Fenster belegt.
+
+Konkreter gemeinsamer Strom aus vier disjunkten Abschnitten. Jeweils
+vor der angegebenen Neunerfolge 1,2,3,4 beliebige Nullbits ergänzen
+(0,075, keine Pausen). Damit kumulativ 10,21,33,46 Pulse.
+n    letzte neun     Pfad   Produktbits für r=0 1 2 3 4
+10   000001011        XZ                     0 1 0 1 0
+21   000001000        XZ                     0 0 1 0 1
+33   000000110        XZ                     0 0 0 1 1
+46   100000000        YZ                     0 0 0 1 0
+Details nach dem jeweiligen Puls vor dem nächsten. Die Zeitpunkte
+können durch neutrale Kontakte beliebig verschoben werden. Beispiel
+ohne Pausensignal: innerhalb und über Grenzen dieselben kurzen und
+langen Abstände, vor jedem Abruf mindestens zwei neutrale Kontakte
+auch an vielen Stellen ohne Abruf. Keine Sonderlücke am Wortende.
+Alle fünf Lagen mit demselben Strom und denselben Zeiten vergleichen.
+Der Präfix der Nullen ist keine Kennung. Jeder andere Füllinhalt
+außerhalb der vier Fenster liefert dieselben Zeilen.
+
+Signaturen 000,100,010,101,011. Drei binäre Vollpaare sind im
+schlechtesten Fall minimal für fünf Lagen. Bei r=3 bleiben nach
+erstem Paar 1 und 3, nach zweitem unverändert beide. Erst das dritte
+trennt. Ohne dieses Paar bleiben zwei bis zur Zielwahl gleich
+beobachtbare Vorgeschichten mit gegensätzlichen Zielwerten. Ein
+wirklich gelesenes XZ-Paar im dritten Fenster ist dann minimal.
+Für r=2 kann schon die zweite Messung genügen. Gleitendes Fenster
+hat immer i=0 und liefert am Ende 0. Zählen vom Stromanfang r=0
+ebenfalls 0. Eine Pause als Abschluss mit Rückgriff auf die letzten
+fünf Pulse ergibt ebenfalls 0, Verwerfen unvollständiger Gruppen
+kann zur Enthaltung führen. Über fünf gleich gewichtete Lagen ist
+jedes unveränderliche Endurteil höchstens 4/5 richtig. Die letzte
+G-Antwort allein verwechselt 3 und 4. Ein bloßer Speicher der drei
+Produktbits mit nachgeschalteter Tabelle könnte den festen Zeugen
+lösen. Abstände und Wortinhalte müssen daher unabhängig variieren.
+
+3. Tatsächlicher Zugriff und Wiederfinden
+Eine erreichbare Realisierung der drei XZ-Messungen nutzt unabhängige
+Suche am richtigen Ort, negative zweite Adresse und faire erste
+Zeichen. Kein Zeichen passend zur Lage vorgeben. Bei sichtbaren
+Paaren gelingen alle drei mit Wahrscheinlichkeit 1/8 bedingt auf
+diese Suchplätze. Bei unabhängigen Sichtbarkeiten h1,h2 je Kontakt
+(h1 h2/2)^3. Bei unabhängig gleichverteilten Phasen allein über
+die passende Suchphase (h1 h2/8)^3. Kein Anspruch auf solche Quoten
+im Feld. Die erste Messung darf selbst am falschen Slot scheitern.
+Gemessene Null bei möglichem Ausfall trennt nicht sicher, kein
+Ausschluss und keine Ergänzung. Ohne Trennkontakt unbeschränkte Zeit.
+Bei voller Aufnahme Synchronisation spätestens nach 33 Pulsen bzw.
+23 weiteren nach erstem Paar. Bei r=3 ist die dritte Antwort nötig.
+Für die Endprüfung beide ersten Vorzeichen in getrennten Fortsetzungen
+am erreichten Fokus. Adresse gemäß erwartetem Produkt vor Zweitwert.
+Bei Sicht und r=3 zwei reale Treffer möglich gegen null für Zählen
+und Fenster, ein erwarteter Ersatztreffer bei Enthaltung. Über alle
+Lagen 10/10 gegen 8/10 bei gemeinsam erreichtem Fokus. Je unabhängigem
+Endangebot mit Fokus-Ortsquote q und Sicht h1,h2 beträgt der Zusatz
+bei vollständiger Diagnose im Mittel q h1 h2/5 bedingt auf Fokus.
+Das ist keine gemessene Quote. Fehlorte, Diagnosekosten und offene
+Fälle gehören in einen späteren Nenner. Bei erzwungenem Verzicht auf
+alle ungeklärten Urteile ist ein positiver Gesamtertrag nicht garantiert.
+
+Ein verlorener Puls verschiebt r um +1, ein überzähliger um −1.
+Nach alter Lage 2 mit Verlust oder 4 mit Zusatz gilt im Zeugen 3.
+Der alte Zähler liefert bei 10 jeweils 0 und wird durch die reale
+1 widerlegt. Bei genau einem abgeschlossenen Versatz bleiben aus 2
+die Nachbarn 1,3, aus 4 die Nachbarn 3,0. Im zweiten Fall reicht
+die erste 1, im ersten die dritte. Ohne diese enge Annahme alle
+fünf Lagen prüfen. Ein intern weiterlaufender Modulozähler benötigt
+keinen bekannten Beginn des hier betrachteten Ausschnitts, r ist
+nur die relative Bezeichnung seines Versatzes. Nach Rückkehr desselben
+Worts auf anderer Lage die alte Funktion wiederverwenden.
+Ein Fehler innerhalb eines noch benutzten Fensters kann alle fünf
+Erklärungen verfälschen. Konservativ ab realem Konflikt alte Basis
+sperren, neun frische Pulse abwarten, dann mit allen Lagen neu
+vergleichen. Der Konflikt selbst ist dann kein sauberer Beleg.
+Die 33-Puls-Schranke gilt ab Beginn eines geeigneten sauberen
+Ausschnitts, keine Garantie ab unbekannter Störung. Gleichförmige
+Nullfolgen verbergen jeden Versatz beliebig lange. Fehlpuls, Zusatz
+und unbekannter Start gleicher Endlage sind aus der Zukunft allein
+nicht als Ursachen identifizierbar. Ein Wechsel der Funktion kann
+eine Phasenstörung imitieren.
+
+4. Schutz und unbekannte Länge
+Nur vollständige direkte Paare am gewählten Ort gegen vorab aus
+alter Basis gelesene sichere Bits prüfen. Unbestimmte Modelle bleiben
+möglich. Bei Dissens enthalten, bei Konsens abrufen. Leere Menge
+als Modellkonflikt behandeln. Während der Diagnose kein Überschreiben
+der Basis, keine Buchung indirekter Schlüsse, kein nachträgliches
+Einsortieren mehrdeutiger Paare. Neue echte Paare erst bei gesicherter
+Zuordnung für weiteren Erwerb zulassen. Je unabhängigem Strom neun
+Pulsbits, vier Füllstandsbits 0..9, drei Phasenbits und fünf
+Kandidatenbits, zusammen 21 Bit zusätzlich zur in 14 beschriebenen
+Inhaltsbasis, bei separater Sperre ein Bit mehr. Vorgegeben bleiben
+Pulserkennung, Disjunktheit, Halteregel, Funktionsklasse und Länge.
+
+Unbekannte Länge ist ein anderes Problem. Bedingt auf die zusätzliche
+Hypothese L in {4,5} und erworbenes G=x2 XOR xL je Länge genügt bei
+gemeinsam möglichem Abschluss ein Fenster 01000. L=5 liest 1,
+L=4 auf 1000 liest 0. Ein Vollpaar trennt genau diese beiden Modelle.
+Bei unbekannten Phasen alle neun (L,r) mitführen, mindestens vier
+binäre Antworten zur vollständigen Identifikation im schlechtesten
+Fall, ohne Garantie der Trennbarkeit. Noch einfacher bei dichter
+Beobachtung: ein Wechsel des verlässlich gemessenen G zwischen
+aufeinanderfolgenden Pulsen erzwingt einen Abschluss am zweiten.
+Zwei solche Wechsel im Abstand fünf schließen Länge vier aus, im
+Abstand vier Länge fünf. Realisierbar durch drei aufeinanderfolgende
+Wörter mit G=0,1,0 und realen Paaren jeweils unmittelbar vor und
+am Abschluss der letzten beiden Wörter. Keine Anfrage dieser Zeitpunkte
+unterstellen. Auch ohne bekannte Funktion gilt diese notwendige
+Teilbarkeit bei konstantem Pfad. Bei unbekannter beliebiger Länge
+können Teiler, insbesondere Länge eins bei passenden Daten, oder
+mehrere konstante Modelle ununterscheidbar bleiben. Ohne Beschränkung
+oder unterscheidende reale Übergänge keine allgemeine Längenerkennung.
+
+Befund: bedingte Synchronisation aus erworbener Beziehung möglich.
+Die stärkste einfache Gegenkontrolle ist das Auswerten sichtbarer
+Produktwechsel allein. Im Zeugen für Lage 3 liegen die Kontakte
+weit auseinander, ihr Abstand erzwingt keinen bestimmten Abschluss.
+Keine Aussage über selbstständigen Erwerb der Segmentierungsannahmen.
+Keine Implementierung, Ziehung, Integration oder Versuchsserie.

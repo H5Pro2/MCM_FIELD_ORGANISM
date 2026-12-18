@@ -1,0 +1,16 @@
+DEC-GRUPPIERUNG-20-EINMAL | 78cb5f36-8257-428e-b5b9-2e2fc20eab35
+Nur Referenz GRUPPIERUNG20_ENTSCHEIDUNG. 19 mit EWWE und WEEW,
+beide Zuordnungen je Ort. Acht Präfixe, 16 Verdachtsfälle, 64
+Pfadfortsetzungen, 128 Endangebote. 4+2, 33 Bit. Erwartet alle
+vier Buchungen je Präfix, gegensätzliche richtige Erstwahl je U,
+beide Seiten gleich oft. Nach erlernter Wahl bei Null keine weitere
+gezielte Probe, offener Endzugriff mit Phasenersatz. Keine falsche
+Umschaltung. Sicht 4:1, lokal sofort 0,8 später 1,8 gegen 0,4 und
+1,4 alternierend. Alle Kontrollen anhand tatsächlich gemessener
+Pfadfortsetzungen. Keine nachträgliche Auswahl.
+61824 Integrationen, ein Worker und Rechenthread, 145 intern
+von 150 s, 256 MiB Spitze, 16 MiB inkl. 2 Reserve. Messpunkte je
+Integration, Zweig und Abschluss, Auslauf und Zwischenräume unsicher.
+Bei Leck, Zusatzmessung, Vertrags-, Kopier-, Integritäts- oder
+Grenzfehler, nicht endlich, negativ oder Rest über 1e-12 Abbruch
+ohne Ersatz. Teilstände bewahren. Keine Nachziehung.

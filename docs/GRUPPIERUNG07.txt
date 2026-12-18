@@ -1,0 +1,157 @@
+DEC-GRUPPIERUNG-07 | 183f6041-0ca7-4930-b9b4-485b0ed6b623
+Analytische Bilanz. Kein Versuch.
+
+1. Lokale Evidenz im laufenden Strom
+GRUPPIERUNG05, gruppierung06/README und analysis.json. Je Ort 180
+Endtreffer, nach passiver Kantenlöschung 132 eindeutige und 48 offene
+Antworten. research_gruppierung06.update behält die letzten beiden
+vollen A über beliebig viele T, prüft bei T nur gegensätzliche A
+mit passendem älterem Muster. run ignoriert x*y=0. Das ist bei
+verdecktem A gefährlich. Ein einziges abweichendes Ergebnis kann
+die Sperre bis zum Ende setzen. Keine Übernahme dieser Garantie
+in einen anderen Strom.
+
+A=XY schreibt, T=YZ liest, B=YX und C=XZ bestimmen das Muster aus
+den letzten beiden Komponentenwerten. Unter stabiler Kopierwirkung
+genügt als Ausgangswert auch T. Behalte je Muster i einen tatsächlich
+gemessenen Wert a aus A oder T und den seitdem einzigen möglichen
+fremden Schreiber j mit letztem Wert b. Weitere T anderer Muster
+stören nicht. Erneutes A(j) ersetzt b, zweiter verschiedener fremder
+Schreiber macht diesen Vergleich unbrauchbar. Bei T(i) und b=−a
+beweist b gemeinsame, a getrennte Speicherung. Danach neuen Ausgang
+setzen. Bei a=b nur Zielkonsens. Bei mehreren Schreibern kann
+ein T entgegen dem letzten A dessen Zugehörigkeit ausschließen,
+aber Gleichheit allein beweist sie nicht. Unbekannte Aktualisierungen
+sperren alle möglicherweise betroffenen Vergleiche und Inhaltswerte.
+Fehlendes T erzeugt keinen Beleg. Kein Schluss aus einer Null auf
+das andere Vorzeichen. Tatsächliche Wiederholung ist kein unabhängiger
+zweiter Beweis. Bei unbekannter Kontextänderung erst B,C erneuern.
+
+2. Wie häufig reicht die Gelegenheit?
+Explizites Modell, keine empirische Rate. Je Gelegenheit zwei volle
+Suchkontakte B,C für ein unabhängig gleichverteiltes Muster, dann
+unabhängig A oder T mit je 1/2. Kein Paarplan. A-Produkt fair frisch,
+T nach Kopiergesetz. Zwischen den Gelegenheiten unabhängig null oder
+vier zusätzliche leere Kontakte gleich häufig. Alle drei Angebote
+jeweils bei nächster Suchphase j, mittlere Dauer 14 Außenkontakte.
+Unveränderter Sensor wie 06, 4+2. B,C günstig mit zweitem Zeichen −,
+A,T unabhängig faires erstes Zeichen und zweite Sicht 0,8. Am
+richtigen Suchort ist nur das negative zweite Zeichen lesbar, daher
+s=0,4 volle A oder T unabhängig vom Produkt. Erster Wert sichtbar,
+Rolle erkennbar, auch verfehltes A bekannt. Keine Wiederholungszusage.
+Bei Fokus statt garantierter Suche wäre die bedingte Ortsquote und
+eigene Adresspolitik zusätzlich nötig. Teilweise fehlende B,C senken
+die folgende Rate bei unabhängiger gemeinsamer Sicht h um Faktor h³.
+Der feste B,C-Takt liefert Kontext, keine Vergleichsgrenzen.
+
+Für ein bestimmtes ungeordnetes Paar zählt als hinreichender Zeuge
+in drei aufeinanderfolgenden Gelegenheiten (A oder T)i, A j, T i
+mit gegensätzlichen Ausgangs- und Schreibwerten. Wahrscheinlichkeit
+p=(2/4³)×(1/2)²×(1/2)×s³=s³/256=1/4000.
+Die Hälfte entfällt auf A,A,T. Alle sechs Paare zusammen 0,0015
+pro gleitendem Dreierfenster. Das ist keine geometrische Wartezeit
+für überlappende Fenster. Nur zur Rechnung disjunkte Dreierblöcke
+ab beliebigem Beginn betrachten. Trotz innerer Abhängigkeit ist die
+bedingte Trefferchance konstant, weil das neue A fair ist. Damit
+exakt 3/p=12000 Gelegenheiten oder im Mittel 168000 Kontakte für
+dieses konservative Teilverfahren. Alle sechs direkt im Mittel
+3 H6/p=29400 Gelegenheiten (H6=2,45). Obergrenzen für den laufenden
+Erwerb im stabilen Modell, Schließung kann früher genügen. Nach
+128 bzw. 1000 Blöcken ist das Paar mit 3,15 bzw. 22,12 Prozent
+direkt belegt. Erwartete offene Direktkanten 6(1−p)^n nach n Blöcken.
+Keine Aussage, dass alle diese Kanten logisch offen sind.
+
+Auch mit längerem Behalten gibt es eine harte Schranke für diesen
+lokalen Zeugen. Vor einem vollen T(i) muss der letzte A-Schreiber
+j gewesen sein, sein A voll und gegensätzlich zum noch gespeicherten
+Ausgang. Ohne Forderung eines gültigen Ausgangs als obere Abschätzung
+je Paar 2×(s/8)×(s/4)=0,01 pro Gelegenheit (noch ohne Vorzeichenfaktor).
+Bei 128 Gelegenheiten ist für die engen gleitenden Dreierzeugen die
+Chance je Paar höchstens 126p=3,15 Prozent. Bei einem einzigen fair
+balancierten Konfliktende statt Ersatz damit höchstens 0,01575
+zusätzliche zweite Treffer durch diesen direkten Kurzbeleg allein.
+Im Mittel 2,4 vollständige zweite Treffer je Gelegenheit unabhängig
+vom passiven Vergleich. Leere Kontakte und Gelegenheiten kosten alle
+sechs Zugriffe. Ein breiter Zufallslauf ist dafür wenig ergiebig.
+Alternative ist, den früheren T-Ausgang über störungsfreie Zwischenwerte
+zu halten und die mechanische Wirkung separat gezielt zu prüfen.
+
+3. Erhalt, Sperrung, Änderung
+Bei vorher sicherer Beziehung und passendem vollständigem Vergleich
+bleibt sie bestehen. Ohne Gegenbeleg bleiben unverändert und bereits
+gewechselt bis zur nächsten unterscheidenden Folge gleich möglich.
+Beispiel A(i,+), A(j,−), T(i,+) bei bisheriger Bindung. Ein einmalig
+falsches T und echte Trennung liefern dieselbe Geschichte. Betroffene
+Komponente samt abhängigen Schlüssen sperren, fremde Komponenten
+behalten. Neue disjunkte echte Gegenprobe A(i,−), A(j,+), T(i)
+ergibt bei Rückkehr +, bei Trennung −. Analog vertauschte Antworten
+für Zusammenführung. Nur unter der Alternative genau ein verfälschtes
+T im ersten Vergleich oder ein bereits vor ihm vollzogener stabiler
+Wechsel genügt diese eine Wiederprüfung. Bei höchstens einem falschen
+Vergleich an unbekannter Stelle und festem Zustand während der Prüfung
+genügen zwei übereinstimmende disjunkte Stimmen, bei Dissens eine
+dritte. Bei möglichem späterem Wechsel oder korrelierten Fehlern
+keine dauerhafte Sicherheit. Neue A,A,T-Zeugen je Paar im obigen
+Blockmodell im Mittel 24000 Gelegenheiten. Kein bekannter Wechseltermin.
+
+Bei stabiler Dreiergruppe lokalisiert ein Bruch i,j nicht die
+ausscheidende Seite. Alte abgeleitete Kanten nicht zurückschreiben.
+Betroffene direkte Kanten lösen und neu vergleichen. Andere Kanten
+nur bei zugesicherter lokaler Änderung bewahren. Ein vollständiger
+Neustart verliert etwa gleichzeitig die unabhängige Bindung 2,3 bei
+Änderung von 0,1. Auf einem neuen Konfliktabruf zu 2,3 gewinnt
+Erhalt bedingt einen sicheren statt eines halben Ersatztreffers.
+Vorläufige Sperre kostet umgekehrt bei intakter Beziehung einen
+halben Treffer je solchem Abruf, verhindert bei tatsächlich umgekehrter
+Beziehung eine sichere Fehlwahl. Bei Wechselanteil w unter den
+Verdachtsfällen hat Festhalten 1−w, Sperre 1/2, richtige Wiederprüfung
+danach 1 je sichtbarem Konflikt. Keine Behauptung positiven Nettoertrags
+ohne Häufigkeiten, Wiederprüfkosten und Resthorizont.
+
+Kompakte Obergrenze je Ort 12 Bit direkte Kanten, 8 Inhaltsbits,
+4 Kontextbits, 4×(2 Ausgang + 2 Schreiberindex + 2 Schreibwert,
+0 bedeutet kein Schreiber), 6 Sperrbits, 6×4 Bit für je zwei
+sättigende Stimmenzähler bis zwei, insgesamt 78 logische Bit.
+Bei Mehrfachschreiber Ausgang ungültig. Für disjunkte Nachprüfung
+statt Überlappung alle Ausgangsregister nach jeder gezählten Stimme
+löschen und im Prüfmodus nur A als Ausgang zulassen. Sperre markiert
+Prüfmodus, Stimmen nach Beschluss löschen. Komponenten temporär.
+Keine Minimalität, kein Nachweis einer selbst entstandenen Organisation.
+
+4. Echte fehlende Kante, deterministischer Funktionsvorschlag
+Muster i,j,k,l sind eine Permutation der vier Kontexte. Stabile
+Welten {ijk},{l} oder {ij},{k},{l}. Sechs Erwerbsereignisse
+T(i,a), A(j,−a), T(i,−a), T(j,−a), A(k,a), T(j,r).
+Der Anfangswert a ist nur über das erste T sichtbar. Kein initiales
+A(i,a). Ein vorhandener Anfangswert ist zusätzliche Umweltannahme.
+r=a bei Bindung, sonst −a. Das zweite T(i) belegt ij, das letzte
+T(j) belegt jk. Kein T(i) nach A(k) im Erwerb. Kein direkter ik-Beleg,
+keine nachträgliche Löschung. Die alte Regel erhält höchstens jk.
+Vor Test A(i,b), A(k,−b), dann erstmaliger Fokus T(i). Ziel −b
+bei gemeinsamer, sonst b bei getrennter Speicherung. b unabhängig
+von a. Neue Schreibwerte überschreiben alte Inhalte, die gelernte
+Bindung bleibt. Fehlendes letztes Diagnose-T lässt beide Welten zu.
+
+Je Ort beide Welten × a=± × b=± × zwei Zeitformen (0123 bzw.
+2301 als i,j,k,l, zweite mit einem zusätzlichen T(l,+) zwischen
+A(j) und T(i) und acht Leerstellen, l anfangs +). B,C vor jedem
+Ereignis, Reihenfolge in zweiter Form drehen. Wie 06 nur für diesen
+gezielten Test jedes Erwerbs-T als Suchdoppel ±X, A,B,C mit negativem
+zweiten Wert. Die Erwerbsmessungen sind hier absichtlich günstig.
+Zwei isolierte erste Endzeichen. Je Ort 32/32 mögliche feste Treffer
+gegen 16 bei vollständiger Trennung oder jüngstem A, 32 offen ohne
+Schließung der direkten Tabelle mit 16 Ersatz bei fester Adresse.
+06 hat keinen Nachweis für ij und damit keinen sicheren ik-Schluss
+vor Endzugriff. Bei maskiertem ersten T fehlt dem neuen Verfahren
+der erste Ausgang. Eine Tabelle mit Schließung ist gleichwertig.
+Sogar der Vergleich r mit a und bedingte Inversion von b reicht
+auf dieser Matrix. Die Lage der erfolgreichen Hälfte verrät r,
+Erstzeichen verraten A. Kein isolierter Beweis für Feldüberlegenheit.
+
+Je Geschichte vier oder fünf T-Doppel und vier A.
+Genau zwei A im Erwerb und zwei vor dem Fokus, dazu 9 bzw. 10
+Kontextpaare einschließlich Endkontext. Somit 30 bzw. 34 nichtleere
+Suchangebote, 26 bzw. 29 volle. Höchstens 34×4+8+2=146 Kontakte,
+32 Geschichten, maximal 14016 Integrationen. Nach 06 rund 15 s,
+Vorschlag seriell 60 s, 256 MiB, 8 MiB inkl. Reserve. Alle Fehlorte
+und Ausfälle mitzählen. Keine Ausführung oder Buchung.

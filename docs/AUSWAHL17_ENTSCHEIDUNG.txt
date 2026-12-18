@@ -1,0 +1,62 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-17-EINMAL
+Workflow 11e5f8ed-a510-487f-90a6-4c0d015ef36d
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte Gegenprobe gemäß AUSWAHL16.txt, Abschnitte 2–6.
+13 und 15 verbraucht, 16 analytisch. Keine Buchung oder Ausführung
+für 17 gefunden. Einmalige Buchung workspace/docs/auswahl17 von 0 auf
+1048576 Byte inklusive temporärer Dateien und 256 KiB Abschlussreserve.
+15 brauchte rund 127 kB für 40 Kontakte. Hier höchstens 25 Kontakte
+plus Rekonstruktionsnachweis, Quellhashes und getrennte Zweige.
+Frei 228389830656 Byte, vor Start und Schreibblöcken prüfen.
+Nur referenzieren. Keine Änderung gemeinsamer Module oder Altbelege.
+
+Zwingende Vorprüfung ohne Integration vor Versuch und Verbrauchsmarke.
+Archivhashes und Quellen prüfen. Aus auswahl13/1_Bm.json [0][52]
+before und mem rekonstruieren, mit Nachzustand 51 abgleichen. S=0,
+D=−1, zwei neue Bits gelöscht. Alle wirksamen Felder einschließlich
+Zeit, Nachbild, Geometrie, Reihenfolge, Phasen, Ressourcen und
+Aktivierungen einzeln aus Archiv oder nachweisbaren Invarianten und
+festem Kontaktzeitplan belegen. Exakter Rückvergleich, Bilanz,
+Kopien, JSON und Messvertrag vorab prüfen. Keine Defaultannahmen,
+Zielwerte, späteren Zustände oder nachgeholten Integrationen zur
+Rekonstruktion. Bei Unklarheit, Vorverbrauch oder Vorprüffehler
+kein Start, konkrete Lücke melden. Keine alternative Startgeschichte.
+
+Nur nach bestandener Vorprüfung ein Versuch. Gemeinsame Kontakte
+52–58, je Arm 59–64, eigene Ausfallkopie des neuen Arms 61–64
+mit beidseitiger Leere nur bei 61 und eigene Entzugskopie 63–64
+ohne S-Angebot nach 63. 7+12+4+2=25 Kontakte. Kopien vor dem
+jeweiligen Kontakt. Keine fremden Folgebelege. Gemeinsamen Verlauf
+bis Messung 59 vor Umbuchung mit Archiv und zwischen Armen abgleichen.
+Kein Neustart. Auswertung historischer und neuer Kontakte trennen.
+
+Vergleich Schutz 15 gegen Schutz plus lokale Abschwächung nach 16,
+17 logische Bits im neuen Arm. Nur nach wiederholter Leere bei
+offener und unmittelbar erneut benötigter Komponente halben Rest
+der benutzten Richtung nach Abbau refraktär binden. Keine doppelte
+Erholung oder Last, keine Bestätigung aus Leere. Unveränderter
+Differenzfokus, Suchphasen und 4+2. Keine Vorgabe des Gegenorts,
+keine Welt-, Ziel-, Archiv- oder Zeitplaninformation im Entscheider.
+
+Primär bei 60 freier Erstfund an 1 mit S=12/16, bei 64 erneuter
+Treffer an 1 ohne weiteren E-Fund dazwischen. Schutz allein jeweils
+3, Entzug bei 64 ebenfalls 3 erwartet. Abstände über 1e-12 prüfen.
+52–64 Prognose 8/13 gegen 6/13 einschließlich Fehler 62. Ausfall
+61–64 separat 2/4 gegen 3/4. Protokolliere Bits, S,D, Umbuchung,
+Altbestand, Zulassung, Mittel, Delta, Gradienten und Bedingungen
+aus 16, Scores, Wahl, Messwerte und reale Treffer. Abweichungen
+erhalten. Alternativen aus 16 nur skalar, eigene Sicht, beide
+Wechselphasen. Keine Aussage über Notwendigkeit der Bits oder
+allgemeine Überlegenheit. Kopien sind keine unabhängigen Versuche.
+
+Neue Grenzen ab null: 75 Integrationen, wie bei 15 wegen Start und
+Import 30 s ab Prozessstart, intern 25 s, 256 MiB Prozessspitze,
+ein serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Quellhashes und exklusive Verbrauchsmarke vor erster Integration,
+Messende vor Auswertung sichern. Bei ungeklärtem Präfixunterschied,
+Leck, Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen
+Werten oder Bilanzrest über 1e-12 abbrechen und Teilstände bewahren.
+Keine Wiederholung, Nachjustierung, Nachziehung oder Übernahme.

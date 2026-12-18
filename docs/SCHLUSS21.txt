@@ -1,0 +1,151 @@
+DEC-SCHLUSSFOLGERUNGEN-21 | 88eaae18-6095-4bb2-a9ff-155d084699c9
+Analytische Identifikation bei unbekannter Länge
+
+1. Übergänge und Grenzen
+SCHLUSS17 Abschnitt 4 und SCHLUSS19 setzen eine gehaltene Beziehung
+bis zum nächsten Abschluss voraus. In schluss20 README und analysis
+je Ort 32/32 im Kern, aber ebenso XOR und Kandidaten, Einzelgrenzen
+16. Das belegt keine Längenerkennung. Hier neue äußere Modellfamilie.
+L=2,4,5, r=0 bis L−1. Nach n tatsächlich sichtbaren Pulsen ist das
+Alter i=(n+r) mod L. Am festen Ort XZ-Produktbit gleich erstem Bit
+des zuletzt vollendeten Worts XOR b. Bekannte Regel b=0 oder
+unbekannt b=0,1. Diese enge Familie, konstante Phase, exakte Pulse,
+Halteregel und störungsfreie Vollpaare sind vorgegeben. Keine Kennung
+für L,r,b. Keine Übernahme der Inhaltsformel aus 20. Direkter
+XZ-Endabruf isoliert Zuordnung ohne zusätzliche YZ-Annahme.
+
+Bei zwei verschiedenen realen Produkten auf demselben Pfad zwischen
+aufeinanderfolgenden Pulsen muss der zweite Puls Abschluss sein.
+Zwei so lokalisierte Wechsel im Abstand D verlangen L teilt D.
+D=5 isoliert 5 und damit die Phase, D=2 isoliert 2, D=4 lässt
+2 und 4 zu. Selbst beliebig viele echte Viererwechsel schließen
+den Teiler 2 durch Teilbarkeit allein nie aus. Beispiel bei gleicher
+Ausrichtung: Für Block j mit gewünschter
+Ausgabe y_j muss das erste Bit y_j sein. Bei Länge 2 würde schon
+zur Blockmitte y_j ausgegeben, bei 4 noch y_(j−1). Für wechselnde
+y ist das bei dichter Sicht ein trennender Kontakt. Dagegen bei
+Beobachtung nur an Viererenden und drittem Bit y_j bleiben beide
+für immer gleich, sogar bei wechselndem y. Bei konstanten Pulsen
+und gleichem b sind alle Lagen aller Längen selbst dicht äquivalent.
+Auch nichtkonstant geht es dicht: Viererwörter mit erstem und
+drittem Bit stets 0, übrige beliebig, b=0, ergeben ab vollem
+Vorlauf stets 0 für ausgerichtete 2 und 4. Ein weiterer identischer
+Wert garantiert daher weder eine Grenze noch deren Abwesenheit.
+Bei Lücken ist nur mindestens ein Abschluss im Wechselintervall
+erforderlich. Die Differenz der Ablesezeiten ist kein Periodenbeleg.
+
+2. Gemeinsamer sichtbarer Strom
+Je Zeile letzte neun Pulsbits in umgekehrter Zeitfolge, links das
+jüngste Bit mit Abstand 0. Vor jeder chronologisch umgedrehten
+Zeile abwechselnde Füllbits 010… bis zur angegebenen Pulszahl,
+also 1,2,3,4,5,6 Füllpulse vor den jeweiligen neun. Kein Reset.
+n     Abstandsfolge
+10    010011011
+21    101100110
+33    001011000
+46    110100101
+60    011101011
+75    011001011 oder vollständiges Bitkomplement
+Die ersten fünf Zeilen sind Diagnosen. Letzte Zeile zwei alternative
+Weiterführungen, jeweils gleicher Strom für alle Welten. Vorhersage
+durch Zugriff auf Abstand L−1+i, dann XOR b. Kein Zugriff auf n durch
+den Entscheider erforderlich, nur Altersrotation pro Auslenkung.
+Nachrechnung für b=0, Endspalte für erste Weiterführung:
+L r   Produkte   Abstand bei 75   Ziel
+2 0   11111          2             1
+2 1   00001          1             1
+4 0   10101          6             0
+4 1   00110          3             0
+4 2   01011          4             0
+4 3   11000          5             1
+5 0   10000          4             0
+5 1   11011          5             1
+5 2   01100          6             0
+5 3   10111          7             1
+5 4   10001          8             1
+Bei b=1 alle Produktbits einschließlich Ziel invertieren. Alle elf
+Signaturen verschieden und keine zwei komplementär. Nach Normierung
+auf erstes Bit 0 lauten die letzten vier Bits in Tabellenfolge
+0000 0001 1010 0110 1011 0111 1111 0100 1100 1000 1110.
+Damit eindeutige Lösung aller 22 Fälle. Vier binäre Beobachtungen
+reichen unmöglich. Auch adaptiv mindestens fünf im ungünstigsten
+Fall, sofern nur volle Produktbits informieren und Zeiten, erste
+Zeichen und Verfügbarkeit keine Zusatzinformation tragen.
+
+Getrennte Teilfragen:
+Bei bekannter Regel und r=0 trennen die Zeilen 21 und 60 die
+Längen durch 11,01,00. Zwei sind minimal. Bei unbekanntem b und
+r=0 genügen 10,21,60, denn die drei Codes 111,101,100 sind auch
+bis auf Komplement verschieden. Drei minimal für sechs Möglichkeiten.
+Bei unbekanntem r und bekanntem b bleiben elf Fälle. Hier sind
+fünf Zeilen hinreichend, vier die Informationsuntergrenze. Bei
+gleichzeitig unbekannten L,r,b gilt das scharfe Fünferresultat.
+Folglich lässt sich die begrenzte Inhaltsfamilie mitlernen. Beliebige
+Worttabellen könnten auf bisher ungesehenen Wörtern frei abweichen.
+
+3. Fehlende Evidenz und einfache Kontrollen
+Bei fehlender Zeile 10 liefern (4,2,0) und (5,1,0) beide 1011,
+verlangen aber Ziel 0 und 1. Diese zwei sind genau die Restmenge
+für diese Beobachtung. Eine volle Zeile 10 vorab oder später ein
+Angebot mit verschiedenen Prognosen ist minimal. Dagegen verbleiben
+bei 1111 auf denselben vier Zeilen (2,0,0) und (5,0,1), beide mit
+Ziel 1. Festes Ziel zulässig, Länge offen. Ohne Zeile 60 bleiben
+bei 1000 die Lagen (5,0,0),(5,4,0), Länge sicher, Ziele verschieden.
+Bei 1111 vor Zeile 60 bleiben (2,0,0),(2,1,1) mit Gegenzielen.
+Bei fehlender Zeile 60 und 0011 verbleiben (4,1,0),(4,3,1)
+mit gleichem Ziel. Keine fehlende Messung ergänzen.
+
+Alle vollständigen Geschichten mit gleichem Endstrom paaren b=0,1.
+Reines Zählen, Pausen und Fenster ohne gelernte Polarität lösen
+höchstens die Hälfte. Reine Produktwechsel sind für b und sein
+Gegenteil identisch. Bei der komplementären Endfortsetzung bleiben
+sogar sämtliche früheren Produkte identisch, die richtige Adresse
+kehrt sich um. Ein letztes Produkt mit einem einzelnen festen
+Abstandsbit kann dagegen teilweise gut sein. Deshalb für eine
+strengere Kontrolle zusätzlich für jedes d=0..8 auf identischer
+Vorgeschichte die Regel letztes Produkt XOR Änderung des Bits d
+zwischen 60 und 75 prüfen. Eine Tabelle aller fünf Diagnosebits
+plus Endvariante löst die feste Matrix vollständig. Auch ein
+Abgleich der relativen Produktwechsel mit elf gespeicherten
+Pulssignaturen plus ein Ankerbit ist exakt äquivalent. Kein
+Nachweis einer besonderen Feldmechanik. Bei Abständen der Diagnosen
+über fünf ist jeder Wechsel allein zeitlich mit allen Lagen vereinbar.
+
+4. Kleine deterministische Option
+Je Ort 22 vollständige Folgen, dazu je zwei Welten der drei ersten
+Lückenpaare aus Abschnitt 3, also 28. Je gemeinsamer Vorgeschichte
+zwei Endvarianten und zwei X-Zeichen ab versiegeltem Zustand.
+Zwei Orte, 56 Diagnoseverläufe, 224 Endangebote. Nur gemeinsamer
+Filter aktiv, Kontrollen passiv. Jeder Diagnosepunkt reguläre Suche
+am Ort j mit X positiv und vier Kontakte später negativ, bei Lücke
+zweites Detail beide Male leer. Vorzeichen des Produkts entscheidet
+über erfolgreiche Hälfte, liefert exakt dasselbe eine Bit. Keine
+Auswertung bloßer Null als Gleichung. Gleiche Paarzeitpunkte für alle
+L,r,b. Bei einzelnen freien Phasen und fairen Zeichen nur 1/8
+Zugriffschance über passende Suche vor Sichtverlust. Doppelangebote
+sind eine günstige äußere Bedingung. Endfokus regulär mit festgelegter
+Adresse vor Empfang. Keine Pflicht zur erfolgreichen Ortswahl.
+Zwischen Pulsen alternierend ein oder zwei neutrale Kontakte, je
+16 weitere nach Puls 7 und 39, identisch in allen Welten. Nach
+Diagnosepuls nächster Suchplatz j, nach Endpuls nächster gerader
+Fokus. Alle sonstigen Details leer. Zeiten können Angebote erkennen
+lassen, verraten innerhalb jedes Vergleichs keine Länge oder Phase.
+Pausen ohne Pulsverlust ändern keine Lage. Verlorene Pulse verletzen
+das Modell und verlangen eine eigene Störungsprüfung.
+
+Erwartung bei richtiger Ortswahl je Ort 88/88 echte Vollfalltreffer,
+acht weitere feste Treffer trotz offener Länge, 16 Enthaltungen
+mit acht Ersatztreffern. 134 volle Diagnosepaare je Ort aus 280
+Angeboten. Zeit bis erste sichere Länge, Phase und Ziel getrennt
+erheben, spätestens Puls 60 für vollständige Identifikation,
+Fehlorte, falsche Festlegung und offene Fälle im Nenner. Pro Ort
+22 Kandidatenbits (Alter je Länge zyklisch verschieben), neun
+Pulsbits, vier Füllstandsbits. Bei Dissens keine Inhaltsbuchung,
+bei Einigkeit nur Vorhersage. Leere Menge sperren. Historische
+Messungen unverändert, kein Lernen aus Ersatz oder Folgerung.
+Konservativ 300 Kontakte je Endgeschichte (75×3+32+5×8+2=299),
+höchstens 201600 Integrationen ohne Kopiervorteil. Nach 20 rund
+200 s, 5,7 MB, seriell Vorschlag 360 s, 256 MiB und 16 MiB inkl.
+2 Reserve. Abbruch ohne Ersatz bei Leck, Zusatzmessung, Kopier-,
+Budget-, Integritätsfehler, nicht endlich, negativ oder Rest >1e-12.
+Keine Ausführung, Buchung oder Übernahme.

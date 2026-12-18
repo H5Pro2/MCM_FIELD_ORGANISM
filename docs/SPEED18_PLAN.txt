@@ -1,0 +1,22 @@
+DEC-MECHANISCHERNACHWEIS-18 | 65464242-ed4d-4af3-99ab-82bf99a6a5c2
+Vorab. Referenzdateien und DLL gegen Manifest 17 geprüft. Instrumentierte
+Kopie fast_loop mit identischem Kernel, 256 RK4, unveränderte prepare,
+receive, focus, acquire und _with_resources. Bei passiver Kürzung nur
+Aktivierungswerte und Residuen aus unverändertem y. Beim Detail bleibt
+der physische Commit, der Zwischenbestand wird nur als Träger des Feldes
+bis zur einmaligen tatsächlichen Ressourcenrechnung genutzt.
+Zehn Kaltstarts b=0..9 je 128 Ereignisse nach event in research_speed18.py,
+je fünf Spiegelrichtungen pro Zuordnung insgesamt, erste 20 alternierend,
+80 C, dann A-Fokus mit kleiner Reserve, Wiederholungen und Ausfälle.
+Startarm (b+n) mod 5, zyklisch sym/ref/passive/detail/both. Jeder Arm
+führt seinen eigenen Verlauf. 1280*(2+4*3)=17920 Integrationen.
+Exakte Phasen, Adressen, Werte, Treffer gegen ref in drei Varianten,
+Aktivierungen, q, Beiträge nach Umsatz, refraktär, frei, Flüsse, Scores
+und passive Endwerte bis 1e-12. Positive Fokusabstände bis 1e-12 zusätzlich
+durch rationale Neusummierung aus binären delta und q bei Rate eins.
+Keine Vergleichspflicht für sym. Fehler, nichtendliche Werte, negative
+Freiheit, Bilanzrest über 1e-12 oder Ressourcengrenze beenden den Lauf.
+Ein Thread, 298 s intern, 256 MiB nach Integrationen. Keine Wiederholung.
+run ohne separate Prüfblöcke, einschließlich Messzugriff. Darin Kernel,
+_commit und _with_resources separat. Kontrollzeit enthält Zustandsauslese.
+Uhrenkosten und übrige Konstruktion im Rest. Kein isolierter Prozess je Arm.

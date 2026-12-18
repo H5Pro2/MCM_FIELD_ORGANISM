@@ -1,0 +1,56 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-20-EINMAL
+Workflow 53259839-fdfb-477a-99b5-6bd06fd4a2b9
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG19
+
+Einmalige Buchung workspace/docs/gruppierung20 von 0 auf 16777216 Byte
+inklusive temporärer Dateien und 2 MiB Abschlussreserve für doppelte
+Matrix und getrennte Pfadbelege. Keine frühere Buchung oder Ausführung
+für 20 gefunden. Frei 230507446272 Byte, vor Start und Schreibblöcken
+prüfen. Nur referenzieren. 17 verbraucht (30816 Integrationen, 90 s,
+256 MiB, 8 MiB). 18 und 19 nur analytisch. Keine Umbuchung.
+Isolierter Forschungscode im bisherigen Rahmen.
+
+Einmal Abschnitt 4 aus 19 mit zusätzlicher Gegenordnung W,E,E,W zur
+Folge E,W,W,E. Beide jeweils mit I und II an beiden Orten. U in I
+positiv bei E, negativ bei W, in II umgekehrt. So kann selbst die
+gesamte U-Folge allein die Zuordnung nicht verraten. Startseiten
+a,b,a,b relativ zur jeweils bestätigten Achse, bei Fehlschlag die
+andere an frischem Konflikt. Gegenordnung hat erste Volltreffer
+nein,nein,ja,ja und ebenfalls sechs Prüfungen, am Ende N. Nur die
+Messergebnisse steuern die Regel. Ablaufplan und Zuordnung nur extern.
+
+8 Präfixe, 16 neue Verdachtsfälle, 64 Prüfpfade und 128 Endangebote.
+Unveränderter Sensor 4+2, lokal höchstens 33 persistente Zusatzbits
+je Ort. Keine Zeit-, Welt-, Plan- oder Erfolgskennung, kein Reset.
+Kein Suchdoppel zur Klärung. U beim Widerspruch sichern, E/W einmalig
+nur aus tatsächlich klärendem Vollpaar buchen. Keine Bestätigung durch
+Null, Adresse oder Prognose. Keine Wiederholung bei Ausfall. Ungeklärte
+Erwerbsfälle ausweisen, keine nachträgliche Auswahl. Beide Prüfseiten
+und Sichtzustände aus versiegelten Kopien tatsächlich fortsetzen,
+aktive Wahl vorab sichern. Identische neue Angebote für festes U,
+gleiche Erstzeichen und offene Maske prüfen. Kein Rückfluss. Kopien
+und Gewichtungen sind keine unabhängigen Wiederholungen.
+
+Primär je Ort und Ordnung gegensätzliche richtige Erstwahl I gegen II
+bei beiden U, gleich häufig a,b. Bei Sicht volle Klärung auf passender
+Seite, sonst offen. Keine falsche feste Umschaltung. Sicht gewichtet
+4:1. Je drei Zugriffe lokal 0,8 sofort und 1,8 später gegen 0,4 und
+1,4 beim vorab alternierenden Plan. Rohzahlen, feste und Ersatztreffer,
+Fehlzugriffe, Ausfälle, Suchkosten und Fehlorte getrennt. Vergleiche
+auch feste Seiten, unabhängige Wahl, nur letzte U, nur U-Folge,
+letztes bestätigtes Paar mit Komplementannahme und Häufigkeitstabelle.
+Die letzten beiden können gleichziehen. Die Dauer 1,5 gegen 2 bleibt
+Modellrechnung. Keine Aussage über freie Kontextbildung, unbedingten
+Erwerb, Robustheit bei Umkehr oder besonderen Feldvorteil.
+
+Maximal 20608 Kontakte, 61824 Integrationen. Nach 17 rund 65 s
+erwartet. Für doppelte Matrix 150 s ab Prozessstart, intern 145 s,
+256 MiB Prozessspitze, ein serieller Worker und Rechenthread. Kontrolle
+nach jeder Integration, je Zweig und bis Abschluss. Zwischenräume
+und Auslauf bleiben unsicher. Vor Lauf Plan, Matrix, Quellhashes und
+exklusive Verbrauchsmarke sichern. Bei unklarer Zuordnung oder
+Vorverbrauch kein Start. Bei Leck, Zusatzmessung, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, nicht endlichen Werten, negativer
+Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände
+bewahren. Fachliche Abweichungen berichten. Keine Nachziehung,
+Architekturübernahme oder Anschlussserie.

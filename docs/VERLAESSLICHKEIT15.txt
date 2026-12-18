@@ -1,0 +1,139 @@
+DEC-VERLAESSLICHKEIT-15 | c9f7d017-7c88-46c5-9434-715219fed931
+Ein früher Direktfund als Ursache späterer Wahrnehmung
+
+1  Ausgangspunkt
+14 Abschnitt 3 und 5 schließt einen Unterschied aus, wenn beide
+Handlungen denselben direkten Wert hinterlassen und die Kantenmarge
+ausreicht. Hier gibt es genau eine erste Chance. Wie in 08 und
+verlaesslichkeit07/R1.json liefert die freie Leere keine Widerlegung.
+Anders als bei 07 gibt es vor dem neuen Suchfund keine zweite
+angebotene Auflösung. Der Entzug berücksichtigt die in 10/BD.json
+(gemeint verlaesslichkeit10/BD.json, vor 322) sichtbare unabhängige
+Markierung 5. Kein alter Zustand wird geladen oder fortgesetzt.
+
+2  Kleinste Konstruktion im Vierphasentakt
+Frischer Anfang wie 07, leere direkte Tabelle, Standardrichtung 1.
+Vier Basiswerte mit 0,1 an 0, sonst null. Am gewählten Ort j genau
+zwei Details (−y,y)/256 mit y=(2−j) mal Phasenrichtung mal Betrag.
+Suchfunde an 1 bei 1,5,9 und bei längerer Betrachtung 13, alle
+Betrag 2. Die letzten zwei vollen Suchwerte ergeben aa. Bei 5
+erstmals vollständiger Schlüssel, bei 9 und 13 jeweils neues
+überlappendes Fenster desselben Schlüssels. Freier Betrag 1 an
+der unten festgelegten Seite, sonst überall leer, insbesondere
+8 und 12. Keine weiteren Sensoren. Kein Takt im Lernzustand.
+
+Unmittelbar nach Suchmessung 5 vor Angebot vollständige identische
+Kopien. N belässt das normale Angebot, G invertiert allein dieses
+eine Angebot von 1e−5. Kein gespeicherter Modus, keine erzwungene
+Ortswahl. Ab Kontakt 6 einschließlich der Verarbeitung des ersten
+Detailpaares gilt exakt dieselbe Regel. Differenzfokus, bei freier
+Leere Prüfbit kippen, bei vollem Suchfund oder freiem Vollfund
+zurückstellen. Direkter Wert vor Standard. Wie in 07 erste beobachtete
+Spalte dynamisch anlegen. Keine zweite Spalte, kein Gruppenangebot,
+L,R,Q bleiben unbeteiligt. Dies prüft die elementare Handlung und
+ihre Spur, nicht den Erwerb eines Prüfplans. Bei identischem Zustand
+und identischer deterministischer Regel auch vor Angebot 5 wäre eine
+unterschiedliche Wahl unmöglich.
+
+3  Vorab festgelegte Außenfolgen und volle Bilanz
+                 Ziel 6/10/14   G-Wahl    N-Wahl    G/N Funde bis 14
+S beständig          333          333       111           7/4
+D geändert           311          333       111           5/6
+X lokale Ausnahme    313          333       111           6/5
+O Ausfall            3–3          333       111           6/4
+Bei D ist die erste Erfahrung tatsächlich richtig und später falsch.
+Eine einmalige frühe Ausnahme vor stabiler 1 hat dieselbe endliche
+Folge 311. Die Deutung ist aus diesen Daten nicht identifizierbar.
+Alle vier Suchfunde enthalten. Über vier gleichgewichtete Folgen
+24/60 gegen 19/60. Unmittelbar +4, bei 10 insgesamt −1 und bei
+14 insgesamt +2. In S ist der spätere Mehrertrag +2, in D −2,
+in X null und in O +1. In D übersteigt der spätere Schaden den
+ersten Gewinn. Die Bilanz hängt an der Auswahl der Außenfolgen.
+Bei Gewichten s,d,x,o ist der Gesamtsaldo 3s−d+x+2o und der reine
+Folgesaldo 2s−2d+o. Bei spiegelbildlichem Erstangebot 1 schreibt
+N die ohnehin bevorzugte Seite, G bleibt ohne Beleg. Für aa ist
+dann nach erneuter Suche dieselbe Leserichtung zu erwarten, sofern
+die Altlast sie nicht umkehrt. Keine allgemeine Bevorzugung von G.
+
+Bis 10 allein ergeben sich drei Suchfunde. S liefert 5/3, D und X
+4/4, O 4/3. Bei 6 misst G den Fund an 3, legt die erste Spalte an
+und schreibt −1. N sieht an 1 nur Leere, keine Zelle. Bei 9 ist
+das Prüfbit wieder null. G bietet direkt an 3, N per Standard an 1.
+Bei D und X schreibt N erst bei 10 die direkte 1. Keine Rückwirkung
+der bloßen Leere auf den direkten Wert. 14 trennt Änderung und
+Ausnahme. Für N bleiben S und O beobachtungsgleich, für G sind
+D und O bis 10 ununterscheidbar. Bei 8 und 12 gibt es zwar freie
+Zugriffe, aber kein Angebot. Sie sind in den Kosten enthalten.
+
+4  Kantenrechnung als prüfbare Prognose
+Maßeinheit 1e−5. x ist Bestand 01 minus 03 vor jeweiliger Wahl.
+Bei voller Zulassung und gegensinnigen Detailwerten ohne zusätzlichen
+Kontrast gilt x(t+1)=b x(t)+u(t), b=B² rund 0,740818 für zwei
+Teilschritte, u=+1 an 1, −1 an 3. Abgleich mit den ersten Einträgen
+von verlaesslichkeit07/R1.json ergibt vor 6 für N etwa +0,863.
+G hat −1,137. Die Angebote 6,7,8 sind in beiden Fällen −,−,+.
+Die frühen Handlungen unterscheiden sich daher vor 9 nur noch durch
+die abgeklungene Differenz und die eigene Speicherung. Bei 9 kommt
+für N + und für G − hinzu. Vor 10 folgt xN rund +1,046 und
+xG=xN−2(1+b^4) rund −1,556. Der erste Rest allein reicht hier
+nicht zum Wechsel. Nach Treffer an 3 bei 10 folgen für G −,−,+,−,
+nach Leere +,+,−,−. Bei N nach Treffer +,+,−,+ und nach Leere
+−,−,+,+. Somit vor 14 für G in beiden Fällen negatives, für N
+positives x (kleinste N-Marge etwa 1,10). Vorhersage bedingt auf
+volle Zulassung, Minimum Gradient >0,01, relative Spreizung <0,01,
+keine weiteren eingehenden Beiträge und eindeutige Scoreabstände
+über 1e−12. Tatsächliche Differenzen und beide Produkte aus Richtung
+und Gradient prüfen, keine Gleichheit der Aktivierungen unterstellen.
+
+5  Isolierung in S
+Nach vollem Suchfund 9 vor Angebot von G auf identischen Kopien
+nur die direkte aa-Zelle öffnen. Die bekannte Spaltenadresse bleibt
+erhalten. Gruppenspeicher unverändert leer, nur tatsächlich abhängige
+Verweise gegebenenfalls invalidieren. Unabhängige Zeiger einschließlich
+Suchfreigabe erhalten. In diesem Minimalfall existiert keiner.
+Erwartet Angebot + statt −, x10 rund +0,444 und Wahl 1 leer.
+Sofortiger Rücktausch vor Schreiben stellt den Originalzustand und
+Fund an 3 wieder her. Später Zellentzug erst vor 10 bei erhaltenen
+Kanten lässt die Wahl 3 bestehen. Der Zugriff auf eine offene Zelle
+darf keinen weiteren Beleg vor der echten Messung erzeugen.
+
+Getrennt vor 10 bei erhaltener direkter 3 ausschließlich auf Kante
+0–3 Vorwärts- und Rückwärtsbestand vertauschen. Rückrichtung zuvor
+null prüfen. Dadurch bleibt die lokale Summe samt Refraktärbestand
+erhalten, der eingehende Beitrag für 3 entfällt. Positiver Beitrag
+01 muss verbleiben. Erwartet Wahl 1 leer. Sofortige doppelte
+Vertauschung reproduziert 3. Kein Vertauschen der Endpunkte oder
+Umverteilen lokaler Ressourcen. Vollständige Ausgangsgleichheit,
+Angebote, Zulassung, Ressourcen, Richtungen, Delta, Gradienten,
+Scores, Rohdaten und Rücktausch vor Kausalaussage nachweisen.
+Der Eingriff belegt nur die Vermittlung der aktuellen Wahl durch
+die Kante. Die Zelle könnte später erneut Angebote erzeugen.
+
+6  Grenzen und Kosten
+Eine einfache Erinnerung an den letzten freien Vollfund mit
+Standard 1 ist hier handlungsgleich. Ein fester Wechsel der
+Erstseite bei jedem Wiedersehen ergibt 313 gegen 131. Einschließlich
+Suche folgen für S,D,X,O jeweils 6/5, 6/5, 7/4 und 6/4 Funde.
+In S bleibt ab 10 je ein Treffer und damit null Folgesaldo.
+Die automatische Leerkorrektur innerhalb eines Fensters bleibt
+davon getrennt. Die Konten aus 14 würden dem ersten Fenster
+G=1,N=0 und in S dem Folgefenster G=1,N=0 zuordnen. In D und X
+lautet das zweite Paar 0,1 und in O 0,0. 14 liegt schon im dritten
+Fenster. Das Feld sieht pro Pfad nur den eigenen Anteil. Es kann
+einen früheren Fund und dessen erneute Bestätigung erkennen, bei
+Leere weder den Verlust der Gültigkeit noch den entgangenen
+Alternativertrag. Der externe Paarvergleich und die Eingriffe
+dürfen keine Lernsignale liefern. Eine allgemeine Nutzenprognose
+erfordert wiederholte vergleichbare eigene Erfahrungen.
+
+Kleinster Nachweis im festen Suchraster mit zwei Suchwerten ab
+Anfang, neuer voller Suche und anschließender freier Wahl endet
+bei 10. Gemeinsame Kontakte 0–4 einmal, beide Pfade 5–10 getrennt
+(identisch bis einschließlich Messung 5). 17 Kontakte. Zwei
+Zellkopien ab 9 und eine ab 10 kosten fünf, zwei Richtungskopien
+ab 10 zwei. Gesamt 24 Kontakte, 72 Integrationen. Ohne Präfixteilung
+29 Kontakte und 87 Integrationen. Alle vier längeren Paare ohne
+Teilung plus sieben Kontrollen 127 Kontakte, 381 Integrationen.
+Kein zusätzlicher Lernspeicher für den Direktvorrang, eine Zelle
+mit drei Zuständen beansprucht logisch zwei Bits neben Fenster und
+Adressverwaltung. Keine Ausführung, Nachholung oder Buchung.

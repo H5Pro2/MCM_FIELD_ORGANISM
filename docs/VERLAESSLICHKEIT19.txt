@@ -1,0 +1,195 @@
+DEC-VERLAESSLICHKEIT-19 | 26f87f8c-e804-4406-adbd-aba35efed7a4
+Wann lohnt sich die Erinnerung an mehr als eine Änderung?
+
+1  Befund und Vorfestlegung
+17 Abschnitte 2–5 und verlaesslichkeit18/{AS,BD,early,back,late}.json,
+analysis.json, complete.json und README.txt. Gemessen wurde bei 46
+C=-3/+1, danach bei 50 Ort 1/3, früh getauscht in BD Ort 1.
+Das trennt dort M nicht von „jemals Änderung“. Alles Folgende ist
+bedingte Rechnung ohne neue Feldmessung.
+
+Die Umwelt legt vor jedem Pfad sechs Bits fest. Startort 1, je 1 wechselt
+das äußere Ziel zwischen 1 und 3, je 0 bleibt es. Keine Abhängigkeit von
+Wahl, Saldo oder Fund. Modelle des Auswerters
+F  alle 64 Wörter gleich wahrscheinlich.
+P  einmal mit gleicher Chance p=1/5 oder 4/5 ziehen, sechs unabhängige
+   Bits mit dieser Änderungswahrscheinlichkeit bedingt auf p.
+G  wie P, sechstes Bit mit 1-p (unangekündigte Umkehr).
+U  wie P, sechstes Bit fair.
+W  wie P, ab sechstem Bit für beide Quellen p_neu=1/5.
+Damit werden auch Gegenfälle mit entgegen der Mehrheit liegender Folge
+gewichtet. Kein Parameter, Takt oder Ziel geht an die lokale Regel.
+
+2  Realisierung und vollständige Kostenformel
+Wie 17, 0 bis 78, Basis
+als vier Komponenten (0.1 | 0 | 0 | 0), 4+2, Details (-y,y)/256,
+y=(2-j) mal Phasenrichtung mal Betrag. Suche 1,5,...,77 an 1 Betrag 2,
+6 an 1 Betrag 1. Für i=0,...,5 bei 10+12i beidseitig leer, bei
+14+12i und 18+12i dasselbe äußere Ziel mit Betrag 1. Sonst leer.
+20/39 Suchfunde, 40 freie Kontakte, davon ein Erstfund, sechs
+auslösende Leerstellen, zwölf Zielzugriffe und 21 sonstige Leeren.
+Basis 21. Kein Reset. Die erste freie Leere ohne vollständiges Fenster
+erzeugt keine Prüfung. Bereitbit, Vormerkung und Zellvergleich wie 17.
+
+M hält bei Gleichstand, sonst Mehrheit. E wechselt ab erster beobachteter
+Änderung, L gemäß letztem Abschluss (Start halten), I sofort wechseln,
+Pfl abwechselnd halten/wechseln ab Halten. Alle fünf alternieren nach
+weiterer bereiter Leere. H hält strikt auch bei weiterer Leere.
+Für die ersten fünf gilt durch Induktion vor jedem Block Direktwert
+gleich letztem äußeren Ziel. Bei richtiger erster Richtung zwei Funde
+einschließlich direkter Nutzung, sonst ein nachgeholter Vollfund.
+Daher stets ein Abschluss je Block. Urteil vor erster Wahl fixieren.
+Eine Leere allein ändert weder C noch Zelle. H bleibt auf Ort 1,
+erhält zweimal die gerade kumulative Parität als Trefferindikator
+(d.h. zwei Funde bei gerader Zahl von Einsen, sonst null). H schließt
+nur bei gerader Parität ab, überspringt unerreichbare Änderungen und
+trägt eine offene Prüfung über Blockgrenzen. Seine Abschlüsse zählen
+je einmal, nicht zweimal. Kein fremder Messpfad als Lernsignal.
+
+Mechanisch bleibt x=(01−03)/1e-5 mit b=exp(-0,3) durch 1/(1-b)
+beschränkt. Vier gleichgerichtete Angebote nach jeder Entscheidung
+bis zur nächsten bereiten Wahl liefern selbst gegen maximale Altlast
+mindestens (1-2b^4)/(1-b)>1,53 in gewählter Richtung. Das gilt auch
+für sofortige Rückkehr nach Fehlwahl und für direkte Nutzung nach Fund.
+Der Suchfund dazwischen erhält die Richtung. Der Start baut nur 01 auf.
+Bei Gradient >0,01 und relativer Spreizung <0,01 bleibt die wirksame
+Differenz über 1,53-0,01/(1-b)>1,49 und die Marge über 1e-12.
+Volle Zulassung, keine Fremdbeiträge und diese Gradienten wie in 18
+sind für die längeren Folgen zu prüfen. Dies ist kein Messnachweis.
+C bis einschließlich sechstem Abschluss in [-6,6] passt in vier Bits
+(keine Sättigung bei vier). Dazu zwei Richtungsbits und Bereitbit.
+E braucht statt vier nur ein Bit. Zwei Häufigkeitszähler mit je drei
+Bits sind durch Differenz exakt M. Für nur die Wahl nach fünf genügt
+auch die Schwelle „mindestens drei Änderungen“ bei bekanntem Umfang.
+
+3  Vollständige Auszählung
+Spalten je M E L I Pfl H. Links freie Erwerbsfunde über fünf Blöcke,
+rechts sechs Entscheidungszeichen für Block sechs. 1 bedeutet andere
+Seite als letztes äußeres Ziel. Für H ist dies nur die Auswerterkodierung
+der konstanten 1. Zum Erwerb 21 addieren, dann für Schlussbit z je
+1+[Zeichen=z], bei H nur 2[Zeichen=z]. Damit sind beide Fortsetzungen
+jeder Zeile einschließlich aller Erwerbsfehler bestimmt.
+00000   10 10 10 5 8 10   000110
+00001   9 9 9 6 7 8   011111
+00010   9 8 8 6 9 6   010111
+00011   8 9 9 7 8 8   011110
+00100   9 7 8 6 7 4   010111
+00101   8 8 7 7 6 6   011110
+00110   8 8 8 7 8 8   010110
+00111   7 9 9 8 7 6   111111
+01000   9 6 8 6 9 2   010111
+01001   8 7 7 7 8 4   011110
+01010   8 7 6 7 10 6   010110
+01011   7 8 7 8 9 4   111111
+01100   7 7 8 7 8 8   010110
+01101   6 8 7 8 7 6   111111
+01110   7 8 8 8 9 4   110111
+01111   8 9 9 9 8 6   111110
+10000   8 5 8 6 7 0   010111
+10001   7 6 7 7 6 2   011110
+10010   7 6 6 7 8 4   010110
+10011   6 7 7 8 7 2   111111
+10100   6 6 6 7 6 6   010110
+10101   5 7 5 8 5 4   111111
+10110   6 7 6 8 7 2   110111
+10111   7 8 7 9 6 4   111110
+11000   7 6 8 7 8 8   010110
+11001   6 7 7 8 7 6   111111
+11010   7 7 6 8 9 4   110111
+11011   8 8 7 9 8 6   111110
+11100   7 7 8 8 7 2   110111
+11101   8 8 7 9 6 4   111110
+11110   8 8 8 9 8 6   110110
+11111   9 9 9 10 7 4   111111
+
+11000 hat Außenorte 3,1,1,1,1 und M-Erträge 1,2,1,1,2.
+11110 hat 3,1,3,1,1 und 1,2,2,2,1. Beide bei 66 voll auf 1,
+70 bereit leer auf 1, letzte Folge gleich, E gesetzt. C=-1/+3,
+M wählt 74 Ort 1/3, E beide 3, L beide 1. In 11000 hat L bereits
+einen Erwerbsfund mehr als M. Der Schlussgewinn gegen E allein
+belegt keine Gesamtüberlegenheit. 00110 und 01010 erreichen dieselbe
+niedrige Mehrheit mit je acht M-Funden. 10110 und 01110 zeigen bei
+anderer Parität dieselbe positive Mehrheit wie andere Dreierfolgen.
+Erster Wechsel, letzte zwei Zeichen, Fehlschläge und Restkanten können
+bei kleinen Teilmengen abkürzen. Über alle 32 ist kein einzelnes
+Prüfzeichen hinreichend. Auch eine gespeicherte Worttabelle bleibt möglich.
+
+4  Gewichtete Funde je 79 Kontakte
+Für k Einsen hat jede Zeile bedingt auf p Gewicht p^k(1-p)^(5-k).
+Für die letzte Spalte eines Verfahrens mit Zeichen a Erfolgschance
+a q+(1-a)(1-q), q gemäß Modell. Erst je Quelle rechnen, dann mitteln.
+Reihenfolge wiederum M E L I Pfl H.
+F Erwerb      7,5       7,5       7,5      7,5    7,5    5
+F gesamt     30        30        30       30     30     27
+P/G/U/W Erw.  8,3352    8,1336    8,22     7,5    7,5    5,4896
+P Schluss     1,765248  1,598208  1,68     1,5    1,5    1,046656
+P gesamt     31,100448 30,731808 30,9     30     30     27,536256
+G gesamt     30,569952 30,535392 30,54    30     30     27,442944
+U gesamt     30,8352   30,6336   30,72    30     30     27,4896
+W gesamt     30,8352   30,432    30,72    29,7   29,7   27,4896
+
+Unter P gewinnt M netto 0,368640 gegen E und 0,200448 gegen L.
+Gegen E entfallen 0,2016 auf Erwerb und 0,167040 auf die neue Wahl.
+Unter G kostet diese Wahl gegenüber E 0,167040, der kleine Gesamtvorsprung
+stammt aus dem Erwerb. Bei U kein neuer Informationsgewinn. Unter F haben
+alle alternierenden Regeln 3/6 richtige Erstwahlen im Mittel, alle sechs
+Prüfungen werden abgeschlossen. H erreicht im Mittel drei Abschlüsse
+und ist am Ende mit Wahrscheinlichkeit 1/2 offen. Bei P sind es
+5,4896/2 + 1,046656/2 = 3,268128 Abschlüsse. Bei M sind Gleichstände
+Ersatzhandlungen. Im Erwerb je Wort 1+[erste zwei ausgeglichen]+
+[erste vier ausgeglichen] solche Fälle, bei sechs keine weitere.
+Erste Treffer schließen sofort ab und ermöglichen am zweiten Zugriff
+genau ebenso viele direkte Wiederverwendungen. Nur die übrigen zweiten
+Funde sind Nachprüfungen. Bedingte Quote nur sofort geklärter Urteile
+ist zwangsläufig 100 Prozent, sofern bestimmte Urteile darunter sind.
+
+5  Schwelle und Informationsgrenze
+M und E unterscheiden sich bei k=1,2. Bei Erwerbsdifferenz d=M-E
+und bedingter Chance q für Änderung beträgt der Nettowert d+1-2q,
+sonst d. Bei 00110 also Gewinn für q<1/2, bei 00011 mit d=-1
+selbst bei Bestätigung höchstens Gleichstand. Bei 11000 beträgt d=1.
+Über eine Mischung muss der gewichtete Gewinn auf abweichenden Wahlen
+den mittleren Erwerbsrückstand übersteigen. Gegen L dieselbe Rechnung
+mit umgekehrtem Vorzeichen bei M-Wechsel. Eigene abgeschlossene
+Vergleiche, ihre Anzahl und eigene Funde sind zugänglich. Weder d
+eines fremden Pfads noch künftiges q sind lokale Messwerte. Unter P
+beträgt das Chancenverhältnis der hohen zur niedrigen Quelle 4^(2k-5).
+Damit hat die Mehrheit eine statistische Begründung nur unter
+Fortbestand dieser Struktur. Bei identischer Geschichte können beide
+Schlussbits folgen. Selbst immer wechselnde Umwelt begünstigt I,
+bei 111111 erzielt I 33 und M 32. Keine universelle Amortisation.
+
+Fällt nur 78 aus, bleibt bei den fünf alternierenden Verfahren allein
+[Zeichen=z] als Schlussfund und Abschluss. Falsche Erwartungen bleiben
+offen, direkte Wiederverwendung entfällt. Fehlt nur 74 bei vorhandenem
+Suchfund, wird bei 78 die Gegenseite geprüft, Ertrag und Abschluss
+[Zeichen ungleich z]. Damit kehrt sich der Vorteil um. Bei beiden
+Ausfällen null und offen. H misst jeweils nur 1. Fehlt stattdessen
+die volle Suche, fehlt die Bereitschaft zum Alternieren. Eine freie
+Leere kippt dann keine Richtung. Bei Ausfall im Erwerb darf die Tabelle
+ab der Lücke nicht mit verdeckten Bits weitergeführt werden. Beispiel
+erste Änderung, 14 auf 1 leer, 18 ohne Angebot, 22 leer, 26 Ziel 1.
+M prüft 18 auf 3, 22 auf 1, 26 auf 3 und erst 30 auf 1 erfolgreich.
+Zwei äußere Wechsel erscheinen als eine Bestätigung. Bei r richtigen
+unter n bestimmten Urteilen und u ungeklärten liegt die mögliche Quote
+zwischen r/n und (r+u)/n für n>0. Fehlende Abschlüsse sind keine Nullen.
+
+6  Begrenzter mechanischer Nachweis, nur Vorschlag
+Für den isolierten Unterschied M gegen E genügen 00110 und 11110
+mit identischem Erwerbsertrag beider Verfahren je acht. Vorab je beide
+Schlussziele kreuzen. Jeweils vollständig getrennte eigene Pfade.
+Für 00110 mit z=0/1 M 31/30, E 30/31. Für 11110 beide 30/31.
+Bei gleicher Gewichtung null Unterschied, bei P ist für 00110
+q=(4·0,2+0,8)/5=0,32 und damit +0,36 bedingt. Diese kleine Probe
+prüft Mechanik, nicht die Modellgewichte oder den gesamten Mittelwert.
+Bei 11110 mit z=1 nach Messung 70 vor Richtungsbildung ausschließlich
+C durch -1 aus 00110 ersetzen. Erwartet 74 Ort 1 leer statt 3 voll.
+Sofort zurück exakt Original, spät vor 74 bei erhaltener Vormerkung
+und Kanten weiter 3. Bei 78 Original direkt 3, in der normalen
+00110-Änderungswelt bei M erst Nachprüfung 3. Prüfen wie 18 inklusive
+vollständiger Kopien, Rohdaten, Bereitschaft, alter Zelle, Urteil,
+Zulassung, Ressourcen, Kanten, Delta und Scores. Acht mal 79 plus
+5+5+1 ergibt 643 Kontakte und 1929 Integrationen. Nur für die
+Zustandswirkung ohne eigenen E-Vergleich genügen zwei M-Pfade mit
+gleichem z=1 plus Kopien, 169 Kontakte und 507 Integrationen.
+Kein Lauf, keine Buchung, keine Übernahme.

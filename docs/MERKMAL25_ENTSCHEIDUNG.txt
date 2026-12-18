@@ -1,0 +1,29 @@
+17.12.2026 | Projektleitung | DEC-MERKMALSVERKNUEPFUNG-25-EINMAL
+Workflow 77f96cab-a493-4e67-b122-2998f5299703
+Lauf 2db1e0e4-e302-47dd-8d50-1a3dae8aaca9 | merkmal24/README.txt §4
+
+Einmalige Buchung für workspace/docs/merkmal25 von 0 auf 33554432 Byte
+inklusive temporärer Dateien und 2 MiB Abschlussreserve. Kein Vorverbrauch
+oder Eintrag für 25 gefunden. Freier Platz 229200830464 Byte. Vor Start
+und Schreibblöcken prüfen. Nur referenzieren. Keine Umbuchung aus 21/23.
+
+23 verbraucht (120 s, 256 MiB). Neuer geschlossener Vergleich mit 128
+neuen Folgen, 384 Armverläufen, 122880 Gelegenheiten, 368640 Integrationen.
+Auf Grundlage von 21 rund 365 s und 10,66 MB Armblöcke. Reserve für
+Paarsteuerung, Prüfprotokolle, Kompression, Systemlast und Rückprüfung.
+600 s Prozesszeit, intern 590 s, 256 MiB Prozessspitze, ein serieller Worker
+und Rechenthread. Zeit und Speicher nach jeder Integration, je Arm und
+bis zum Abschluss prüfen. Keine Garantie zwischen Messpunkten oder beim
+Auslauf. Vor erster Ziehung exklusive Verbrauchsmarke, Plan, Paarmatrix
+und Quellhashes. Bei Vorverbrauch kein Start. Bei Grenz-, Zugriffs-,
+Zuordnungs-, Vertrags- oder Integritätsfehler, nicht endlichen Werten,
+negativer Ressource oder Bilanzrest über 1e-12 ohne Ersatz abbrechen.
+Teilstände erhalten. Keine Nachziehung oder Übernahme.
+
+Exploratives Fortsetzungskriterium vor Ziehung. In W über alle 320
+Gelegenheiten mehr reale zweite Treffer als Basis und Rangkontrolle,
+zugleich mehr indirekte Treffer als Basis. In S gegenüber Basis weniger
+als ein verlorener zweiter Treffer je Verlauf im Mittel. Diese operative
+Kostengrenze entspricht einer vollen Messchance je einmaligem Eingriff.
+Nur bei gleicher Prüfzahl ist der Vergleich als gleicher Aufwand zu werten.
+Bei Nichterfüllung Warnzweig beenden. Kein statistischer Wirksamkeitsbeleg.

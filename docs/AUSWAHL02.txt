@@ -1,0 +1,165 @@
+DEC-AUSWAHL-02 | 6efa04ce-bb4a-43ef-8ec9-a4dc68fac6d3
+Lesende Analyse des tatsächlich benutzten Forschungspfads, keine Messung.
+Bezug AUSWAHL01, MCMKI_ERFAHRUNGSAUSWAHL_20261217 und
+MCMKI_ZIELBILD_UND_FORTSETZUNG_20261029 E/F. Ortswahl und zweite
+Detailadresse sind zwei verschiedene Entscheidungen. Verweildauer
+wird in dieser Probe nicht frei gewählt.
+
+1. Tatsächlicher Weg (Pfade relativ zu workspace)
+tests/research_gruppierung30.py:71–97,151–194 führt level, path und
+vals getrennt. tests/research_merkmal08.py:46–56 sensor erhält nur
+Ort und Wertepaar. Erst (i,0), dann genau (i,d), d=±1. Die Werte
+sind durch 256 geteilt. Das zweite Zeichen y liegt bei (2−i)y.
+XY und YX sind im Versuch benannte Messrichtungen. Ihre Namen
+gelangen über path aus dem Generator an choose und update. Sie
+werden nicht aus den zwei Rezeptorwerten rekonstruiert. Die in
+AUSWAHL01 angenommene getrennte Führung von A und B setzt diesen
+Zugang voraus. Die dortige 18/18-Rechnung gilt bedingt darauf.
+
+mcm_field_organism/research_shared19.py:118–187 übernimmt vier
+Aktivierungen, vier gerichtete Kantenpaare und die aktuelle Anregung.
+Der passive Vergleich verwendet denselben Anfang, dieselbe Matrix
+und Kantenraten, aber keinen Antrieb. Die Differenz Δ der Antworten
+geht über tests/research_gruppierung30.py:26–51 an
+mcm_field_organism/research_change.py:12–23. Für Nachbar j summiert
+focus je einlaufender Richtung i→j das Gewicht qij geteilt durch
+Antwortzeit mal die positiven Überschüsse der gleichgerichteten
+Anteile von Δi über Δj, für beide Vorzeichen. Gerade Phase wählt
+den zweiten Nachbarn nur bei strikt größerer Summe, sonst den ersten.
+Ungerade Phase behält die Suchwahl. Das ist reale Konkurrenz um
+einen Ort. Bei linearer Integration hebt sich der gemeinsame
+Anfangsanteil in Δ rechnerisch auf. Frühere Aktivierung allein
+ist daher kein gesicherter Hinweis. Geänderte Kanten beeinflussen
+sowohl die Ausbreitung als auch die Gewichtung der Differenz.
+
+mcm_field_organism/research_merkmal02.py:20–Ende, joint, und
+tests/research_merkmal20.py:28–59,92–93 koppeln vorhandene Kanten
+und lokale Belegung über freie Kapazität. Ein Detailkontrast
+|Summe der Werte| gewichtet positive Abweichungen von |Δ| gegenüber
+dem Nachbarmittel. Die kleinere freie Kapazität begrenzt das Angebot,
+gemeinsame Nachfrage begrenzt die Zulassung. Ein gerichteter Bestand
+wird mit B multipliziert und erhält seinen Angebotsanteil. Abbau geht
+in refraktären Bestand, Erholung setzt Ressourcen frei. So kann eine
+frühere Bindung späteren Zuwachs hemmen. Keine neue Ringkante entsteht.
+Ein einzelnes Erstzeichen kann über den Kontrast wirken, obwohl kein
+voller Produktbeleg entsteht.
+
+advance führt zusätzlich Gesamtbindung, zwei signierte Summen und
+Erholung. Ein voller Kontakt liefert r=sign(x y) und zugelassenen
+Zuwachs g. Die betreffende Summe wird B mal Altwert plus r g.
+edge(XY)=edge(YX)=0, edge(XZ)=1, edge(YZ)=−1. Bei YZ setzt der
+Aufrufer (Summe,0) ein. Damit fehlt dort der signierte Zuwachs.
+Die beiden Summen sind keine zwei Speicher für XY und YX.
+tests/research_merkmal20.py:133–149 erlaubt im Arm link bei YZ
+das Produkt beider Summen. Ohne XZ bleibt die zweite von null
+aus null. Folglich in AUSWAHL01 dort nur Phasenersatz.
+Im späteren Pfad tests/research_gruppierung30.py:98–150,167–188
+entscheidet choose aus Erstzeichen, Phase, Ort, path und Zusatzwort H.
+Bei festgehaltenen fünf Eingaben kann keine Änderung der Ringkanten
+diese Adresse ändern. update schreibt nach voller Messung in H.
+Die Kandidaten kommen aus dem programmierten Paarvergleich. Keine
+Rückführung eines gemessenen YZ-Erfolgs in eine Auswahl zwischen
+den signierten XY- und YX-Spuren im Feld.
+
+2. Exakter Gegenfall ohne nutzbare Richtungsnamen
+Wie in 01 A=XY, B=YX, T=YZ. Vorzeichen sind Produkte. P kopiert A,
+Q kopiert B. Identischer T-Erstwert am Ende, identischer Ort.
+P   A− B+ A+ B− T+ A+ B− T?
+Q   B− A+ B+ A− T+ A+ B− T?
+Jede Quelle hat vor dem ersten T einmal jedes Vorzeichen, auch
+danach sind die Häufigkeiten je Richtung weltgleich. Ab dem ersten
+T ist die Folge identisch. Davor ist sogar die gesamte numerische
+Folge gleich. Bei Suchkontakten jeweils (−Produkt,−1), gleiche
+Leerstellen, Phasen, Orte und Pulse. Das erste T ist in beiden voll.
+Am Ende verlangt P + und Q − bei gleichem Erstzeichen +.
+
+Induktion ab gleichem Zustand. Alle früheren Sensorangebote sind
+adressweise identisch. XY/YX-Tausch lässt edge, Kontrast, Produkt,
+Feldfortschritt und alle Nachwirkungen des untersuchten Pfades gleich.
+Bei gleicher interner Wahl bleiben damit auch alle tatsächlichen
+Messungen gleich. Das gilt auch bei alternierenden Zugriffen und
+für gekoppelte Zufallswahl. Erst die ungemessene zweite Endkomponente
+unterscheidet sich. Rein numerisch höchstens 1/2 Endtreffer bei gleicher
+Gewichtung, auch mit beliebig großem Nachhall. Eine zusätzliche
+Kopie des unveränderten Feldzustands hilft nicht. Der Befund gilt
+für diesen Pfad und diese Welten. Die Originalzeilen aus 01 haben
+verschiedene Zahlenfolgen. Dort sind Kantenunterschiede möglich,
+doch die oben belegte Adressgrenze bleibt bei festem Fokus bestehen.
+
+Mit path kann schon die erste Richtung die dargestellte Zeile verraten.
+Deshalb beide Präfixe auch mit negierten Produkten bis einschließlich
+erstem T kreuzen und die Reihenfolge der beiden frühen Zweiergruppen
+zusammen mit dem T-Produkt spiegeln. Innerhalb jedes Zahlenpaares
+bleibt das Unmöglichkeitsargument bestehen. Für eine Kontrolle gegen
+Richtungsposition zusätzlich bei jeder identischen Vorgeschichte beide
+Kopiergesetze mit entsprechendem T anbieten. Die Suchkodierung verrät
+das Produkt über das Erstzeichen. Bei festem Erstzeichen und wechselndem
+Detail entstehen dagegen Lücken. Diese offen lassen. Keine Verwendung
+von Null als Gegenzeichen. Gleiche Suchzeiten allein belegen keine
+selbstständige Quellenbildung.
+
+3. Aufwand, Präzision und kleinster Anschluss
+Bei gleichem Zugang nur zu Zahlen teilen feste Wahl, Wechsel,
+exponentieller Nachhall und Tabelle die Schranke. Mit path und zwei
+bekannten, gegensätzlichen Quellen genügt ein Auswahlbit zusätzlich
+zu den beiden letzten Werten und Gültigkeit. Eine Tabelle aus 01
+braucht für drei Richtungen 18 logische Bits. Im Vergleichsrahmen
+18 Bit passen etwa zwei vorzeichenbehaftete 9-Bit-Nachhallwerte
+inklusive reserviertem Ungültigcode. Auch diese brauchen eine
+Richtungszuordnung. Eine Dekodierung frei genauer Restwerte wäre
+kein gleich teurer Vergleich. Feldgrößen und Protokolle nicht als
+kostenlose zusätzliche Speicher der Kontrolle verwenden.
+
+RATES in research_directed_detail.py:17 und DTS1StepRates in
+dynamic_substrate_dts1_step.py:71–76 ergeben B=exp(−0,15) je
+Halbschritt. Hinweis und Detail ergeben zwei Abbauschritte pro
+Kontakt. Vier Kontakte lassen vom direkten Altanteil exp(−1,2)
+≈0,301, sechzehn noch ≈0,00823. Das gilt ohne neue Zuflüsse für
+diesen Anteil, nicht für die gesamte gekoppelte Differenz. Bei
+Rundung auf Schrittweite ε kann ein Einzelwert unter ε/2 auf null
+fallen. Für die Fokuswahl Abstand der beiden Summen gegen die
+Summe ihrer Fehlergrenzen prüfen. Gleichstand getrennt berichten.
+Die exakte Gleichheit des Gegenfalls braucht keine Näherung.
+
+Minimal für diesen Gegenfall ist ein beobachtbares Unterscheidungsbit
+zwischen A und B zum Zeitpunkt der Quelle. Ist path als tatsächlich
+eigene Messhandlung verfügbar, reicht deren lokale Spur. Andernfalls
+muss ein bestehendes beobachtbares Merkmal wie ein verschiedenes
+Messziel die Quellen trennen. Bei unveränderten identischen Angeboten
+geht das nicht. Eine externe Kennung wäre eine neue Vorgabe.
+Für die ursprünglichen Zahlenfolgen aus 01 wäre ein prüfbarer Vorschlag
+ohne Paarliste, pro tatsächlich unterscheidbarem Eingang eine signierte
+abklingende Spur zu führen. Bei jeder vollen Folge vor Überschreiben
+das Produkt aus alter Spur und gemessenem Folgezeichen als lokalen
+Zuwachs eines gemeinsamen Gewichts je Eingang verwenden. Mit den
+aktuellen Spuren gewichtet summieren, bei Null offen. Zwei Spuren
+und zwei Gewichte zu je vier Bits plus zwei Gültigkeitsbits passen
+in 18 Bits. Sättigung, Verfall und Summenauslese wären programmiert.
+Bei gegensätzlichen Spuren (+1,−1), Folge + und Anfangsgewichten null
+entstehen (+1,−1), bei vertauschten Spuren (−1,+1). Gleiche spätere
+Spuren (+1,−1) ergeben +2 bzw. −2 für diesen einzelnen Lernschritt.
+Das ist eine algebraische Illustration, keine Garantie im Dauerstrom.
+Gemeinsame Gewichte können bei verschiedenen Folgerichtungen kollidieren.
+Kein Anspruch auf Minimalität dieser Speichergröße.
+
+4. Trennende Gegenprobe
+Für eine spätere Freigabe zuerst den exakten Gegenfall ohne path
+im Entscheider gegen die Variante mit zulässiger eigener Handlung
+stellen. Dann numerisch verschiedene Geschichten aus 01 bei gleichem
+aktuellen Puls, gleicher Phase und gleichem Zusatzwort untersuchen.
+Vor geradem Hinweis in isolierter Kopie an einer Ringkante forward
+und reverse tauschen. Summe, lokale Kapazitätsanteile, refraktärer
+Bestand und Aktivierung bleiben erhalten. Unveränderte Kopie und
+Rücktausch mitführen. Δ jeweils neu bestimmen. Vorhersage für einen
+Ortswechsel ist ein Seitenwechsel der Differenz Score2−Score1 über
+null gemäß strikter Regel. Kein Wechsel bei unverändertem Vorzeichen.
+Keine Auswahl günstiger Verläufe. Bei erzwungen gleichem Ort bleibt
+choose unverändert. Damit kann dieser Eingriff im Bestand nur über
+den Ort wirken. Einen Ortswechsel allein nicht als Beziehungserwerb
+werten. Für den Vorschlag getrennt nur Gewichte tauschen, Spuren
+festhalten, dann umgekehrt. Ein Effekt nur der Gewichte belegt
+Zusatzspeichernutzung. Feldbeitrag erst bei kausaler Wirkung der
+Feldänderung auf die vorab erwartete Wahl und den realen Ertrag.
+Alle Verfahren mit eigenen Folgezuständen, identischer Zahl 4+2-Kontakte,
+einschließlich Suchkosten, Ausfällen und Ersatztreffern bilanzieren.
+Keine Ausführung oder Erweiterung des Messvertrags.

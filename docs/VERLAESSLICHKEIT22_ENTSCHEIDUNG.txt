@@ -1,0 +1,69 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-22-EINMAL
+Workflow 5d663696-ce9f-454d-8c32-96d04b734b32
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+20 verbraucht, 21 analytisch. Für 22 keine Buchung, Umsetzung oder
+Ausführung gefunden. Einmalige Buchung workspace/docs/verlaesslichkeit22
+von 0 auf 16777216 Byte inklusive temporärer Dateien und 2 MiB
+Abschlussreserve. Nur referenzieren. Frei 228349935616 Byte, vor Start
+und Schreibblöcken prüfen. 20 benötigte 10711955 Byte und 12,484 s
+für 3245 Kontakte. Proportional hier 8,36 MB und 9,75 s plus Reserve
+für Kontrollen. Nur tests/research_verlaesslichkeit22.py und obiger
+Belegordner. Gemeinsame Module und alte Belege unverändert.
+
+Einmal A,M,L,E,K3,K5,Z nach VERLAESSLICHKEIT21.txt Abschnitte 2–6.
+Je Verfahren eigener Baum ab frischem Anfang 0–222, kein Reset.
+Fünf Außenfolgen, jeweils derselbe Verlauf für alle sieben Regeln.
+1. Trennfolge 000000 101000 000111. Erwartet in obiger Reihenfolge
+89,88,88,85,88,88,88. Erwerb bis Block 15 und Schluss separat.
+2. Benachbarte Ausnahmen 000000 110000 000000, erwartet
+89,91,91,82,89,91,91. Erster Unterschied vor Messung 98.
+3. Engste Umkehrkontrolle 000000 101000 000110. Bis vor 218
+identisch mit 1, beide letzten Angebote auf der bisherigen Seite.
+A erwartet Wechsel und verliert im letzten Block einen Fund gegen M.
+4. Wie 1, nur Angebot 218 fehlt, erwartet 87,88,86,83,88,88,88.
+5. Wie 1, nur Angebot 222 fehlt, erwartet 88,87,87,84,87,87,87.
+Keine Mittelung als Umweltstichprobe. Keine weiteren Varianten.
+
+Vor 98 für 2, vor 218 für 3 und 4, vor 222 für 5 vollständige
+unabhängige Kopien aller Zustände aus 1. Gleichheit und Unabhängigkeit
+jeweils prüfen, keine Teilung zwischen Verfahren. Pro Regel 223+125+5+5+1
+=359 berechnete Kontakte. Bei unklarer Kopierbarkeit kein Start.
+Keine Doppelzählung gemeinsamer Vorgeschichten als unabhängige Belege.
+
+4+2, Phase, Differenzfokus, Bereitschaft und Alternation wie 19–21.
+Nur eigener Vollfund bei offener Prüfung bewertet vor Überschreiben
+das ursprüngliche Urteil. Leere ist keine Widerlegung. Keine Takt-,
+Welt-, Ausfall-, Ziel- oder Fremdpfadangaben im Lernpfad. Startwahl,
+Ersatz, Vorhersage, Warnbit, Prüfrichtung, direkte Nutzung und spätere
+Klärung trennen. Je Pfad tatsächliche Funde, Fehlerblöcke, Umschläge,
+Fehlalarme, Deckung, offene Fälle und binäre Grenzen berichten.
+Für A passiv die Richtung des jüngsten gleichen Ergebnispaares mit
+Start 0 vergleichen. Keine gelernte Schwelle oder allgemeine Güte
+ableiten. Anpassungskosten und schädliche Gegenfälle gleichrangig.
+
+Nur A/1 drei Kopien gemäß 21 Abschnitt 6. Nach Detailmessung 210
+vor Bewertung allein w=1 gegen den tatsächlich ungewarnten Wert aus
+Block 15 tauschen, getrennt sofort zurück vor Bewertung. Je 210–218.
+Spät nur vor Wahl 218 d auf 0, ursprüngliches Urteil, Vormerkung,
+Prüfrichtung und Kanten erhalten. Auswertung des ursprünglichen
+Urteils auch im Protokoll getrennt sichern. Erwartet 1 leer, 3 voll,
+3 voll. Exakte Rückkehr prüfen. Kontrollen außerhalb der Bilanz.
+Ausgangsgleichheit, Rohwerte, Zellwerte, Regelzustände, Angebote,
+Zulassung, Ressourcen, Kanten, Delta, Gradienten, Scores und Margen
+sichern. Bedingungen aus 21 prüfen. Abweichungen erhalten, keine
+Ersatzeingriffe oder Kausalaussage bei fehlenden Voraussetzungen.
+
+Neue Obergrenze ab null 7 × 359 + 19 = 2532 Kontakte, 7596
+Integrationen. Wie 20 maximal 30 s ab Prozessstart, intern 25 s,
+256 MiB Prozessspitze, ein serieller Worker und Rechenthread. Kontrolle
+nach jeder Integration, je Zweig und bis Abschluss. Zwischenräume
+und Prozessauslauf ungesichert. Vorab ohne Integration Zuordnung,
+Verbrauch, Matrix, Phasen, Sensor, Updates, Kopien, Eingriffszeitpunkte,
+Auswertung und JSON prüfen. Bei Unklarheit oder Vorprüffehler kein Start.
+Quellhashes und exklusive Verbrauchsmarke vor erster Integration.
+Messende vor Auswertung sichern. Bei Leck, Zusatzmessung, unzulässigem
+Update, Vertrags-, Kopier-, Integritäts- oder Grenzfehler, negativer
+Ressource, nicht endlichen Werten oder Bilanzrest über 1e−12 abbrechen
+und Teilstände bewahren. Keine Wiederholung, Nachholung, Nachjustierung
+oder Architekturübernahme.

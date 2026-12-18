@@ -1,0 +1,80 @@
+Zuverlässigkeit eigener Schlussfolgerungen und zusammenhängende Wahrnehmung
+Nutzerentscheidung vom 17.12.2026
+
+Der Nutzer hat diesen nächsten Abschnitt gewählt. Er startet den Workflow
+selbst. Ab diesem Start gelten bis zu 30 neue Runden. Der technische
+Zähler begrenzt die Zustellungen. Keine Übertragung ungenutzter Runden
+und keine automatische Folgeserie. Vor dem Start keine Versuche.
+
+Leitfrage
+Wann kann das fortlaufende Feld aus getrennten Beobachtungen zuverlässig
+auf ein fehlendes Merkmal schließen? Kann es erkennen, wann die vorhandene
+Erfahrung dazu nicht ausreicht, und dann seine nächste Messung so wählen,
+dass es insgesamt mehr echte Details erfasst?
+
+Ausgangspunkt
+MCMKI_MERKMALSVERKNUEPFUNG_BILANZ_20261217.txt schließt den vorherigen
+Abschnitt nach 25 Runden ab. Die Inhalte der Beziehungen XY und XZ wurden
+erworben. Die Verkettung über X war vorgegeben. Ein besonderer Vorteil
+der Ressourcenmechanik gegenüber einfachen Erinnerungen ist offen.
+Die einmalige Gegenwahl nach zwei Nullwerten brachte bei Wechseln keinen
+Mehrertrag. Dieser Zweig bleibt beendet. Frühere Einmalversuche bleiben
+verbraucht. Keine erneute Schwellenoptimierung.
+
+Originalbelege relativ zu diesem Verzeichnis
+MCMKI_ZIELBILD_UND_FORTSETZUNG_20261029.txt, Abschnitte E und F,
+MERKMAL13.txt, insbesondere Zeilen 76 bis 82, merkmal12/README.txt,
+merkmal14/README.txt, MERKMAL19_PLAN.txt, merkmal21/README.txt,
+merkmal22/README.txt und merkmal25/README.txt. Für den Informationsweg
+auch ../tests/research_merkmal20.py und ../tests/research_merkmal21.py.
+
+Vorschlag der Projektleitung für die erste Runde nach manuellem Start
+Zunächst nur den vorhandenen Messweg prüfen und analytisch klären,
+welche Beobachtung zwei sonst ununterscheidbare Umwelten trennt.
+MERKMAL13 zeigt bereits, dass bei je 30 Prozent Einzelfehlern die
+indirekte Fehlerquote je nach gemeinsamem Auftreten 0 bis 60 Prozent
+betragen kann. Diesen Befund als Ausgangspunkt verwenden.
+
+Hypothese für den konkreten Messweg
+Werden XY und XZ jeweils in getrennten, zeitlich unabhängigen Szenen
+gemessen, können dieselben zugänglichen Erfahrungen entgegengesetzte
+optimale Entscheidungen für YZ erfordern. Eine gezielte Prüfung von
+Y und Z in derselben Szene könnte die Unterscheidung ermöglichen.
+Ob der bestehende Messweg sie erlaubt und welche Kosten sie hat, ist offen.
+
+Für beide Welten alle vor der Entscheidung verfügbaren Eingänge prüfen,
+einschließlich Reihenfolge, Ort, Phase, Masken, Summen, Nullantworten,
+früherer YZ-Kontakte und Rückwirkung der eigenen Adresswahl. Gleiche
+Randhäufigkeiten allein genügen nicht. Trenne die angebotene Paarung
+von der tatsächlich wählbaren Adresse. Der bisherige Generator gibt
+die Paarung vor. Keine freie Wahl zusätzlicher Rezeptoren unterstellen.
+Erster Abschluss ist ein überprüfbares Paar von Beobachtungsgeschichten
+oder Verteilungen samt kleinster unterscheidender Messung und Kosten.
+Falls der Messweg die Welten bereits trennt, den konkreten Zugang belegen.
+Falls keine zulässige Messung sie trennt, die Grenze genau benennen.
+
+Weitere Entscheidungen nach Befund
+Vorhersage vor dem Zugriff festhalten. Erwartung, gemessenen Wert und
+externes Prüfwissen getrennt halten. Keine Bestätigung durch eigene
+Schlüsse. Verdecktes, ungelesene Adressen und gemessene Null unterscheiden.
+Kein Rücksetzen je Szene. Bei wechselnden Zusammenhängen auch falsche
+Sicherheit, Korrektur und Erhalt unveränderter Beziehungen prüfen.
+
+Zuverlässigkeit und Wahrnehmungsnutzen getrennt messen. Vor einer
+empirischen Prüfung Fehlermaß, Abdeckung bei Enthaltung, direkte und
+indirekte Detailtreffer, Kosten der Kontrollmessungen und Abbruchregeln
+festlegen. Bei Wahrscheinlichkeiten zusätzlich Kalibrierung und Brier-Wert
+gegen einfache Vergleichsprognosen prüfen. Auch ungelesene Ziele extern
+bewerten, soweit im Versuchsaufbau bekannt. Keine Auswahl nach Erfolg.
+Vergleiche bei gleichem 4+2-Budget gegen bisherige Verkettung, einfache
+direkte Paarerinnerung und gleich häufige unabhängige Prüfung. Eigene
+Messgeschichten je Verfahren. Zeit, Speicher und Zusatzbestände ausweisen.
+
+Jeweils nur einen begründeten Auftrag erteilen. Befunde mit Aussicht auf
+einen größeren Fortschritt kritisch gegen die einfachste Erklärung prüfen
+und innerhalb des Rahmens vertiefen. Unabhängige Prüfung nach jeweils
+drei Ergebnissen beibehalten. Keine Füllrunden. Bei klarer Antwort, ohne
+tragfähigen Anschluss oder spätestens an der Laufgrenze bilanzieren und
+menschliche Rückmeldung abwarten. Projektregeln und Ressourcenentscheidungen
+gelten fort. Diese Notiz erteilt keine pauschale Versuchsfreigabe und
+keine Freigabe zur Architekturübernahme.

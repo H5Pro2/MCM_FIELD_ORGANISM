@@ -1,0 +1,432 @@
+Sekundär, deskriptiv. Zeitindex ab 0. subset nur n<4. N ohne Wechseldeutung.
+Gruppe Verläufe E/F/beide_bis63 beide_nie I_Mittel% D_Treffer/N Gesamt/N Erstwerte Beide Prognosefehler/N Enthaltungen Ersatztreffer Fokus/N Suche/N Fehlort Ausfall Fehladresse
+N_exp 32 32 32 32 0 26.8446 1530/5519 2246/8192 5535 2023 2114/4115 2657 223 1495/4096 751/4096 2048 1578 2320
+N_fourth 32 32 32 32 0 26.8897 1507/5519 2223/8192 5535 2000 2092/4027 2774 267 1472/4096 751/4096 2048 1578 2343
+N_gap 32 32 32 32 0 26.9688 1538/5519 2257/8192 5535 2034 2110/4115 2657 223 1506/4096 751/4096 2048 1578 2309
+N_last 32 32 32 32 0 27.0676 1533/5519 2255/8192 5535 2032 2097/4115 2657 223 1504/4096 751/4096 2048 1578 2311
+N_link 32 32 32 32 0 26.8818 1532/5519 2249/8192 5535 2026 2111/4115 2657 223 1498/4096 751/4096 2048 1578 2317
+N_majority 32 32 32 32 0 27.4139 1538/5519 2270/8192 5535 2047 2076/4077 2708 245 1519/4096 751/4096 2048 1578 2296
+N_separate 32 32 32 32 0 26.7626 1532/5519 2247/8192 5535 2024 1427/2787 4472 860 1496/4096 751/4096 2048 1578 2319
+S_exp 288 286 288 286 0 35.2415 19097/49128 27774/73728 49799 25663 8163/37270 23965 2124 20913/36864 6861/36864 18432 13899 13623
+S_fourth 288 286 288 286 0 34.4243 18855/49128 27335/73728 49799 25224 8450/36494 25023 2495 20474/36864 6861/36864 18432 13899 14062
+S_gap 64 63 64 63 0 35.1638 4219/10901 6145/16384 11089 5698 1750/8225 5325 457 4655/8192 1490/8192 4096 3157 2986
+S_last 288 286 288 286 0 35.0274 19003/49128 27629/73728 49799 25518 8381/37270 23965 2124 20768/36864 6861/36864 18432 13899 13768
+S_link 288 286 288 286 0 35.3186 19142/49128 27838/73728 49799 25727 8064/37270 23965 2124 20977/36864 6861/36864 18432 13899 13559
+S_majority 288 286 288 286 0 38.5117 20231/49128 29707/73728 49799 27596 5213/37137 24143 2195 22846/36864 6861/36864 18432 13899 11690
+S_separate 64 63 64 63 0 27.5308 4221/10901 5729/16384 11089 5282 950/5440 9051 1821 4239/8192 1490/8192 4096 3157 3402
+S_subset_exp 64 63 64 63 0 35.0225 4203/10901 6122/16384 11089 5675 1788/8225 5325 457 4632/8192 1490/8192 4096 3157 3009
+S_subset_fourth 64 63 64 63 0 34.2901 4119/10901 6001/16384 11089 5554 1891/8097 5513 511 4511/8192 1490/8192 4096 3157 3130
+S_subset_last 64 63 64 63 0 34.748 4165/10901 6069/16384 11089 5622 1866/8225 5325 457 4579/8192 1490/8192 4096 3157 3062
+S_subset_link 64 63 64 63 0 35.2763 4221/10901 6153/16384 11089 5706 1743/8225 5325 457 4663/8192 1490/8192 4096 3157 2978
+S_subset_majority 64 63 64 63 0 38.1663 4447/10901 6539/16384 11089 6092 1134/8198 5361 472 5049/8192 1490/8192 4096 3157 2592
+W_exp 288 283 285 280 0 29.6466 17216/49049 24537/73728 49778 22437 13171/37251 23995 2119 17639/36864 6898/36864 18432 13877 16882
+W_fourth 288 283 285 280 0 26.8223 15895/49049 22524/73728 49778 20424 15786/36486 25025 2528 15626/36864 6898/36864 18432 13877 18895
+W_gap 64 61 63 60 0 29.4961 3881/10904 5495/16384 11061 5035 2927/8345 5336 467 3929/8192 1566/8192 4096 3034 3759
+W_last 288 283 285 280 0 29.6667 17149/49049 24476/73728 49778 22376 13237/37251 23995 2119 17578/36864 6898/36864 18432 13877 16943
+W_link 288 283 285 280 0 29.6234 17233/49049 24548/73728 49778 22448 13144/37251 23995 2119 17650/36864 6898/36864 18432 13877 16871
+W_majority 288 283 285 280 0 28.1309 17068/49049 24010/73728 49778 21910 13864/37136 24156 2185 17112/36864 6898/36864 18432 13877 17409
+W_separate 64 61 63 60 0 28.085 3865/10904 5403/16384 11061 4943 1678/5566 8998 1854 3837/8192 1566/8192 4096 3034 3851
+W_subset_exp 64 61 63 60 0 29.3271 3870/10904 5475/16384 11061 5015 2960/8345 5336 467 3909/8192 1566/8192 4096 3034 3779
+W_subset_fourth 64 61 63 60 0 25.9135 3587/10904 5006/16384 11061 4546 3582/8148 5599 572 3440/8192 1566/8192 4096 3034 4248
+W_subset_last 64 61 63 60 0 29.3039 3858/10904 5462/16384 11061 5002 2973/8345 5336 467 3896/8192 1566/8192 4096 3034 3792
+W_subset_link 64 61 63 60 0 29.484 3865/10904 5478/16384 11061 5018 2954/8345 5336 467 3912/8192 1566/8192 4096 3034 3776
+W_subset_majority 64 61 63 60 0 27.8712 3837/10904 5359/16384 11061 4899 3130/8327 5366 478 3793/8192 1566/8192 4096 3034 3895
+E-Einzelausnahmen. Gruppe Kategorie Ereignisse Fenster_gekuerzt Folgetreffer Folgegelegenheiten
+S_exp seen 286 145 193 760
+S_exp miss 1199 680 1230 2890
+S_exp absent 669 383 688 1605
+S_exp other 4480 2599 4409 10702
+S_fourth seen 286 147 314 761
+S_fourth miss 1199 678 1192 2889
+S_fourth absent 669 383 660 1605
+S_fourth other 4480 2599 4292 10702
+S_gap seen 71 38 54 182
+S_gap miss 278 157 264 670
+S_gap absent 157 89 162 371
+S_gap other 1067 641 1009 2461
+S_last seen 293 147 185 783
+S_last miss 1192 678 1215 2867
+S_last absent 669 383 685 1605
+S_last other 4480 2599 4380 10702
+S_link seen 281 145 191 740
+S_link miss 1204 680 1239 2910
+S_link absent 669 383 689 1605
+S_link other 4480 2599 4424 10702
+S_majority seen 217 113 256 566
+S_majority miss 1268 712 1367 3084
+S_majority absent 669 383 740 1605
+S_majority other 4480 2599 4763 10702
+S_separate seen 70 37 62 182
+S_separate miss 279 158 237 670
+S_separate absent 157 89 148 371
+S_separate other 1067 641 918 2461
+S_subset_exp seen 71 37 57 186
+S_subset_exp miss 278 158 264 666
+S_subset_exp absent 157 89 161 371
+S_subset_exp other 1067 641 1005 2461
+S_subset_fourth seen 65 36 72 165
+S_subset_fourth miss 284 159 268 687
+S_subset_fourth absent 157 89 155 371
+S_subset_fourth other 1067 641 972 2461
+S_subset_last seen 75 38 56 198
+S_subset_last miss 274 157 256 654
+S_subset_last absent 157 89 160 371
+S_subset_last other 1067 641 987 2461
+S_subset_link seen 70 37 56 182
+S_subset_link miss 279 158 265 670
+S_subset_link absent 157 89 162 371
+S_subset_link other 1067 641 1014 2461
+S_subset_majority seen 45 26 57 110
+S_subset_majority miss 304 169 307 742
+S_subset_majority absent 157 89 177 371
+S_subset_majority other 1067 641 1088 2461
+W_exp seen 434 277 233 971
+W_exp miss 957 614 827 2139
+W_exp absent 666 426 508 1469
+W_exp other 4130 2689 3192 8948
+W_fourth seen 567 363 381 1262
+W_fourth miss 824 528 649 1848
+W_fourth absent 666 426 456 1469
+W_fourth other 4130 2689 2770 8948
+W_gap seen 103 64 51 235
+W_gap miss 219 139 187 475
+W_gap absent 152 100 112 319
+W_gap other 885 569 686 1937
+W_last seen 431 275 229 967
+W_last miss 960 616 829 2143
+W_last absent 666 426 503 1469
+W_last other 4130 2689 3178 8948
+W_link seen 432 274 232 972
+W_link miss 959 617 825 2138
+W_link absent 666 426 509 1469
+W_link other 4130 2689 3197 8948
+W_majority seen 534 338 320 1205
+W_majority miss 857 553 759 1905
+W_majority absent 666 426 492 1469
+W_majority other 4130 2689 3047 8948
+W_separate seen 103 65 63 232
+W_separate miss 219 138 172 478
+W_separate absent 152 100 104 319
+W_separate other 885 569 665 1937
+W_subset_exp seen 105 67 55 233
+W_subset_exp miss 217 136 186 477
+W_subset_exp absent 152 100 108 319
+W_subset_exp other 885 569 687 1937
+W_subset_fourth seen 150 99 86 318
+W_subset_fourth miss 172 104 134 392
+W_subset_fourth absent 152 100 105 319
+W_subset_fourth other 885 569 598 1937
+W_subset_last seen 105 67 50 233
+W_subset_last miss 217 136 186 477
+W_subset_last absent 152 100 108 319
+W_subset_last other 885 569 683 1937
+W_subset_link seen 103 65 55 232
+W_subset_link miss 219 138 184 478
+W_subset_link absent 152 100 108 319
+W_subset_link other 885 569 687 1937
+W_subset_majority seen 144 96 80 315
+W_subset_majority miss 178 107 164 395
+W_subset_majority absent 152 100 105 319
+W_subset_majority other 885 569 647 1937
+Wechsel. Gruppe Teilmenge N F_vorher_korrekt davon_verloren davon_wiedererlangt
+W_exp all 3637 3233 162 39
+W_exp already 1484 1325 65 14
+W_exp notYet 2153 1908 97 25
+W_exp return 3623 3220 162 39
+W_exp initial 14 13 0 0
+W_fourth all 3637 3117 238 103
+W_fourth already 2100 1805 130 54
+W_fourth notYet 1537 1312 108 49
+W_fourth return 3623 3108 236 102
+W_fourth initial 14 9 2 1
+W_gap all 800 732 28 7
+W_gap already 317 289 10 1
+W_gap notYet 483 443 18 6
+W_gap return 797 729 28 7
+W_gap initial 3 3 0 0
+W_last all 3637 3207 176 43
+W_last already 1491 1323 75 17
+W_last notYet 2146 1884 101 26
+W_last return 3623 3194 176 43
+W_last initial 14 13 0 0
+W_link all 3637 3252 153 38
+W_link already 1483 1333 64 14
+W_link notYet 2154 1919 89 24
+W_link return 3623 3239 153 38
+W_link initial 14 13 0 0
+W_majority all 3637 3496 0 0
+W_majority already 1809 1740 0 0
+W_majority notYet 1828 1756 0 0
+W_majority return 3623 3483 0 0
+W_majority initial 14 13 0 0
+W_separate all 800 722 31 7
+W_separate already 316 284 12 1
+W_separate notYet 484 438 19 6
+W_separate return 797 719 31 7
+W_separate initial 3 3 0 0
+W_subset_exp all 800 720 32 7
+W_subset_exp already 315 281 11 1
+W_subset_exp notYet 485 439 21 6
+W_subset_exp return 797 717 32 7
+W_subset_exp initial 3 3 0 0
+W_subset_fourth all 800 694 40 13
+W_subset_fourth already 468 412 21 6
+W_subset_fourth notYet 332 282 19 7
+W_subset_fourth return 797 692 40 13
+W_subset_fourth initial 3 2 0 0
+W_subset_last all 800 713 33 7
+W_subset_last already 319 282 11 1
+W_subset_last notYet 481 431 22 6
+W_subset_last return 797 710 33 7
+W_subset_last initial 3 3 0 0
+W_subset_link all 800 722 31 7
+W_subset_link already 316 284 12 1
+W_subset_link notYet 484 438 19 6
+W_subset_link return 797 719 31 7
+W_subset_link initial 3 3 0 0
+W_subset_majority all 800 771 0 0
+W_subset_majority already 402 388 0 0
+W_subset_majority notYet 398 383 0 0
+W_subset_majority return 797 769 0 0
+W_subset_majority initial 3 2 0 0
+Zeit bis Ereignis. Gruppe Teilmenge Ziel N Median_nur_erreicht nie bis1/4/8/16 jeweils erreicht:offen:begrenzt
+W_exp all Orientierung 3637 0 1448 1534:2103:0 1674:1640:323 1827:1166:644 1995:620:1022
+W_exp all reale_Bestaetigung 3637 4.0 1817 253:3384:0 796:2365:476 1211:1509:917 1575:697:1365
+W_exp all indirekter_Fokus 3637 6 1850 168:3469:0 654:2503:480 1047:1634:956 1458:706:1473
+W_exp all zweimal 3637 1.0 1561 0:3637:0 1551:1684:402 1692:1210:735 1880:635:1122
+W_exp already Orientierung 1484 0.0 6 1477:7:0 1477:6:1 1478:3:3 1478:3:3
+W_exp already reale_Bestaetigung 1484 3.0 380 191:1293:0 593:734:157 857:348:279 1053:81:350
+W_exp already indirekter_Fokus 1484 4 559 108:1376:0 421:898:165 639:518:327 826:178:480
+W_exp already zweimal 1484 1 77 0:1484:0 1405:9:70 1406:6:72 1407:4:73
+W_exp notYet Orientierung 2153 8 1442 57:2096:0 197:1634:322 349:1163:641 517:617:1019
+W_exp notYet reale_Bestaetigung 2153 8.0 1437 62:2091:0 203:1631:319 354:1161:638 522:616:1015
+W_exp notYet indirekter_Fokus 2153 8.0 1291 60:2093:0 233:1605:315 408:1116:629 632:528:993
+W_exp notYet zweimal 2153 9 1484 0:2153:0 146:1675:332 286:1204:663 473:631:1049
+W_exp return Orientierung 3623 0 1442 1532:2091:0 1670:1631:322 1823:1158:642 1991:614:1018
+W_exp return reale_Bestaetigung 3623 4.0 1811 251:3372:0 792:2356:475 1207:1501:915 1571:691:1361
+W_exp return indirekter_Fokus 3623 6.0 1845 168:3455:0 651:2493:479 1043:1626:954 1452:703:1468
+W_exp return zweimal 3623 1.0 1555 0:3623:0 1547:1675:401 1688:1202:733 1876:629:1118
+W_exp initial Orientierung 14 12.0 6 2:12:0 4:9:1 4:8:2 4:6:4
+W_exp initial reale_Bestaetigung 14 12.0 6 2:12:0 4:9:1 4:8:2 4:6:4
+W_exp initial indirekter_Fokus 14 10 5 0:14:0 3:10:1 4:8:2 6:3:5
+W_exp initial zweimal 14 13.0 6 0:14:0 4:9:1 4:8:2 4:6:4
+W_fourth all Orientierung 3637 0 1306 2022:1615:0 2087:1313:237 2147:986:504 2219:576:842
+W_fourth all reale_Bestaetigung 3637 4.0 1531 317:3320:0 999:2177:461 1493:1280:864 1900:500:1237
+W_fourth all indirekter_Fokus 3637 5 1924 224:3413:0 728:2425:484 1068:1635:934 1418:756:1463
+W_fourth all zweimal 3637 1 1534 0:3637:0 1846:1431:360 1904:1087:646 1985:634:1018
+W_fourth already Orientierung 2100 0 79 1998:102:0 2001:88:11 2002:70:28 2013:43:44
+W_fourth already reale_Bestaetigung 2100 3 557 272:1828:0 837:1020:243 1213:471:416 1483:92:525
+W_fourth already indirekter_Fokus 2100 4.0 936 173:1927:0 545:1290:265 788:815:497 1008:356:736
+W_fourth already zweimal 2100 1.0 278 0:2100:0 1786:185:129 1791:149:160 1808:87:205
+W_fourth notYet Orientierung 1537 8.0 1227 24:1513:0 86:1225:226 145:916:476 206:533:798
+W_fourth notYet reale_Bestaetigung 1537 8 974 45:1492:0 162:1157:218 280:809:448 417:408:712
+W_fourth notYet indirekter_Fokus 1537 7 988 51:1486:0 183:1135:219 280:820:437 410:400:727
+W_fourth notYet zweimal 1537 10 1256 0:1537:0 60:1246:231 113:938:486 177:547:813
+W_fourth return Orientierung 3623 0 1292 2022:1601:0 2087:1300:236 2147:974:502 2219:568:836
+W_fourth return reale_Bestaetigung 3623 4.0 1525 315:3308:0 995:2168:460 1489:1272:862 1896:494:1233
+W_fourth return indirekter_Fokus 3623 5.0 1915 223:3400:0 725:2415:483 1065:1626:932 1415:751:1457
+W_fourth return zweimal 3623 1 1520 0:3623:0 1846:1418:359 1904:1075:644 1985:626:1012
+W_fourth initial Orientierung 14 - 14 0:14:0 0:13:1 0:12:2 0:8:6
+W_fourth initial reale_Bestaetigung 14 12.0 6 2:12:0 4:9:1 4:8:2 4:6:4
+W_fourth initial indirekter_Fokus 14 3 9 1:13:0 3:10:1 3:9:2 3:5:6
+W_fourth initial zweimal 14 - 14 0:14:0 0:13:1 0:12:2 0:8:6
+W_gap all Orientierung 800 0 311 331:469:0 366:368:66 404:256:140 443:139:218
+W_gap all reale_Bestaetigung 800 4 391 47:753:0 171:533:96 266:336:198 354:153:293
+W_gap all indirekter_Fokus 800 6.0 416 34:766:0 138:558:104 228:360:212 307:170:323
+W_gap all zweimal 800 1 343 0:800:0 332:380:88 365:269:166 412:143:245
+W_gap already Orientierung 317 0 0 317:0:0 317:0:0 317:0:0 317:0:0
+W_gap already reale_Bestaetigung 317 3.0 83 33:284:0 122:165:30 179:80:58 224:17:76
+W_gap already indirekter_Fokus 317 4.0 121 23:294:0 94:185:38 142:107:68 176:39:102
+W_gap already zweimal 317 1.0 19 0:317:0 297:2:18 297:2:18 298:1:18
+W_gap notYet Orientierung 483 7.0 311 14:469:0 49:368:66 87:256:140 126:139:218
+W_gap notYet reale_Bestaetigung 483 8 308 14:469:0 49:368:66 87:256:140 130:136:217
+W_gap notYet indirekter_Fokus 483 8.0 295 11:472:0 44:373:66 86:253:144 131:131:221
+W_gap notYet zweimal 483 9 324 0:483:0 35:378:70 68:267:148 114:142:227
+W_gap return Orientierung 797 0.0 309 331:466:0 366:366:65 404:254:139 443:138:216
+W_gap return reale_Bestaetigung 797 4.0 389 47:750:0 171:531:95 266:334:197 354:152:291
+W_gap return indirekter_Fokus 797 6 414 34:763:0 138:556:103 228:358:211 307:169:321
+W_gap return zweimal 797 1.0 341 0:797:0 332:378:87 365:267:165 412:142:243
+W_gap initial Orientierung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_gap initial reale_Bestaetigung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_gap initial indirekter_Fokus 3 36 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_gap initial zweimal 3 38 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_last all Orientierung 3637 0.0 1443 1547:2090:0 1687:1630:320 1834:1165:638 2001:617:1019
+W_last all reale_Bestaetigung 3637 4.0 1821 251:3386:0 790:2369:478 1206:1514:917 1572:695:1370
+W_last all indirekter_Fokus 3637 6.0 1849 173:3464:0 655:2501:481 1052:1631:954 1464:700:1473
+W_last all zweimal 3637 1.0 1559 0:3637:0 1560:1675:402 1698:1207:732 1883:632:1122
+W_last already Orientierung 1491 0 6 1484:7:0 1484:6:1 1485:3:3 1485:3:3
+W_last already reale_Bestaetigung 1491 3 384 188:1303:0 587:745:159 857:352:282 1056:81:354
+W_last already indirekter_Fokus 1491 4.0 569 111:1380:0 421:905:165 639:524:328 822:185:484
+W_last already zweimal 1491 1.0 77 0:1491:0 1412:9:70 1413:6:72 1414:4:73
+W_last notYet Orientierung 2146 8 1437 63:2083:0 203:1624:319 349:1162:635 516:614:1016
+W_last notYet reale_Bestaetigung 2146 8 1437 63:2083:0 203:1624:319 349:1162:635 516:614:1016
+W_last notYet indirekter_Fokus 2146 8.0 1280 62:2084:0 234:1596:316 413:1107:626 642:515:989
+W_last notYet zweimal 2146 9.0 1482 0:2146:0 148:1666:332 285:1201:660 469:628:1049
+W_last return Orientierung 3623 0.0 1437 1545:2078:0 1683:1621:319 1830:1157:636 1997:611:1015
+W_last return reale_Bestaetigung 3623 4.0 1815 249:3374:0 786:2360:477 1202:1506:915 1568:689:1366
+W_last return indirekter_Fokus 3623 6 1844 173:3450:0 652:2491:480 1048:1623:952 1458:697:1468
+W_last return zweimal 3623 1.0 1553 0:3623:0 1556:1666:401 1694:1199:730 1879:626:1118
+W_last initial Orientierung 14 12.0 6 2:12:0 4:9:1 4:8:2 4:6:4
+W_last initial reale_Bestaetigung 14 12.0 6 2:12:0 4:9:1 4:8:2 4:6:4
+W_last initial indirekter_Fokus 14 10 5 0:14:0 3:10:1 4:8:2 6:3:5
+W_last initial zweimal 14 13.0 6 0:14:0 4:9:1 4:8:2 4:6:4
+W_link all Orientierung 3637 0 1452 1529:2108:0 1668:1647:322 1821:1172:644 1989:626:1022
+W_link all reale_Bestaetigung 3637 4 1818 253:3384:0 797:2364:476 1210:1510:917 1573:700:1364
+W_link all indirekter_Fokus 3637 6 1854 169:3468:0 653:2504:480 1047:1634:956 1454:709:1474
+W_link all zweimal 3637 1.0 1567 0:3637:0 1543:1692:402 1684:1217:736 1872:642:1123
+W_link already Orientierung 1483 0 6 1476:7:0 1476:6:1 1477:3:3 1477:3:3
+W_link already reale_Bestaetigung 1483 3.0 381 192:1291:0 595:729:159 856:346:281 1050:82:351
+W_link already indirekter_Fokus 1483 4.0 557 110:1373:0 424:893:166 642:513:328 829:174:480
+W_link already zweimal 1483 1.0 79 0:1483:0 1402:10:71 1403:7:73 1404:5:74
+W_link notYet Orientierung 2154 8.0 1446 53:2101:0 192:1641:321 344:1169:641 512:623:1019
+W_link notYet reale_Bestaetigung 2154 8 1437 61:2093:0 202:1635:317 354:1164:636 523:618:1013
+W_link notYet indirekter_Fokus 2154 8 1297 59:2095:0 229:1611:314 405:1121:628 625:535:994
+W_link notYet zweimal 2154 9.0 1488 0:2154:0 141:1682:331 281:1210:663 468:637:1049
+W_link return Orientierung 3623 0 1446 1527:2096:0 1664:1638:321 1817:1164:642 1985:620:1018
+W_link return reale_Bestaetigung 3623 4 1812 251:3372:0 793:2355:475 1206:1502:915 1569:694:1360
+W_link return indirekter_Fokus 3623 6.0 1849 169:3454:0 650:2494:479 1043:1626:954 1448:706:1469
+W_link return zweimal 3623 1.0 1561 0:3623:0 1539:1683:401 1680:1209:734 1868:636:1119
+W_link initial Orientierung 14 12.0 6 2:12:0 4:9:1 4:8:2 4:6:4
+W_link initial reale_Bestaetigung 14 12.0 6 2:12:0 4:9:1 4:8:2 4:6:4
+W_link initial indirekter_Fokus 14 10 5 0:14:0 3:10:1 4:8:2 6:3:5
+W_link initial zweimal 14 13.0 6 0:14:0 4:9:1 4:8:2 4:6:4
+W_majority all Orientierung 3637 0 1818 1809:1828:0 1809:1557:271 1810:1231:596 1815:787:1035
+W_majority all reale_Bestaetigung 3637 4 1684 314:3323:0 939:2239:459 1384:1373:880 1739:611:1287
+W_majority all indirekter_Fokus 3637 5.0 1943 192:3445:0 676:2476:485 1068:1612:957 1442:737:1458
+W_majority all zweimal 3637 1.0 1907 0:3637:0 1720:1557:360 1721:1231:685 1726:787:1124
+W_majority already Orientierung 1809 0 0 1809:0:0 1809:0:0 1809:0:0 1809:0:0
+W_majority already reale_Bestaetigung 1809 3 472 262:1547:0 754:851:204 1072:390:347 1282:88:439
+W_majority already indirekter_Fokus 1809 4.0 641 152:1657:0 518:1065:226 810:583:416 1064:182:563
+W_majority already zweimal 1809 1.0 89 0:1809:0 1720:0:89 1720:0:89 1720:0:89
+W_majority notYet Orientierung 1828 14.0 1818 0:1828:0 0:1557:271 1:1231:596 6:787:1035
+W_majority notYet reale_Bestaetigung 1828 7.0 1212 52:1776:0 185:1388:255 312:983:533 457:523:848
+W_majority notYet indirekter_Fokus 1828 8.0 1302 40:1788:0 158:1411:259 258:1029:541 378:555:895
+W_majority notYet zweimal 1828 15.0 1818 0:1828:0 0:1557:271 1:1231:596 6:787:1035
+W_majority return Orientierung 3623 0 1804 1809:1814:0 1809:1544:270 1810:1219:594 1815:779:1029
+W_majority return reale_Bestaetigung 3623 4 1678 312:3311:0 935:2230:458 1380:1365:878 1735:605:1283
+W_majority return indirekter_Fokus 3623 5.0 1937 192:3431:0 673:2466:484 1064:1604:955 1437:734:1452
+W_majority return zweimal 3623 1.0 1893 0:3623:0 1720:1544:359 1721:1219:683 1726:779:1118
+W_majority initial Orientierung 14 - 14 0:14:0 0:13:1 0:12:2 0:8:6
+W_majority initial reale_Bestaetigung 14 12.0 6 2:12:0 4:9:1 4:8:2 4:6:4
+W_majority initial indirekter_Fokus 14 8.5 6 0:14:0 3:10:1 4:8:2 5:3:6
+W_majority initial zweimal 14 - 14 0:14:0 0:13:1 0:12:2 0:8:6
+W_separate all Orientierung 800 0.0 308 330:470:0 366:369:65 404:257:139 446:139:215
+W_separate all reale_Bestaetigung 800 4.5 392 46:754:0 171:532:97 264:337:199 353:154:293
+W_separate all indirekter_Fokus 800 - 800 0:800:0 0:686:114 0:539:261 0:357:443
+W_separate all zweimal 800 1 341 0:800:0 330:383:87 364:271:165 413:145:242
+W_separate already Orientierung 316 0.0 0 316:0:0 316:0:0 316:0:0 316:0:0
+W_separate already reale_Bestaetigung 316 3 85 32:284:0 121:163:32 176:80:60 222:16:78
+W_separate already indirekter_Fokus 316 - 316 0:316:0 0:272:44 0:220:96 0:142:174
+W_separate already zweimal 316 1.0 20 0:316:0 295:3:18 295:3:18 296:2:18
+W_separate notYet Orientierung 484 7.5 308 14:470:0 50:369:65 88:257:139 130:139:215
+W_separate notYet reale_Bestaetigung 484 8 307 14:470:0 50:369:65 88:257:139 131:138:215
+W_separate notYet indirekter_Fokus 484 - 484 0:484:0 0:414:70 0:319:165 0:215:269
+W_separate notYet zweimal 484 9 321 0:484:0 35:380:69 69:268:147 117:143:224
+W_separate return Orientierung 797 0 306 330:467:0 366:367:64 404:255:138 446:138:213
+W_separate return reale_Bestaetigung 797 4 390 46:751:0 171:530:96 264:335:198 353:153:291
+W_separate return indirekter_Fokus 797 - 797 0:797:0 0:684:113 0:537:260 0:356:441
+W_separate return zweimal 797 1.0 339 0:797:0 330:381:86 364:269:164 413:144:240
+W_separate initial Orientierung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_separate initial reale_Bestaetigung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_separate initial indirekter_Fokus 3 - 3 0:3:0 0:2:1 0:2:1 0:1:2
+W_separate initial zweimal 3 38 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_exp all Orientierung 800 0.0 308 329:471:0 365:368:67 403:257:140 446:137:217
+W_subset_exp all reale_Bestaetigung 800 5.0 392 46:754:0 169:534:97 264:338:198 353:153:294
+W_subset_exp all indirekter_Fokus 800 6 415 33:767:0 135:562:103 225:365:210 308:174:318
+W_subset_exp all zweimal 800 1 339 0:800:0 331:381:88 365:270:165 415:142:243
+W_subset_exp already Orientierung 315 0 0 315:0:0 315:0:0 315:0:0 315:0:0
+W_subset_exp already reale_Bestaetigung 315 3 84 32:283:0 119:166:30 176:81:58 222:16:77
+W_subset_exp already indirekter_Fokus 315 4 122 20:295:0 89:189:37 138:109:68 172:42:101
+W_subset_exp already zweimal 315 1 18 0:315:0 296:2:17 296:2:17 297:1:17
+W_subset_exp notYet Orientierung 485 8 308 14:471:0 50:368:67 88:257:140 131:137:217
+W_subset_exp notYet reale_Bestaetigung 485 8 308 14:471:0 50:368:67 88:257:140 131:137:217
+W_subset_exp notYet indirekter_Fokus 485 8.5 293 13:472:0 46:373:66 87:256:142 136:132:217
+W_subset_exp notYet zweimal 485 9.0 321 0:485:0 35:379:71 69:268:148 118:141:226
+W_subset_exp return Orientierung 797 0 306 329:468:0 365:366:66 403:255:139 446:136:215
+W_subset_exp return reale_Bestaetigung 797 5 390 46:751:0 169:532:96 264:336:197 353:152:292
+W_subset_exp return indirekter_Fokus 797 6.0 413 33:764:0 135:560:102 225:363:209 308:173:316
+W_subset_exp return zweimal 797 1.0 337 0:797:0 331:379:87 365:268:164 415:141:241
+W_subset_exp initial Orientierung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_exp initial reale_Bestaetigung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_exp initial indirekter_Fokus 3 36 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_exp initial zweimal 3 38 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_fourth all Orientierung 800 0 281 438:362:0 458:289:53 471:215:114 489:134:177
+W_subset_fourth all reale_Bestaetigung 800 4.0 326 72:728:0 233:472:95 332:285:183 435:108:257
+W_subset_fourth all indirekter_Fokus 800 5.0 438 39:761:0 153:543:104 212:377:211 286:186:328
+W_subset_fourth all zweimal 800 1 337 0:800:0 397:319:84 409:243:148 428:152:220
+W_subset_fourth already Orientierung 468 0 25 435:33:0 435:28:5 436:22:10 439:13:16
+W_subset_fourth already reale_Bestaetigung 468 3 121 64:404:0 199:218:51 268:109:91 338:13:117
+W_subset_fourth already indirekter_Fokus 468 4.0 226 33:435:0 120:288:60 161:190:117 206:85:177
+W_subset_fourth already zweimal 468 1.0 76 0:468:0 379:53:36 380:45:43 386:25:57
+W_subset_fourth notYet Orientierung 332 8.5 256 3:329:0 23:261:48 35:193:104 50:121:161
+W_subset_fourth notYet reale_Bestaetigung 332 7 205 8:324:0 34:254:44 64:176:92 97:95:140
+W_subset_fourth notYet indirekter_Fokus 332 9.0 212 6:326:0 33:255:44 51:187:94 80:101:151
+W_subset_fourth notYet zweimal 332 9 261 0:332:0 18:266:48 29:198:105 42:127:163
+W_subset_fourth return Orientierung 797 0 278 438:359:0 458:287:52 471:213:113 489:133:175
+W_subset_fourth return reale_Bestaetigung 797 4 324 72:725:0 233:470:94 332:283:182 435:107:255
+W_subset_fourth return indirekter_Fokus 797 5 436 39:758:0 153:541:103 212:375:210 286:185:326
+W_subset_fourth return zweimal 797 1 334 0:797:0 397:317:83 409:241:147 428:151:218
+W_subset_fourth initial Orientierung 3 - 3 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_fourth initial reale_Bestaetigung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_fourth initial indirekter_Fokus 3 36 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_fourth initial zweimal 3 - 3 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_last all Orientierung 800 0.0 308 333:467:0 368:365:67 405:257:138 447:135:218
+W_subset_last all reale_Bestaetigung 800 5 391 46:754:0 170:533:97 266:338:196 355:151:294
+W_subset_last all indirekter_Fokus 800 6.0 414 36:764:0 135:562:103 227:364:209 308:173:319
+W_subset_last all zweimal 800 1 339 0:800:0 334:378:88 368:269:163 416:140:244
+W_subset_last already Orientierung 319 0 0 319:0:0 319:0:0 319:0:0 319:0:0
+W_subset_last already reale_Bestaetigung 319 3.0 83 32:287:0 121:168:30 180:81:58 227:16:76
+W_subset_last already indirekter_Fokus 319 4 124 23:296:0 89:193:37 139:110:70 172:45:102
+W_subset_last already zweimal 319 1 18 0:319:0 300:2:17 300:2:17 301:1:17
+W_subset_last notYet Orientierung 481 8 308 14:467:0 49:365:67 86:257:138 128:135:218
+W_subset_last notYet reale_Bestaetigung 481 8 308 14:467:0 49:365:67 86:257:138 128:135:218
+W_subset_last notYet indirekter_Fokus 481 8 290 13:468:0 46:369:66 88:254:139 136:128:217
+W_subset_last notYet zweimal 481 9.0 321 0:481:0 34:376:71 68:267:146 115:139:227
+W_subset_last return Orientierung 797 0 306 333:464:0 368:363:66 405:255:137 447:134:216
+W_subset_last return reale_Bestaetigung 797 5.0 389 46:751:0 170:531:96 266:336:195 355:150:292
+W_subset_last return indirekter_Fokus 797 6 412 36:761:0 135:560:102 227:362:208 308:172:317
+W_subset_last return zweimal 797 1.0 337 0:797:0 334:376:87 368:267:162 416:139:242
+W_subset_last initial Orientierung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_last initial reale_Bestaetigung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_last initial indirekter_Fokus 3 36 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_last initial zweimal 3 38 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_link all Orientierung 800 0.0 308 330:470:0 366:369:65 404:257:139 446:139:215
+W_subset_link all reale_Bestaetigung 800 4.5 392 46:754:0 171:532:97 264:337:199 353:154:293
+W_subset_link all indirekter_Fokus 800 6.0 414 35:765:0 137:560:103 229:361:210 310:173:317
+W_subset_link all zweimal 800 1 341 0:800:0 330:383:87 364:271:165 413:145:242
+W_subset_link already Orientierung 316 0.0 0 316:0:0 316:0:0 316:0:0 316:0:0
+W_subset_link already reale_Bestaetigung 316 3 85 32:284:0 121:163:32 176:80:60 222:16:78
+W_subset_link already indirekter_Fokus 316 4 125 22:294:0 89:188:39 138:108:70 171:41:104
+W_subset_link already zweimal 316 1.0 20 0:316:0 295:3:18 295:3:18 296:2:18
+W_subset_link notYet Orientierung 484 7.5 308 14:470:0 50:369:65 88:257:139 130:139:215
+W_subset_link notYet reale_Bestaetigung 484 8 307 14:470:0 50:369:65 88:257:139 131:138:215
+W_subset_link notYet indirekter_Fokus 484 8 289 13:471:0 48:372:64 91:253:140 139:132:213
+W_subset_link notYet zweimal 484 9 321 0:484:0 35:380:69 69:268:147 117:143:224
+W_subset_link return Orientierung 797 0 306 330:467:0 366:367:64 404:255:138 446:138:213
+W_subset_link return reale_Bestaetigung 797 4 390 46:751:0 171:530:96 264:335:198 353:153:291
+W_subset_link return indirekter_Fokus 797 6 412 35:762:0 137:558:102 229:359:209 310:172:315
+W_subset_link return zweimal 797 1.0 339 0:797:0 330:381:86 364:269:164 413:144:240
+W_subset_link initial Orientierung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_link initial reale_Bestaetigung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_link initial indirekter_Fokus 3 36 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_link initial zweimal 3 38 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_majority all Orientierung 800 0.0 398 402:398:0 402:339:59 402:267:131 402:181:217
+W_subset_majority all reale_Bestaetigung 800 4 349 72:728:0 220:487:93 321:298:181 409:133:258
+W_subset_majority all indirekter_Fokus 800 5 423 31:769:0 158:535:107 240:350:210 314:172:314
+W_subset_majority all zweimal 800 1.0 422 0:800:0 378:339:83 378:267:155 378:181:241
+W_subset_majority already Orientierung 402 0.0 0 402:0:0 402:0:0 402:0:0 402:0:0
+W_subset_majority already reale_Bestaetigung 402 3 95 62:340:0 177:185:40 243:87:72 296:16:90
+W_subset_majority already indirekter_Fokus 402 4 149 24:378:0 119:233:50 188:120:94 233:40:129
+W_subset_majority already zweimal 402 1.0 24 0:402:0 378:0:24 378:0:24 378:0:24
+W_subset_majority notYet Orientierung 398 - 398 0:398:0 0:339:59 0:267:131 0:181:217
+W_subset_majority notYet reale_Bestaetigung 398 7.0 254 10:388:0 43:302:53 78:211:109 113:117:168
+W_subset_majority notYet indirekter_Fokus 398 10.0 274 7:391:0 39:302:57 52:230:116 81:132:185
+W_subset_majority notYet zweimal 398 - 398 0:398:0 0:339:59 0:267:131 0:181:217
+W_subset_majority return Orientierung 797 0.0 395 402:395:0 402:337:58 402:265:130 402:180:215
+W_subset_majority return reale_Bestaetigung 797 4.0 347 72:725:0 220:485:92 321:296:180 409:132:256
+W_subset_majority return indirekter_Fokus 797 5.0 421 31:766:0 158:533:106 240:348:209 314:171:312
+W_subset_majority return zweimal 797 1.0 419 0:797:0 378:337:82 378:265:154 378:180:239
+W_subset_majority initial Orientierung 3 - 3 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_majority initial reale_Bestaetigung 3 37 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_majority initial indirekter_Fokus 3 36 2 0:3:0 0:2:1 0:2:1 0:1:2
+W_subset_majority initial zweimal 3 - 3 0:3:0 0:2:1 0:2:1 0:1:2

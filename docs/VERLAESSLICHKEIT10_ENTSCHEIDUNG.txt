@@ -1,0 +1,62 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-10-EINMAL
+Workflow 4496eb0a-cf7b-4a47-b33f-f141f725550f
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+07 verbraucht, 08 und 09 analytisch. Für 10 keine Umsetzung, Buchung
+oder Ausführung gefunden. Einmalige Buchung workspace/docs/verlaesslichkeit10
+von 0 auf 12582912 Byte inklusive temporärer Dateien und 2 MiB
+Abschlussreserve. Nur referenzieren. Frei 228369674240 Byte, vor Start
+und Schreibblöcken prüfen. 07 benötigte 2964626 Byte und 3,833 s für
+900 Kontakte. Proportional hier 4,8 MB und 6,2 s, Reserve für Kopien
+und Nachweis der Markierungen. Nur tests/research_verlaesslichkeit10.py
+und obiger Belegordner. Gemeinsame Module und Altbelege unverändert.
+
+Einmal P gemäß VERLAESSLICHKEIT09.txt Abschnitte 2–5. Vier eigene
+Pfade ab frischem Anfang 0–350, B und X jeweils mit D und S, ohne
+Reset oder fremde Folgebelege. F wie 07 bis 221. 4+2, Phase, Prüfbit,
+direkter Vorrang, Zulassung und Differenzfokus unverändert. Keine
+Zeit-, Ziel-, Welt-, Ausfall- oder Gegenortinformation im Lernpfad.
+Q nur aus tatsächlich gewähltem Gegenfund und erstem späteren eigenen
+Vollfund desselben Schlüssels nach neuer voller Suche. Vor direktem
+Überschreiben vergleichen. Keine Wertung aus Leere, Wiederfund im
+selben Fenster, ungültiger Markierung oder entgangenem Ertrag.
+
+Vorhersage db-Gegenfund 222, Q in B bestätigt bei 238, in X erst
+bei 240 widerlegt. Vor hb Tabellen, Anker, L=1, R=+1, Warnung,
+Prüfbit und Alter des letzten neuen Abschlusses abgleichen. Unterschiedliche
+Kantenreste zulassen und dokumentieren. Innerhalb jeder Vorgeschichte
+identische Zustände für D/S bis vor Detailzugriff 318 prüfen.
+Primär 318,334,350 in B jeweils 1, in X jeweils 3. Funde B/D 79,
+B/S 76, X/D 76, X/S 79, zusammen 310/1404. Sofortige und spätere
+Funde, Erwerbskosten, Grundprognosen, bestimmte Urteile, Ersatzwahl,
+Gegenprüfung, direkte Nutzung, offene Fälle und Deckung getrennt
+ausweisen. Vergleich I und Ausnahme X' nur analytisch. Keine gemessene
+Überlegenheit, keine Schätzung des entgangenen alternativen Ertrags.
+
+Nur B/D gemäß 09 Abschnitt 5 auf vollständigen Kopien. Nach Messung
+309 vor Angebot nur Q gegen real erworbenen X-Wert tauschen, getrennt
+sofort rücktauschen, spät erst vor 318 bei erhaltenen Kanten tauschen.
+Erwartete Wahlen 3,1,1. Zwei Kopien 309–318 und eine 318.
+Nach 321 auf zwei weiteren Kopien 322–334 hb entziehen und rücktauschen.
+Pool konsistent ableiten, zugehörige ungültige Markierung ohne Wertung
+verwerfen, beim Rücktausch alle abhängigen Zustände exakt wiederherstellen.
+Erwartet 334 Ort 3 statt 1, zurück 1. Aussage betrifft Zellbeleg samt
+abhängigen Zuständen. Keine anderen Eingriffe. Vor jedem Eingriff
+Ausgangsgleichheit sichern. Rohwerte, Fenster, Zeiger, Q,L,R, Warnung,
+Angebote, Zulassung, Mittel, Kanten, Delta, Gradienten, Scores, Margen
+und Wahl sichern. Bedingungen aus 09 prüfen. Prognoseabweichungen
+erhalten. Keine Kausalaussage bei fehlenden Voraussetzungen, keine
+Ersatzeingriffe. Kopien nicht zum Hauptertrag zählen.
+
+Neue Obergrenze ab null 1404 + 21 + 26 = 1451 Kontakte, 4353
+Integrationen. Wie 07 maximal 30 s ab Prozessstart, intern 25 s,
+256 MiB Prozessspitze, ein serieller Worker und Rechenthread. Kontrolle
+nach jeder Integration, je Pfad und bis Abschluss. Messzwischenräume
+und Prozessauslauf ungesichert. Vorab ohne Integration Zuordnung,
+Vorverbrauch, Matrix, Phasen, Sensor, Updates, Kopien und JSON prüfen.
+Bei Unklarheit oder Vorprüffehler kein Start. Quellhashes und exklusive
+Verbrauchsmarke vor erster Integration. Messende vor Auswertung sichern.
+Bei Leck, Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen
+Werten oder Bilanzrest über 1e−12 abbrechen und Teilstände bewahren.
+Keine Wiederholung, Nachjustierung, Nachziehung oder Architekturübernahme.

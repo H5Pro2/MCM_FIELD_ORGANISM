@@ -1,0 +1,19 @@
+DEC-SCHLUSSFOLGERUNGEN-23-EINMAL | 2235046f-b488-4a3f-85e3-a2eed0f5f822
+SCHLUSS23_ENTSCHEIDUNG nur referenziert. Erste Zeitform aus 21/22.
+Statisch 44 Signaturen und Ziele gegen Abstandsformel geprüft.
+E-Zielbits 11000101011 in Tabellenreihenfolge. Alle 22 Möglichkeiten
+offen. Nur aktive Altersrotation und Filterung durch echte Vollpaare.
+Passive A-Tabelle, Wechselparität, Teilbarkeit ohne trennende Abstände
+(Enthaltung), jüngster Puls, Dreibit-Tabelle, letztes Produkt mit
+Bitänderung d=0..8. Extern optimale Gruppenschranken ergänzen.
+Je Ort 20 Kern + 8 Lücken, je zwei E und zwei X aus Vollkopien.
+A(2,0), A(4,0) im Kern doppelt gewichten nur zur Bewertung.
+80/80 real und bis Puls 60 korrekt eindeutig, gewichtet 96 gegen
+maximal 48 Signatur und 80 je d. Acht feste trotz offener Länge,
+24 Enthaltungen. Ersatz separat. Alle Fehlorte zählen. 4+2.
+48888 erwartet, maximal 58464. Ein Worker und Thread, 235 intern
+von 240 s, 256 MiB Peak, 16 MiB inkl. 2 Reserve. Kontrolle nach
+Integration, Zweig und Abschluss, Platz vor Schreibblöcken.
+Zwischenpunkte und Auslauf unsicher. Abbruch ohne Ersatz bei Leck,
+Zusatzkontakt, Kopier-, Integritäts-, Vertrags-, Zuordnungs- oder
+Grenzfehler, nicht endlich, negativ oder Bilanzrest über 1e-12.

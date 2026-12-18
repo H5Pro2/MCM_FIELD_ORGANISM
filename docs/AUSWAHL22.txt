@@ -1,0 +1,129 @@
+DEC-AUSWAHL-22 | 74d432ec-91c8-4a93-96b0-532b57875930
+Bindung bei gleichbleibendem Konflikt. Ausschließlich analytisch.
+
+1. Beleg und isolierter Eingriff
+AUSWAHL20 Abschnitt 3 und auswahl21/README.txt beschreiben das
+Prüfbit. Laut auswahl21/analysis.json erwarb select7X5 bei 18 X,
+bei 136 Y und bei 244 erneut X. Die Inhaltsinversion in copy1
+beseitigte zugleich den Konflikt. Hier bleibt er bestehen.
+
+Quelle auswahl21/select7X5.json, Indizes ab null. Bei 157 nach
+der leeren Suche, unmittelbar vor dem Angebot, liegt (X,Y,B,P)
+gleich (−1,+1,Y,0) vor. Phase 1, gleicher Fundort 1, gleiche
+Nullwerte. Y stammt aus 141, X aus 145. In half sind q01 und q03
+1,759781521824224e−5 und 1,56108454634211e−5. Auf isolierter Kopie
+nur B von Y nach X tauschen. Kein zusätzlicher Kontakt zwischen
+Tausch und Schreiben. Beide Lesarten verwenden dieselbe Funktion.
+
+H=(q03−q01)/1e−5 vor der jeweiligen Wahl. Bei voller Zulassung
+H(t+1)=r H(t)+s(t), r=exp(−0,3), s=+1 für Angebot nach 3,
+−1 nach 1. Die half-Werte enthalten bereits den ersten Abbau,
+daher folgt vor 158 mit zweitem Faktor exp(−0,15) aus der Differenz
+−0,1986969755 in Angebotseinheiten der Rest −0,17102007.
+Original H158=−1,17102007, Tausch +0,82897993. Erwartete Wahl
+1 mit Fund bzw. 3 ohne Fund. Das Original weist Score 3 minus 1
+−2,59107928e−7 aus. Die Tauschmarge ist eine Prognose. Sofortiger
+Rücktausch vor Schreiben stellt die gesamte Folge exakt wieder her.
+Später Eingriff vor 158 nur an B erhält die Kanten und Wahl 1.
+Die volle Messung kann danach B wieder auf Y setzen. Daher vor
+der Messung protokollieren. Kein Schluss aus dem Endregister allein.
+
+2. Starke einfache Alternative mit Übertrag
+W speichert neben denselben zwei Inhalten nur eine wirksame Klasse.
+Nach einer freien Leere im Konflikt wechselt sie. Auf vollen Konflikt
+übernimmt sie die vom tatsächlich erreichten Ort gestützte Klasse.
+Bei Gleichheit bleibt sie stehen. Suchfunde aktualisieren Inhalte,
+lassen die Klasse bestehen. Kein Zeilenbeginn und keine Kenntnis
+des Angebots. Derselbe Kantenweg, fünf statt sieben logische Bits.
+Bei sicherer Übereinstimmung von vorgeschlagener und ausgeführter
+Wahl genügt auf Vollfund sogar bloßes Festhalten. Diese Voraussetzung
+ist wegen Kantenrest nicht allgemein gegeben.
+
+Innerhalb eines anhaltenden Konflikts entspricht W zunächst B XOR P
+(X=0,Y=1). Leere kippt beide effektiven Leser, ein freier Vollfund
+synchronisiert sie. Die Trennung entsteht, wenn ein Suchfund P=1
+löscht und zugleich die bestätigte Klasse noch gebraucht wird.
+Gleichheit der jeweiligen eigenen Messungen ist nur bis zur ersten
+Wahltrennung vorausgesetzt. W erhält im folgenden lokalen Vergleich
+den bestmöglichen gemeinsamen Start nach einem Vollfund. Das ist
+keine Behauptung über einen unabhängigen W-Lauf von Takt 0 an.
+
+3. Kleine Trennung mit Ausfall und Wechsel
+Ausgangspunkt unmittelbar vor 160 in select7X5. Der volle Konflikt
+158 bestätigte Y, Suche 159 war leer. W startet mit Y. Beide erhalten
+identische Feldbestände. Die Paarwerte und Richtung d wie in 20,
+Basis 0,1. Freie Angebote m=1, Suche an 1. Keine Zeileninformation.
+Bei 160 wählt das Feld 1. Welt S hat dort einen einmaligen Ausfall
+beidseits. Welt N hat unangekündigt zu X gewechselt und bietet nur
+an 3 an. Beide messen null, in beiden Verfahren s160=+1. Bei 161
+ein voller Suchreiz X− (m=2), der den Inhalt unverändert lässt.
+Bei 162 und 164 in S nur an 1, in N nur an 3 anbieten. 163 leer.
+Keine Wahl wird als Erfolg zurückgemeldet.
+
+H160=(7,37404125693e−6−3,12089178782e−5)/1e−5=−2,38349.
+H162=r² H160+r+s161. Regel 21 setzt P bei 161 zurück und schreibt
+nach 1, W hält X und schreibt nach 3. Damit H162 rund −1,567
+bzw. +0,433. Regel 21 wählt 1, W wählt 3. Jeweils ein Verfahren
+trifft und hält, das andere prüft nach Leere die Alternative.
+H164=r² H162 ± (1+r), Minus in S und Plus in N für beide.
+Beide treffen 164. In N bindet Regel 21 erst jetzt X. Ohne weitere
+Nutzung ist diese Umbindung allein kein Beleg dauerhafter Wirkung.
+
+Treffer für 160–164 einschließlich Suche je fünf Kontakte
+                    S    N    zusammen
+Regel 21            3    2       5/10
+W                   2    3       5/10
+Der Vorteil wechselt mit der tatsächlichen Umwelt. Bei 160 ist
+Ausfall gegen Wechsel lokal unentscheidbar. Dauerhafte Überlegenheit
+folgt weder hieraus noch aus 230 gegenüber der auf Verfahren ohne
+Übertrag begrenzten Schranke 228. Für die erste Trennung allein
+reichen 160–162, zwei Verfahren mit je drei Kontakten in einer Welt.
+
+4. Neutralreiz und Phase
+Bei 149 war P bereits null nach 148. D hat dort keine exklusive
+Rückstellwirkung. Er trägt trotzdem Paarlast. Stärkere Kontrolle
+bei 161 in S. X− durch D (m=6) ersetzen. Beide sind kontrastfrei,
+gleiche Relation und Last, unveränderte Inhalte. Prognose identisch
+einschließlich H162. Stattdessen 161 leer lassen. P bleibt eins,
+beide wählen 3 bei 162. Die Paarlast entfällt dann ebenfalls.
+Kausal sauberer Zusatz auf derselben vollen D-Messung nur das
+Zurückstellen unterdrücken. Bei identischer Last muss Regel 21
+ebenfalls 3 wählen. D kann als Taktgeber dienen, jeder gleichwertige
+Suchfund genügt. Die primäre Trennung bei 161 benötigt kein D.
+
+Archiv copy4 und copy5 belegen die gemeinsame Leere 158 und Wahl 3
+bei 160, copy4 den späteren Treffer 162. Ohne vollen Suchfund
+dazwischen folgt W ab gleichem wirksamem Zustand derselben Parität.
+Weitere Phasenkontrolle ab 160 wie S mit X− bei 161, nun erstes
+Folgeangebot erst bei 164 statt 162. Die Leere 162 dreht beide
+Vorschläge um. H164 für Regel 21 rund +0,88 und W rund −1,50.
+Damit 3 gegen 1 und Vorteil W bei stabilem Ziel 1. Nicht aus einer
+fehlenden Messung auf eine widerlegte Bindung schließen.
+
+5. Begrenzung für eine mögliche gesonderte Freigabe
+Minimaler Bindungstest gegen archiviertes Original mit Tausch und
+Rücktausch je 157–158 und spät nur 158, zusammen fünf Kontakte.
+Die kurze W-Trennung in S kostet weitere sechs. Für beide Welten
+bis 164 stattdessen 20, für D, Leere und unterdrückte Rückstellung
+ab identischem Zustand vor 161 je zwei Kontakte bei Regel 21,
+für die Phasenverschiebung beide Verfahren je fünf. Zusammen 41
+Kontakte und 123 Integrationen mit Archiv als Original. Kein
+Verbrauch hier. Vorher vollständige Rekonstruierbarkeit einschließlich
+Feld, Phase, Last und Gedächtnis separat belegen. Bei Lücken kein
+Start aus bloßen Teilprotokollen. Alle unveränderten Größen vor dem
+Eingriff auf Gleichheit prüfen, Kopien unabhängig, 4+2, Fokus wie
+21, Rest höchstens 1e−12, Zulassung eins, min G>0,01, relative
+Spreizung <0,01. Wegen Gesamtmasse höchstens 1/(1−r) bleibt der
+mögliche Richtungsfehler unter 0,039 Einheiten. Bei unklarer Marge
+oder ungleichem Präfix keine Kausalaussage.
+
+Eine Wechselregel mit gespeicherter letzter Vollbestätigung und
+vorläufiger Alternative kann Regel 21 exakt nachbilden. Bei bekannter
+Startannahme reicht für die Handlung ein Bestätigungsbit plus Prüfbit
+neben den Inhalten. Offen und X unterscheiden sich dann nur im Bericht.
+Die isolierte Bindungswirkung trennt daher die einfache dauerhafte
+Umschaltung, keine allgemeine Klasse übertragender Verfahren. Für
+erfahrungsabhängige Kategorienbildung fehlt mindestens eine durch
+trennende Vollfunde veränderbare Zuordnung der Rohbeträge zu gemeinsam
+aktualisierten Inhalten. Bei festem Dekoder bleibt diese Zuordnung
+selbst ungeprüft. Keine Implementierung, Integration oder Buchung.

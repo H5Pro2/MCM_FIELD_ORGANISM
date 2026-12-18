@@ -1,0 +1,25 @@
+DEC-SCHLUSSFOLGERUNGEN-03-EINMAL | ad92d85c-22e2-4756-9f9f-3b0a9b3c4735
+Vorab gemäß SCHLUSS02 §3 und bestehender SCHLUSS03_ENTSCHEIDUNG.
+Kein Vorverbrauch. SCH03-ad92d85c-v1, SHA256 draw mit Schlüssel Welt
+A/B/N, Ort 1/3, a,b ±1, k und getrennten Labels. Fehler 00/01/10/11
+von 20 Anteilen A 14/0/0/6, B 8/6/6/0, N 9/5/5/1. X fair, Angebote
+uniform sechs, Ausfall .10/.25. Je 320, ohne Reset. link,last,major,
+rate,search in Reihenfolge SCHLUSS02. Nur YZ/ZY bei erstem Nichtnullwert
+zählen, q=x(2-i)d. Gleichstand oder leer zurück zum Produkt, danach
+reguläre Ersatzwahl. Eigene 4+2 und unveränderte Suche. Passive Auslesen
+auf link vor Zugriff, andere Adressen nur extern bewerten.
+Je Welt gepoolt k0–319, zusätzlich 0–63/64–319, Ort und Leserichtung.
+Indirekte zweite Nichtnullwerte je Angebot und (falsch + .5 Enthaltung)
+je sichtbarem ersten indirekten Wert gegen unmaskierte Parität. B rate
+strikt besser in beidem als link,last,major und A insgesamt mindestens
+link. Search bei Gleichstand oder Dominanz vorrangig. N nur Kontrolle.
+Brier und fünf Klassen [0,.2), ... bis inkl. 1 gemäß SCHLUSS02,
+fehlende Daten gesondert, Trefferwahrscheinlichkeit separat.
+24×5×320×3=115200. Ein Worker und Thread. 235 intern von 240 s, Peak
+256 MiB, 16 MiB inkl. 1 MiB Reserve. Zeit/Peak nach jeder Integration,
+Arm, Abschluss, Platz vor Schreibblöcken. Zwischenräume und Auslauf offen.
+Abbruch ohne Ersatz bei Zugriff-, Vertrags-, Integritäts-, Zuordnungs-
+oder Budgetfehler, nicht endlich, negativ, Bilanzrest >1e-12.
+Statisch geprüft. hint prüft Cue und Passivschritt, inspect Detail,
+guard und setup auf aktuelle Grenzen gestellt. Nur erster Commit geht
+an Sensor. Unabhängige Nachzählung und Rücklesen aller Blöcke.

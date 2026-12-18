@@ -1,0 +1,57 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-08-EINMAL
+Workflow 8f9c757b-860e-4744-8196-4b04fa4ffb86
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG07 Abschnitt 4
+
+Einmalige Buchung für workspace/docs/gruppierung08 von 0 auf 8388608
+Byte einschließlich temporärer Dateien und 1 MiB Abschlussreserve.
+Kein Eintrag oder Verbrauch für 08 in den Abschnittsbelegen gefunden.
+Frei 230531366912 Byte. Vor Start und Schreibblöcken prüfen. Nur
+referenzieren. 06 verbraucht (Grenzen 74520 Integrationen, 150 s,
+256 MiB, 16 MiB). Keine Umbuchung. Forschungscode im bisherigen Rahmen.
+
+Ziel ist die tatsächliche Wahl ohne direkten ik-Beleg. Die vorgeschlagenen
+zwei Welten erlauben die Abkürzung nur über jk. Deshalb einmal folgende
+Kreuzung anstelle der ursprünglichen Matrix. l immer separat. Fünf
+Aufteilungen von i,j,k: ijk, ij|k, i|jk, i|j|k, ik|j. Anfangswert
+der Gruppe von i ist a, l positiv. Andere Gruppen starten einheitlich
+positiv, vor Rückfrage durch A aktualisiert. Kein Anfangswert im Lerner.
+Wie Abschnitt 4 beide Orte, beide Zeitformen, a und b unabhängig ±.
+Nach T(i,a), A(j,−a) liefert T(i) bei Bindung −a, sonst a.
+T(j,−a), A(k,a), T(j,r) wie beschrieben. Kein weiteres T(i) vor
+Endtest. Bei beiden Trennungen müssen beide ik-Welten bis zum
+Endzugriff identische Messgeschichten und Entscheidungen haben.
+Alle Produkte im Generator aus tatsächlichen Klassenwerten ableiten.
+
+Aktiv nur lokaler Erwerb aus A oder T als Ausgang und höchstens
+einem verschiedenen fremden Schreiber je Muster gemäß Abschnitt 1.
+Stabile Welt, keine Änderungslogik, höchstens 78 persistente logische
+Zusatzbits je Ort. Direkte Kanten und abgeleitete Aussagen trennen.
+Kein Zugriff auf Historie, Welt, Positionsindex oder verborgene Werte.
+Keine vorgegebene Gruppenzahl. Unveränderter Sensor 4+2, Phase nur
+zur Messsteuerung. Endwahl vor Zugriff sichern, beide ersten Endzeichen
+isoliert aus Kopien. Keine Verbuchung der Schlussfolgerung als Beleg.
+
+Je Ort 40 Geschichten mit 80 Endangeboten. Primär ij und jk aus
+Messungen korrekt, keine direkte ik-Kante vor Abruf. Bei ijk,
+ij|k und i|jk je 16/16 echte feste Treffer, zusammen 48/48. Bei
+i|j|k und ik|j je 16 Enthaltungen, zusammen 16 Ersatztreffer bei
+fester Phasenadresse. Keine falsche feste Aussage. Fehlorte und
+Ausfälle mitzählen. Zusätzlich nur zur Bilanz der entscheidbaren
+Fälle ijk doppelt gewichten, übrige einfach. 64/64 gegen je 32/64
+bei jüngstem A bzw. vollständiger Trennung. Rohzahlen separat.
+Passiv beide Einzelnachweise, Regel 06, Tabelle ohne und mit
+Schließung und einfache Verknüpfung beider Vergleichsbits bewerten.
+Zwei Trennungen ergeben keine feste Beziehung. Die feste Folge kann
+durch eine kleine Wahrheitstabelle ausgenutzt werden. Kein Nachweis
+freien Erwerbs bei zufälligen Angeboten oder besonderer Feldleistung.
+
+80×146 höchstens 11680 Kontakte, 35040 Integrationen. Nach 06 rund
+36 s. Wegen 2,5-facher Matrix gegenüber Vorschlag 90 s ab Prozessstart,
+intern 85 s, 256 MiB Prozessspitze, ein serieller Worker und Rechenthread.
+Kontrolle nach jeder Integration, je Zweig und bis Abschluss. Zwischenpunkte
+und Auslauf bleiben unsicher. Vor Lauf Plan, Matrix, Quellhashes und
+exklusive Verbrauchsmarke sichern. Bei unklarer Zuordnung oder Vorverbrauch
+kein Start. Bei Leck, Zusatzmessung, Vertrags-, Kopier-, Integritäts-
+oder Grenzfehler, nicht endlichem Wert, negativer Ressource oder
+Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände bewahren.
+Fachliche Abweichungen auswerten. Keine Nachziehung oder Anschlussserie.

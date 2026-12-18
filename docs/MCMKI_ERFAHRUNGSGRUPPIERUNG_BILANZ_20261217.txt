@@ -1,0 +1,75 @@
+Selbstständige Entdeckung zusammengehörender Erfahrungen | 17.12.2026
+Abschluss 30/30 | Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9
+Übergabe 41de4edd-76ca-41a1-9d81-b0e08f3ffdbb
+Leitfrage in MCMKI_ERFAHRUNGSGRUPPIERUNG_20261217.txt
+
+Antwort
+Das System erwarb aus eigenen Messungen, welche Beobachtungen
+zusammengehören. Es konnte ältere Inhalte gezielt wiederfinden,
+Zuordnungen korrigieren und eine gelernte Beziehung für eine zweite
+Aufgabe verwenden. Das gilt für die jeweils vorgegebenen Quellen,
+Operationen und Versuchsfolgen. Die Versuche untersuchten verschiedene
+isolierte Verfahren. Eine einzige durchgehend selbst entwickelte
+Gesamtfähigkeit ist daraus nicht ableitbar.
+
+Entscheidende Gegenprobe
+In 28 genügte die zweite Lerngeschichte allein. In 29 und 30 waren
+für zwei Welten alle 504 Kontakte der zweiten Lernphase je Ort und
+Vorzeichen paarweise gleich, ebenso die äußeren Testeingänge bis zur
+Wahl. Die richtigen Adressen waren im Test jeweils entgegengesetzt.
+Der im ersten Abschnitt gelernte Verweis lieferte auf frischen
+Werten die entscheidende Unterscheidung. Beide Orte erreichten je
+128/128 feste Detailtreffer in 64 Gegenpaaren, ohne Ersatztreffer.
+Ein T-Verfahren mit fester Wahl kam passiv auf 64, Konsens blieb
+128-mal offen. Auf Kopien führte Entzug zu 128 Enthaltungen und
+Tausch der Basis bei fixierter Folgebeziehung zu 128 Fehlern.
+Ein Bit aus der ersten Geschichte genügte mit passendem Vorwissen.
+Die Einbitkontrolle und die gemeinsame Tabelle erreichten ebenfalls
+128. Ein Bit bezeichnet die nötige Unterscheidung in dieser Aufgabe.
+Der aktive Versuch nutzte 88 logische Zusatzbits je Ort.
+
+Weitere Befunde je Ort aus den jeweiligen gruppierungNN/README.txt
+04–06  Alle 15 Aufteilungen von vier Mustern in 06 erkannt, 180/180
+       Treffer bei vorgegebener Schreibwirkung und gezielten Vergleichen.
+07–10  Indirekte Zuordnung gelang in 08. Bei unvollständigem Schreiben
+       hätte diese Regel in 10 achtmal falsch entschieden. Die neue
+       Regel ließ 32 Fälle offen und traf 16 feste Entscheidungen richtig.
+11–15  In 15 gelangen 192/192 Treffer. Umkehr des ausgewählten älteren
+       Inhalts änderte 32/32 Adressen, Umkehr des anderen keine.
+16–22  Anpassung kostet Fehlversuche. In 17 gab es sechs erste Irrtümer.
+       In 20 ergaben sich bei angenommener Sicht von 80 Prozent gewichtet
+       2,6 statt 1,8 Treffer je drei Zugriffe. In 22 lösten fehlende Werte
+       Gegenprüfungen aus. Erst volle Belege änderten die Zuordnung.
+23–26  Konkrete Spurpaare und Vorzeichen wurden erworben. In 26 blieben
+       14/14 geschützte Ortswörter erhalten. 28/28 richtige Endtreffer
+       standen 63 offenen und 14 falschen Prognosen im Verlauf gegenüber.
+       Neustart und Ausschlusstabelle erreichten dieselbe Endleistung.
+
+Aufwand und Belegstatus
+17 Analysen und 13 Einmalläufe. Je Runde Integrationen / externe
+Sekunden gerundet nach den README-Dateien und Abschlussnachweisen.
+04 28992/31,060    06 74430/75,346    08 31920/32,551
+10 12816/13,598    12 9630/10,180     15 57870/58,611
+17 30798/32,298    20 60048/61,419    22 78360/79,511
+24 101328/101,742  26 80262/80,470    28 46440/47,060
+30 46440/48,090
+Gesamt 659334 Integrationen und rund 672 Sekunden Versuchslaufzeit
+einschließlich Prozessstarts. Analyse, Entwicklung und Prüfung außerhalb
+dieser Prozesse sind darin nicht enthalten. Keine statistisch unabhängige
+Stichprobe aus den Kopien und keine gemeinsame Trefferquote über Aufgaben.
+12 complete.json vorhanden. In 06 ergänzende lesende Dateiprüfung.
+28 brach nach Messende beim Listen-Tupel-Vergleich ab. failed.json und
+postcheck.json dokumentieren den Abbruch und die passive Nachprüfung
+aller 264 Blöcke. Prozessspitze, Abschlussbilanz und Siegel fehlen.
+30 schloss regulär ab. Alle zehn Hashes in gruppierung30/complete.json
+bestätigt. Messzwischenräume und Prozessauslauf bleiben unsicher.
+
+Offene Richtung
+Die Rolle der fortlaufenden Felddynamik gegenüber einfachem Nachhall
+und Tabellen bleibt offen. Ebenso die Entstehung der Vergleichsoperation
+und der Rangfolge. Empfohlen wird ein fortlaufender Strom ohne markierte
+Lernabschnitte oder günstige Vergleichsfolge. Bei gleichem Messzugang und
+Speicherbudget sollten Feld, Nachhall und Tabelle über den gesamten
+Verlauf einschließlich Lernfehlern und Enthaltungen verglichen werden.
+Entscheidend wäre zusätzlicher realer Wahrnehmungsertrag bei unbekannten
+Wechseln. Keine Anschlussfreigabe oder Architekturübernahme.

@@ -1,0 +1,53 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-12-EINMAL
+Workflow db4c5265-f844-4d66-87f6-9f9ad36be310
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG11 Abschnitte 1–4
+
+Einmalige Buchung workspace/docs/gruppierung12 von 0 auf 8388608 Byte
+einschließlich temporärer Dateien und 1 MiB Abschlussreserve. Kein
+früherer Eintrag oder Verbrauch für 12 gefunden. Frei 230522851328
+Byte, vor Start und Schreibblöcken prüfen. Nur referenzieren. 10
+verbraucht (12960 Integrationen, 60 s, 256 MiB, 8 MiB). Keine
+Umbuchung. Isolierter Forschungscode im bisherigen Rahmen.
+
+Einmal Matrix aus 11 Abschnitt 4. Ziel ist eine reale Adresswahl bei
+gleichem neuem Eingang, aber unterschiedlich erworbener Gewichtung.
+Beide Orte, je drei Gesetze, je vier Erwerbszeilen in dokumentierter
+Reihenfolge ohne Reset. Vier getrennte Testfortsetzungen aus je
+demselben versiegelten Präfix, je zwei isolierte erste Endzeichen.
+Keine Rückwirkung oder Zählung als unabhängige Wiederholungen.
+Sensor 4+2, Fokus und Suchzugang wie 11. Keine Zusatzkontakte.
+
+Aktiv nur lokale additive Gewichtung aus 11, höchstens 31 persistente
+logische Zusatzbits je Ort. Kein Konsensfilter als aktive Abkürzung.
+Keine Welt-, Zeilen-, Phasen- oder Protokollkenntnis zur Inhaltswahl.
+Nur vollständige T-Produkte ändern Gewichte, jedes Erwerbsprodukt
+einmal. Null und Prognose sind keine Belege. Entscheidung vor zweitem
+Endzugriff sichern, danach Zweig beenden. Fehlende Erwerbsmessungen
+ausweisen, keine Nachholung. Bei unvollständigem Erwerb keine
+Sicherheitsbehauptung aus einem Score.
+
+Je Ort 24/24 feste richtige Endtreffer, darunter 18/18 bei Konflikt,
+keine falsche Festlegung. Je vollständigem Präfix vier Updates und
+Gewicht 4 auf genau der zutreffenden Achse, sonst 0. Gleiche
+Testeingänge bis zur Adresswahl je Testform über Gesetze belegen.
+Suchertrag, Fehlorte, Enthaltungen und Ersatztreffer separat erfassen.
+Passiv auf gleichen Daten feste Einzelmerkmale und Regel 10 je 16/24,
+Mehrheit 18/24, Einbitgrenze 20/24 nur ohne Nebenkanäle, Nullgewichte,
+letztes T, Diagnosetabelle und vertauschte Gewichte bei sonst
+unverändertem Testzustand. Zusätzlich Tabelle z nach t aus Erwerb:
+Jedes Testtripel ist das Negative eines Erwerbstripels. Prüfe deshalb
+−t(−z) als gleichwertige einfache Erklärung ohne Relevanzlernen.
+Keine Behauptung freier Merkmalsbildung, allgemeiner Übertragung
+oder spezifischer Feldwirkung. Vorgegebene Angebote offenlegen.
+
+Maximal 3216 Kontakte, 9648 Integrationen. Nach 10 rund 11 s.
+60 s ab Prozessstart, intern 55 s, 256 MiB Prozessspitze, ein
+serieller Worker und Rechenthread. Kontrolle nach jeder Integration,
+je Zweig und bis Abschluss. Zwischenräume und Auslauf unsicher.
+Vor Lauf Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke
+sichern. Bei unklarer Zuordnung oder Vorverbrauch kein Start.
+Bei Leck, Zusatzmessung, Vertrags-, Kopier-, Integritäts- oder
+Grenzfehler, nicht endlichen Werten, negativer Ressource oder
+Bilanzrest über 1e-12 ohne Ersatz abbrechen. Teilstände bewahren.
+Fachliche Abweichungen berichten. Keine Nachziehung, Übernahme
+oder Anschlussserie.

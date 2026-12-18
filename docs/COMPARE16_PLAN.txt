@@ -1,0 +1,47 @@
+DEC-MECHANISCHERNACHWEIS-16 | e71d0620-405d-4102-b217-b731f82e03a6
+Vorregistrierung vor Funktionstest. Keine Hauptfreigabe.
+Einmal tests.research_compare16.test, b=0..3 je 96 Ereignisse nach dort
+fixierter Formel, kalt, gespiegelt ab b=2, Ausfälle nur ungerade Blöcke.
+5 Verfahren x 384 Gelegenheiten, je vier Grundwerte und zwei gebundene
+Detailabrufe, 768 + 1152 Integrationen inklusive 384 passiver Rechnungen.
+Erwartet negative Treffer, Wiederholungen, verschiedene Messgeschichten,
+last=infer nur bei möglichen Ausfällen. Abbruch bei Vertragsbruch,
+Bilanzrest >1e-12, negativer Freiheit, nicht endlichen Werten, 178 s
+intern, 256 MiB, ein Thread. Keine Wiederholung. Zeit ab Modulstart,
+je Arm history einschließlich eigener Kontrollen, Rest als Verwaltung.
+Keine Leistungsschlüsse aus diesem Funktionstest.
+
+Hauptplan ausschließlich nach neuer Entscheidung. Je 256 unabhängige
+Kaltstarts in Reihenfolge (.75,0),(.75,.25),(.90,0),(.90,.25).
+Index 0..127 A-B C-D, 128..255 gespiegelt. 64 Erwerb + 256 primär
+ohne Reset. PCG64 SeedSequence mit Entropie hex e71d0620405d4102b217b731f82e03a6
+und spawn_key=(16,Zelle 0..3,Index), getrennt von 09/10. Vorab Manifest,
+Software und Hashes fixieren. Je Schritt unabhängig acht uniform gezogene
+float64 in [0,1) auch bei Ausfall. A falls u0<.5 sonst C, bevorzugt
+falls u1<p, Ausfall falls u2<e, Slot floor(2u3), H[floor(4u4)],
+D[floor(3u5)]/255, H und D jeweils negativ falls u6 bzw. u7<.5.
+Gleiche unveränderliche Folge für alle Arme. Wert null bei Ausfall.
+Keine Zielinformation vor Wahl, last merkt jeden Treffer, infer ergänzt
+Gegenort nur bei e=0 nach Null. Balanced fokussiert B,D abwechselnd.
+Nur Feldarme integrieren. Sym und both nach 14/15. Bei e>0 identische
+Gedächtnisse zeilenweise prüfen, als eine Information ausweisen.
+
+12 primäre Differenzen both minus sym,last,infer je Zelle für hits/256
+je Verlauf. Mittel der beiden Orientierungsmittel. v=s²/128 je Schicht,
+SE=sqrt(sum v)/2, df=(sum v)²/sum(v²/127). Zweiseitig Bonferroni
+t(1-.05/24,df), Einzeldeckung 99.58333%, approximativ 95% familienweit
+auch bei doppelten Kontrollen. Untergrenze >0 Vorteil, Obergrenze <0
+Nachteil, sonst offen. SE=0 offen. Praktische Äquivalenz separat bei
+Intervall strikt in ±.005. Gemeinsamer Vorteil nur bei allen drei
+positiven Kontrasten je Zelle. Keine Zwischenentscheidungen, Ersetzungen
+oder Auswahl. Fehler sperrt bestätigende Bewertung. Fenster und Spiegel
+deskriptiv separat, Treffer/alle, Summe Treffer/Summe vorhandene (leer
+undefiniert), Fokus, Suche, Wiederholungen, Fehlaufbau, übersehene
+Bestätigungen, Fokusgleichstände, balanced, Zeiten und Treffer/s.
+Nur Block und kompakte Verlaufszähler aufbewahren. Gleiche Sicherheitsprüfungen
+mit gesondert freizugebendem Zeitbudget.
+Unbekannte gepaarte SD. t kritisch rund 2.90 bei df 254. Halbbreite
+bei SD 1/2/4 Prozentpunkten rund .18/.36/.73 Prozentpunkte. Für .5
+Prozentpunkte bei SD 2 etwa 224 Verläufe nach (2.90+.842)^2*(2/.5)^2,
+bei SD 4 etwa 897. 256 für rund 80% marginale Power bis SD 2.14,
+keine garantierte simultane Trennschärfe. Keine historischen Leistungsdaten.

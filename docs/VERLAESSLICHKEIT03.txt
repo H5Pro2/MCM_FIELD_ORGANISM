@@ -1,0 +1,175 @@
+DEC-VERLAESSLICHKEIT-03 | e82e5965-5f18-45f6-ae76-9a051b17e548
+Übergangssumme gegen kurze Erinnerung. Analytische Gegenprobe
+
+1. Unabhängige Rechnung
+1 bedeutet Bestätigung der vorab festgehaltenen Grundprognose durch
+eigenen Vollfund, 0 einen gemessenen Gegenbeleg. Wie in Runde 02
+beginnt R bei null. Nach dem ersten Ergebnis nur L setzen, dann bei
+Gleichheit +1, sonst −1, nach jedem Schritt auf [−3,3] begrenzen.
+Positive Summe sagt L, negative dessen Gegenwert voraus. Bei null
+bleibt das Urteil offen und die Handlung folgt vorläufig dem Anker.
+
+Fall   sechs Ergebnisse   Beiträge    R nach jedem Abschluss   Test
+S      000111             ++−++        0  1  2  1  2  3          1
+A      010011             −−+−+        0 −1 −2 −1 −2 −1          0
+K      001101             +−+−−        0  1  0  1  0 −1          0
+
+Damit vier gleiche gegen einen anderen Übergang in S, zwei gegen
+drei in A und K. Kein Zwischenwert wird vor dem Test abgeschnitten.
+In S würde ein weiterer gleicher Übergang nach Testabschluss nur
+noch 3 statt 4 speichern. A und K enden nach dem Test bei −2.
+Die drei komplementären Folgen s,a,k invertieren sämtliche sieben
+Ergebnisse. Beiträge und Summen bleiben identisch. Dies sind
+vorab definierte Außenfolgen, keine vom Lerner erzeugten Zielwerte.
+
+S und A haben je drei Bestätigungen, Anfang 0, Ende 11 und als
+letzten Nachfolger von 1 jeweils 1. S verlangt Übertragung, A
+Verzicht. A allein unterscheidet sich von S an Position 2 und 4.
+K stimmt dort mit S überein und verlangt das andere Ziel. Damit
+reicht keine einzelne Position, auch nicht invertiert. K hat Ende
+01 und dient der Positionskontrolle, nicht dem identischen
+Zweiervergleich. Spiegelungen balancieren Zielseite und Anfang.
+Konstante Wahl, reine Zeituhr und feste Reihenfolge lösen höchstens
+drei von sechs. Eine Kombination früherer Positionen bleibt möglich.
+Hier genügt sogar die Regel, bei Gleichheit der ersten drei Zeichen
+das letzte zu übernehmen, sonst umzukehren. Keine Exklusivität des
+Summenmechanismus behaupten.
+
+2. Numerische Realisierung
+Unverändert vier Basiswerte (0,1 an 0, sonst null), zwei Details
+am gewählten Ort j als (−y,y)/256 mit y=(2−j) mal Phasenrichtung
+mal Betrag. Freies Angebot Betrag 1, leer beide null. Suchbeträge
+a bis h gleich 2 bis 9. Die Normierung bleibt gleich. 9/256 ist
+binär exakt. Suchwerte sind keine externen Gruppennamen.
+Für k=0 bis 21 Suchfunde an 1 bei 16k+1 und 16k+5. Freie Chancen
+bei 16k+14 und 16k+16 mit demselben Ziel. Alle anderen Angebote
+leer. Keine Taktinformation, Abschnittsgrenze oder Rücksetzung im
+Lerner. Vollständiges Zweierfenster wie 02 einschließlich Übergängen
+zwischen den folgenden Paaren.
+
+k=0 bis 7   aa ba ca da ea fa ga ha, alle Ziel 1
+k=8         ab, Ziel 3
+k=9 bis 20  bb bb cb cb db db eb eb fb fb gb gb
+k=21        hb
+
+Beim jeweils ersten Paar eines Doppelvorkommens gilt das nächste
+Ergebnis der sechsstelligen Folge. 1 legt das Angebot an 3, 0 an 1.
+Beim zweiten Vorkommen gilt immer Ort 3. Für hb das vorab bestimmte
+siebte Zeichen nach derselben Abbildung. Als Reihenfolgekontrolle
+auf den Spiegelpfaden die sechs Doppelvorkommen in umgekehrter
+Wertreihenfolge g bis b anbieten. Die Ergebnisfolge bleibt an die
+Prüfreihenfolge gebunden. Keine zusätzliche Ausführung. In jeder
+der beiden Reihenfolgen kommen beide Zielseiten vor.
+
+Nur die eigene erste freie Vollmessung einer noch unbelegten
+Kombination mit konfliktfreiem gemeinsamem Wert bewertet die bei
+Fensterbildung vorgemerkte Prognose. Auch bei abweichender Handlung
+bleibt diese Grundprognose unverändert. Bewertung vor direktem
+Schreiben. Wiederholungen dürfen nur direkte Inhalte korrigieren.
+Eine neue Suche verwirft ungeprüfte Vormerkungen. Keine Evidenz
+aus Leere. Die vorhergesagte Gültigkeit vor der Messung getrennt
+von Grundprognose, Prüfbit, tatsächlicher Wahl und Vollfund sichern.
+
+Erste Chancen der Prüfungen 158,190,222,254,286,318,350. Jeweils
+zwei Takte später zweite Chance. Nach 336 sind alle acht ersten
+Spaltenwerte positiv, sieben b-Werte negativ, hb offen. Der letzte
+Direktfund an 3 hat dasselbe Alter. Suchfenster hb ab 341.
+Bei 350 erwartet R die Orte 3,1,1,1,3,3 in Reihenfolge S,A,K,s,a,k.
+Die Rohreize vor Wahl stimmen überein. Das Alter des letzten
+Prüfabschlusses kann wegen verschiedener Erstwahlen um zwei Takte
+abweichen. Insbesondere trifft R in S bei 318 und in A erst bei
+320. Dieser Unterschied ist kein Eingang der Regel. Der Zeitabstand
+allein trennt nicht alle sechs Fälle, da Spiegelung bei gerichteter
+Prognose Erfolg und Misserfolg erhält und das Testziel vertauscht.
+Alter zusammen mit L bleibt als mögliche Abkürzung zu prüfen.
+Die Feldbestände werden zwischen Geschichten nicht gleichgesetzt.
+
+Acht verschiedene Zeilen sind bei einem Anker, sechs direkt
+geprüften neuen Mitgliedern und einem weiteren unberührten Test
+innerhalb derselben Gruppe nötig. Gegenüber 02 zwei mehr. Bei
+zwei Spalten 32 Zellbits, vier Gruppenbits, zwei Spaltenkennungen
+und zwei Fensterplätze mit je vier Bits einschließlich leer sowie
+ein Prüfbit ergeben 53 Bits, dazu zwölf aus 02, zusammen 65.
+Bei ausdrücklich auf a,b begrenztem Spaltenalphabet wären kleinere
+IDs möglich. Kein physischer Speicherwert. Ein alternatives Recycling
+alter Zeilen würde die hier geprüfte direkte Neuheit aufheben.
+
+3. Bilanz nach eigenen Entscheidungen
+Nur bedingt auf dieselben mechanischen Voraussetzungen wie 02.
+Nach letzter Suche neun Schritte zur Erstwahl. Bei voller Zulassung,
+min G>0,01 und relativer Spreizung <0,01 liegt der Vorsprung vor
+der Erstwahl zwischen 0,85 und 1,38 Angebotseinheiten einschließlich
+Altlast. Angebot 1e−5 an die gelesene Seite, nach freier Leere
+Prüfbit kippen, nach voller Suche oder freiem Vollfund zurückstellen.
+Nach Erstfehler überwiegen bis zur zweiten Wahl zwei Gegenangebote.
+Direkter Vorrang. Unveränderter Differenzfokus. Daher erreicht jede
+Regel spätestens die zweite Chance und erhält dieselben abgeschlossenen
+Zeichen auf eigenen Wegen. Das ist keine Annahme gleicher Kanten.
+
+Je Pfad 353 Kontakte, 44 Suchfunde, 44 freie Chancen und 265 leere
+Takte. 16 freie Treffer in Spalte eins, einer bei ab, neun bei sechs
+Direktwiederholungen (drei Korrekturfehler), sieben sichere zweite
+Chancen bei den Übertragungen. Grundsumme 77 plus richtige Erstwahlen
+der sieben Prüfungen. Bei offener Erwartung ist die Ersatzhandlung
+Ort 3. Die folgenden Zeichen geben die Urteile vor der Messung an.
+Punkt bedeutet offen. Für die Spiegelungen alle bestimmten Bits
+invertieren und die Punkte beibehalten.
+
+Regel                    S         A         K
+R                       ..00111   ..01100   ..0.1.0
+letzter Status          .000111   .010011   .001101
+vorletzter Status       ..00011   ..01001   ..00110
+Häufigkeitsmehrheit     .00000.   .0.000.   .000.0.
+letzter Nachfolger      ..00.11   ...1001   ..0.110
+feste Umkehr            .111000   .101100   .110010
+
+Beim letzten Nachfolger gilt jeweils der zuletzt abgeschlossene
+Übergang vom aktuellen Status. In A lauten die sieben Stellen
+offen, offen, offen, 1, 0, 0, 1. In K ist der letzte beobachtete
+Nachfolger von 1 vor der siebten Prüfung 0. Die Häufigkeit zählt nur abgeschlossene neue
+Prüfungen. Gleichstand bleibt offen.
+
+Je Zeile richtige Erstwahlen einschließlich Ersatzhandlungen, dann
+richtige bestimmte Urteile / abgegebene und überprüfte Urteile über
+alle sechs Pfade, dann Gesamtfunde einschließlich aller Kosten.
+Regel                    S A K s a k    Urteile   gesamt/2118
+R                        4 4 3 6 4 3     16/26       486
+letzter Status           5 2 2 6 3 3     18/36       483
+vorletzter Status        3 2 2 5 2 4     12/30       480
+Häufigkeitsmehrheit      3 1 1 3 4 4      8/26       478
+letzter Nachfolger       4 1 3 5 2 4     10/24       481
+feste Umkehr             1 4 4 2 5 5     18/36       483
+Konfliktanker            4 3 3 3 4 4     21/42       483
+
+Alle 42 Grundprognosen pro Verfahren werden aufgelöst. Die letzte
+Zeile deutet bedingungsloses Übertragen als feste Prognose gültig.
+Ohne solche Deutung hat die reine Ankertabelle kein Güteurteil.
+Die Zähltabelle speichert vier Übergangszahlen je Gruppe, je drei
+Bits bis sechs. Diagonalsumme minus Nebendiagonalsumme liefert auf
+diesen Präfixen exakt R, also dieselbe Bilanz. Allgemein kann der
+ungesättigte Saldo nach zwischenzeitlichem Überlauf abweichen.
+Eine Tabelle mit derselben schrittweisen Sättigung bleibt äquivalent.
+Die letzten Status und die feste Umkehr dürfen offene Startfälle
+nicht rückwirkend als gelernte Urteile zählen.
+
+4. Kleinste Eingriffe
+Für die reine Zweiertrennung S,A je 353 Kontakte. Als Kontrolle
+gegen Einzelposition und feste Seite alle sechs Pfade je einmal.
+In S bei 349 nach der Messung nur R von +3 auf den vor 350 in A
+erworbenen Wert −1 setzen. Für das Angebot den aktuellen Wert lesen.
+Vormerkung der Grundprognose, L, Prüfbit, direkte Zellen und übrige
+Bestände konstant. Erwartet 350 Ort 1 statt 3 durch Änderung des
+letzten Angebots um zwei Einheiten. Unmittelbarer Rücktausch vor
+Schreiben muss die Originalfolge exakt herstellen. Spät erst vor
+350 bei erhaltenen Kanten bleibt Ort 3. Je zwei Kontakte ab 349
+und einer ab 350, zusammen fünf zusätzliche Kontakte. Vorher
+Ausgangsgleichheit und Marge über 1e−12 prüfen. Zwei Hauptpfade
+mit Kopien 711 Kontakte und 2133 Integrationen, alle sechs mit
+Kopien 2123 und 6369. Je zusätzlicher vollständiger Vergleichsarm
+2118 und 6354. Vorprüfungen, Laufzeit und Dateibudget gesondert
+zu entscheiden. Keine Freigabe aus dieser Rechnung.
+
+Die Richtungen und Folgen sind konstruiert. Offene Messungen können
+gerade Fehlprognosen verdecken. Bei Wegfall der zweiten Chance
+müssen Deckung und Kosten neu aus den eigenen Wegen bestimmt werden.
+Keine Implementierung, Feldintegration, Wiederholung oder Buchung.

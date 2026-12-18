@@ -1,0 +1,32 @@
+DEC-MECHANISCHERNACHWEIS-25 cf107f20-aa34-4ea8-894a-72920d9f4d62
+Vorab. Prüfhypothese je Variante schnellerer Wechsel ohne relevanten
+stationären Verlust. Unveränderte Basis shared19, Z und G aus research_turn24,
+last und infer nach compare16 mit eigener Geschichte. Keine historischen Daten.
+PCG64 Entropie Auftrags-ID hex, SeedSequence spawn_key (25,j,k)
+j=0..3 (Wechsel,Ausfall)=(0,0),(0,.25),(.05,0),(.05,.25), k=0..127,
+ab 64 A-D C-B sonst A-B C-D. 320x9 Uniformwerte je Kaltstart wie
+SHIFT22_PLAN, u0..7 wie COMPARE16_PLAN bei p=.90, u8 vor jedem C
+einschließlich erstem zum persistenten Wechsel. Einzelabweichung u1>=.9
+und Ausfall u2<e unabhängig. Nur gebundene Adresse, vier Basis- und zwei
+Detailmessungen. Nullschluss nur infer ohne Ausfallrisiko. Bei Risiko
+identische Gedächtnisprotokolle prüfen. 64 Erwerb, 256 Hauptfenster.
+Primär je Verlauf C-Treffer / alle C einschließlich Ausfall, Nullnenner Abbruch.
+Z/G minus Basis in Prozentpunkten. Je Orientierung 64, gleiches Gewicht,
+v=s²/64, SE=sqrt(sum v)/2, df=(sum v)²/sum(v²/63). Acht zweiseitige
+Bonferroni-t-Intervalle 99.375%, Familie 95%, SE null offen. Stationär
+Untergrenze > -0.5, Wechsel >0. Nur bei allen vier Erfolgen je Variante
+empfehlenswert. Obergrenze unter jeweiliger Schwelle spricht dagegen,
+sonst offen. Bei SD 1/2/4 Punkten Halbbreite ca. .25/.49/.99, knappe
+Effekte und Nichtunterlegenheit bei SD ab 2 womöglich nicht trennbar.
+Sekundär gepoolte Hauptfenster nach A/C, Fokus/Suche, C vor erstem
+Wechsel, Alter 1–4 und 5+ seit letztem Wechsel ab Start. Ereignisse
+überlappend sowie joint Bits Wechsel, Abweichung, Ausfall. X über alle
+Richtungen, R Summe je Schritt, free Knotenmittel, Reserve C bevorzugt
+minus Konkurrenz nach Detail, absolute Scorelücke vor Detail. q direkt
+in manifest.order, R in Kantenfolge, free in Knotenfolge, x/g sparse,
+Prüfung JSON-Rücklesen gegen alle acht Endwerte. Keine Zwischenbewertung.
+512*320*3*3=1474560 Integrationen inkl. passiv, seriell 1 Thread.
+Manifest und Exklusivmarker vor Ziehung. 3590 s intern, 3600 s Maximum,
+256 MiB Peak, Messpunkte nach Integrationen und Verläufen ohne Garantie
+dazwischen. Vertragsfehler, nicht endlich, negativ, ungültige Umbuchung,
+Bilanzrest >1e-12 oder Grenzverletzung sperrt Bestätigung. Kein Ersatz.

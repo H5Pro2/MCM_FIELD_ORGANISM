@@ -1,0 +1,17 @@
+DEC-MECHANISCHERNACHWEIS-14 | einmalig | ee0df091-09f2-4db1-ac6a-7d083c131c7c
+Vorab festgelegt in tests/research_polar14.py. Zwei Orientierungen x
+einheitlich/gemischt x beide globalen Vorzeichen x flow/sym/cut x
+48 A,C-Paare x zwei Kontakte je Gelegenheit = 4608. Je Arm leerer Start.
+H-Index (k+floor(k/4)+r) mod 4, Detailindex (k+r) mod 3 für
+k=0..47, r=0,1. Je Phase jede Stärke dreimal, jeder Detailbetrag viermal.
+Gemischt negative H bei (k+2r) mod 5 <2, negative d bei (k+r) mod 7 <3
+vor globalem Wechsel. Erwartet gleiche Adressen bei Umkehr für sym und
+bei rein positiven Folgen gegenüber flow. Fokus strikt über größeren
+Wert, Gleichstand links. Suche getrennt. Falsche Neubildung nach Quelle.
+Technisch geprüft wie polar13, frame plus Tick, 5+5 Ticks, Rate eins,
+256 RK4, echte Vorbestände, positive Eingänge unverändert, negative
+separat aus Endaktivierung. Vorbereitung vor 2 Abrufen, 4 Grundorte.
+Prüfung Netto und Erwerb, Ressourcen, lokale/globale Reste bis 1e-12.
+Abbruch bei Vertragsfehler, nicht endlichen Werten, negativer Freiheit,
+298 s intern (300 s außen) oder 256 MiB, Messpunkte nach jedem Kontakt.
+Ein Thread. Keine Wiederholung. Abweichende Leistung als Ergebnis sichern.

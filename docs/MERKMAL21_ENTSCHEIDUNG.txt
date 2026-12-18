@@ -1,0 +1,31 @@
+17.12.2026 | Projektleitung | DEC-MERKMALSVERKNUEPFUNG-21-EINMAL
+Workflow f95bad74-369b-4b53-984c-ead230602ba8
+Lauf 2db1e0e4-e302-47dd-8d50-1a3dae8aaca9
+Grundlage MERKMAL19_PLAN.txt und merkmal20/complete.json, fünf Hashes geprüft.
+
+Vollumfang vor Zugriff auf die Hauptdomäne gewählt. Die kleine Alternative
+verfehlt die geplante Präzision bei vier Punkten Streuung und lässt wichtige
+Kontrollen aus. Keine Vorbuchung und kein Vorverbrauch für 21 gefunden.
+Einmalige Buchung für workspace/docs/merkmal21 von 0 auf 402653184 Byte
+(384 MiB), davon 16777216 Byte Abschlussreserve. Alle temporären Dateien,
+Szenen, Rohdaten, Auswertungen und Nachweise eingeschlossen. Im Manifest
+nur referenzieren. Freier Platz bei Prüfung 229353086976 Byte. Vor Start
+und Schreibblöcken prüfen. Keine Umbuchung aus 20 oder Geldfreigabe.
+
+20 verbraucht mit 26880 Integrationen, 120 s und 256 MiB Grenze.
+21 einmalig 608 Verläufe, 3360 Arme, 1075200 Armgelegenheiten,
+3225600 Integrationen. 4200 s Prozesszeit, intern 4190 s, 256 MiB Peak,
+ein serieller Worker und Rechenthread. Faktor 120 gegenüber 20 ergibt
+ca. 3241 s und 92452680 Byte Armblöcke. Reserve für variable Kompression,
+Szenen, Prüfung und Auswertung. Armweise verarbeiten. Zeit und Speicher
+nach jeder Integration, jedem Arm und bis zum Abschluss kontrollieren.
+Unsicherheit zwischen Messpunkten und beim Prozessauslauf bleibt.
+
+Vor erster Hauptziehung exklusive Verbrauchsmarke, Plan, Schlüsselmatrix
+und Quellhashes sichern. Kein Start bei Vorverbrauch. Bei Budget-, Vertrags-,
+Zugriffs- oder Integritätsfehler, zusätzlichem Kontakt, doppelter oder
+fehlender Zuordnung, nicht endlichen Werten, negativer Ressource oder
+Bilanzrest über 1e-12 abbrechen, Teilstände sichern und Gesamtaussage sperren.
+Keine Wiederholung, Zwischenentscheidung, Nachziehung oder kleinere Ersatzserie.
+Alle acht Primärvergleiche gemeinsam nach Integritätsprüfung. Aussagen nur
+für die geplanten Umwelten, sekundäre Ergebnisse deskriptiv. Keine Übernahme.

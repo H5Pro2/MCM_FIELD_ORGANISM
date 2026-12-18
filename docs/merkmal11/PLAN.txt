@@ -1,0 +1,24 @@
+DEC-MERKMALSVERKNUEPFUNG-11 | b1868397-f740-495d-be90-c3e8974abfff
+Explorativ, nur Lesedaten 10. Keine Änderung der Hauptentscheidung.
+Je Schlüssel ab k=0 erste ausgegebene p-Differenz (auch Suche),
+erste andere Adresse (Ort,d), erstes anderes Wertepaar (x,y). Frühe
+Ereignisse k<64 separat, nie als null. Gemeinsame Historie bis einschließlich
+erster Wertdifferenz vor Empfang. Null/Null bei anderer Adresse verändert
+das Feld nicht. Spätere Unterschiede nur deskriptiv. Nullzelle separat.
+Alle Hauptfenster-Adressunterschiede mit k, Schicht, aktuellen flip/odd/lost,
+seit letztem Wechsel (0 am Wechsel), eigenen Abständen 2,4,6,8,>8 oder
+erst, Ausgang F/E/gleich und Historienstatus. Summen gegen secondary.
+Bis zur Trennung D aus B=exp(-.15) und g, E mit B² je Gelegenheit und
+Einheitsbeiträgen. Am ersten p-, Adress- und Wertekonflikt Beiträge
+r_i B^(2(k-i)-1) mal g_i bzw. A=1-exp(-.2). Zerlegung g=A(1-L-R-Q-U)
+minus Rest. L,R örtliche Leiter und Refraktär, Q,U halbe räumliche
+Summen am Ziel. Aus freiem Nachbestand und Umsatz U' = exp(-.1)U+
+(1-B)Q rekonstruieren, auch beim Hinweis ohne Zuwachs. Einzelkante
+q0 nur wie protokolliert. Toleranz 1e-12. Ältere gegen jüngste Menge,
+Umweltstatus nur als externe Einordnung. Keine Alternativentwicklung.
+Fehler bei aktueller verdeckter Auflösung, nur Wertungsfenster mit x,y
+vorhanden und p ungleich null. Feste Klassen |D|/A und L/A je <1/4,
+1/4 bis unter 1, ab 1. Konkurrenz 2min(L+,L-)/L unter oder ab 1/2.
+Getrennt nach Zelle und Abstand. Keine Schwellenwahl oder Kalibrierung.
+Ein serieller Leser, laufende Zeit- und Peakprüfung 175 s intern/180 s,
+256 MiB. Nur skalare Rekonstruktion und kompakte Ergebnisdateien.

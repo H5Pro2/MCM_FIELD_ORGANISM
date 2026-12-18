@@ -1,0 +1,33 @@
+DEC-MERKMALSVERKNUEPFUNG-08-EINMAL | 199214bd-cfd9-4ca8-82bd-bbcabb84d891
+Vorab. 16 Fälle [Lücke,j,s,o] gemäß matrix() in tests/research_merkmal08.py.
+Produkt j=1,3 und s=±1, Lücke 0,1 und o=±1. A-Hinweis .1. k ab 0.
+W=8+j hat Phase j, also Ort j und innere Suche d=j-2. Weil d=(2-j)y
+in Vorzeicheneinheiten, trifft zwingend y=-1. x=s macht xy=-s.
+Davor x=s bei positiven geraden k, sonst -s. y=sx, außer Lücke bei
+W-1 nur x. Frühere Zielsuchen W-8 und W-4 treffen y=-1. Fokus frei.
+Jeder Präfix vor und einschließlich W insgesamt vorzeichenausgeglichen.
+Ab n=1..16 x=o*s*(-1)^(floor((n-1)/4)+(n-1) mod 2), A y=sx, B y=-sx.
+Je Viererblock ausgeglichen. Suche am Ziel bei n=4,8 wechselt x.
+Alle Werte /256. Die Reihenfolge o verdoppelt keine unabhängige Evidenz.
+
+Hypothese dichter Erwerb kann sD nach W positiv halten, Lücke schwächt
+Altanteil. Prüfe sDnach=B*sDvor-g bei W, B=exp(-.15), nächste Adresse
+und gemessenen Ertrag. Primär Feld minus last n1..8 A strikt positiv je j
+über alle Fälle. B separat. Zusatz n1..4,5..8,9..16, Suche/Fokus, Gesamt
+inklusive Präfix je Zweig, erster Adressunterschied, erste vollständige
+Bestätigung der Fortsetzung und erster prognosegeleiteter Fokustreffer
+(n ab 1, Nichterreichen separat), entgangene Bestätigungen bei x ungleich
+null, alle unerreichten Kontakte berichten. Keine statistische Aussage.
+
+Statisch wie 07. Gleicher sensor und select, alle sechs Arme, vier
+Grundwerte, genau zwei geordnete Slots, Adresse vor zweitem Zugriff.
+Nur gemessene Paare bestätigen. Ein Präfix P pro Arm und Fall, beide
+Zweige ab demselben unveränderlichen Feld und Phasen, joint erzeugt neue
+lokale Tupel und Maps, mem kopiert und Listen nur ersetzt. Kein Zweiglabel
+im Entscheider. Keine erneute Integration des Präfixes innerhalb des Falls.
+8*(10+12+64)*6*3=12384 Integrationen inkl. passiv, 2064 pro Verfahren.
+Ein serieller Worker/Thread, 178 s intern von 180, 256 MiB Peak, inspect
+und guard nach jeder Integration und jedem Durchlauf. Zwischenzeiten
+bleiben offen. Abbruch ohne Ersatz bei Grenz-, Zugriffs- und Vertragsfehler,
+nichtendlich, negativ, Bilanzrest über 1e-12. Exklusive Verbrauchsdatei
+und Matrix samt Quellenhashes vor erster Integration.

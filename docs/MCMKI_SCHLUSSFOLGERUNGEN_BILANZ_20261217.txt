@@ -1,0 +1,87 @@
+Zuverlässigkeit eigener Schlussfolgerungen und zusammenhängende Wahrnehmung
+Abschnittsbilanz der Projektleitung vom 17.12.2026
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c, 30/30 Zustellungen
+Abschlussprüfung 019cc055-90c6-4dd2-92d8-d8b00f7ae0ea
+
+Leitfrage und Antwort
+Kann das System aus eigenen Beobachtungen auf fehlende Merkmale
+schließen, offene Fälle erkennen und die nächste Messung sinnvoll
+wählen? Ja, soweit die zugelassenen Regeln die Situation abdecken
+und echte Messungen die entscheidenden Alternativen trennen. Wie
+zuverlässig die Regeln selbst in einer veränderten Umwelt sind,
+kann das System bisher nicht allgemein einschätzen.
+
+01–07  Grenzen der Zuverlässigkeit
+Dieselben getrennten Erfahrungen können entgegengesetzte Schlüsse
+erfordern. Ein Volltreffer belegt eine Beziehung, eine Null kann auch
+durch Ausfall entstehen. Die Suchbilanz war praktisch gleichwertig
+mit einfachen Paarerinnerungen in B. Ihre Wahrscheinlichkeitsschätzung
+war dort schlechter als konstant 0,5 (Brier 0,316 gegenüber 0,250,
+kleiner ist besser). Die gemeinsame Intervallregel änderte gegenüber
+direkter Absicherung keine Fokusadresse. Beide Ansätze abgeschlossen.
+Belege SCHLUSS01.txt, schluss05/README.txt und schluss07/README.txt.
+
+08–16  Übertragung und Korrektur
+Unter vorgegebenen quadratischen Regeln gelangen in Runde 12 alle
+1024 neuen Abrufe. Bei Mehrdeutigkeit blieben 64 von 64 Antworten
+offen. Einfachere Regeln erklärten das Ergebnis ebenfalls. Bei gezielt
+verfügbaren Gegenbelegen wurden 192 von 192 Änderungen lokalisiert
+und 1920 unveränderte Angebote erhalten. In der Modellrechnung mit
+unabhängigem Angebot waren über 64 Wechselverläufe nur 1,67 gezielte
+Gegenprüfungen zu erwarten. Die Leistungsserie entfiel.
+Belege schluss12/README.txt, schluss14/README.txt und SCHLUSS16.txt.
+
+17–24  Zeitliche Zuordnung
+Mit bekannter Gruppenlänge konnten zeitlich getrennte Messungen die
+Phase wiederherstellen. Bei vorgegebenen Längen 2, 4 und 5 gelangen
+je Ort 80/80 direkte Kerntreffer. Eine noch offene Länge lässt in
+manchen Fällen eine eindeutige Zielantwort zu. Die Übertragung des
+Takts auf eine zweite Beziehung ohne trennende Evidenz scheiterte
+analytisch in 256 von 512 balancierten Fällen.
+Belege schluss20/README.txt, schluss23/README.txt und SCHLUSS24.txt.
+
+25–30  Wahl einer Messung
+In Runde 26 erklärte Wiederholung nach Erfolg und Wechsel nach Null
+den Gewinn vollständig. Gegen festen Wechsel gab es keinen späteren
+Mehrertrag. Ab 28 durfte im isolierten Versuch am Wahlkontakt ein
+Rezeptor Y oder Z mit Vorzeichen liefern. Der Umfang blieb 4+2, der
+Informationsgehalt änderte sich. Alle Verfahren im Vergleich erhielten
+denselben Zugang. Absolute Leistungen sind mit 26 nicht vergleichbar.
+
+In 28 und 30 je Ort 32/64 direkte Treffer bei allen Hauptverfahren.
+Bei zwei isolierten Endzeichen je Wahl erzielte die erfahrungsabhängige
+Wahl 96/128 spätere Treffer gegenüber 80/128 bei blinder Mischung.
+64 richtige feste Schlüsse und 32 Ersatztreffer aus 64 Enthaltungen
+gegenüber 32 richtigen festen und 48 Ersatztreffern aus 96 Enthaltungen.
+Keine falsche feste Antwort. Die Kopien sind abhängige Fälle.
+
+In 30 waren beide Merkmale einzeln gleich variabel. Die einfache
+Tabelle aus 28 erreichte nur 80 Treffer. Im lesenden Gegenvergleich
+wechselte nach Vertauschung der zeitlichen Zuordnung bei unveränderten
+Einzelhäufigkeiten in allen acht Vorgeschichten der relevante Pfad.
+Das ist kein zusätzlicher Feldlauf. Eine einfache Paritätstabelle
+erreichte ebenfalls 96. Die feste Reihenfolge erlaubt sogar einen
+Vergleich der Episoden 1 und 3. Gruppierung, vier mögliche Gesetze
+und günstige Suchkontakte waren vorgegeben. Die 75 Prozent sind
+eine Trefferquote in der konstruierten Matrix, keine allgemeine
+Sicherheitsangabe. Freie Strukturentdeckung, allgemeine Planung
+und ein eigener Vorteil der Feldmechanik bleiben offen.
+Belege schluss26/README.txt, schluss28/README.txt, SCHLUSS29.txt,
+schluss30/README.txt und schluss30/analysis.json.
+
+Aufwand und Entscheidung
+Zehn Feldversuche, übrige 20 Runden ohne neue Feldintegration.
+Integrationen laut README der Versuche in zeitlicher Folge
+03 115200, 05 860160, 09 129024, 12 331776, 14 211968,
+20 66600, 23 48888, 26 13890, 28 7650, 30 10728.
+Summe 1795884. Gemeldete Hauptlaufzeiten zusammen rund 1792 s,
+ohne gesonderte Auswertung und Workflow. Messgrenzen unterscheiden
+sich. Zwischenräume und Prozessauslauf sind nicht lückenlos belegt.
+Runde 05 beanspruchte rund 48 Prozent der Integrationen. Die letzten
+beiden Gegenproben zusammen benötigten rund ein Prozent.
+
+Abschnitt beendet. Keine Übernahme oder weitere Freigabe. Empfehlung
+für die menschliche Entscheidung ist die Prüfung mit wechselnder
+Reihenfolge, unmarkierten Übergängen und unvollständigen Messungen.
+Entscheidend wären verlässliche Enthaltung und zusätzlicher späterer
+Ertrag gegenüber der einfachen Paritätstabelle unter gleichem Zugang.

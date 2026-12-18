@@ -1,0 +1,15 @@
+DEC-AUSWAHL-29-EINMAL | 7a433f75-29f7-4fc9-8904-1aec9d7994ae
+Einmal gemäß ../AUSWAHL29_ENTSCHEIDUNG.txt und ../AUSWAHL28.txt.
+672/664/648 je 3088. Netto −16,−8,0,+8. 4492 Kontakte 13476 Integrationen.
+Gleiche Außenfolgen bis vor 46,62,78,94 je nächstem Zeichen. Innerhalb
+jedes Baums identische Übergänge aus identischem Zustand. Bis 143 haben
+die beiden Übertragungsregeln dieselben Zellen und Angebote. Nur ab und
+bb können unter b belegt sein, beide negativ. cb verfehlt bei 142 wegen
+negativem Anker und Fokusmarge aus 28. Keine Aktualisierung aus Leere.
+Induktiv gleiche Eingänge für den Feldschritt. Beide Regeln bis 143 je
+Kontakt prüfen, bei Abweichung Stopp. Vollkopie vor 144.
+4+2 seriell 30 s ab Start, 25 s intern, 256 MiB Spitze, 32 MiB inklusive
+3 MiB Reserve. Stopps gemäß Entscheidung, Bilanzrest max 1e-12.
+G>0,01, Spreizung <0,01, Zulassung eins, Margen bis 1e-12 offen.
+Messpunktkontrollen je Integration und Zweig bis Abschluss mit unsicheren
+Zwischenräumen und Auslauf.

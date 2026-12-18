@@ -1,0 +1,80 @@
+Mechanischer Nachweis des assoziativen Lernens im MCM-Feld
+Nutzerentscheidung vom 17.12.2026 · Vorbereitet für den manuellen Workflow-Start
+
+Ziel und Rahmen
+Ein einzelnes fortlaufendes Softwarefeld soll aus eigenen Messungen lernen,
+wo es beim nächsten Empfang genauer hinschaut. Ältere Erfahrungen sollen
+die Detailerfassung gegenüber der letzten Einzelbeobachtung verbessern.
+Das Feld soll eine geänderte Zuordnung korrigieren und eine zweite erhalten.
+
+Der Nutzer startet den neuen Workflow selbst. Erst danach stehen bis zu
+30 Arbeitsrunden zur Verfügung. Die Grenze zählt Workflow-Zustellungen.
+Sie ist keine pauschale Freigabe für 30 Experimente. Keine regelmäßigen
+menschlichen Zwischenstopps. Interne Prüfungen und bestehende Schutzgrenzen
+bleiben bestehen. Keine automatische Verlängerung oder Füllaufgaben.
+
+Ausgangspunkt
+ASSOZIATIVESLERNEN-01 bis -30 ist abgeschlossen. Die unabhängige Prüfung
+der letzten drei Ergebnisse bestätigte im theoretischen Vierknotenmodell
+bei zufälligen Hinweisen in vier Bedingungen einen kleinsten Gesamtvorteil
+von rund 0,508 Prozentpunkten gegenüber der stärkeren Einzelkontrolle.
+Das ist ein analytischer Bezugswert. Praktische Wirkung und Kosten sind offen.
+Grundlagen in docs/MCMKI_ASSOZIATIVES_LERNEN_20261217.txt und
+docs/MCMKI_ZIELBILD_UND_FORTSETZUNG_20261029.txt, Abschnitte E und F.
+Abschlussprüfung im zugeordneten Projekt unter
+order-context/b1b96731-794e-488e-b329-e7de31851194.txt und Herleitung unter
+order-context/0e2a0185-d18f-498f-8b67-a04515ca6ec5.txt.
+
+Erster Schritt nach dem Start
+Vorhandene Implementierung, Nachweise, Tests, Freigaben und verbrauchte
+Versuche abgleichen. Den kleinsten isolierten, ausführbaren Weg vom
+Rezeptorkontakt zur nächsten Aufnahme festlegen. Zuerst klären, wie die
+Messgültigkeit bis zur Feldintegration erhalten bleibt. receptor_surface.py
+verdichtet unbelegte Stellen zu null, shared_mcm_field.py weist überlappende
+Docks zurück. Den Kontaktvertrag in neutral_local_field_substrate.py und
+die Vorzustandsordnung in dynamic_substrate_dts1_coupled_step.py prüfen.
+Bestehenden Referenzpfad als Vergleich erhalten.
+
+Nachweis in sinnvollen Etappen
+1. Fehlende Messung, gültige Null und positiver Kontrast bei gleichem
+   Grundwert trennen. Bilanz, Ressourcen, Alterung und Reihenfolge prüfen.
+2. Im kleinen Softwaremodell zwei Beziehungen aus real übergebenen
+   synthetischen Kontakten erwerben. Vor dem Folgekontakt die örtliche
+   Messverteilung festlegen und nur erfasste Details zurückführen.
+   Keine Zielinformation, richtigen Antworten oder externen Lernbefehle
+   im Feld. Innere Aktivität allein darf keine äußere Bestätigung erzeugen.
+3. An einer durchgehenden Geschichte Erwerb, Ausnahme, dauerhaften Wechsel,
+   Wiedererwerb und Erhalt der anderen Beziehung belegen. Durch gezielte
+   Vergleichsbedingungen den Beitrag der Bindung vom Suchplan, von
+   Restaktivierung und vom letzten Kontakt trennen.
+4. Bei tragfähigem Wirkungsweg unregelmäßige Hinweise, Ausfälle, Ruhe,
+   wechselnde Reizstärken und Grenzen der numerischen Auflösung prüfen.
+   Der analytische Ausgangsfall verwendet vier Grundmessungen und zwei
+   Zusatzmessungen. Pro Hinweisort wechseln Fokus, vollständige Suche
+   am ersten Nachbarn, Fokus und vollständige Suche am zweiten Nachbarn.
+   Diese Steuerungsannahme gesondert vom erworbenen Anteil ausweisen.
+
+Vergleich und Entscheidung
+Vor Messbeginn Hypothese, Auswertung, Mindestpräzision, Vergleichsarme,
+Aufwand und Abbruchbedingungen festlegen. Gleiche äußere Folgen und
+Messbudgets, je Verfahren ausschließlich eigene verfügbare Beobachtungen.
+Mit ausgeglichener Aufnahme, Frischstart, letztem positiven Treffer und
+letztem eindeutig erschließbaren Ziel desselben Hinweises vergleichen.
+Bei Ausfällen erlaubt eine Null allein keinen eindeutigen Ortsrückschluss.
+Anschlusswerte sind 75 und 90 Prozent Zuverlässigkeit mit jeweils null
+und 25 Prozent unabhängigen Ausfällen. Erfassung vorhandener Details und
+Gesamterfassung, Unsicherheit, Umlernzeit, Rechenzeit und Speicher trennen.
+Ein funktionierender Wirkungsweg und ein statistischer Mehrwert sind
+gesondert zu beurteilen. Technische Kostengleichheit ist nachzuweisen.
+
+Umgang mit Grenzen
+Scheitert ein Ansatz, den Befund sichern, die Ursache eingrenzen und
+eigenständig einen begründeten anderen Weg zum selben Ziel verfolgen.
+Neue Hypothesen und Vergleiche vorab getrennt festlegen. Historische
+Ergebnisse bewahren. Keine nachträgliche Änderung von Erfolgskriterien.
+Keine Wiederholung verbrauchter Einmalversuche. Für konkrete Ausführungen
+gelten die projektinternen Freigaben, Ressourcen- und Sicherheitsregeln.
+Keine automatische Architekturübernahme. Keine Live-Sensorik.
+Bei geklärter Frage, fehlendem tragfähigem Anschluss nach Prüfung von
+Alternativen oder spätestens an der Laufgrenze Ergebnisse, Richtung,
+Aufwand und offene Grenzen bilanzieren und menschliche Rückmeldung abwarten.

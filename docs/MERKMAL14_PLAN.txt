@@ -1,0 +1,42 @@
+DEC-MERKMALSVERKNUEPFUNG-14-EINMAL | bb22b4e1-1893-4cc4-92f3-893aa186d79e
+Vorab gemäß MERKMAL13 §§4–5. matrix() schreibt vor Integration alle
+Schlüssel [K/S,j,a,b,P,u,v,swap] mit P=0 XY oder 1 XZ, Q jeweils andere,
+j=1,3, beide a,b=±1, K alle vier Masken, S u=v=±1, Slottausch 0/1.
+k=-j bis 6. A=.1, sonst Doppelnull, k0 (1,0), k1,3,4,5 P,Q,P,Q,
+zweites Mal negiert. K (1,r), S (1,1) oder (3,-1), mal Maske /256.
+Eigene Ortswahl. Direkt benannte Lernpaare, kein YZ. k7 gemeinsamer
+Hinweis und passive Antwort, dann Endabruf sowie vier unabhängige
+Fortsetzungen Y-1,Z-1 Umkehr, Y1,Z1 Bestätigung. k7,8 jeweiliges Paar
+mit dessen Maske und Gegenmaske. k9 Endabruf. Bei allen Endabrufen
+XY,YX,XZ,ZX,YZ,ZY je x=±1. Soll sichtbares Zeichen mal das Produkt
+der Umweltfaktoren der beiden Rezeptoren (X=1,Y=a,Z=b) nur im Sensor.
+Vier Grundwerte, zwei Slots. Wie 07 Sensor d=(2-i)p, Fallback bei
+Enthaltung je Slotlage -,+ unabhängig von Soll und Eingängen, je
+Abfrage balanciert. Jede Endalternative liest zuerst x, schreibt ihre
+Entscheidung vor get(i,d), endet nach dem zweiten Zugriff ohne Lernen
+und Detailintegration. Vertauschtes oder fehlendes Ziel separate Szenen
+für link. Bei aligned Nullvektor nach Ortswahl, keine schnelle Eingabe
+des Decoders. Frisch und fixed ohne Vorhersage. single=Dxy+Dxz, gleiche
+Gesamtlast. separate ohne YZ-Auslese. last und exp verketten letzte bzw.
+natürlich gealterte Einheitsbeiträge nur echt gelesener Paare. cutY/Z
+unterdrücken ausschließlich den jeweiligen Leiter bei der Auslese.
+
+Primär 192*5*12=11520 richtige link-Prognosen und echte Treffer, davon
+3840 indirekt mit striktem Mehrertrag gegen separate je Spiegelung.
+Beide Sperren müssen Übertragung beseitigen und unbetroffenen Pfad
+erhalten. Ortsabstand, beide D und Produkt getrennt. Prüfe bei Umkehr
+k8 Gegenmasse >.1346 und Altmasse <.07647, k9 andere Reserve >.032.
+Abweichungen vollständig berichten. Keine statistische Verallgemeinerung.
+
+Statik. joint erhält äquivalente Last (T,0,U), unveränderte Ortsangebote,
+freie Ressourcen, Raten und 256 RK4. Getrennte explizite Rechnung aus
+eigenem Vorbestand mit ungekürztem Angebot gemäß Schranke 05. Prüfe
+Zulassung, lokale/globale Bilanz, T>=Summe abs(D), explizite Leiter und
+freie Konten je Kontakt. Vergleichshistorie und Schattenkonten nur für
+Diagnose. Unveränderliche Tupel, neue Maps und Präfixvergleich. prepare,
+passive, focus vor receive, nur adressgebundene Zugriffe. 96*(8+10)*3
++192*(2+4*(1+3+2))=10176 Integrationen. Ein Worker/Rechenthread. 178 s
+intern von 180, 256 MiB Peak, nach jeder Integration und jedem Zweig,
+keine Garantie zwischen Messpunkten. Abbruch ohne Ersatz bei Vertrags-,
+Zugriffs-, Zustands-, Grenzfehler, nichtendlich, negativ oder Bilanzrest
+über 1e-12. Exklusive Verbrauchsmarke mit SHA256 vor erster Integration.

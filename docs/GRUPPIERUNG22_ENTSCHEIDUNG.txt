@@ -1,0 +1,58 @@
+17.12.2026 | Projektleitung | DEC-GRUPPIERUNG-22-EINMAL
+Workflow ecd3f72f-e4f0-437e-8b32-5d4a174e598a
+Lauf efbfca8c-4358-4ff9-9e97-19ebf8eb18d9 | GRUPPIERUNG21
+
+Einmalige Buchung workspace/docs/gruppierung22 von 0 auf 8388608 Byte
+inklusive temporärer Dateien und 1 MiB Abschlussreserve. Kein früherer
+Eintrag oder Verbrauch für 22 gefunden. Frei 230505783296 Byte, vor
+Start und Schreibblöcken prüfen. Nur referenzieren. 20 verbraucht
+(61824 Integrationen, 150 s, 256 MiB, 16 MiB). 21 nur analytisch.
+Isolierter Forschungscode im bisherigen Rahmen. Keine Umbuchung.
+
+Einmal Abschnitt 5 aus 21 mit allen vier Erwerbsfolgen EEEE, WWEE,
+EEWW, WWWW je Ort. Damit sind Plus und Minus unabhängig und die
+Gesamtsumme allein genügt nicht. Je U zuerst a, beim zweiten Fall b,
+nach Null im Erwerb andere Seite am nächsten frischen Konflikt.
+Lokale fünfwertige Zellen nach Abschnitt 3, nach zweiter Bestätigung
+einsatzbereit, bei neuer voller Klärung danach sofort auf bestätigten
+Ausgang setzen. Maximal 33 persistente logische Bits je Ort ohne
+Startbit. 4+2 unverändert. Kein Zugriff auf Plan, Welt, Takt als
+Inhalt, verborgene Werte oder Protokoll. Kein externes Startsignal.
+
+Je Geschichte sechs fortlaufende Fälle aus Abschnitt 5, je Trigger
+und drei frische Konflikte. Zusätzlich vom versiegelten Zustand
+beim ersten Umkehrtrigger nach Öffnung ein isolierter Kontrollzweig
+mit stabiler Zuordnung und zwei ersten Detailausfällen. Identische
+Quellen, Erstzeichen und Takt wie Umkehr durch die dritte Vorwahl.
+Erstzeichen vorab gemäß Abschnitt 1 so ansetzen, dass Phasenersatz
+die bisher bevorzugte Seite P trifft (auch bei P=b). Keine Anpassung
+an verborgene Ausgänge. Gegenwelt und Hauptzweig getrennt fortsetzen.
+Nach zwei Nullwerten P,P muss in beiden Fällen dieselbe G-Probe folgen.
+Nur bei Umkehr voller G-Treffer und Korrektur. Im Kontrollzweig G leer,
+vierter frischer Konflikt P voll. Kein Rückfluss. Null ändert nur den
+Versuchszustand. Nur die erste volle trennende Messung aktualisiert U.
+
+Primär je Geschichte 3,2,1,3,3,1 tatsächliche Treffer aus je drei
+Fokusvergleichen. Umkehr und Rückkehr genau an Probe drei korrigiert,
+erneute Nutzung ab Probe eins, Minus-Zelle bei Plus-Ereignissen
+unverändert und Minus sofort nutzbar. Keine Umschaltung aus Ausfall.
+Bei offenem Fall keinen neuen beginnen. Masken, Zellen, Versuche,
+Adressen, Fehlzugriffe und Ausfälle getrennt sichern. Blockade für
+Festhalten und 20 unter Phasenbindung nur bis zur ersten Abweichung
+auf gemeinsamen Daten, danach als bedingte Gegenrechnung. Tabelle mit
+Prüfzustand, globales letztes Paar und Gesamtsumme kontrollieren.
+Keine passiven Felderträge. 28 Prozent, Wartezeiten und Vorteil bei
+unbekannten Ausfällen werden durch diesen Grenzfall nicht gemessen.
+
+8 × (4 × 84 + 38 × 80) = maximal 27008 Kontakte, 81024 Integrationen.
+Gegenüber Vorschlag doppelte Kontextkreuzung und vier Zusatzvergleiche
+je Geschichte. Nach 20 rund 83 s erwartet. 180 s ab Prozessstart,
+intern 175 s, 256 MiB Prozessspitze, ein serieller Worker und Thread.
+Kontrollen nach jeder Integration, je Zweig und bis Abschluss.
+Zwischenräume und Auslauf unsicher. Vor Lauf Plan, Matrix, Quellhashes
+und exklusive Verbrauchsmarke sichern. Bei unklarer Zuordnung oder
+Vorverbrauch kein Start. Bei Leck, Fehlort, unerwarteter Pflichtlücke,
+Zusatzmessung, Vertrags-, Kopier-, Integritäts- oder Grenzfehler,
+nicht endlichen Werten, negativer Ressource oder Bilanzrest über 1e-12
+ohne Ersatz abbrechen. Teilstände bewahren. Fachliche Abweichungen
+berichten. Keine Nachziehung, Übernahme oder Anschlussserie.

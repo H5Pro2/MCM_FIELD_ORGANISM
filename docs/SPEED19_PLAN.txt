@@ -1,0 +1,22 @@
+DEC-MECHANISCHERNACHWEIS-19 | 65ceb802-368d-49e3-8b1c-b24abf0cab54
+Vorab. Referenzhashes gegen speed18/consumed geprüft. Instrumentierte
+Kopie mit unverändertem DLL-Kern. Vier Arme sym/ref (Stand 18),
+fair/both mit identischer allgemeiner Einsparung der mehrfachen Abbildung
+im Generator. Nur vollständige Viererbasis erlaubt. Fehlend führt zum
+Abbruch, gültige Null bleibt gekoppelt, auch Detail null dämpft.
+Nur bei both identische m,q,h,initial innerhalb desselben Hinweises
+für zweite vollständige Integration, u=0. DLL liest m,q unverändert,
+y neu. Einmaliger Verbrauch vor Detail, keine Übernahme ins nächste Paar.
+Erwerb wie _with_resources mit |delta| direkt statt Ersatzneuronen.
+Neu je 12 Kaltstarts à 160 nach event in tests/research_speed19.py,
+sechs je Orientierung, 24 alternierend, 88 C, dann A-Fokus und Wechsel.
+Reihenfolge zyklisch (b+n+j)%4. 1920*(2+3+2+3)=19200 Integrationen.
+Exakte Phase, Adresse, Messwerte, Treffer je Paar sym/fair und ref/both.
+Aktivierungen, passive Werte, Flüsse, q, Neubildung nach Umsatz,
+refraktär, frei, Scores bis 1e-12. Positive Fokusabstände bis 1e-12
+zusätzlich rational aus binären Endwerten bei Rate eins nachrechnen.
+Abbruch bei Abweichung, Vertragsfehler, nichtendlichen Werten, negativer
+Freiheit, Bilanzrest über 1e-12, 298 s intern, 256 MiB nach Integrationen.
+Ein Thread. Keine Wiederholung. Zeitbasis run ohne separate Prüfblöcke.
+Zielgrößen 1-both/ref, both/fair-1, Treffer/run, zulässige Mehrzeit
+Treffer both/Treffer fair minus eins. Keine Auswahl nach Messwerten.

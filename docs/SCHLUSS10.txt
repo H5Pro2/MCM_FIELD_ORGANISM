@@ -1,0 +1,148 @@
+DEC-SCHLUSSFOLGERUNGEN-10 | 96ae4654-5dab-4a59-9f34-fd529254197d
+17.12.2026 | Analytische Gegenprobe, keine Ausführung
+
+1. Welche Grenze ist gemeint?
+SCHLUSS08, schluss09/README und analysis.json, tests/research_schluss09
+track/choose/run. Beide Orte in 09 passiv je 64/64 für trace, split,
+coef, nur 32/64 für das blanke Produkt. coef hält pro Pfad das letzte
+gemessene Paarprodukt mal zugehörigen Pegel. Beim ersten Abruf nach
+festem Erwerb ist seine Zielparität eine Konstante mal Pegelprodukt.
+
+Seien F=XY,G=XZ,R=YZ=FG deterministisch je Muster. Volle Balance von
+F,G,R bedeutet vier gleich schwere (F,G)-Zellen, da ihre Massen
+(1+f EF+g EG+fg ER)/4 sind. Bei vier gleich häufigen Mustern wird
+jede Zelle einmal belegt. Jede ausgeglichene Zweibitfunktion ist eine
+der sechs Funktionen ±c,±d,±cd (zwei Plusstellen von vier). Also ist
+die Zielentscheidung immer ein Produkt von Einzelfunktionen, auch wenn
+die Teilpfade anders als in 09 zugeordnet sind. Ohne Einzelhinweis
+bleibt nur ±cd. Eine reine Umgewichtung der vier deterministischen
+Muster kann wegen der vier gleich schweren Zellen nichts ändern.
+Sogar für stochastische Ziele erzwingen gleiche Zielränder je Pegel
+eine 2×2-Tafel gewichteter Vorzeichenmittel mit Zeilen- und Spaltensumme
+null, also Schachbrett oder keine Information.
+
+Bei drei gleichverteilten unabhängigen Bits und ausgeglichenem Ziel
+ohne jeden Einzelhinweis verschwinden konstante und lineare Koeffizienten
+der Entwicklung nach Produkten von Teilmengen. Multiplikation mit dem
+Dreifachprodukt lässt nur Konstante und lineare Terme. Eine solche
+Funktion mit Werten ±1 ist ein einzelner signierter Term, denn beim
+Quadrieren müssen alle paarweisen Koeffizientenprodukte null sein.
+Damit bleibt die Zielregel selbst ein signiertes Produkt. Drei Bits
+würden nur die starre Zweiplatzregel schlagen, z.B. durch Dreierparität.
+Vier sind minimal für ein nicht separierbares deterministisches Ziel
+auf dem vollen gleichverteilten Würfel ohne Einzelhinweis.
+
+Bei ungleichen Gewichten reichen drei Bits für das Ziel allein. Auf
+--- und +++ je 1/4, sonst je 1/12. R positiv genau bei Gleichheit aller
+drei. Globale Balance, wegen Inversionssymmetrie jedes Einzelzeichen
+unabhängig von R. Kein Produkt (auf der Fläche erstes Bit + genau
+eine Plusstelle). F=erstes Bit, G=FR hält alle Paarhäufigkeiten
+ausgeglichen, verrät aber einen Teilpfad. Daher unten die stärkere
+gleichgewichtete Kontrolle ohne Einzelhinweis auch auf Teilpfade.
+Alle Aussagen zur Minimalität betreffen binäre Pegel ohne Zusatzcode
+in Dauer oder Lücke. Unabhängige faire X bzw. beide X-Zeichen je Muster
+machen auch die vollständigen Einzel- und Paarwertverteilungen uniform.
+
+2. Vier echte Auslenkungen auf demselben Grundrezeptor
+Pegel c,d,e,f jeweils ±1 gemäß 08. Alle 16 Wörter gleich häufig.
+S ist bei e=+ das Zeichen d, sonst f. T ist das jeweils andere.
+Umwelt F=a c S, G=b d f, R=ab c T. a,b feste unbekannte Vorzeichen,
+Y=FX,Z=GX. Alle drei Paritäten fair auch bedingt auf jeden Einzelpegel
+(bei G bleibt der andere Faktor fair, bei F,R entweder c oder der
+gewählte Partner). Vollständige Paarbalance folgt aus Abschnitt 1.
+Bei e=+ ist R=ab cf, bei e=- ist R=ab cd. Auf der Fläche c=d=+
+über e,f ist genau eine Stelle negativ bei ab=+. Ein Produkt beliebiger
+Einzelpegelabbildungen hat auf jeder Fläche positives Viererprodukt.
+Daher kein solches Produkt. Auch ein Summenhinweis genügt nicht:
+(c,d,e,f)=(+,-,+,+) und (+,+,+,-) haben gleiche Summe, gleichen
+Selektor und entgegengesetzte Zielparität bei gleichem ab.
+Für identisches letztes Zeichen eignen sich (+,+,-,+) und (+,-,-,+).
+Alle vier Positionen können bei festgehaltenen übrigen relevant sein.
+
+Schärfere Kontrolle. R/ab=(cf+cd+ecf-ecd)/2. Wegen Orthogonalität
+hat jedes feste signierte Teilprodukt Korrelation höchstens .5, also
+höchstens 12/16 richtig, auch bei bester nachträglicher Positionswahl.
+09 mit c,d hat genau 12 oder 4 je nach gelerntem Koeffizientenzeichen.
+Getrennte letzte Einzelpegelkonten für F nach c, G nach d ergeben
+bei vollständigem Erwerb ein solches Produkt (jede einstellige binäre
+Vorzeichenfunktion ist konstant oder ±Identität). Selbst eine beliebige
+Funktion zweier fester Positionen erreicht höchstens 12/16, da nach
+Ausmitteln der übrigen Bits höchstens ein Term mit Betrag .5 bleibt.
+Kontextfreie letzte Teilpaare, leere Auslese, voriges Wort und reine
+Zeitregel sind für feste Vorgeschichte über alle 16 Abrufwörter konstant,
+also 8/16. Ein gleichzeitiger Wechsel aller Kontenschlüssel in Erwerb
+und Abruf wäre nur Umbenennung. Vertauschen deshalb nur beim Lesen.
+Sämtliche Zahlen sind bedingt auf tatsächliche Ortserreichbarkeit für
+alle Wörter, identisches u und vollständige Details.
+
+3. Reichweite und verbleibende Abkürzung
+Vorgegeben ist ein Detektor für jeweils vier von .1 verschiedene
+Grundmessungen seit leerem Start, neutral überspringen, nach vier
+Zeichen fertiges Wort halten und Sammler leeren. Kein Blockzähler,
+keine Muster-ID, keine zusätzliche Messung. Ein fehlender oder falscher
+Puls kann die Gruppierung stören. Erworben werden ausschließlich reale
+XY/XZ-Produkte je Wort. Das Produkt beim Abruf bleibt vorgegeben.
+Wiederkehr nach anderen Wörtern verlangt erhaltene Zuordnung. Ohne
+vorherige YZ-Beobachtung kann der Vollspeicher bei richtiger Ortswahl
+16/16 erreichen. Das beweist weder selbstständige Wahl relevanter
+Zeitabstände noch die Notwendigkeit einer Tabelle mit 16 Einträgen.
+Ein bedingter Rechner, der S,T kennt, lernt a aus F c S und b aus
+G d f mit je einer vollständigen Beobachtung. Er erreicht ebenfalls
+16/16. Sogar ein einzelnes gelerntes ab nach beobachteten Teilpfaden
+genügt danach. Diese passive Positivkontrolle zwingend mitführen.
+Nur für die bekannte Aufgabenfamilie gilt diese Reduktion. Ein
+unbekannter Austausch von d,f in der Selektorregel lässt sich als
+zusätzlicher gelernter Schalter erklären. Keine globale Behauptung
+gegen beliebige Rechner. Gleiche sichtbare Spur bei verfälschtem Hinweis
+und echtem Wechsel bleibt bis zum abweichenden realen Zugriff untrennbar.
+
+4. Begrenzter Vorschlag mit allen Angeboten im Nenner
+12 Kontakte je Block, Grundwert 0 wie 09 bei Auslenkung .1±.025,
+sonst .1. Zwei Lückenformen P=(0,1,3,5), Q=(0,2,3,5), sonst keine
+Auslenkungen. Außer am Nutzkontakt XY mit beiden Werten null. 64
+Erwerbsblöcke je Präfix. Vier Pakete zu je 16 Wörtern, XY mit X+,
+XZ mit X+, XY mit X-, XZ mit X-. Vorwärts lexikographisch in allen
+Paketen oder alle rückwärts. Formen P,Q,Q,P paketweise. Nutzkontakt
+8+j für j=1,3. Reguläre Suche liest das negative zweite Zeichen,
+also genau eine vollständige Bestätigung je Pfad und Wort. Keine
+Erfolgserzwingung durch Eingriff, aber planmäßig volle Abdeckung.
+Wiederkehr nach 15 anderen Wörtern, wechselnde fehlende Bestandteile.
+Die Lückenform allein identifiziert das Wort nicht. Adressselektion
+im Erwerb macht beobachtete Werte weniger ausgewogen als Angebote.
+
+Je Präfix jedes der 16 Wörter separat aus unverändertem Erwerbsstand,
+je u=±, YZ/ZY, kurze oder lange Lücke bis Fokus. Kurz P, Platz 8,
+lang Q, Platz 10. Das variiert zugleich die Fokusphase, daher keine
+isolierte Interpretation eines Abstandseffekts. Innerhalb jeder Variante
+alle Muster gleich häufig, letzte Grundwerte neutral. Erstwert u,
+zweiter uR, X gemäß Leserichtung rekonstruierbar nur in der Umwelt.
+Keinerlei Zuordnung aus Prüfrang, Position, Phase oder bisheriger
+Reihenfolge. Vollkopien inklusive Phase, Spur, Ortsfeld und Konten.
+Der letzte Trainingsblock kann zufällig dasselbe Wort tragen, daher
+die 15 anderen je Präfix zusätzlich getrennt berichten. Keine weiteren
+Prüfkontakte im selben Zweig. Maskierung wie oben, äußeres 4+2.
+
+Sechs Arme Vollspur, coef09, split09, letzte kontextfreie Teilpaare,
+vorige vollständige Spur, bisherige Feldverkettung. Leere Auslese,
+alle Teilprodukte und bedingte Abkürzung zusätzlich passiv auf gleicher
+Historie. Wahl vor Zugriff, ausschließlich gewählten Slot lesen.
+Reale zweite Treffer pro Angebot, falsche Orte, leere Prognosen,
+Erwerb und reine Slotunterschiede gesondert für beide Spiegelungen
+und Ordnungen. Primär Vollspur strikt mehr als coef, split, letzte und
+vorige Spur in jeder Spiegelung, auch auf gemeinsamen erreichten Orten.
+Idealfall pro 16 Angebote 16 gegen höchstens 12, 12, 8, 8. Bei m
+unerreichten gemeinsamen Orten mindestens 4-m Mehrtreffer gegen feste
+Produkte, sofern sonst vollständiger Erwerb und gleiche Ortswahl.
+Ab fünf Fehlorten kein Schluss aus idealen Zahlen, schon bei vier
+keine strikte Garantie. Der alte Ortserfolg aus 09 ist nicht übertragbar.
+
+2 Orte × 4 a,b × 2 Ordnungen = 16 Präfixe je Arm. Je 16×2×2×2=128
+Zweige, 2048 Angebote je Arm. 6×16×(64×12+128×12)=221184 Gelegenheiten,
+663552 Integrationen. Nach 09 grob 675 s und 21 MB, Vorschlag 1100 s,
+256 MiB, 48 MiB, seriell. Vollspur 32 ternäre Zellen je Ort (64 Bit
+einzeln codiert), split vier, coef und letzte je zwei. Vier Bit Wort
+plus gültig, bis drei ausstehende Zeichen und Füllstand, verzögert
+zusätzlich voriges Wort. Kein kostenloser Feldspeicher. Abbruch ohne
+Ersatz bei Zusatzkontakt, Informationsleck, Kopier-, Zuordnungs-,
+Integritäts- oder Budgetfehler, nicht endlich, negativ oder Rest >1e-12.
+Keine Durchführung, Buchung, Implementierung oder Übernahme.

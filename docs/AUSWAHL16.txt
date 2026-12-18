@@ -1,0 +1,172 @@
+DEC-AUSWAHL-16 | 6ba91192-775f-4f60-b685-e3313c35b9a2
+Analytische Zustandsrechnung, keine neue Messung oder Buchung
+
+1. Welche Information fehlt
+auswahl13/1_Bm.json und matrix.json, Takte ab null. Alle fünf
+Gleichheiten E bei 52,54,57,59,60 haben ein Angebot. Tatsächliche
+Wahl/Ziel sind 3/1, 1/3, 1/3, 3/1, 3/1. Bei 57 und 59 ist die
+Suche fest, sonst frei. Die sieben Konflikte K bei 50–61 treffen.
+Die Diagnose der falschen Seite ist nur im äußeren Protokoll möglich.
+Für den Organismus ergibt auch ein beidseits fehlendes Angebot (0,0).
+Ein einzelner Detailwert wäre ebenfalls kein Vollbeleg. Ein voller
+Fund mit z=j−2 und z·n entgegen dem gespeicherten Vorzeichen derselben
+Klasse wäre dagegen unter der Einzelfundannahme echter Widerspruch.
+Ein Fund bei offener Klasse ist ein Erstbeleg. Keine Zielinformation
+aus Ausbleiben, gewählter Seite, Nachhall oder eigener Vorhersage.
+
+Wie in AUSWAHL14 bleibt S=0 und D=−1. Die 13er Rohwerte (−16,16)
+entsprechen genau diesen beiden Koordinaten in 15. Die Schutzauswahl
+aus auswahl15/README.txt und analysis.json rettete 6 und 16 bei
+bereits vorhandener Evidenz (13/17 gegen 10/17). Bei Bm hat sie bis
+61 nichts zu schützen außer D. Auf dem alternierenden Präfix mit
+ausschließlich K und den anschließenden Fehlzugriffen auf E sind
+beide Aktualisierungen ab gleichem Zustand äquivalent. Der erste
+Zugang muss aus einer anderen Wirkung kommen.
+
+2. Lokales Nachlassen der gerade beanspruchten Richtung
+Vorschlag am gemeinsamen Quellknoten. Für jede der zwei Komponenten
+ein anfangs gelöschtes Bit für erfolglose Messung seit dem letzten
+Vollfund dieser Klasse. Nur für gültige alte Spuren. Ein Vollfund
+löscht das zugehörige Bit und aktualisiert wie 15. Leere setzt es,
+andere Klassen lassen es stehen. Eine Nullkomponente gilt als offen
+(bei η=3/4 und voller ±1-Evidenz kann kein gültiges Update null
+erzeugen). Wenn vor der Leere schon das entsprechende Bit gesetzt
+war, die Komponente offen ist und das gerade nachgeschobene Paar
+dieselbe Komponente benötigt, dann nach regulärem Abbau die Hälfte
+des noch gerichteten Altbestands der tatsächlich benutzten
+Quellkante in deren refraktären Bestand verschieben. Auch eine
+reguläre Suche ist eine eigene Messhandlung. Keine Wahlvorgabe,
+keine Änderung der anderen Richtung, kein Lernen aus Leere.
+Die Folgeklasse steht aus zwei gemessenen Basiswerten schon vor
+dem nächsten Hinweis zur Verfügung. Keine externe Uhr. Da die
+betreffende Komponente offen ist, hat sie ohnehin kein neues Angebot.
+Bei den U-Paaren aus 13 ist der Kontrastterm null.
+
+Je Ende bleiben gerichtete plus refraktäre halbe Last unverändert.
+Nur die gewöhnliche Erholung gibt später frei. Neu eingebrachte
+Refraktärlast nicht im selben Schritt nochmals erholen. Keine
+negativen Bestände, keine zweite Buchung. Weitere zwei logische
+Bits, zusammen 17, physische Kosten offen. Ein einziges Bit genügt
+bei Beschränkung auf E. Ohne Wiederholungsbedingung genügt sogar
+die einfache lokale Ermüdung ohne Zusatzbit. Das ist hier eine
+ernste Alternativerklärung. Die Halbierung ist vorgegebene Mechanik.
+Die Ortsentscheidung bleibt allein bei research_change.focus.
+
+3. Konkrete Trennung aus dem Originalzustand
+Start als Vorschlag vor 52 mit unverändertem Bm-Feld, Phasen,
+lokalen und refraktären Beständen, S=0, D=−1. Bei 52 setzt E das
+Bit. Nach 52,54,57 folgt jeweils K, daher bis einschließlich der
+Messung bei 59 kein Eingriff. Die K-Funde ändern das E-Bit nicht.
+Erst nach 59 folgt wieder E. Vor 59 sind q01/κ=0,720507 und
+q03/κ=1,242473. κ=1e−5. Original vor 60 nach r=exp(−0,3) Abbau
+0,533765 und 0,920447. Der Vorschlag bindet 0,460223κ refraktär.
+Damit fällt H=(q03−q01)/κ von +0,386682 auf −0,073541.
+Der Zielort 1 ergibt sich außen aus dem älteren Minuszeichen.
+Das Angebot wird unverändert erst nach der Wahl gelesen. Beim
+Fund schreibt E mit n=− und z=− erstmals S=+12/16. Ohne diese
+Messung bleibt S offen. Jede Restquote unter 0,533765/0,920447
+≈0,580 genügt für den ersten Seitenwechsel bei gleichen Gradienten.
+Bei zwei Nullkanten, fehlendem Konkurrenten oder stets erzwungener
+falscher Suche kann bloße Abschwächung den Zugang nicht garantieren.
+
+4. Vorab festgelegte Fortsetzung und Nutzung
+Bis 61 unveränderte Bm-Außenfolge. Bei 62,63,64 Basis jeweils
+0,1 (−), weiterhin Ziel nach älterem Zeichen, wie in Bm. Phase
+und Adresse wie 13, d=− bei Phase 0,1 sonst +. Am Ziel y=(2−j)d,
+erstes Detail −y, beide /256. Nichts am Gegenort. Nur 4+2.
+Takt               59  60  61  62  63  64
+Klasse              E   E   K   E   K   E
+Ziel                1   1   1   3   3   1
+Phase               3   0   1   2   3   0
+Schutz allein       3   3   1   1   3   3
+mit Abschwächung    3   1   1   1   3   1
+
+Skalar H(t+1)=r H(t)+gerichteter Nettozuwachs/κ. Bei voller
+Zulassung ergeben sich vor 60 bis 64
+Schutz     +0,38668 −0,71354 −0,52860 +0,60840 +0,45071
+Vorschlag  −0,07354 −1,05448 −0,03118 +0,97690 −0,02629
+Die vier neuen Beiträge sind −1, +S, +1, −S. Die Suchmessungen
+61 und 63 bestätigen nur K. Bei 62 reicht der richtige neue
+Beitrag trotz Erwerb noch nicht gegen die Altlast. Es gibt keinen
+weiteren E-Fund vor 64. Erst 64 nutzt den Erstbeleg erfolgreich.
+Bei isoliertem Entzug allein des S-Angebots nach 63 wäre H64
+um 0,75 höher, also +0,72371 und Fehlwahl 3. Das trennt die
+Nutzung von bloßer Restermüdung. Die tatsächlichen Gradienten
+müssen neu ermittelt werden. Unter positiver relativer Spreizung
+bzw. Gleichheit mit (max G−min G)/min G <0,005, min G>0,01
+und Gesamtbestand <3,86κ bleibt der Fehler in H unter 0,0193.
+Damit sind auch die kleinen Abstände für 62 und 64 trennbar.
+Keine Verwendung der alten Antwort als Messung der neuen Pfade.
+
+5. Ertrag und Gegenmodelle
+Im gemeinsamen Teil 52–59 vier Treffer (53,55,56,58), vier
+Fehlzugriffe einschließlich aller bisherigen E-Versuche. Bei 60–64
+Schutz 2/5, Vorschlag 4/5. Zusammen 6/13 gegen 8/13, zwei
+zusätzliche reale Chancen ohne verlorenen bisherigen Treffer.
+Die ersten beiden 50,51 wären in beiden Fällen Treffer. Einschließlich
+historischer 33/50 aus 1_Bm wären es bedingt 41/65 gegen 43/65,
+keine neue Messung des Präfixes. 62 ausdrücklich als Fehler gezählt.
+
+Für die folgenden skalaren Kontrollen gleicher Zustand nach Messung
+59 vor Abschwächung, dann eigene Entscheidungen und eigene Sicht.
+Keine fremden Folgetreffer. Fester Wechsel der freien Orte ab 1
+ergibt 1,3,1 und 5/5, ab 3 dagegen 3,1,3 und 2/5. Eine einfache
+Prüfregel merkt je offener Klasse den letzten leeren Ort und prüft
+bei nächster freier Gelegenheit den anderen. Nach Fund nutzt sie
+z·n direkt. Sie trifft bei 60 an 1 und danach alle, also 5/5.
+Diese Direktwahl ist nur Vergleich. Sie braucht je Klasse drei
+Zustände für unbekannt oder letzte Seite, also zwei Bits zusätzlich.
+Der lokale Kapazitätsvergleich aus 11 wählt bei 60 ebenfalls 1
+(frei 0,71854 gegen 0,66371). Mit eigenen Vollfunden an 1 bei
+60,61 und 3 bei 62,63 folgt näherungsweise frei 0,553/0,739
+bei 62 und 0,643/0,561 bei 64, also 5/5. Rechnung pro Halbschritt
+p'=B p + A f bei Vollfund am Ort, sonst B p, und
+u'=exp(−0,1)u+(1−B)p, B=exp(−0,15), A=1−exp(−0,2).
+Start aus half.local bei 60, Kantenlast im Rundungsbereich.
+Eine unbedingte Halbierung der zuletzt erfolglos genutzten Kante
+nach 59 würde ebenfalls den Erstfund erzeugen. Das Beispiel belegt
+keine Notwendigkeit des Wiederholungsbits und keinen allgemeinen
+Vorteil gegenüber Ermüdung oder einer passenden Phase.
+
+6. Isolierte Ausfälle und kleinste Gegenprobe
+Für eine bekannte richtige Beziehung allein bei 61 beidseits leer
+ab vor 61 im neuen Pfad. D bleibt −1, S bleibt +0,75. Nur das
+K-Bit wird gesetzt. 62 verfehlt weiter, 63 bestätigt K und löscht
+das Bit, 64 trifft. Somit 2/4 statt 3/4 für 61–64, ein entfallener
+Fund, kein weiterer prognostizierter Verlust. Auch wiederholte
+Leere bei bekannter Stimme sperrt hier deren Abschwächung. Das
+schützt vor Ausfällen, kann aber reale Umkehr ohne Suchfund
+dauerhaft verdecken. Eine tatsächlich widersprechende K-Messung
+mit z·n=+1 würde dagegen D von −1 auf +0,5 ändern.
+
+Bei offener Beziehung zusätzlich als analytische Negativkontrolle
+nur 60 beidseits leer denken. Bis zur Wahl identischer Vorgang.
+Kein S-Erwerb, keine erneute Halbierung wegen folgendem K. H62
+wird etwa −0,781, H64 etwa +0,312. 64 verfehlt. Bei umgekehrtem
+E-Gesetz erst ab 60 hätte der alte Ort 3 dort sogar getroffen.
+Erkundung kann somit kosten. Ohne kontrastierende Sicht ist keine
+sichere Unterscheidung zwischen Ausfall und Fehlwahl möglich.
+
+Vorschlag ab archiviertem Zustand vor 52, gemeinsamer realer
+Pfad bis einschließlich Messung 59, dann zwei Zustandskopien für
+die verschiedenen Abschlussbuchungen ohne zweite Messung. Je fünf
+Kontakte 60–64, vier weitere für die Ausfallkopie 61–64 und eine
+Auslesekopie für 64 mit unterdrücktem letzten S-Angebot nach 63.
+Zusammen 8+10+4+1=23 Kontakte, 69 Integrationen, falls das
+Aufteilen direkt vor der Buchung technisch möglich ist. Ansonsten
+59 und 63 jeweils als separaten Kopienkontakt zählen, 25/75.
+Zur Rekonstruktion liefert 1_Bm.json[52].before Aktivierungen,
+Kanten, lokale Lasten und Phasen, mem die alten Zeichen und Gewichte.
+research_shared19.py liest die vier Aktivierungen und gerichteten
+Bestände, research_detail_contact._commit erhält das Nachbild.
+Die feste Ringgeometrie steht in test_research_directed_detail.py.
+Der Vorzustand ist kein vollständiges serialisiertes Feldobjekt.
+Vor einer etwaigen Freigabe prüfen, ob der gespeicherte Zustand
+einschließlich aller für die Integration notwendigen Zeit- und
+Feldgrößen exakt rekonstruierbar ist. Keine verdeckte Rekonstruktion
+aus Zielwerten und kein Nachlauf früherer Versuche. Bei fehlender
+Rekonstruierbarkeit bleibt die Prognose analytisch. Messung und
+Vorgeschichte strikt trennen, Kanten, Refraktärlast, Ressourcen,
+Bits, Gradienten, echte Details und Abstände sichern. Bei Leck,
+Zusatzmessung, Bilanzfehler oder ungeklärter Ausgangsgleichheit
+keine Kausalaussage. Keine Umsetzung oder Freigabe.

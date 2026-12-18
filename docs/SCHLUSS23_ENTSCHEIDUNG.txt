@@ -1,0 +1,39 @@
+17.12.2026 | Projektleitung | DEC-SCHLUSSFOLGERUNGEN-23-EINMAL
+Workflow 4bb0983c-12e1-461b-a10a-32b57e48f7fa
+Lauf bf3d1463-2195-46d2-8efc-32cebd64fa5c | SCHLUSS21 und SCHLUSS22
+
+Einmalige Buchung für workspace/docs/schluss23 von 0 auf 16777216 Byte
+inklusive temporärer Dateien und 2 MiB Abschlussreserve. Kein früherer
+Eintrag oder Verbrauch für 23 in den Abschnittsbelegen gefunden. Frei
+229066878976 Byte. Vor Start und vor Schreibblöcken prüfen. Nur referenzieren.
+20 bleibt verbraucht (91368 Integrationen als Grenze, 240 s, 256 MiB,
+16 MiB). Keine Umbuchung.
+
+Isolierte deterministische Prüfung gemäß SCHLUSS22, nur erste Zeitform,
+Pausen nach 7 und 39. Ein aktiver Filter, alle 22 Möglichkeiten offen.
+Je Ort 20 verschiedene Kerngeschichten und 8 Lücken, je beide E und X.
+56 Geschichten, 224 Endangebote. Gemeinsamen Zustand nach dem fünften
+Diagnosedoppel versiegeln (höchstens 60×3+32+5×8=252 Kontakte).
+Je Endvariante höchstens 15×3+2=47 Kontakte inklusive erstem Endabruf,
+zweites X aus vollständiger Kopie unmittelbar vor dem Endkontakt.
+Keine Rückwirkung zwischen Zweigen. Höchstens 56×(252+2×48)=19488
+Kontakte und 58464 Integrationen. 4+2 unverändert. Aus 20 rund 58 s
+reine Laufzeit. 240 s ab Prozessstart, intern 235 s, 256 MiB Spitze,
+ein serieller Worker und Rechenthread. Reserve für Kopien, passive
+Tabellen und Rücklese. Kontrolle nach jeder Integration, je Zweig und
+bis Abschluss. Zwischenpunkte und Prozessauslauf bleiben unsicher.
+
+Vor Start Plan, Matrix, Quellhashes und exklusive Verbrauchsmarke sichern.
+Bei Vorverbrauch oder unklarer Zuordnung kein Start. Bei Informationsleck,
+Zusatzmessung, Kopier-, Integritäts-, Vertrags-, Zuordnungs- oder Grenzfehler,
+nicht endlichem Wert, negativer Ressource oder Bilanzrest über 1e-12
+ohne Ersatz abbrechen. Teilstände bewahren. Fachliche Fehlschläge mitzählen.
+
+Je Ort primär volle korrekte Identifikation bis Puls 60 im Kern und
+80/80 gemessene Endtreffer. Zusätzlich balanciert 96/96 gegenüber
+höchstens 48/96 für Signatur und 80/96 je festem Abstand. Gewichte
+nur zur Auswertung. Lücken getrennt gemäß Abschnitt 3, acht richtige
+feste Antworten trotz offener Länge, 24 Enthaltungen, Ersatz separat.
+Keine falsche Festlegung. Alle Angebote einschließlich Fehlorten zählen.
+Keine Aussage über freie Längenentdeckung, Zeitrobustheit oder indirekte
+Verknüpfung. Keine Nachziehung, Übernahme oder automatische Fortsetzung.

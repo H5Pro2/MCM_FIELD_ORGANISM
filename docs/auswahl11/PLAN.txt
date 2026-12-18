@@ -1,0 +1,13 @@
+DEC-AUSWAHL-11-EINMAL | 2d9d5a96-10ee-4f4e-88d1-01ba4495bb91
+Buchung und Stopps gemäß ../AUSWAHL11_ENTSCHEIDUNG.txt.
+Je Arm 2×39 Kontakte, vier einzelne Kopien bei 18 nur Zusatzarm.
+A 30 B 31 inklusive je 17 Suchen. A 3433 B 4433 freie Treffer.
+Takt 18 A1 B3, invertiert zwei Fehler, Rücktausch Original.
+Feld und Ermüdung offen. 4+2, 238 Kontakte, 714 Integrationen.
+25 s intern, 30 s einschließlich Prozessstart, 256 MiB Spitze,
+2 MiB inkl. 256 KiB Reserve, seriell. Kontrolle je Integration und
+Zweig bis Abschluss mit unsicheren Zwischenräumen und Auslauf.
+Abbruch bei Leck, Pflichtlücke, Zusatzmessung, Update-, Kopie-,
+Vertrags-, Integritäts- oder Grenzfehler, negativer Ressource,
+nicht endlichen Werten oder Rest über 1e-12. Exakt null und nahe
+bis 1e-12 getrennt. Keine Wiederholung.

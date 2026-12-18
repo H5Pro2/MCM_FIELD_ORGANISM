@@ -1,0 +1,164 @@
+DEC-VERLAESSLICHKEIT-17 | 3a9e253d-cb6b-4783-b590-7cc76584cb1b
+Festhalten oder erneut prüfen nach einer Leere
+
+1  Befund und Zielgröße
+verlaesslichkeit16/DG.json, XG.json und OG.json zeigen bei 10
+jeweils Ort 3, y=0, aa=(2,2), direkte 3 und Prüfbit 1. Aus der
+Leere folgt keine Unterscheidung zwischen Änderung, Ausnahme und
+Ausfall. Wie in 15 wirkt der Direktwert später über das Angebot.
+In verlaesslichkeit07/analysis.json und README war für R bei 222
+nur die Bestätigung zugänglich. Erst 224 wurde auch die Widerlegung
+gemessen. Deshalb hier vorhersagen, ob der nächste eigene spätere
+Vollfund desselben Schlüssels vom gespeicherten Wert abweicht.
+Das ist keine Diagnose der Ursache und keine Garantie, dass der
+nächste Zugriff überhaupt etwas liefert.
+
+2  Lokale Regel M
+Wie 16 ein Schlüssel aa, erste Spalte dynamisch, Standard 1.
+Vergleichbare Zugriffe lokal abgrenzen. Jeder volle Suchfund öffnet
+eine Gelegenheit für den ersten freien Zugriff zum vollständigen
+Fenster. Ein Bereitbit wird dabei verbraucht. Dies ist eine neue
+lokale Regel. Weitere freie Messungen ohne erneute Suche bleiben
+echte Kontakte. Leere dort startet keine zweite Prüfung und kippt
+keine Richtung. Ein Vollfund würde immer ausgewertet. Das vermeidet
+eine künstliche Folge mehrerer Fehlmeldungen zwischen zwei Suchfunden.
+Der Lerner erhält weder Takt noch Angebotskennung.
+
+Nach leerem bereitem Zugriff bei direktem Wert ohne laufende Prüfung
+diesen Wert bewahren. Sei C die Zahl gemessener Änderungen minus
+Bestätigungen, anfangs null. Bei C>0 Gegenrichtung, sonst halten.
+Offener Gleichstand mit Ersatz Festhalten. Die gewählte Richtung
+als Angebotsvorzeichen halten, auch über die nächste volle Suche.
+Bleibt der nächste bereite Zugriff leer, für die folgende Gelegenheit
+die Prüfrichtung alternieren, ohne C oder die Zelle zu ändern.
+Nur eine Vormerkung zugleich. Der erste spätere eigene freie Vollfund
+vergleicht vor dem Schreiben mit der erhaltenen Zelle, addiert +1
+für anders oder −1 für gleich und schließt die Prüfung. Danach wieder
+direktes Angebot. Auch nach einer falschen Erwartung bleibt der
+ursprüngliche Vorschlag für die Auswertung maßgeblich. Alle Regeln
+erzeugen nur Angebote 1e−5. Freie Wahl ausschließlich per Differenzfokus.
+
+Ein gemeinsamer Saldo von −4 bis +4 benötigt vier Bits für vier
+Abschlüsse. Drei Zustände in zwei Bits für inaktiv, halten, umkehren
+plus Bereitbit. Sieben Bits insgesamt, sechs zusätzliche bei Umwidmung
+des vorhandenen Prüfbitplatzes. Kein zweiter Speicher für den alten
+Ort nötig. Bei mehreren Schlüsseln wären Zuordnung und Gültigkeit
+zusätzlich nötig. Für genau diese Folgen genügt sogar ein Bit
+„jemals Änderung beobachtet“. Es trennt beide Geschichten, versagt
+aber bei späterer Mehrheit von Bestätigungen. Für reine Mehrheitswahl
+bei höchstens drei bisherigen Abschlüssen reichen drei Saldobits
+mit Sättigung nach der letzten Entscheidung. Kein allgemeiner
+Minimalitätsanspruch.
+
+3  Vorab festgelegte Umwelt
+Vier Basiswerte mit 0,1 an 0, sonst null. Details (−y,y)/256 am
+gewählten j mit y=(2−j) mal Phasenrichtung mal Betrag. Suchfunde
+an 1 bei 1,5,9,...,53 mit Betrag 2. Freie Angebote Betrag 1 wie
+unten. Alle übrigen Kontakte leer. Keine externe Angebotsumkehr.
+Je 55 Kontakte, 14 Suchfunde, 28 freie Messungen und 13 leere
+Suchzugriffe. Vergleichbare Gelegenheiten ab 6 alle vier Kontakte,
+weil die Umwelt erneute Suchfunde liefert. Bei 6 Standard 1 voll.
+
+Takt               10  14 18   22  26 30   34  38 42
+A Beständigkeit     –   1  1    –   1  1    –   1  1
+B Änderung          –   3  3    –   1  1    –   1  1
+
+Die drei Striche sind beidseitige Leere. Je zwei gleiche echte
+Angebote danach ermöglichen bei alternierender Nachprüfung einen
+Vollbeleg. Keine Wiederholung als zweiten unabhängigen Beleg zählen.
+A ergibt M die Folge gleich,gleich,gleich mit C=−3. In B wählt M
+14 zunächst 1 leer, 18 dann 3 voll, C=+1. Bei 26 Gegenprüfung 1
+voll, C=+2, bei 30 direkt 1 voll. Bei 38 Gegenprüfung 3 leer,
+42 dann 1 voll, C=+1. Frühe Änderungen sind durch zwei eigene
+Vollfunde belegt. Bei 42 haben beide direkte 1, letzte Bestätigung
+gleich, Alter null. Die unmittelbare letzte Prüffolge allein trennt
+nicht. Drei Abschlüsse sind minimal für entgegengesetzte strikte
+Mehrheiten mit identischem letzten Zeichen. Der Zeitpunkt einzelner
+früherer Funde und die Zahl der Fehlschläge bleiben Abkürzungen.
+
+Neue Außenfolgen unabhängig mit A und B kreuzen
+                       46   50   54
+S stabile Beziehung     –    1    1
+D dauerhafte Änderung   3    3    3
+X lokale Ausnahme       3    1    1
+O längerer Ausfall      –    –    1
+Bei 46 wählen beide 1 und messen leer. Letzter Vollfund vier Kontakte
+alt, gleiche Suchwerte und unmittelbare Details. S und X sind für
+beide Pfade rückblickend gleich beobachtbar. Bei 50 hält A an 1
+fest, B prüft 3. Bei D trifft B und verwendet die neue direkte 3
+bei 54 nochmals erfolgreich. A erreicht 3 erst bei 54. Bei S und
+X kostet die Gegenprüfung einen Fund. O ist besonders aufschlussreich.
+A schaltet nach der zweiten Leere auf 3, verfehlt auch 54 und bleibt
+offen. B kommt bei 54 zur 1 zurück. Der Vorteil in O wäre kein
+Nachweis einer Änderung. D bedeutet nur bis zum Ende fortbestehend.
+
+4  Mechanische Voraussetzungen
+Für dieselbe gespeicherte Angebotsrichtung über vier Kontakte gilt
+wie 15 bei voller Zulassung x_neu=b^4 x_alt ± (1+b+b²+b³),
+b rund 0,740818, x=(01−03)/1e−5. Selbst bei maximaler Altlast
+1/(1−b) überwiegt nach Umkehr die neue Richtung um mindestens
+(1−2b^4)/(1−b) rund 1,53 Einheiten. Bei 6 überwiegt Standard 1
+aus frischem Anfang. Annahmen wie 16, keine zusätzlichen gerichteten
+Beiträge, min Gradient >0,01, relative Spreizung <0,01, volle
+Zulassung und Scoreabstand >1e−12. Andere Kantenreste zugelassen.
+Entscheidungsbit bei 46 nach Messung vor Angebot lesen. Bei 49
+darf der Suchfund die laufende Prüfrichtung nicht zurückstellen.
+
+5  Vollständige bedingte Kosten
+Basis 15 aus Suche und Erstfund. Erwerb zählt alle freien Funde
+14 bis 42, inklusive zweiter Treffer. In der Tabelle stehen danach
+Gesamtfunde einschließlich 50 und 54. Erster Prüfzugriff 46 leer.
+Regel                      Erwerb A/B    AS AD AX AO   BS BD BX BO
+M Häufigkeitsmehrheit         6/4        23 22 23 21   20 21 20 20
+Letzte Folge, Start halten   6/4        23 22 23 21   21 20 21 19
+Immer halten                 6/4        23 21 23 22   21 19 21 20
+Sofort wechseln              3/5        19 20 19 19   21 22 21 21
+Fester Plan H,G,H,G          5/5        21 22 21 21   21 22 21 21
+
+Sofort wechseln startet jede Prüfung mit der Gegenrichtung, dann
+alternierend. Der feste Plan wechselt die erste Prüfrichtung je
+abgeschlossener Episode, bei weiterer Leere ebenfalls alternieren.
+Die letzte Folge verwendet nur den zuletzt gemessenen Vergleich,
+sonst dieselbe Nachprüfung. Dauerhaftes Halten bleibt bei jeder
+Leere direkt. In B sieht es die 3 bei 14 und 18 nie, bleibt bis
+26 in derselben offenen Prüfung und erwirbt keine Änderung. Daher
+nur zwei abgeschlossene Erwerbsprüfungen statt drei. In D bleibt
+auch die letzte Prüfung dieses Arms offen. Bei den übrigen Regeln
+werden die drei früheren Prüfungen vollständig geklärt.
+
+Kontrolle der Tabelle. Halten mit Nachprüfung liefert bei S,D,X,O
+zusätzlich 2,1,2,0 und Wechseln mit Nachprüfung 1,2,1,1. Striktes
+Halten liefert 2,0,2,1. M hat über alle acht Pfade 170/440,
+letzte Folge ebenfalls 170, striktes Halten 170, sofortiger Wechsel
+162, fester Plan 170. Die bedingte Trennung trägt keinen allgemeinen
+Mehrertrag. Gegen letzte Folge in B gewinnt M bei D und O je eins
+und verliert bei S und X je eins. Bei Übergewicht von D und O in B
+positiver Saldo, aber nur D belegt eine Änderung. Die Gewichte sind
+dem Feld unbekannt. Die einfache erworbene Häufigkeitstabelle aus
+zwei Zählern ist exakt M. Ein korrigierter späterer Fund darf nicht
+als richtige erste Handlung bewertet werden.
+
+M bei 50 drei Treffer aus acht Wahlen, bei 54 sieben. Von acht
+neuen bestimmten Erwartungen sieben geschlossen. A/S,A/X und B/D
+bestätigen die prognostizierte Richtung, A/D,B/S,B/X,B/O widerlegen
+sie. A/O bleibt offen. Damit 3/7 bedingt und bei binärer Ergänzung
+3/8 bis 4/8. Bei 50 allein sind drei von acht Erwartungen durch
+Funde geklärt, alle drei scheinbar richtig. Dies entspricht dem
+Selektionsproblem aus 07. Die spätere Beobachtung kann nicht den
+Grund der ursprünglichen Leere rekonstruieren.
+
+6  Kleinste Gegenprobe
+Vier fortlaufende M-Pfade A/B mal S/D bis 54, 220 Kontakte.
+In B/D nach Messung 46 vor Angebot nur C=+1 gegen den tatsächlich
+erworbenen A-Wert −3 tauschen. Erwartet 50 Ort 1 leer statt 3 voll.
+Sofort zurück vor Angebot reproduziert das Original. Spät erst vor
+50 bei erhaltenen Kanten bleibt 3. Zwei Kopien 46–50 und eine bei
+50 kosten elf Kontakte. Insgesamt 231 Kontakte, 693 Integrationen.
+Mit X und O zusätzlich 451 Kontakte, 1353 Integrationen. Prüfen
+von vollständiger Ausgangsgleichheit, ursprünglicher Prognose,
+Vormerkung, Zellwert vor und nach Vollfund, Angebot, Zulassung,
+Ressource, gerichteten Kanten, Delta, Scores und Margen. Bei 54
+direkte Nutzung nach 50 von einer nachgeholten Prüfung trennen.
+Kein isolierter Zellentzug erforderlich für die Saldoaussage.
+Nur rechnerische Vorhersagen. Keine Implementierung, Integration,
+Wiederholung, Nachholung oder Buchung.

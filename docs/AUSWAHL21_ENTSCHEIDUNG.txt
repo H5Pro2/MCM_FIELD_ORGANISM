@@ -1,0 +1,69 @@
+18.12.2026 | Projektleitung | DEC-AUSWAHL-21-EINMAL
+Workflow da65a9d1-c3af-4d07-8206-ec48ab0ba225
+Lauf d659c5c3-1cd6-4611-9a1e-3866c6c27e83
+
+Einmalige isolierte vollständige Prüfung nach AUSWAHL20.txt.
+19 verbraucht, 20 analytisch. Für 21 keine Buchung oder Ausführung
+gefunden. Einmalige Buchung workspace/docs/auswahl21 von 0 auf
+16777216 Byte einschließlich temporärer Dateien und 1 MiB Reserve
+für Abschluss. 19 benötigte 2614967 Byte für 877 Kontakte. Hier
+2693 mit zusätzlichem Bindungs- und Prüfprotokoll. Frei 228472209408
+Byte, vor Start und Schreibblöcken prüfen. Nur referenzieren.
+
+Die kleine Probe lässt feste Wechseltermine zu. Daher je Arm vier
+eigene fortlaufende Pfade ab leerem Ring 0–332 gemäß 20 Abschnitte
+1–3, Start X/Y gekreuzt mit Wechsel vor 5,9 bzw. 6,10. Keine kleine
+Probe zusätzlich. Regel 19 unverändert gegen den Siebenbitvorschlag.
+Unveränderter numerischer 4+2-Sensor, Suche, Differenzfokus, Zulassung,
+Last und Erholung. Keine externen Klassenkennungen, Zeilen-, Zeit-,
+Ziel-, Wechsel- oder Gegenortinformation. Dekodierung nur aus eigenen
+Messungen. Kein Lernen der Bindung aus Leere, keine Rücksetzung an
+Zeilengrenzen. Keine Änderung gemeinsamer Module.
+
+Primär realer Gesamtertrag einschließlich Lernen und Leere je 1332
+Kontakte. Prognose 230 (58,58,57,57) gegen 192. Separat die Schranke
+228 für Verfahren ohne Übertrag zwischen Zeilen herleiten und nur
+bei strikter Überschreitung und erfüllten Voraussetzungen als
+übertroffen werten. Keine allgemeine Schranke für lernende Verfahren.
+Je Pfad Suchfunde, erste und zweite freie Treffer bei Konflikt und
+Gleichheit, Leerstellen, Ersterwerb, Wechselkosten, Rückkehr und
+tatsächliche spätere Konfliktnutzung getrennt. Bei spätem Wechsel
+fehlt letztere Gelegenheit. Älteren und jüngeren Nutzinhalt getrennt
+auswerten. Rohwerte, Gedächtnis, Bindung und Prüfbit vor/nach,
+Angebote, Zulassung, Mittel, Kanten, Delta, Gradienten, Scores,
+Abstand, Phase, Ort und Treffer sichern. Bedingungen aus 20 prüfen.
+Gleichstände und Abstände bis 1e-12 offen, keine Fälle aussortieren.
+
+Nur neuer Arm Start X, früher Wechsel, Zeile 6, lokale Takte ab
+Versatz 140. Zwei isolierte Kopien 9–18, nach Messung 9 vor Angebot
+nur älteres Y invertieren bzw. sofort zurückinvertieren. Erwartet
+bei 18 Wechsel 1 auf 3 bzw. exakte Reproduktion. Dritte Kopie nur
+18 mit später Y-Inversion bei erhaltenen Kanten, Wahl unverändert.
+Keine Kausalaussage bei ungleichem Präfix oder ungesicherter Marge.
+Zwei weitere unabhängige Zustandskopien vor 18 zur Prüfung der
+Phasenabhängigkeit. Erstens 18–22, beide Angebote um zwei Kontakte
+auf 20,22 verschieben. Zweitens 18–20, nur 18 beidseits leer,
+20 unverändert. Identische Eingänge bis 20 einschließlich, daher
+gleiche Wahl dort erwartet. Erstwahlverlust, Folgekosten und Bindung
+prüfen. Kopien separat, keine unabhängigen Wiederholungen.
+
+Feste Ränge, jüngster Nutzfund, Negation, Nachhall, Wechselregel
+und gleichwertige Tabelle nur analytisch mit eigenen Sichtfolgen
+abgrenzen. Reichere Beträge, bekannte Klassen, Anfangsvermutung,
+Prüfparität und D als möglicher Taktgeber offenlegen. Kein Nachweis
+selbstständiger Kategorienbildung, selektiven Löschens oder einer
+besonderen Speicherform.
+
+Neue Grenzen ab null: 2664+21+5+3=2693 Kontakte, 8079 Integrationen.
+19 benötigte 4,081 s. Bei dreifachem Umfang bleiben 30 s ab Start,
+intern 25 s und 256 MiB Prozessspitze wie in 19. Ein serieller Worker
+und Rechenthread. Kontrolle nach jeder Integration, je Zweig und bis
+Abschluss. Zwischenräume und Auslauf unsicher. Vorab ohne Integration
+Beträge 1–6, Phasen, Sicht, Matrix, Kopien, Zeitversatz und JSON prüfen.
+Kein Start bei Vorverbrauch, unklarer Zuordnung oder Vorprüffehler.
+Quellhashes und exklusive Verbrauchsmarke vor erster Integration,
+Messende vor Auswertung sichern. Bei Leck, Zusatzmessung, unzulässigem
+Update, Vertrags-, Kopier-, Integritäts- oder Grenzfehler, negativer
+Ressource, nicht endlichen Werten oder Bilanzrest über 1e-12 abbrechen
+und Teilstände sichern. Abweichende Prognosen als Befund erhalten.
+Keine Nachjustierung, Wiederholung, Nachziehung oder Architekturübernahme.

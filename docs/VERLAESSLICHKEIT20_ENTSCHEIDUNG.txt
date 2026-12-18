@@ -1,0 +1,73 @@
+18.12.2026 | Projektleitung | DEC-VERLAESSLICHKEIT-20-EINMAL
+Workflow 62550bc7-d3c1-4df2-909a-41c98079b149
+Lauf 8a1e687d-39c5-4d9d-960b-1e8f1df15f76
+
+18 verbraucht, 19 analytisch. Für 20 keine Buchung, Umsetzung oder
+Ausführung gefunden. Einmalige Buchung workspace/docs/verlaesslichkeit20
+von 0 auf 25165824 Byte inklusive temporärer Dateien und 3 MiB
+Abschlussreserve. Nur referenzieren. Frei 228363788288 Byte, vor Start
+und Schreibblöcken prüfen. 18 benötigte rund 1,42 MB und 2,436 s für
+451 Kontakte. Proportional hier ca. 10,3 MB und 17,6 s mit Reserve
+für Verzweigung und Auswertung. Nur tests/research_verlaesslichkeit20.py
+und obiger Belegordner. Gemeinsame Module und alte Belege unverändert.
+
+Einmal alle 64 sechsstelligen Außenfolgen nach VERLAESSLICHKEIT19.txt
+Abschnitte 1–5, getrennte eigene Feldpfade für M, E und L. Der kleine
+Ausschnitt aus Abschnitt 6 erlaubt keine Prüfung des Modellmittels.
+Keine separate Kleinprobe. Je Verfahren ein eigener Baum ab frischem
+Anfang, 0–13 einmal. Vor 14,26,38,50,62,74 jeweils alle Feld-, Lern-,
+Sensor- und Auswertezustände vollständig und unabhängig kopieren.
+Beide Fortsetzungen behalten oder wechseln das letzte äußere Ziel
+bei identischer Vorgeschichte. Nur die Außenwelt führt die Zielseite.
+Je Baum 14 + 12 × (2+4+8+16+32) + 5 × 64 = 1078 Kontakte.
+Keine Teilung zwischen Verfahren. Vollständige Präfixgleichheit und
+Unabhängigkeit der Kopien vorab und bei Verzweigung sicherstellen.
+Belege je Abschnitt einmal mit eindeutiger Zuordnung aller Pfade.
+Keine Kopie als unabhängige Stichprobe zählen. Bei unklarer Gleichheit
+kein Start, keine Ausweichvariante oder separate Wiederholung.
+
+4+2, Phase, Differenzfokus, Bereitschaft und Nachprüfung wie 17–19.
+M mit C von −6 bis +6 ohne Abschneiden, bei Gleichstand Ersatz halten.
+E nur jemals gemessene Änderung, L nur letzter gemessener Vergleich,
+beide anfangs halten. Keine Wort-, Modell-, Takt-, Ziel-, Gegenort-
+oder Fremdpfadinformation im Lerner. Vorab Urteil und Ersatz festhalten.
+Nur eigener erster passender Vollfund vergleicht vor Überschreiben.
+Leere liefert keine Evidenz. Vergleichszählung passiv auf Äquivalenz
+zu M prüfen. Übrige Verfahren und Ausfälle aus 19 bleiben analytisch.
+
+Primär Funde je Wort und Verfahren über 0–78 inkl. Erwerb, getrennt
+nach Suche, Erstfund, fünf Erwerbsblöcken und Schlussblock. Je Regel
+5056 logische Kontakte. Alle 64 Einzelbilanzen mit 19 abgleichen.
+Prüfdeckung, bestimmte Urteile, Ersatz, späte Abschlüsse und direkte
+Nutzung trennen. F,P,G,U,W nach 19 erst nach Messende extern exakt
+gewichten. F erwartet je 30 Funde pro Wort im Mittel. P für M,E,L
+31,100448 / 30,731808 / 30,9. M minus E unter P im Erwerb +0,2016,
+im Schlussblock +0,167040, unter G im Schlussblock −0,167040.
+Modellgewichte sind Annahmen, keine gemessenen Umwelthäufigkeiten.
+Keine allgemeine Überlegenheit oder unabhängige Statistik ableiten.
+
+Einmal M auf 111101 gemäß 19 Abschnitt 6. Nach Messung 70 vor
+Richtungsbildung allein C=+3 gegen real erworbenes −1 aus M/00110
+tauschen. Getrennt sofort zurück vor Ableitung, je 70–74. Spät nur
+74 vor Wahl bei erhaltenen Kanten und Richtung C tauschen. Zielbit
+1 erst außen bei 74 festlegen. Erwartet 1 leer, 3 voll, 3 voll.
+Exakte Rückkehr prüfen. Kontrollen nicht zur Hauptbilanz zählen.
+Vollständige Ausgangsgleichheit, Rohwerte, Zelle, Bereitschaft,
+Vormerkung, Saldo bzw. Regelzustand, Angebote, Zulassung, Ressourcen,
+Kanten, Delta, Gradienten, Scores und Margen sichern. Voraussetzungen
+aus 19 Abschnitt 2 prüfen. Abweichungen erhalten, keine Ersatzeingriffe
+oder Kausalaussage bei fehlenden Voraussetzungen.
+
+Neue Obergrenze ab null 3 × 1078 + 11 = 3245 berechnete Kontakte,
+9735 Integrationen. Wie 18 höchstens 30 s ab Prozessstart, intern
+25 s, 256 MiB Prozessspitze, ein serieller Worker und Rechenthread.
+Kontrolle nach jeder Integration, je Zweig und bis Abschluss.
+Zwischenräume und Prozessauslauf ungesichert. Vorab ohne Integration
+Zuordnung, Verbrauch, Matrix, Phasen, Sensor, Updates, Kopien,
+Eingriffszeitpunkte, Gewichte, Auswertung und JSON prüfen. Bei
+Unklarheit oder Vorprüffehler kein Start. Quellhashes und exklusive
+Verbrauchsmarke vor erster Integration. Messende vor Auswertung sichern.
+Bei Leck, Zusatzmessung, unzulässigem Update, Vertrags-, Kopier-,
+Integritäts- oder Grenzfehler, negativer Ressource, nicht endlichen
+Werten oder Bilanzrest über 1e−12 abbrechen und Teilstände bewahren.
+Keine Wiederholung, Nachholung, Nachjustierung oder Architekturübernahme.

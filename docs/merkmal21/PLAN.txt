@@ -1,0 +1,26 @@
+DEC-MERKMALSVERKNUEPFUNG-21-EINMAL | 13e2f35e-99d3-4301-b3dc-6ecff061d12e
+Ausschließlich MERKMAL19_PLAN.txt Vollumfang. Buchung laut
+MERKMAL21_ENTSCHEIDUNG.txt referenziert. Frei vor Start 229352955904 Byte.
+Kein Vorverbrauch vorgefunden. Geprüfte Quellen von 20 hashgleich.
+Statisch Compile, generate, armrun, hint, inspect, compare und eight
+gegen Vorregistrierung geprüft. Keine Testziehung. SHA256 ASCII
+MV19-12bc5cc8-v1|Zelle|j|a|b|E|n|k|Label|Zähler. E=XY oder XZ.
+16 Schichten gemäß STRATA. S,W je 18, N je 2 pro Schicht. Alle n<4
+sieben Arme, sonst fünf. 608 Folgen, 3360 Arme, 1075200 Gelegenheiten,
+3225600 Integrationen inkl. passiv. 64+256, eigene Zustände.
+Exklusive Marke mit Matrix und Hashes vor Generator. blocks.gz erst
+vollständige Umwelt dann je Arm Zeilen und Bericht gemäß 20. index.jsonl
+Schlüssel, Offset, Länge, SHA256 Klartext ohne LF und komprimierter Block.
+Sofortige Blockprüfung, anschließend volle Rücklese und erneute Auswertung
+ohne Feldlauf. Primäre acht Vergleiche gemeinsam nach Integritätsprüfung.
+Verlaufsquoten, gepaarte SD je Schicht, SE, 3.30, ±1 Punkt strikt,
+SE null oder unter 16 Abweichungen offen. Sekundär wie 19, Vororientierung
+vor Detail gesondert, erste richtige Nachorientierung bei Wechsel hat
+Zeit 0. N ohne Wechseldeutung. Keine Zwischenentscheidungen.
+Guard im passiven Pfad auf Hauptfunktion gesetzt, c.setup und guard
+4190 s intern, 4200 s außen. Seriell ein Worker/Rechenthread. Peak
+unter 256 MiB. 384 MiB inkl. 16 MiB Abschlussreserve. Prüfungen nach
+Integrationen, Armen, in Rücklese und Abschluss, Platz vor Schreibblöcken.
+Zwischenpunkte und Auslauf nicht lückenlos erfasst. Abbruch ohne Ersatz
+oder Gesamtaussage bei Zugriff-, Vertrags-, Integritäts-, Budgetfehler,
+falscher Zuordnung, ungültigen Werten, negativ oder Bilanzrest >1e-12.

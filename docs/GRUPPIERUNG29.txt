@@ -1,0 +1,112 @@
+DEC-GRUPPIERUNG-29 | 32a30705-5870-41d1-8b3a-9435eb0d41cd
+Analytische Gegenprobe zu GRUPPIERUNG27 und gruppierung28/README.
+Keine Ausführung. Alle Zahlen sind Sollwerte.
+
+1. Trennung
+Wie in 27 stehen sechs frische Vorzeichen x0 bis x5 aus je drei
+A- und B-Produkten zur Verfügung. 6 bezeichnet den intern ausgelesenen
+C-Verweis. Welt P hat h=x0 x1, Welt Q hat h=x2 x3. Beide verlangen
+t=τ h x4. Beide Welten mit jedem τ aus {+,−} kreuzen. Verglichen
+werden stets P und Q mit gleichem τ am selben Ort. Der Lerner kennt
+weder diese Familie noch die Einschränkung der Erwerbsdaten.
+
+Schreibweise nach negativen Stellen, ∅ ist der positive Vektor.
+C erhält ∅,0,1,2,3,4,5. Wie in 27 liefern die beiden Kippstellen
+und der Grundwert aus 30 Möglichkeiten eindeutig +01 bzw. +23.
+In beiden Welten fünf positive und zwei negative C-Produkte.
+T erhält ∅,03,13,23,4,5,45. Hier gilt x0 x1 x2 x3=+1.
+Daher ist sogar der frisch berechnete Zwischenwert in beiden Welten
+gleich. Für τ=+ lautet t der Reihe nach +,−,−,+,−,+,−, für τ=−
+genau umgekehrt. T sieht keine aktuelle C-Messung.
+
+Eindeutigkeit unter allen 42 signierten Paaren. Relativ zu ∅ zählen
+zunächst die fünf Zeilen 03,13,23,4,5. Die Kippmengen der Quellen
+0,1,2,3,4,5,6 sind in dieser Zeilennummerierung
+1 | 2 | 3 | 123 | 4 | 5 | 12.
+Die Zielmenge ist 124. Um die vierte Stelle zu kippen, muss Quelle
+4 beteiligt sein. Die symmetrische Differenz verlangt dann 12, also
+genau Quelle 6. ∅ fixiert das Vorzeichen τ. Zeile 45 bestätigt dies
+und füllt den siebten Platz. Einziges Kind in beiden Welten ist τ(4,6).
+Die zweite Verbindung ist damit eindeutig, obwohl die Herkunft ihres
+ersten Verweises aus T prinzipiell nicht rekonstruierbar ist.
+
+2. Transfer und scharfe Grenze
+Test alle acht Belegungen ungerader Negationszahl auf 0..3, gekreuzt
+mit (+,−) und (−,+) auf 4,5. Alle 16 haben Gewicht 2 oder 4, auch
+ihre Negative. Keiner kam bei C vor. Die ungerade Teilparität bleibt
+unter Gesamtnegation erhalten und schließt T-Erinnerung in beiden
+Orientierungen aus. Auf jedem Test gilt hP=−hQ. Für gleiches x, τ,
+Erstzeichen f und Ort j sind die nötigen Adressen (2−j) f t entgegengesetzt.
+
+Die aus T allein passende Direktform aus 28 hat unter 40 signierten
+Tripeln genau zwei Lösungen. Stelle 4 erzwingt x4, Stelle 5 verbietet
+x5, die restliche Kippmenge 12 liefern 01 und 23. Keine T-Entscheidung
+kann beide Welten treffen. Auf versiegelten Einzeltests trifft jede
+erzwungene gemeinsame Wahl exakt die Hälfte, Konsens bleibt überall
+offen. Auch beliebige Tabellen und zufällige Wahl haben bei Gleichgewicht
+höchstens 1/2 Erwartung. Keine vorausgehenden Testergebnisse zugänglich.
+
+Zwei verschiedene Antwortfunktionen je identischem T-Datensatz
+erfordern mindestens zwei übertragene Zustände. Ein Bit genügt exakt.
+Schon das gemessene C-Produkt bei Einzelnegation 0 ist in P negativ,
+in Q positiv. Damit das passende Tripel auswählen. Noch einfacher
+auf diesem Test nur τ x0 x1 x4 mit dem erworbenen Weltvorzeichen
+multiplizieren. Auch eine gemeinsame Diagnosetabelle aus C-Kippstellen
+und T-Grundwert bzw. die Kombination der beiden Kippmengen trifft alles.
+Das Bit bezeichnet einen Unterschied zwischen Geschichten, keinen
+zusätzlichen Rezeptorkanal. Eine C-Sichtposition kann es ebenfalls
+verraten. Nur volle Belege für den aktiven Erwerb zulassen.
+Erzwungen ist frühere Information, keine spezifische Speicherform.
+Auch die Testbindung x5=−x4 erlaubt dort Ersetzung durch −x5.
+
+3. Messweg und Leckkontrolle
+Je Folge zwei Durchgänge der angegebenen Reihenfolge mit f=+, dann −.
+Wie 28 Quellen (−x,−1), Folge (f,f mal Produkt), Suchadresse j−2.
+Bei jedem Vektor exakt einmal zweites Zeichen −1 sichtbar, sonst Null.
+Bei τ=+ sind bei T im ersten Durchgang Positionen 2,3,5,7 voll,
+im zweiten 1,4,6. Bei τ=− umgekehrt. C zuerst, dann T. Kein Reset.
+Füllkontakt A, rotierende vier Leerstellen und wechselnde A/B-Reihenfolge
+wie 28 identisch über Welten. Vor jedem T sechs neue Quellen, beide
+Test-f aus separaten Kopien, gerader Fokus unmittelbar nach letzter Quelle.
+Jeder Testzweig beginnt vor den sechs Quellen. Keine Tests rückkoppeln.
+
+Die Gleichheit gilt für den zugänglichen T-Messstrom. Vor Auswertung
+paarweise pro Ort und τ alle T-Phasen einschließlich Quellen, Leerstellen,
+Zeiten, Richtung, gewähltem Ort, Erstzeichen, Adresse, Detail und h
+vergleichen. Im Test Gleichheit bis vor der Wahl verlangen, h darf
+dort abweichen. Endpunktnummern, C-Reste, Speicherwörter, Fallreihenfolge,
+Dateinamen, Feldwerte, Scores und Prüfdaten dürfen der T-Direktform
+nicht zugänglich sein. Nur T-Rohdaten einschließlich tatsächlich voller
+Produkte übergeben. Im aktiven Pfad C nur über den ausgelesenen Wert
+nutzen. Keine Gleichheit ganzer Felder voraussetzen. C kann über
+Kontrast und Ressourcen nachwirken. Fehlort oder unterschiedliche
+zugängliche T-Daten entwerten die Paarung. Keine Aussonderung.
+Kontrollkopie nur mit gegenüberliegendem C-Verweis bei identischem
+Kind und sonst unverändertem Zustand muss jede Testadresse kippen.
+Reguläre Invalidierung getrennt davon wie 28 behandeln.
+
+4. Vorschlag für eine einmalige Abschlussprobe
+Zwei Orte × zwei Welten × zwei τ. Je Ort vier Ketten, 56 volle
+Erwerbsfolgen aus 112, 128/128 feste Endtreffer, alle negationsneu.
+64 gepaarte Gegensätze je Ort. T-Direktform 128 offen oder bei
+festem Gleichstandsentscheid 64 richtig. Exakte und invertierte
+Erinnerung jeweils 128 offen. Einzelspur, Rohpaar und h allein
+je 64 richtig bei fester Wahl ihres Vorzeichens. Gemeinsame Tabelle
+und Einbitwahl je 128 richtig. C-Entzug 128 offen, erzwungener
+C-Tausch 128 falsch. Übertragung auch an der tatsächlich benutzten
+Adresse vor dem zweiten Zugriff prüfen. Passive Kontrollen separat.
+
+Gleiche Zeitstruktur wie 28, je vier Präfixe mit 1006 bzw. 1008
+Kontakten plus je 32×29. Insgesamt 15.480 Kontakte, 46.440 Integrationen
+bei 4+2, 88 logische Zusatzbits je Ort. Als Obergrenzen genügen die aus
+28 mit 51.840 Integrationen, 120 s inklusive Start, 256 MiB und 16 MiB
+inklusive 2 MiB Reserve. Keine Buchung. Vor möglicher Freigabe den
+skalaren Plan samt Sollketten und Sichtfolgen als reine JSON-Listen
+mit Zeichen als Ganzzahlen und Zeichenketten als Objektschlüssel
+darstellen. Serialisieren, zurücklesen, denselben unabhängigen Prüfer
+auf beide Darstellungen anwenden, typgenau vergleichen, besonders
+das letzte Angebotspaar jedes Zweigs. Auch die Paarvergleichsprüfung
+mit vertauschtem Zeichen als negativer Kontrolle vorab absichern.
+Bei Abweichung, Mehrdeutigkeit des Kindes oder zusätzlichem Messbedarf
+kein Start. Laufgrenzen und Integritätsabbruch wie 28, Abschlusswerte
+vor der Auswertung separat sichern. Keine Wiederholung von 28.

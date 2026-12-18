@@ -1,0 +1,105 @@
+DEC-AUSWAHL-30-ABSCHLUSS | 9ea3bac6-7314-4ced-a1ab-335fa2027576
+Belastungsprüfung und fachlicher Abschluss
+
+1. Messbefund
+Grundlage sind AUSWAHL28.txt und auswahl29/README.txt sowie die
+Einträge hits und exclusive aller 16 Tupel in auswahl29/analysis.json.
+Bei gleicher Gewichtung erreichte die selektive Regel 672, die
+Einzelzellen 664 und feste Anker 648 Treffer je 3088 Kontakte.
+Der Vorsprung gegenüber Einzelzellen beträgt 0,5 Treffer je Verlauf
+oder 0,259 Prozentpunkte je Kontakt. Bei 142 verlor die Übertragung
+in jedem Verlauf einen Treffer. Nur bei 158, 174 und 190 gewann sie
+je acht zurück. Kumuliert −16, −8, 0, +8. Der Mehrertrag stammt
+aus der intakten Gruppe. Die gesperrte lieferte dieselbe Standardwahl
+wie die Einzelzellen. Geteilte Vorgeschichten und eine konstruierte
+Kreuzung erlauben keine statistische Hochrechnung auf neue Umwelten.
+
+2. Exakte Gewichtungsgrenze für die archivierten Verläufe
+p und m bezeichnen die beiden Zeichen. H zählt, wie viele der letzten
+drei Zeichen vom ersten abweichen. Die nachgerechneten Differenzen
+selektiv minus einzeln gruppieren die Pfade wie folgt.
+
+H   Differenz   Tupel
+0      −1       pppp mmmm
+1       0       pppm ppmp pmpp mpmm mmpm mmmp
+2      +1       ppmm pmpm pmmp mppm mpmp mmpp
+3      +2       pmmm mppp
+
+Für beliebige nichtnegative, auf eins normierte Pfadgewichte sei
+w_h ihre Summe in Zeile h. Alle Verläufe sind gleich lang. Damit
+
+  mittlerer Überschuss = −w_0 + w_2 + 2 w_3 = E[H] − 1.
+
+Positiv genau für w_2 + 2 w_3 > w_0, null bei Gleichheit, sonst
+negativ. Keine Unabhängigkeit nötig. Äquivalent muss der Mittelwert
+der drei Wahrscheinlichkeiten für einen Zugriff auf die intakte
+Gruppe größer als ein Drittel sein, solange deren Fortsetzung stimmt.
+Beispiel mit verändertem Gewicht der beiden Verlustpfade zusammen.
+Bleiben die übrigen 14 untereinander gleich gewichtet, liegt die
+Nullgrenze bei 5/12, denn ihr mittlerer Gewinn ist 10/14.
+Bei 1/8 gilt der gemessene Vorteil, bei 1/2 ein Verlust von 1/7
+je Verlauf. Die Zahl der Gewinnpfade allein entscheidet nicht.
+
+3. Unerwarteter Wechsel, ausschließlich rechnerisch
+Unveränderte Geschichte bis 144. Danach wechselt die bislang
+intakte Gruppe für ihre offenen Kombinationen dauerhaft von Ort 3
+auf 1. Der alte Anker bleibt gespeichert. Die andere Gruppe behält
+Ort 1. Annahmen wie in 28 sind volle zweite Chance, gleiche Phase,
+ausreichende Fokusmarge und keine Messlücke. Bei H=0 bleibt der
+Wechsel unsichtbar und die Bilanz −1. Bei H>0 verfehlt die lokale
+Regel den ersten betroffenen Zugriff, die Einzelzelle trifft. Erst
+der zweite, volle Zugriff liefert den Widerspruch und sperrt auch
+diese Gruppe. Danach stimmen beide Standardwahlen überein. Netto
+−2 bei H>0, einschließlich des Erwerbsfehlers. Ein späterer Wechsel
+nach k schon geretteten Zugriffen ergibt k−2, falls noch mindestens
+ein betroffener Zugriff folgt. Sonst bleibt es bei k−1.
+
+Bei gleicher Tupelgewichtung und Wechsel vor allen Tests verliert
+die selektive Regel gegenüber ihrem Archivwert 14 Treffer, die
+Einzelzellen gewinnen 24. Rechnerisch 658 gegen 688, Differenz −30.
+Mischt man nur diese beiden Szenarien bei jeweils gleicher Verteilung
+der Tupel mit Wechselanteil q, beträgt die Differenz je 16 Verläufe
+8−38q. Bei 4/19 verschwindet sie. Dies ist eine bedingte Grenze,
+keine gemessene Wechselrate. Ein einzelner Ausreißer kann dieselbe
+Sperre auslösen und auch spätere richtige Übertragungen unterdrücken.
+Bei ausbleibender zweiter Messung fehlt selbst der Gegenbeleg.
+
+4. Was vor der Wahl bekannt ist
+Die gespeicherten Zeichen erlauben unter der konstruierten Regel
+das Zählen möglicher Übertragungen. Aus ihnen folgt keine Garantie
+für deren künftigen Erfolg. Stabile und geänderte Welt haben vor
+dem ersten betroffenen Zugriff identische lokale Zustände und
+verlangen gegensätzliche Wahlen. Keine deterministische Auslese
+dieses Zustands kann beide treffen. Leere allein trennt Fehlwahl
+und Sichtverlust nicht. Die Gewichtung und die gemeinsame Fortsetzung
+sind Annahmen des Auswerters, keine gelieferten Messinformationen.
+
+Aus den Vollfunden entstanden die Zuordnung nach Vergleichsseite,
+die gemeinsamen Werte und der konkrete Konfliktzustand. Die daraus
+gebildeten Angebote veränderten die gerichteten Kanten. Der bestehende
+Differenzfokus traf die Ortswahl. Programmiert blieben unter anderem
+Zweierfenster, erste Vergleichsspalte, Gleichheitskriterium, direkter
+Vorrang, Sperre nach einem Widerspruch, Standardseite, Prüfwechsel
+und Angebotshöhe. Der Zeitplan begünstigte die zweite Chance.
+
+Die passive Ankertabelle mit Konfliktprüfung reproduzierte Grundwert
+und Angebot an allen 3088 logischen Kontakten mit 37 statt 41 Bits.
+Sie erklärt den beobachteten Entscheidungsweg ohne dauerhaft
+gemeinsame Ergebniszellen. Der jüngste Gruppenanker und das Produkt
+des c-Zeichens mit dem jeweiligen Testzeichen erklären hier ebenfalls
+die Testwahlen. Für diese Abkürzungen wurde keine vollständige
+Gleichheit aller Zwischenzustände gemessen.
+
+5. Abschluss
+Die Übertragung hat unter der geprüften Fortsetzungsregel ihre
+Fehlkosten knapp überkompensiert. Belegt ist ein bedingter Nutzen
+gegenüber Einzelzellen, keine Überlegenheit über die geprüfte Tabelle.
+Offen bleibt, welche vor der Wahl zugängliche Erfahrung die weitere
+Verlässlichkeit einer Gruppe über den letzten Anker hinaus anzeigt.
+Die fachliche Empfehlung ist, den Informationswert solcher Hinweise
+zum Maßstab zu machen. Ohne unterscheidbare Vorgeschichte kann auch
+mehr Speicher den überraschenden ersten Wechsel nicht vorhersagen.
+
+Abschnitt abgeschlossen. Nur vorhandene Belege ausgewertet.
+Keine Implementierung, Feldintegration, Wiederholung, Buchung,
+Architekturübernahme oder Anschlussserie.

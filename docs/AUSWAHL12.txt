@@ -1,0 +1,209 @@
+DEC-AUSWAHL-12 | 26a060fa-6ac5-4d7a-bdc6-4a1fcd73019e
+Analytische Gegenprobe, keine Messung oder Freigabe
+
+1. Wo Information fehlt
+07/08 zeigen die Auslöschung des gemeinsamen Anfangsanteils in Δ.
+09 erhält über den Vorüberschuss einen zweiten Einfluss. Im Original
+auswahl09/1_07P2.json entsteht 2→1 mit 1,94384e−6, in 1_04P0.json
+aber auch die störende 0→3 mit 1,59543e−6. Der Betrag des Endabstands
+sinkt dort von 4,96838e−8 auf 3,03096e−8. In joint bzw. coupled steht
+nach Zulassung nur Bq+g. Für g=g_n+g_f liefern (g,0) und (0,g)
+denselben Zuwachs, dieselbe halbe Last pro Ende und denselben späteren
+Abbau. Auch ein perfekter Leser dieser Summen kann den Anteil nicht
+rekonstruieren. Das ist keine Behauptung identischer Gesamtfelder.
+Die Aktivierung kann noch Reste tragen, die Summen sind keine
+getrennten, nach einem späteren Fund veränderbaren Zeitanteile.
+
+10 und auswahl11/analysis.json liefern eine wichtige Abgrenzung.
+Auf eigenen Pfaden 46/78 Feld, 50/78 Ermüdung, 61/78 Zusatzregel.
+Bei 18 trafen beide Zusatzpfade, nach D-Inversion keiner. In
+trace_A/B bestätigte erst 38 die Rückkehr. Dort endete die Folge.
+Die Zusatzregel überschrieb die freie Wahl. Hier bleibt ausschließlich
+research_change.focus, Zeilen 12–23, einschließlich Gleichstand bei 1.
+Kein Zusatzwert geht in die Scores oder den ausgewählten Ort ein.
+
+2. Lokaler Vorschlag und Preis
+Am angeregten Knoten zwei zeitlich geordnete, vor der aktuellen
+Detailmessung noch getrennte Spuren n und f. Für die folgende
+Konstruktion stammen sie aus den letzten beiden eigenen numerischen
+Basismessungen. Basis immer an derselben Stelle 0, Stärke 0,2 als
++ und 0,1 als −, Schwelle 0,15. Das ist eine explizite Beschränkung
+auf zwei Reizstärken und eine andere Aufgabe als 11. Die Zweistufigkeit
+und die Schwelle sind vorgegeben. Keine zusätzliche Quelle, keine
+Kontaktzahl als Eingang. Nach jedem Kontakt wird (f,n) zu (n,x).
+Die Spuren sind am gemeinsamen Knoten lokal. Nur ihre bisherige
+Trennung erlaubt das spätere Zuordnen des tatsächlich gemessenen
+Ergebnisses. Die ohnehin vorhandene Detailhandlung benennt den
+gewählten Nachbarn. Keine äußere Zieladresse ist erforderlich.
+
+Je ausgehender Kante j zwei zunächst neutrale Beteiligungen w_jk,
+k=n,f. Bei vollständigem Detail am eigenen Nachbarn h für jede Spur
+w_jk neu = (1−η) w_jk + η (2·[j=h]−1) k, η=3/4.
+Nur bei zwei gültigen Spuren. Der gemeinsame Knoten verteilt die
+lokale Konkurrenz auf beide vorhandenen Nachbarn. Die Hemmung der
+anderen Seite ist nur im hier gesetzten Einzelfundmodell begründet.
+Keine Änderung dieser Gewichte bei Teilmessung oder Leere.
+Mit zwei Nachbarn bleiben die Vektoren entgegengesetzt. Es genügt
+ein Vektor, dessen Gegenwert am anderen Ende der Konkurrenz gilt.
+Positives w steht für einen Zusammenhang mit positivem Reiz, negatives
+für den umgekehrten. Kein externer Erfolg und keine Fallunterscheidung
+nach Wechsel, Welt oder Ziel. Das ist eine vorgegebene, schnelle
+Korrelationsregel. Sie kann eine Ausnahme überbewerten.
+
+Nach der Aktualisierung für die nächste Wahrnehmung neue Spuren
+(n',f') verwenden. Auf jeder vorhandenen Richtung vom lokal erregten
+Knoten zum Nachbarn ein zusätzliches Bindungsangebot
+g_j = κ [w_jn n' + w_jf f']+ / 2, κ=10^−5 als analytische Testskala.
+Es wird im selben Detailabschluss wie die anderen Angebote vor
+Zulassung eingebracht. Auch nach Leere darf der neue gemessene
+Basisreiz vorhandene Gewichte auslesen, er bestätigt sie nie.
+Kein Schreiben vor zwei gültigen Spuren. Kein Überschreiben des
+Bestands. Am nächsten Kontakt liest focus das entstandene q mit dem
+realen Δ. Alten Kantenbestand und neue Anteile getrennt protokollieren.
+Das Feld kann wegen Trägheit, fehlender Kapazität oder überlagerter
+anderer Kanten gegen das neue Angebot entscheiden. Damit entfällt
+die unmittelbare Ortsvorgabe. Die allgemeine Rechenvorschrift für
+den gerichteten Zuwachs bleibt programmiert.
+
+κ ist eine Obergrenze je Richtung. Vor dem Eintragen wie in joint
+jeweils die Hälfte bei beiden Enden nachfragen, mit Paarlast und
+allen alten Angeboten gemeinsam zulassen, Minimum beider Faktoren
+anwenden. B, R und Rückfluss unverändert. Kein zweites Binden beim
+Auslesen. Bei Gegenwerten zusammen höchstens κ pro Kontakt, maximal
+κ/2 zusätzliche Nachfrage je Knoten. Im stationären oberen Grenzfall
+bei B²=exp(−0,3) höchstens κ/(1−B²)≈3,86e−5 gerichteter Zusatzbestand
+unmittelbar nach Detail, refraktäre Mittel separat führen. Gamma 09
+bleibt 1/2. Kein Anspruch auf kostenlose Speicherung. Beispiel für
+endliche Genauigkeit je Gewicht Ganzzahl −16 bis +16, Rundung auf
+1/16 nach jedem Update, sechs Bits je Wert. Zwei Zeichen mit Füllstand
+sieben Zustände, drei Bits. Somit 15 logische Zusatzbits am aktiven
+Knoten, ohne Buchführung für physische Speicherherstellung. Diese
+ist im bisherigen Modell offen. Die Konkurrenz verwendet zwei
+getrennte Koeffizienten, keine Liste von Zeitfällen. Im reinen
+Konfliktversuch genügt sogar ein signierter relativer Koeffizient.
+Mindestens zwei unterscheidbare Relevanzzustände sind für zwei
+gegensätzliche Zuwächse bei gleichen Spuren nötig. Ein einzelnes
+Erfahrungsbit genügt bei bekannter Polarität und exklusiver Alternative.
+15 Bits sind keine untere Schranke.
+
+3. Messinformation und Grenze
+Ein voller Fund am regulär erzwungenen Suchort kann eine bisherige
+freie Präferenz widerlegen. Er benötigt keine erfolgreiche freie
+Vorhersage. Ein voller freier Fund ist ebenfalls real, aber selektiv.
+Bei einer einzigen ergiebigen Seite und stabiler Geltung über die
+nächsten Kontakte liefert er eine trennende Zuordnung, sofern n≠f.
+Bei n=f bleibt der relative Einfluss unbestimmt. Das Update fügt
+beiden dieselbe Evidenz hinzu und dämpft dabei den alten Unterschied.
+Diese Dämpfung ist Vergessen, kein Gegenbeleg. Bei n=−f bleibt
+entsprechend die Summe unbestimmt. Für beide unabhängigen Richtungen
+sind beide Reizformen nötig. Bei mehreren zugleich ergiebigen Seiten
+ist die Hemmung der ungemessenen Seite unzulässig. Ohne eine Annahme
+der Exklusivität nur die erreichte Richtung positiv belegen und
+die Konkurrenz offenlassen. Bei fortlaufender Leere sind Ausfall,
+falscher Ort und falsche Adresse anhand des Fehlens allein nicht
+trennbar. Eine Welt ohne Angebot und eine mit ausschließlich
+unbesuchtem Angebot liefern dann dieselbe Folge. Kein garantierter
+Wiedererwerb. Die freie Wahl allein kann einen Irrtum konservieren.
+Wiederholte Funde an der eigenen Lieblingsseite belegen auch keine
+Überlegenheit gegenüber einer nie geprüften Alternative.
+
+4. Konkret prüfbare Gegenwelten
+Zwei fortlaufende Welten A und B, jeweils zusätzlich mit umgekehrter
+Reizpolarität des gesamten Eingangs. Takte 0 bis 49. Zunächst x_t
+abwechselnd +,− ab +, im Spiegel ab −. Takte 0 und 1 ohne Detail.
+Ab 2 ist n=x_(t−1), f=x_(t−2). A hat in 2–17, 18–33, 34–49
+die Außenregel N,F,N und B die Folge F,N,F. N legt das Angebot nach
+n, F nach f, jeweils + an 3, − an 1. Keine Wechselinformation innen.
+Alle erhalten dieselben Basiswerte. Je Abschnitt acht Angebote pro
+Ort, je Phase dieselben Messkosten. Bei Phase 0,1 gilt d=−1, sonst
++1. Am einzigen Ziel j liegt y=(2−j)d und x_detail=−y, beide /256.
+Nach sensor aus research_merkmal08 ist y an der abgefragten Adresse
+erreichbar. Anderswo null. Kein Vorzeichen vor der Wahl. Die Summe
+verschwindet. Damit fallen beide ursprünglichen 09-Angebote weg,
+volle Paare binden weiterhin lokal. Eine bewusst isolierte Probe
+ohne konkurrierenden gleichzeitigen Kontrast. Keine allgemeine
+Verträglichkeitsaussage. Feste Suchorte bei 1 und 3 bleiben erhalten.
+
+Bei Start + braucht N an ungeraden Takten Ort 3, F Ort 1. Bei
+geraden Takten umgekehrt. Spiegel vertauscht beide. Somit liegen
+in jedem Vierer genau ein erreichbarer Suchfund und eine echte
+Suchlücke aus Sicht des Feldes. Die erste volle Suchmessung eines
+Abschnitts erfolgt spätestens am vierten Kontakt, bei Rückkehr
+also 35 oder 37. Eine frühere volle freie Messung zählt mit.
+Nach jedem ersten korrekten Fund hat der korrekte relative Koeffizient
+mindestens 0,5 Betrag, denn 0,75−0,25=0,5, auch gerundet.
+Falsche freie Zugriffe ändern ihn nicht. In dieser reinen Konfliktfolge
+bleiben die Gewichte exakt gegensinnig. Das Angebot folgt danach
+der richtigen Seite des nächsten Takts, wechselt aber mit jedem Reiz.
+
+Wichtig für die Überprüfbarkeit ist die Restlast der Gegenseite.
+Bei ungekürzter Zulassung, r=B²≈0,74082, liegen in fünf richtigen
+Schreibschritten mindestens 0,5κ(1+r²+r⁴) auf der nun relevanten
+Seite, höchstens κ(r+r³) zuzüglich Altlast auf der anderen.
+Diese grobe Schranke allein genügt nicht. Schärfer ist die
+alternierende Differenz. Bei monoton wachsendem Betrag a zwischen
+0,5 und 1 nach Bestätigung gilt für gerade L korrekte Angebote
+Differenz mindestens 0,5κ(1−r^L)/(1+r) minus κ r^L/(1−r).
+Bei L=10 ist das etwa (0,273−0,192)κ positiv. Für ungerade L
+kommt der ungepaarte älteste positive Term hinzu. Äquivalent per
+Paarung vom jüngsten rückwärts. Innerhalb des Abschnitts sinkt a
+nicht, da alle vollen Messungen dasselbe Gesetz stützen. Bei
+freier Wahl 16,32,48 sind seit spätestens 5,21,37 jeweils mindestens
+elf Schreibschritte abgeschlossen. Daher jeweils richtiger
+Bestandsvorsprung unter den genannten Bedingungen. Für den Fokus
+zusätzlich die beiden realen positiven Gradienten G_j aus
+research_change.focus prüfen. Bei L≥10 reicht etwa
+|max G−min G|/min G < 0,02, denn Gesamtbestand ≤3,86κ und
+0,02·3,86 < 0,080. Abstände bis 1e−12 offen ausweisen.
+Sollorte bei 16,32,48 ab + für A 1,3,1 und B 3,1,3, im Spiegel
+jeweils umgekehrt. 48 ist eine weitere freie Nutzung nach Rückkehr.
+Bei gekürzter Zulassung oder abweichenden Gradienten tatsächliche
+Summen auswerten. Kein erfundener Gesamtertrag. Alle Lernfehler,
+Leerzugriffe und Suchtreffer über den gesamten Verlauf mitzählen.
+
+5. Eingriffe und einfache Erklärungen
+Für eine spätere Prüfung bei 37 unmittelbar nach dem letzten
+Gewichtsupdate vor Eintrag einmal die beiden Zeitkoeffizienten
+vertauschen und separat sofort zurücktauschen. Auf Kopien nur den
+Zuwachs und die nächste reale freie Wahl bei 38 vergleichen.
+Bei Gegenzeichen kehrt das Angebot seine Richtung um. Ein Wahlwechsel
+ist wegen Altbestand nicht garantiert. Rücktausch muss den Originalpfad
+reproduzieren. Vor 48 allein die Koeffizienten ohne neuen Eintrag
+vertauschen. Keine Änderung der unmittelbar folgenden Fokuswahl.
+Gesondert bei 48 die Richtungen beider aktiven Kanten umkehren,
+halbe Last pro Ende erhalten, Δ neu bestimmen. Ohne weitere auf die
+Ziele gerichtete Kanten folgt Gleichstand und Ort 1. Damit sind
+Schreiben, gespeicherte Wirkung und direkte Auslese unterscheidbar.
+Für jeden Eingriff vollständige Ressourcen und übrige Zustände prüfen.
+
+09 allein hat aus leerem Bestand hier nur Gleichstand 1 und trifft
+je Pfad 12/24 Suchen. Über vier Pfade 48/96 freie Treffer, somit
+96/200 insgesamt. Jeder feste Zeitplan und jeder nur vom Basisreiz
+abhängige Nachhall hat über die Welten dieselbe freie Obergrenze.
+Eine Regel mit bekanntem Wechselplan und Weltbit kann alle freien
+Angebote treffen. Auch ein einziges gelerntes Paritätsbit reicht
+in diesem Muster zur Angabe der momentanen Relation. Letzte Quelle
+und vorletzte sind stets Gegensätze. Das ist keine Identifikation
+zweier unabhängiger Zeiteinflüsse. Als Trennkontrolle nach 49 in
+einer späteren Studie gleiche und gegensätzliche Reize kreuzen,
+etwa die gemeinsamen Zeichen ++−−+−−+++−− in beiden Welten.
+Bei Gleichheit ist der reine Konfliktvektor zunächst stumm.
+Eine auf bekannte positive Polarität gestützte Auswahl kennt dort
+bereits die Antwort. Erst echte Gleichheitsfunde können die Summe
+der beiden Gewichte begründen. Spiegel und nichtperiodische Abstände
+sind vor weitergehenden Aussagen erforderlich.
+
+11 ersetzt die Wahl und kann sofort nach einer Leere mit dem Prüfbit
+die verwendete Regel drehen. Hier bleibt bei unveränderten Spuren
+und fehlendem Fund die Relevanz erhalten. Insbesondere dreht eine
+leere Suche kein Gewicht. Eine isolierte leere freie Gelegenheit
+in stabiler Lage wäre eine weitere Trennkontrolle. Die zu 11
+handlungsgleiche Wechselregel dreht bei bekannter Stimme sofort
+die effektive Stimme, die vorliegende Regel wartet auf Vollbelege.
+Die Originalzahl 61/78 ist kein Messwert für diese neue Matrix.
+
+Erworben werden lokale Korrelationswerte und daraus gerichtete
+Bestände auf vorhandenen Kanten. Zeitbasis, Konkurrenz, angebotene
+Bindung, Exklusivitätsannahme und Suchphasen sind gesetzt. Die
+Konstruktion erzeugt weder neue Topologie noch frei gewählte
+Verzögerungen. Die Prognose ist bedingt und rein analytisch.

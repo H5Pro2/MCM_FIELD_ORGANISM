@@ -1,0 +1,172 @@
+DEC-VERLAESSLICHKEIT-28 | 077398d3-6e86-4ff0-acf1-a3056e23a58a
+Wie lange sollen abgeschlossene Warnprüfungen zählen?
+
+1  Entscheidung
+Bei beständiger, unbekannter hälftiger S/D-Mischung liefert W die
+meisten Funde. Bei wachsendem Anteil einmal wechselnder Geschichten
+folgen als ertragreichste Regeln die erfahrungsabhängige Abschwächung,
+das Achterfenster und erst sehr spät das Viererfenster. Das gilt für
+die unten festgelegten Gewichte und 144 Blöcke. Der Lerner kennt diese
+Gewichte nicht. Keine Regel dominiert in allen Umgebungen und Gütemaßen.
+
+Grundlage VERLAESSLICHKEIT26 Abschnitte 2–7 und verlaesslichkeit27/
+README.txt. In 27 waren frühe Zählertausche wirksam. Die vier dortigen
+Pfade sind kein Schätzer der Modellmittel. Hier nur analytische
+Zustandsrechnung unter der Voraussetzung, dass der Differenzfokus die
+vorgemerkte Richtung wie in 27 realisiert und beide Angebote vorliegen.
+
+2  Vor der Auswertung festgelegte Regeln
+A, Richtungsbit d und Warnbit w wie 26. Bei w=1 vor Wahl q=(r+1)/(n+2),
+r richtige unter n gewerteten Warnurteilen. Unter 1/2 Gegenwahl,
+sonst A, auch bei Gleichstand und leerem Speicher. Vorab d und Wahl
+festhalten. Beim ersten eigenen passenden Vollfund vor Zellschreiben
+Y=1 für zutreffendes ursprüngliches d. Nur bei ursprünglichem w=1
+die Warnhistorie aktualisieren. Kein Update durch Leere oder Ausbleiben
+der zweiten Gelegenheit. Alternation ändert das ursprüngliche Urteil
+nicht. Bei ungewarnten Abschlüssen nur A fortschreiben.
+
+W alle bisherigen Warnurteile. 4 und 8 die jüngsten vier bzw. acht,
+bis zur Füllung alle. H nach Aufnahme des 16. gewichteten Urteils
+sofort n=8 und r auf r/2 gerundet, bei halben Zahlen zur geraden Zahl.
+Danach wieder bei Erreichen von 16, also jeweils nach acht weiteren
+Warnabschlüssen. V erkennt einen Widerspruch, wenn die vorab gewählte
+erste Richtung nach dem eigenen Vollfund falsch war, auch bei
+Gegenwahl. Nach zwei solchen aufeinanderfolgenden Warnabschlüssen
+zuerst das Urteil aufnehmen, dann richtige und falsche Zahl jeweils
+halbieren und abrunden, n aus beiden neu bilden. Warnfehlerspur
+danach löschen, ebenso nach richtiger Warnwahl. Ungewarnte Blöcke
+unterbrechen die Folge der Warnurteile nicht. Keine Wechselkennung.
+
+3  Rechnung und Nachweise
+F (h,e)=(0,0.5), S (0,0.2), D (0.25,0.05). X vor Beginn hälftig
+S oder D. SD und DS wechseln ohne Reset ab Übergang zu Block 73.
+Die verborgene Grundrichtung wird wie in 26 fortgeführt. Nur für die
+Auswertung a=[Grundrichtung ungleich d], anfangs fair. Je Block a
+mit Wahrscheinlichkeit h kippen. Das resultierende Zeichen ist mit
+Wahrscheinlichkeit 1-e der A-Fehler f, sonst dessen Gegenteil. Mit
+b=w·f wird a_neu=a_nach_Wechsel XOR b, w_neu=f(1-w). Bei Warnung
+Y=1-f eintragen. Der tatsächliche Wahlfehler ist f XOR Gegenwahl.
+Die Massen gleicher Folgezustände aus a,w und dem Regelspeicher
+addieren. Keine Wortstichprobe. Endliche Rekursion numerisch gerundet.
+Ergebnisse für W einschließlich Wechsel und zweiter Hälfte stimmen
+mit 26 überein. Für X vor Kalibrierung gleiche q aus S und D poolen.
+
+Warn-Brier = mittleres (q-Y)². K = nach Häufigkeit gewichtetes
+mittleres (q-mittleres Y bei genau diesem q)². Fehlalarm FA ist ein
+durch Warnabschluss verursachter Übergang von der für die beständige
+Quelle günstigen Warnhandlung zur ungünstigen, einschließlich letzter
+Aktualisierung. In S ist Beibehalten günstig, in D Gegenwahl. Das ist
+eine externe Einordnung. F hat keine bevorzugte Richtung.
+Je 1735 Kontakte, 434 Suchfunde, Erstfund und 144 sichere Funde.
+Gesamt 579 plus richtige Erstwahlen, höchstens 723. Erwerbsverlust
+EV bis 72 = 363 minus Funde bis 72. T2 = Funde aus 73–144, maximal
+360. Deckung 144/144, null offen. Direkte Nutzungen = T-579,
+späte Klärungen = 723-T. Nw ist die erwartete Zahl der Warnabschlüsse.
+
+Modell Regel EV Gesamt T2 Nw Brier K Brier2 K2 [FA]
+S W 19.45453 685.13368 341.58821 27.57029 0.23338 0.01474 0.22640 0.00977 1.1715
+S 4 19.11018 685.66057 341.77074 27.57029 0.23905 0.02989 0.23578 0.03426 1.6823
+S 8 19.31340 685.39035 341.70376 27.57029 0.23699 0.02554 0.23285 0.03083 1.3599
+S H 19.44447 685.16850 341.61297 27.57029 0.23245 0.01426 0.22460 0.00930 1.4105
+S V 19.32030 685.37905 341.69934 27.57029 0.23217 0.01718 0.22450 0.01324 1.1630
+D W 23.13935 678.11648 338.25583 32.14492 0.23680 0.01501 0.23042 0.00843 0.9231
+D 4 24.01692 675.36791 336.38483 32.14492 0.25040 0.02860 0.24988 0.02789 3.1641
+D 8 23.42954 676.76373 337.19327 32.14492 0.24314 0.02134 0.24091 0.01892 1.9451
+D H 23.16765 677.77230 337.93995 32.14492 0.23754 0.01574 0.23186 0.00988 1.5535
+D V 23.33023 677.61394 337.94416 32.14492 0.24084 0.01905 0.23490 0.01291 1.3096
+X W 21.29694 681.62508 339.92202 29.85761 0.23522 0.00448 0.22857 0.00385 1.0473
+X 4 21.56355 680.51424 339.07779 29.85761 0.24516 0.01200 0.24339 0.01346 2.4232
+X 8 21.37147 681.07704 339.44851 29.85761 0.24030 0.00944 0.23720 0.01165 1.6525
+X H 21.30606 681.47040 339.77646 29.85761 0.23519 0.00404 0.22852 0.00306 1.4820
+X V 21.32526 681.49649 339.82175 29.85761 0.23684 0.00796 0.23011 0.00753 1.2363
+F W 36.00000 651.00000 324.00000 47.77778 0.26163 0.01163 0.25657 0.00657
+F 4 36.00000 651.00000 324.00000 47.77778 0.27732 0.02732 0.27778 0.02778
+F 8 36.00000 651.00000 324.00000 47.77778 0.27057 0.02057 0.27000 0.02000
+F H 36.00000 651.00000 324.00000 47.77778 0.26279 0.01279 0.25885 0.00885
+F V 36.00000 651.00000 324.00000 47.77778 0.27129 0.02129 0.26825 0.01825
+SD W 19.45453 678.39907 334.85360 29.91297 0.26357 0.02634 0.28367 0.06053
+SD 4 19.11018 679.82470 335.93487 29.91297 0.25307 0.01523 0.26238 0.03926
+SD 8 19.31340 679.77029 336.08370 29.91297 0.25373 0.01784 0.26463 0.04151
+SD H 19.44447 678.89767 335.34214 29.91297 0.25754 0.01739 0.27249 0.04935
+SD V 19.32030 679.00559 335.32589 29.91297 0.26240 0.02305 0.28193 0.05880
+DS W 23.13935 678.42906 338.56841 29.79829 0.26360 0.02586 0.28750 0.06830
+DS 4 24.01692 680.27458 341.29150 29.79829 0.25042 0.01386 0.24983 0.03828
+DS 8 23.42954 680.27714 340.70668 29.79829 0.25099 0.01417 0.25756 0.04107
+DS H 23.16765 679.49879 339.66644 29.79829 0.25519 0.01467 0.26922 0.05141
+DS V 23.33023 679.51891 339.84914 29.79829 0.25940 0.01798 0.27416 0.05691
+
+4  Anpassungsverzögerung
+Je Zeile erster Block seit Wechsel mit über 50 Prozent der aktuell
+gewarnten Masse auf der neuen günstigen Seite, erwartete Zahl noch
+ungünstiger Warnwahlen in Hälfte zwei und deren bedingter Anteil im
+letzten Block. >72 bedeutet Schwelle bis Ende nicht erreicht.
+SD W 71.0000 11.2270 0.4936
+SD 4 21.0000 7.9889 0.4062
+SD 8 29.0000 7.5570 0.2568
+SD H 48.0000 9.7631 0.3290
+SD V 47.0000 9.8227 0.3125
+DS W >72 9.8895 0.5235
+DS 4 7.0000 2.9225 0.1280
+DS 8 17.0000 4.1444 0.1063
+DS H 36.0000 7.0827 0.2290
+DS V 31.0000 6.5721 0.1972
+Das ist ein Mehrheitszeitpunkt, keine garantierte individuelle
+Erkennungszeit. Das Viererfenster reagiert schnell, fällt jedoch
+häufig zurück. Bei SD hat 8 trotz späterer Schwelle weniger ungünstige
+Wahlen als 4. Bei DS ist 4 im zweiten Abschnitt am ertragreichsten.
+Mit extern zeitgenau neu gestarteten W-Zählern bei erhaltenem A aus
+26 wären es in Hälfte zwei 337,02829 bzw. 341,28243 Funde. Dies ist
+ein informierter Vergleich, keine mathematische Obergrenze. DS/4
+liegt mit 341,29150 knapp darüber. Keine Regel erhält den Zeitpunkt.
+
+5  Gewichtungsgrenzen für Gesamtfunde
+Sei p der Anteil der Geschichten mit einem Wechsel nach Block 72.
+Ohne Wechsel S und D gleich häufig, mit Wechsel SD und DS gleich
+häufig. Gewinn gegen W = (1-p)·g0 + p·g1. Bei beliebigen Gewichten
+stattdessen die vier zeilenweisen Differenzen mit ihren Anteilen
+multiplizieren und summieren. Fairanteil trägt null zur Differenz bei.
+Regel     g0         g1        gewinnt gegen W ab p größer als
+4       -1,11084   +1,63557    0,40447
+8       -0,54804   +1,60965    0,25399
+H       -0,15468   +0,78417    0,16475
+V       -0,12859   +0,84819    0,13165
+
+Obere Grenze der jeweils erreichbaren Mittelwerte aus den paarweisen
+Schnittpunkten, gerundet. W bis 0,13165, V bis 0,35519, 8 bis
+0,95597, dann 4. Gleichstand am jeweiligen Schnittpunkt. H liegt
+hier beim Ertrag immer unter V, hat aber in X einen besseren Brier
+als V. Bei reinem S gewinnt 4 sogar ohne Wechsel, bei reinem D
+kostet es 2,74857 Funde. Die Hypothese trifft daher nur bedingt zu.
+Kein Preis pro Speicherbit angenommen. Die Grenzen betreffen Funde.
+
+Zusatzspeicher je Schlüssel ohne gemeinsame Zelle und A. W zwei
+Siebenbitzähler für höchstens 72 Warnungen. Fenster als Binärwort mit
+vorangestellter Eins in 5 bzw. 9 Bits einschließlich Füllstand.
+H zwei Vierbitzähler im gespeicherten Zustand, Übertrag bei 16 nur
+im Rechenschritt. V zwei Siebenbitzähler plus ein Widerspruchsbit.
+Die ursprüngliche Erstwahl lässt sich aus dem bis Abschluss erhaltenen
+Speicher rekonstruieren. Andernfalls ein weiteres Vormerkbit.
+
+6  Kleinste Trennung 4 gegen W und zugleich V gegen W
+Erste elf äußere Änderungszeichen 11001101010. Die ungeraden Blöcke
+erzeugen jeweils die Warnung. In 2,4,6,8,10 lauten die überprüften
+Warnrichtigkeiten 00011. Nach Block 10 hat W 2/5, also q=3/7.
+Fenster 4 hat 0011 und q=1/2. V hat nach den falschen Gegenwahlen
+in 8 und 10 aus zwei richtigen und drei falschen je einen behalten,
+ebenfalls q=1/2. 8 und H bleiben hier bei W. Nach Block 11 Ort 1,
+d=w=1. Bei 142 gleiche Leere. W wählt 146 Ort 1, 4 und V Ort 3.
+Schlusszeichen 0 belohnt W mit zwei statt einem Fund, 1 kehrt den
+Vorteil um. Vor fünf Warnabschlüssen kann 4 keinen Beleg gegenüber
+W verlieren. Warnungen frühestens in 2,4,6,8,10 und wieder 12.
+Somit minimal für die gemeinsame Trennung.
+
+Für den isolierten Mechanismus von V nach Messung 126 vor Bewertung
+nur das gesetzte Widerspruchsbit löschen. Ohne Halbierung wird bei
+146 Ort 1 erwartet. Sofortige Rückgabe vor Bewertung muss den
+Originalpfad herstellen. Spät nur das Bit vor 146 ändern, Richtung
+und Kanten erhalten, weiter 3. Je W,4,V bis 150 mit gemeinsamer
+Vorgeschichte innerhalb der Regel bis 145 und zwei fünf Kontakte
+langen Schlusszweigen. 3·156 plus zweimal 126–146 und einmal 146
+ergibt 511 Kontakte und 1533 Integrationen. Nur Herleitung, keine
+Ausführung. Der Eingriff trennt den Mechanismus vom Mittelwertgewinn.
+Keine Feldintegration, Wiederholung, Budgetänderung oder Übernahme.

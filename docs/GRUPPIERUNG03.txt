@@ -1,0 +1,145 @@
+DEC-GRUPPIERUNG-03 | 2a1283c0-7338-47f3-ac28-63bc0b561390
+Grenze des Überschreibens. Analytischer Zeuge, kein Feldbefund.
+
+1. Fortlaufende Beobachtung
+Wie GRUPPIERUNG02 sind geordnete Richtungen vor Zugriff zugänglich.
+B=YX und C=XZ ändern je ein sichtbares Merkmal (Produktzeichen,
+− als 0, + als 1). A=XY liefert den zu merkenden Produktwert ±,
+T=YZ prüft ihn. Die letzten B,C bilden das aktuelle Muster. Beide
+können unabhängig wechseln, auch ohne A oder T. Keine Stufenpulse,
+Zeilennummern, Rücksetzungen oder Übergabe eines Musters. Im Text
+bedeutet etwa 01 A+ zwei reale Aktualisierungen B− und C+ in
+beliebiger Reihenfolge und dann A+. Bereits gültige unveränderte
+Komponenten müssen nicht wiederholt werden.
+
+Vorgegeben sei eine unbekannte stabile Aufteilung der vier Muster
+in zwei nichtleere Klassen. Ein A ersetzt nur den letzten Wert
+seiner Klasse, T verlangt den derzeitigen Wert seiner Klasse.
+Die Klassen sind weder sichtbar noch Objektkennzeichen. Die gleiche
+Kombination kann später entgegengesetzte Werte liefern. Zwei Klassen,
+Kopieren, die Rollen der Richtungen und die Beständigkeit zwischen
+Aktualisierungen sind starke Annahmen. Die Bedeutung der einzelnen
+Merkmale und ihrer Kombination bleibt zunächst offen.
+
+2. Wie man die Bindung erwirbt
+Fortlaufend 00 A+, 11 A−, 00 T+, 01 T(u), 10 T(v).
+Im Fall gleicher Klasse von 00 und 11 müsste die erste Antwort −
+sein. Das tatsächlich gemessene + trennt beide. Jetzt gehört jedes
+weitere Muster mit Antwort + zur Seite 00, sonst zu 11. Keine
+Änderung durch T. Vier mögliche Paare uv bedeuten bei ++ nur 11
+getrennt, bei +− zählt B, bei −+ zählt C, bei −− nur 00 getrennt.
+Insbesondere ist keine Einzelkomponente allgemein hinreichend.
+Für diese Diagnose zwei A und drei vollständige T. Drei binäre
+Antworten sind im ungünstigsten Fall auch informationstheoretisch
+nötig (sieben unbenannte Zweiteilungen). Die Folge identifiziert
+die vier gezeigten Fälle, nicht alle sieben. Bei erster Antwort −
+sind andere Anker nötig. Für eine einzige fragliche Bindung genügt
+nach bekannten gegensätzlichen Ankern ein trennendes T. Bei gleichen
+Werten ist selbst ein voller Treffer kein Bindungsnachweis.
+
+Allgemeine einfache Gegenrechnung je der sieben Aufteilungen zwei
+Werte mit Gültigkeit fortschreiben. Nur bei echtem Widerspruch
+zu gültigem Wert streichen. Ein real gemessenes T darf einen bislang
+offenen Klassenwert zum Messzeitpunkt belegen. Vorhersage nur bei
+gültigem Konsens, leere Menge als Modellkonflikt behandeln.
+Das ist explizite Kandidatenauswahl. Alternativ aus dem günstigen
+Präfix direkt die beiden Antworten als Zuordnungstabelle speichern.
+
+3. Gegenströme ab derselben Diagnose
+Für s,t unabhängig ± und q gleich 01 oder 10 folgen
+00 A(−s), 00 A(s), 11 A(t), 11 A(t), q T(?).
+Für festes t,q,u,v und wechselndes s sind Häufigkeiten der A-Werte
+gleich, die letzten beiden A identisch. Am Ende stimmen letzte
+vollständige Paare aller Richtungen einschließlich T, aktueller
+erster Wert und physische Phase überein. Bei q auf Seite 00 ist
+s erforderlich, sonst t. Beispiel ++ und q=01, t=− liefert aus
+−,+,−,− das Ziel + und aus +,−,−,− das Ziel −. Kein Zugriff auf
+den ungewählten Slot. Die Unterscheidung trägt die Reihenfolge
+der beiden vollständigen 00-Belege. Mit gleichem Teststrom, s≠t,
+aber gewechseltem u bei q=01 kehrt die richtige Adresse um.
+Ohne das betreffende T im Erwerb bleiben beide Antworten möglich.
+Bei s=t ist der Schluss trotz offener Bindung eindeutig.
+
+Gegen feste Position zusätzlich 11 A(−t), 11 A(t), 00 A(s),
+00 A(s), q T. Beide Formen auch mit einer weiteren Wiederholung
+des letzten A, vertauschter B/C-Reihenfolge und längerer Pause.
+So liegt der ältere wirksame Wert auf Rang drei oder vier. Weitere
+beliebig viele Wiederholungen schlagen jedes feste kurze Fenster.
+Ein Fenster über den ganzen Strom kann die Lösung nachbilden.
+Auch der Test ohne doppeltes letztes A trennt schon vom jüngsten
+Wert. Die Verdopplung trennt zusätzlich vom vorletzten.
+
+4. Messgrenze und Kontrollen
+research_merkmal08.sensor und research_schluss30.choose, wie in
+GRUPPIERUNG02. Unveränderte 4+2. Keine signierten Wahlslots.
+Am Suchort j=1 oder 3 ist in Phase j der negative zweite Wert
+lesbar. Für B,C,A im günstigen Zeugen y=−, x=−Produkt, also ein
+voller Suchkontakt. Das ist eine Angebotsvereinfachung, schon das
+erste Zeichen verrät hier das Produkt bei Kenntnis dieser Konstruktion.
+Deshalb keine Behauptung, beide Detailwerte seien kausal nötig.
+Für jedes Trainings-T dagegen immer x=+, dann −, bei gleichem
+Produkt vier Kontakte auseinander. Nur ein vollständiges Paar.
+Das erste Zeichen allein verrät u,v nicht, die erfolgreiche Hälfte
+schon. Weder Null noch Zeitposition als Produkt buchen. Alle
+Informationskontakte in Phase j mit neutralen Zwischenkontakten.
+End-T regulärer gerader Fokus, Adresse (2−j) mal erstes Zeichen
+mal prognostiziertes Produkt. Nur bei erreichtem Ort und Sicht.
+
+Wiederholung desselben A in derselben Klasse ist idempotent.
+Geändertes A derselben Klasse ersetzt den alten Wert. Geändertes
+A anderer Klasse erhält ihn. Bei sichtbarem erstem Zeichen und
+Null als zweitem kann sogar bei gleichem x=+ ein maskiertes y=−
+oder ein unmaskiertes y=+ am anderen Slot stehen. Falls A eine
+Änderung gewesen sein kann, seinen Klassenwert als offen markieren,
+den letzten Beleg als historisch bewahren. Keine Inversion. Bei
+unbekanntem Kontext alle möglicherweise betroffenen Werte sperren.
+Bei verdecktem Verlust ganzer Kontakte fehlt jede solche Warnung.
+Gleiche zugängliche Geschichte erlaubt dann keine Garantie. Ein
+neues volles A derselben Klasse oder ein volles T klärt den jetzigen
+Wert. Zusätzliche Fehlerquellen sind falsche Zusammenlegung bei
+gleichem Zufallswert und unnötige Trennung bei echter Aktualisierung.
+
+5. Kleine deterministische Prüfmatrix, nur Vorschlag
+Je Ort vier uv × vier st × zwei Reihenfolgen der Klassen = 32
+durchlaufende Geschichten ab leerem Start, kein Reset innerhalb.
+q=01 und 10 aus jeweils identischem Stand vor der Abfrage getrennt
+fortsetzen. Beide ersten Endzeichen aus getrennten Zustandskopien.
+Für q=10 eine weitere Wiederholung der letzten Quelle vor der
+Kontextwahl und acht neutrale Zusatzkontakte, B/C umgekehrt.
+Die beiden Diagnosefragen zu 01,10 bei umgekehrter Klassenfolge
+ebenfalls umkehren. Die Reihenfolge verrät keine Antwort.
+128 Endangebote je Ort, keine unabhängigen Wiederholungen durch
+Kopien. Ideal 128 feste Treffer gegen 96 bei jüngstem bzw.
+vorletztem A (64 gleiche Werte, von 64 Konflikten 32 richtig).
+Letzte T-Antwort und reine Erinnerung an den T-Wert je Muster
+64 bei balanciertem st. GRUPPIERUNG02 kann keine ältere A-Version
+halten. Sein strikter Quellenfilter kann auch leer werden. Keine
+pauschale 96 für diesen Filter behaupten. Jede Wahl allein aus
+letzten Werten und Diagnose erreicht höchstens 96, da der ältere
+Wert bei älterer Zielklasse fair bleibt. Ersatztreffer separat.
+
+Passive Auslassung des zu q gehörenden Diagnoseprodukts samt
+Erfolgshinweis ergibt je Ort 64 offene Konflikte und 64 eindeutige
+Gleichstände. Zusätzlich passiv letzten wirksamen älteren A-Beleg
+als unvollständig behandeln, dann bei älterer Zielklasse offen.
+Keine fiktiven Felderträge. Bedingt auf Sicht gleiche unmittelbare
+Erwerbskosten. Alle Kontextwechsel mit beiden Komponenten ausschreiben.
+Präzise Rechnung je Geschichte 10+2+6=18 bis Diagnoseende,
+danach 4×3=12 bis Verzweigung. Je q zwei Kontextkontakte, bei
+q=10 zusätzlich ein A. Also 35 nichtleere Suchkontakte einschließlich
+beider Zweige, davon 32 volle Treffer, drei verfehlte T-Slots.
+Obergrenze 35×4+8+4+4=156 Kontakte inklusive Phasenausrichtung
+und vier Enden. 64×156×3=29952 Integrationen. Nach schluss30
+rund 36 s linear, Planrahmen 90 s, seriell 256 MiB und 8 MiB
+geschätzt. Vorab Fehlorte, Enthaltungen, Ersatz und falsche feste
+Antworten zählen. Keine Übernahme zwischen Zweigen.
+
+Je Ort sieben Gültigkeitsbits für Modelle, 14 ternäre Speicher
+zu zwei Bit, zwei ternäre Kontextwerte, zusammen 39 Bit ohne Feld
+und Messsteuerung. Nach Identifikation genügen drei Bits für die
+Aufteilung, vier für beide Werte und vier für den Kontext. Bei
+bekannten getrennten Ankern genügen zwei Zuordnungsbits statt drei.
+Diese einfache inhaltsbezogene Tabelle ist gleichwertig. Im festen
+Plan reicht sogar die Wahl zwischen den letzten zwei verschiedenen
+Kontextspeichern per gelerntem u oder v. Kein Nachweis selbsttätiger
+Strukturbildung, unbegrenzter Erinnerung oder besonderer Feldleistung.

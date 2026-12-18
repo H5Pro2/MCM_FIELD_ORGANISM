@@ -1,0 +1,19 @@
+DEC-GRUPPIERUNG-04-EINMAL | 1199f7f8-9a3a-41a0-bae4-da8ff5998731
+Nur Referenz GRUPPIERUNG04_ENTSCHEIDUNG. GRUPPIERUNG03 Abschnitt 5.
+64 Schlüssel j,u,v,s,t,Klassenfolge. Kontext 0..3 aus letzten
+YX und XZ Produkten, XY schreibt, YZ prüft. Alle sieben Masken
+1..7, Bit 3 fest null als Symmetriebrechung. Nur Vollpaare, kein
+Reset. 30 Suchangebote bis Kopie, q1 zwei weitere, q2 drei weitere
+inklusive A-Wiederholung und acht Leerkontakte. Je zwei Endzeichen.
+Je Ort 128 feste Treffer, darunter 32 ältere Konflikte, keine
+falschen oder Ersatz. Passiv letzte zwei A je 96, T und Muster-T
+je 64, Quellenfilter ohne Sollquote, Tabelle 128. Diagnose ohne
+T der Zielkombination 64 offen, 64 eindeutig. Ohne viertes volles A
+(ältere Aktualisierung) bei älterer Zielklasse offen. Keine
+Rückwirkung. Nur aktive Treffer real. 4+2, maximal 29952 Integrationen,
+85 intern von 90 s, seriell ein Thread, 256 MiB Spitze, 8 MiB inkl.
+1 Reserve, Freiraum vor Schreibblöcken. Kontrolle je Integration,
+Zweig und Abschluss, Zwischenpunkte und Auslauf unsicher.
+Bei Leck, Zusatzmessung, Vertrags-, Zuordnungs-, Kopier-, Integritäts-
+oder Grenzfehler, nicht endlich, negativ oder Rest über 1e-12
+Abbruch ohne Ersatz. Fehlorte und fehlende Paare zählen.

@@ -1,0 +1,178 @@
+DEC-MERKMALSVERKNUEPFUNG-19 | 12bc5cc8-f5f6-4ae2-ba42-4f29a8832395
+Statistischer Prüfplan, keine Ausführung oder Buchung
+
+1. Ziel und Quellen
+MERKMAL17.txt, merkmal16/README.txt und merkmal18/{PLAN.txt,README.txt,
+analysis.json} belegen die Grenzen ausgewählter Folgen. In 16 genügte
+gap, in 18 erklärten viertletzte und invertierte erste Relation die
+Feldwahl bei k9. 3072 Zweige, aber nur 128 Präfixe je Arm. Keine
+Streuung daraus ableiten. MERKMAL09_PLAN.txt und merkmal10/{README.txt,
+complete.json} liefern Erfahrung mit gepaarten ganzen Verläufen.
+Gefragt ist der Ertrag an echten zweiten Werten bei unbekannter Lücke.
+Stabilität und Anpassung werden getrennt entschieden.
+
+2. Verbindliche Hauptmatrix für eine spätere Freigabe
+Zwei unabhängige Umwelten S stabil und W wechselnd. Je 16 Schichten
+j=1/3 × anfängliches a=XY ±1 × b=XZ ±1 × E=XY/XZ. E bezeichnet die
+wechselberechtigte Kante, in S nur balanciertes Auswertungslabel.
+F bleibt unverändert. Je Schicht n=0..17 frisch initialisiert.
+64 Erwerbs- und 256 Wertungsgelegenheiten ohne Reset, auch vor der
+ersten Gelegenheit in W E mit Wahrscheinlichkeit .05 invertieren,
+bis zum nächsten Wechsel erhalten. Beide Kanten zusätzlich unabhängig
+mit .10 nur für diese Gelegenheit invertieren, auch bei Ausfall.
+X fair ±1, Y=a_aktuell X, Z=b_aktuell X einschließlich Einzelstörungen.
+Somit konsistente Szene auch bei zwei Störungen. Bei YZ Fehlerparität
+.18 relativ zur latenten Relation. Keine willkürliche direkte YZ-Regel.
+
+Je k unabhängig gleichverteilt eine der sechs geordneten Paarungen
+XY,YX,XZ,ZX,YZ,ZY. Drittes Merkmal unzugänglich. Ersten Wert mit .10,
+zweiten mit .25 unabhängig auf gültige Null setzen, beide Ausfälle
+möglich. Gleiche Maskenverteilung in S und W isoliert den Regimevergleich.
+Kein Schluss auf eine ausfallfreie Welt. Nullkontrolle N zusätzlich
+2 je Schicht, jede Gelegenheit beide tatsächlich wirksamen Relationen
+unabhängig fair, sonst gleich. Keine Auswahl nach Ersttreffer.
+Neue Domäne MV19-12bc5cc8-v1, ASCII-Felder mit | getrennt in Reihenfolge
+Domäne,Zelle,j,a,b,E,n,k,Label,Zähler. Dezimal ohne Plus, k=0..319,
+Zähler ab 0. SHA256 erste 64 Bit big endian. Labels switch,noiseY,
+noiseZ,X,pair,miss1,miss2,nullY,nullZ. Für Nenner d Werte ab
+floor(2^64/d)*d verwerfen und nur Labelzähler erhöhen, Rest modulo d
+unter Zähler des Bruchs bedeutet Ereignis bzw. +1 bei fairer Wahl.
+pair Rest 0..5 in obiger Reihenfolge. Keine Kopplung an Phase, Arm oder
+Erfolg. Vor Armstart ganzen Umweltverlauf erzeugen und Hash sichern.
+Keine Vorabziehung zu Testzwecken. Verläufe als unabhängige pseudorandom
+Einheiten, gemeinsame äußere Folge nur innerhalb desselben Schlüssels.
+
+3. Informationsgrenze und Verfahren
+Wie 18 vier Grundwerte (A=.1), zwei Detailzugriffe /256, gleicher
+Vierertakt ab Phase 0. Reguläre eigene Ortswahl. Nur gewählten Ort und
+erstes Merkmal lesen. Vor zweitem Zugriff Prognose und Adresse festlegen.
+Physische Adresse (2−i) mal prognostiziertes Zeichen, bei Suche oder
+Enthaltung (−1,−1,+1,+1)[Phase]. Keine Kenntnis von Zielort, Masken,
+latenten Zeichen oder Wechseln im Decoder. Nur tatsächlich gemeinsam
+gelesene Nichtnullpaare XY,YX,XZ,ZX verändern Paarwissen am Messort.
+Nur zweiter Wert vorhanden zählt als Detailtreffer, ergibt allein kein
+Paar. YZ/ZY nur gemessener Ortskontrast. Kein erschlossenes X buchen.
+Jeder Arm eigene volle Feld-, Orts-, Ressourcen- und Beobachtungsgeschichte
+ab leerem Zustand. Auch die Kontrollen führen dieselben physischen
+Konten weiter, nur der Decoder wechselt. Kein Verlaufsaustausch.
+
+Vollumfang Feld mit Produkt beider Differenzen, Gesamtmehrheit pro
+Kante seit Beginn, letzte, viertletzte tatsächlich gelesene Relation
+(je benötigter Kante mindestens vier, kein Rückgriff auf letzte),
+exponentielle Summe mit Einheitsbeitrag und exp(−.15) je realem Kontakt.
+Alle verketten über X. Nullstand, exakte Gleichheit, fehlender Pfad oder
+erstes Zeichen null ergeben Enthaltung. Keine Toleranzoptimierung.
+Sekundär je n=0..3 je Schicht beide weiteren Arme. Unverbunden wie
+Feld direkt und indirekt immer Enthaltung. gap wie 16, letzte außer
+bei mindestens drei Paaren und zwei übereinstimmenden vor dem jüngsten
+sowie jüngstem Abstand höchstens vier reale Kontakte, dann vorletzte.
+Alle sieben in N. gap wegen Gleichlauf in 16 informativ, aber in 18
+bei k9 bereits durch last vertreten. Unverbunden prüft den Nutzen der
+Verkettung. Reduktion lässt nur deskriptive Aussagen über diese beiden zu.
+
+4. Primäre Entscheidung
+Je Verlauf Treffer durch alle extern angesetzten YZ/ZY-Gelegenheiten
+im Wertungsfenster teilen, auch bei Ausfall, Fehlort, Suche oder
+Enthaltung. Bei null solchen Gelegenheiten vorab Quote 0 für alle
+Arme und Anzahl melden, kein Ersatz. Erwartet 85,33 je Verlauf.
+Acht Differenzen Feld minus jeweils vier voll besetzte Kontrollen
+getrennt in S und W. Prozentpunkte. Schichtmittel gleich gewichten,
+SE=sqrt(Summe der 16 Stichprobenvarianzen der gepaarten Differenzen
+geteilt durch 18)/16. Je Kontrast Mittel ±3,30 SE. Gemeinsames
+Bonferroni-Ziel 95%, zweiseitig je mindestens 99,375% unter t-Näherung
+(3,30 konservativ für df=17, untere Welch-Grenze). Keine exakte
+Verteilungsgarantie, besonders bei seltenen Abweichungen. Bei SE=0
+oder weniger als 16 Verläufen mit Nichtnulldifferenz nur deskriptiv
+und Entscheidung offen. Alle acht gemeinsam nach Integritätsprüfung.
+
+Ganz über/unter null statistischer Vorteil/Nachteil. Ganz über +1 bzw.
+unter −1 praktisch relevanter Gewinn/Verlust. Ganz innerhalb (−1,+1)
+praktisch gleichwertig, sonst praktisch offen. Grenzen strikt. Ein Punkt
+entspricht einem zusätzlichen echten Detail je 100 indirekte Gelegenheiten,
+ca. 0,85 je Wertungsfenster. Engere alte 0,5-Punkte-Grenze betraf alle
+Gelegenheiten einer einzelnen Beziehung. Neue Schwelle als operative
+Planentscheidung, keine empirische Nutzenschätzung. Jede Kontrolle und
+Welt einzeln nennen. Robuster Mehrertrag nur bei praktischem Gewinn in
+allen acht. Kein Gesamtsieg aus Teiltreffern, kein Verschmelzen von
+Ertrag und Verzögerung. Keine bestätigende Behauptung schnellerer
+Korrektur aus einer höheren Trefferquote.
+
+5. Sekundär, ohne weitere Signifikanzentscheidungen
+Je Verlauf getrennte Zähler und Nenner für Erwerb 0–63, Wertung 64–319,
+direkt/indirekt, erste und zweite reale Werte, Treffer des zweiten je
+Gelegenheit, beide Werte zusammen, Suche/Fokus, Richtung, Verfügbarkeit.
+Fehlerzerlegung zweite Aufnahme zuerst Fehlort, dann fehlendes zweites
+Detail, dann Fehladresse. Masken und simultane Ursachen zusätzlich
+überlappend zählen. Prognosefehler bei abgegebener Prognose mit real
+vorhandenem zweitem Detail auch bei ungelesener Adresse extern prüfen.
+Enthaltungen und bloße Ersatztreffer separat. Erste echte E/F-Erwerbe
+und nie erworbene Kanten, Zeitpunkt beider verfügbarer Kanten. Bei
+gleichem Vorzeichen und Nullsumme physikalisch unmögliches Ereignis
+ausschließen, gegensinnige Paare mit Nullsumme getrennt zählen.
+
+W-Wechsel im Wertungsfenster bis vor nächsten Wechsel oder Ende.
+Pro Gelegenheit vor Detail und nach Fortschreibung die aus eigener
+Historie auslesbare Relationsrichtung mit latenter Richtung vergleichen.
+Erste korrekte Orientierung ab Wechsel (bereits richtig = 0), erste
+echte passende direkte Paarmessung, erste richtige tatsächliche
+indirekte Fokuswahl und erste zwei aufeinanderfolgende richtige
+Nachzustände getrennt. Zeit in äußeren Gelegenheiten, zusätzlich Zahl
+erreichbarer direkter Angebote. Bei 1/4/8/16 Gelegenheiten jeweils
+erreicht, noch offen und vorher begrenzt ausweisen, nie nur erfolgreiche
+Fälle mitteln. Alle Episoden einschließlich untrainierter melden.
+F-Erhalt bei zuvor richtiger F und F-Erwerb insgesamt, Verlust und
+Rückgewinn bis Abschnittsende. Rückwechsel zur zuvor verlassenen
+E-Richtung gesondert analog. In S und W isolierte E-Störung ohne
+gleichzeitigen Wechsel, getrennt nach echter Beobachtung, Fehlaufnahme
+und Ausfall. Folgetreffer bis vier Gelegenheiten oder nächster Störung/
+Wechsel, Anzahl begrenzter Fenster berichten. Keine kausale Auswahl
+über beobachtete Fälle. Sekundäre Armvergleiche nur gepaart auf denselben
+Schlüsseln, N als Kontrolle auf Scheinerfolg und Phasenkopplung.
+
+6. Präzision und kleinster empfohlener Umfang
+Runde 10 gepaarte SD gegen letzte 1,87–2,77, gegen exp 0,19–0,81 Punkte
+bei 256 Wertungen. Bei Drittelnenner allein Faktor sqrt(3), zusätzlich
+zwei benötigte Pfade und serielle Fehler. Deshalb Planung mit SD 4,
+Sensitivität 2/4/6/8. Keine gesicherte Obergrenze. Halbbreiten bei 288
+je Welt ca. .389/.778/1.167/1.556 Punkte. Ziel pro Kontrast ungefähr
+80% Chance bei wahrem +2 die praktische Grenze +1 zu überschreiten,
+Normalplanung (3,30+.842)*4/sqrt(288)=.976, bei 272 noch 1.005.
+288 kleinster voller 16er-Block unter dieser festen Planung. Keine
+80% Garantie für alle acht gemeinsam. Bei wahrer Null und SD 4 nur
+ca. 65% Chance auf Äquivalenz, bei SD 6 oft offen. Für SD 6 und dasselbe
+Gewinnziel mindestens 624 je Welt. Keine adaptive Erweiterung.
+
+7. Ressourcen und Alternative, alles gesondert freizugeben
+576 Hauptverläufe ×5 + 128×2 reduzierte Arme + 32×7 N = 3360 Arme.
+608 äußere Verläufe, 194560 verschiedene Gelegenheiten, 1075200
+Armgelegenheiten, je vier Grund- und zwei Detailwerte, je Hinweis,
+passiv und Detail genau 3225600 Integrationen. Alle sieben durchgehend
+wären 4256 Arme, Mehrkosten 860160 Integrationen, davon gap 430080.
+18 benötigte 183,801 s für 191232, 10 benötigte 2471,65 s für 2764800.
+Hochgerechnet 2884–3100 s, 18 komprimiert ca. 197 MB, 10 unkomprimiert
+ca. 587 MB bei anderer Struktur. Peak bisher 45–49 MiB. Vorschlag
+4200 s intern 4190, 256 MiB Peak, 384 MiB Belege inklusive 16 MiB
+Abschlussreserve, komprimiert pro Arm, laufende Summen und kurze
+Gedächtnisse statt aller Rohverläufe im RAM. Vorher separater statischer
+und deterministischer Techniknachweis ohne Hauptfolgen erforderlich
+zur Prüfung der neuen Steuerung, Datenrate und Laufzeit, hier ungebucht.
+
+Kleinere Alternative bei Kostengrenze nur fünf Hauptarme, je 128
+(8 pro Schicht) in S,W. 256×5×320×3=1228800 Integrationen, 409600
+Armgelegenheiten, etwa 1181 s und 75 MB komprimiert. Vorschlag 1800 s
+intern 1790, 256 MiB, 160 MiB Dateien. Acht Kontraste mit Faktor 4,0
+für df7, Halbbreite 1,41 bei SD4, 80%-Abstand ca. 1,71 zur Grenze.
+Nur große Gewinne prüfbar, Verzicht auf N, gap und unverbunden, daher
+Hauptplan bevorzugt. Wahl ausschließlich vor Datenzugriff.
+
+Jeweils ein serieller Worker/Rechenthread. Vor Start eigene Entscheidung,
+Budget und Vorverbrauch prüfen, exklusive Marke, Matrix, Quellhashes,
+Generatorvertrag, Laufgrenzen sichern. Freiplatz vor Schreibblöcken,
+Peak und Zeit nach jeder Integration, Arm und Abschluss, verbleibende
+Zwischenzeitunsicherheit melden. Abbruch ohne Ersatz bei Grenzverletzung,
+unzulässigem Zugriff, zusätzlichem Kontakt, fehlender/doppelter Zuordnung,
+nicht endlichen Werten, negativer Ressource, Bilanzrest >1e−12 oder
+Integritätsfehler. Teilstände sichern, Gesamtaussage sperren. Keine
+Zwischenauswertung, Schwellenänderung, Optimierung oder Übernahme.
+Runde 19 selbst nur Quellenabgleich und skalare Planung, keine Ziehung,
+Integration, Implementierung oder Budgetbuchung.

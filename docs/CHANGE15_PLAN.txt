@@ -1,0 +1,26 @@
+DEC-MECHANISCHERNACHWEIS-15 | 6ea9b58a-eb6a-44e5-a22c-01412849053e
+Vorab. polar14 mix1 a=1 n=32 |C|=.005836 > |A|=.003278 trotz A.
+a=3 n=51 |A|=.009324 > |C|=.000403 trotz C, Fehlaufbau AB .0000126824.
+Einfache Differenz zählt passiven Zerfall und verschwindet im stationären
+Wiederholungsfall. Einzelnes exp(-rate*t) ignoriert Nachbarschaft.
+Daher lokal delta=Endwert minus parallel aus identischem Anfang fortgesetzter
+Wert mit vier gekoppelten Nullantrieben, gleicher Diffusion, Dämpfung,
+gerichteten Vorbeständen und 256 RK4-Schritten. Kein zusätzlicher Außenkontakt.
+Dies ist eine bedingte Antwort einschließlich Wechselwirkungen, keine lineare
+Superposition. Temporäre Viererwerte und Nebenrechnung bis Detail, kein
+dauerhafter Speicher. Fokus verwendet q_vor mal positive Gefälle beider
+Polaritätsbeträge von delta, Erwerb |delta| statt |z| im Nachbarkontrast.
+Nur die neu berechnete Ressourcenfortschreibung wird übernommen, einmal
+aus dem originalen Bestand. Feldintegration bleibt physisch unverändert.
+Erwartung weniger Fehler, keine Neubildung ohne Detail, Bestätigung auch
+bei Wiederholung. Vier Arme sym, focus, learn, both mit eigenen Geschichten.
+2 Orientierungen x 3 Folgen x 4 Arme x 96 AACC-Gelegenheiten x 2 Kontakte
+plus 1728 interne Nullrechnungen = 6336. fixed +.1 und +2/255. mix und
+inverse gemäß study in tests/research_change15.py, H-Index (k+k//4+2)%4
+je eigenem k, jede Stärke je Phase dreimal. Ausfall n mod 13 in {6,7}.
+Fokus und Suche getrennt, strikte Rangfolge, Gleichstand links. Fehlender
+richtiger Zuwachs bei Treffer zählt auch bei Fremderwerb als übersehen.
+Vorab geprüft Dataclasses, Zeitfenster, Nullbasis, DLL-Hashprüfung,
+4+2 Adressen, getrennte Bilanz und Erwerbsgegenrechnung. Abbruch bei
+Vertragsfehler, Rest über 1e-12, negativer Freiheit, nichtendlichen Werten,
+298 s intern oder 256 MiB nach jedem Schritt, ein Thread. Keine Wiederholung.

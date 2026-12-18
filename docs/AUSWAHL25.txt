@@ -1,0 +1,140 @@
+DEC-AUSWAHL-25 | 42fc0ea3-fa31-4c8f-aacd-804b87e284ab
+Welche Folgeentscheidung kann die Sperre erreichen?
+Analytische Fortsetzung. Alle Angaben nach 160 sind bedingte Prognosen.
+
+1. Tatsächlich zugänglicher Zustand
+AUSWAHL23 Abschnitte 3–5, auswahl24/README.txt und analysis.json,
+groupcopy4.json und singlecopy4.json, jeweils die drei Kontakte 158–160.
+In IU waren bis 157 je 14 Suchfunde und neun freie Treffer erreicht.
+Die Gruppierung wählte bei 158 Ort 3, erhielt null und änderte nur
+das Prüfbit. Bei 160 erreichte sie 1 und schrieb cb positiv. Die
+Einzelzellen erreichten 1 zweimal. Damit bis 160 einschließlich
+24/161 gegen 25/161. Der gemeinsame Präfix wird hier je Arm nur einmal
+gezählt. Die Kopien selbst lieferten 1/3 bzw. 2/3.
+
+Nach 160 jeweils Fenster (4,3), Prüfbit null, Spalten a,b.
+Zeile                 a    b    c    d'
+Vergleich unter a     +    −    +    −
+Direkt unter b        −    +    +    offen
+Gemeinsamer b-Inhalt für − ist +, für + gesperrt (Code 2).
+Plus wählt als Grundrichtung 1, Minus 3. Auch der Standard ist +.
+
+2. Ausschluss bei stabilen Vergleichsbelegen
+Bei a und c unter b gewinnt stets die direkte Zelle, auch wenn
+die Sperre probeweise entfernt und der alte Anker − eingesetzt wird.
+Bei b ist bb direkt. Nur d'b ist offen und gehört zur anderen Gruppe.
+Deren + wird tatsächlich gelesen, hat aber exakt dieselbe Wirkung
+wie der Standard nach globalem Entzug. Die Vergleichsspalte selbst
+ist vollständig. Auch Zwischenfenster bei wechselnden Suchreizen
+öffnen keine zusätzliche Zelle. Eine dritte Spalte ist nicht vorgesehen.
+
+Damit sind bei gleichem Feldstart und unveränderten direkten Werten
+die Grundrichtungen für jedes Fenster gleich. Dasselbe Prüfbit
+invertiert identische Werte. Induktiv bleiben Angebote, Kanten, Fokus
+und Messungen gleich. Auch Leere trennt nicht. Nach einem bestätigenden
+d'b-Fund ist die letzte Lücke geschlossen. Verschiedene frühere
+Feldzustände der beiden Archive dürfen nicht als Sperreffekt gelten.
+Für die unveränderte IU-Fortsetzung aus 23 mit d'b positiv sind bei
+186 und 188 je zwei freie Treffer sowie zwei Suchfunde zu erwarten.
+Also 28/189 gegen 29/189. Dieser Spezialfall ist abgeschlossen.
+Ein erfolgreicher Zugriff auf den unveränderten zweiten gemeinsamen
+Inhalt ist protokollierbar, sein Vorteil gegenüber Entzug ist null.
+
+3. Kleinste Öffnung ohne neuen Speicher
+Soll ein wirklich noch nie geprüftes Paar der gesperrten Gruppe
+erreichbar sein, muss mindestens eine zusätzliche offene Zeile dort
+zugänglich werden. Genau eine neue widersprechende Vergleichsmessung
+genügt, wenn sich die Mitgliedschaft ändern darf. Vor jeder d'b-Probe
+d'a von − auf + ändern. Dann tritt d' der gesperrten Gruppe bei.
+ab und cb bleiben widersprüchlich. Der zweite gemeinsame Inhalt
+bleibt über bb erhalten, hat nun aber keinen offenen Leser mehr.
+Diese Variante verändert die Zusammensetzung. Sie belegt nicht
+gleichzeitig den Erhalt der ursprünglichen zweiten Gruppe.
+
+Konkrete kurze Folge in ganzen Kontakten des Musters aus 23
+mit ungekürzter zweiter Chance. Jeweils die Beträge an Ort 1 bei
+den angegebenen Suchzeiten, m=1 am Ziel beider freien Chancen.
+Sonst leer. Kein Reset, Basis, Richtung und Paar wie in 23.
+161,165   5,2    d'a    174,176   Ort 1
+177,181   5,3    d'b    190,192   Ort 1
+Der erste Zugriff 174 folgt noch dem alten direkten − und verfehlt.
+176 misst + und löst den Wechsel aus. Die offene d'b-Zelle benötigt
+bei 190 nun den Standard +, da die gemeinsame Nutzung gesperrt ist.
+Ohne Sperre mit unverändertem ersten Anker ab=− folgt eine Fehlwahl
+3, dann 1. Keine fehlende Messung bewirkt eine Umgruppierung.
+
+4. Unveränderte zweite Gruppe und bislang ungetesteter Leser
+Bei unveränderter Mitgliedschaft ist ein fünfter Zeilenwert e
+hinreichend und innerhalb der Zwei-Spalten-Regel minimal. Betrag 6
+ist im Sensor darstellbar. Er wird wie jeder andere Betrag behandelt.
+Die zwei Dreibit-Fensterplätze und IDs reichen einschließlich leer.
+Eine weitere ternäre Zelle pro Spalte kostet in der Kodierung aus 23
+vier zusätzliche Bits. Gruppe 37, Einzelzellen 33. Keine dritte
+Spalte. Alte Zustände um zwei offene Zellen ergänzen. Das ist nur
+eine hypothetische Erweiterung. Keine externe Gruppenzuweisung.
+
+Frische Fortsetzung ab 160, alternativ zu Abschnitt 3.
+161,165   6,2    ea     174,176   Ort 1
+177,181   6,3    eb     190,192   Ort 1 in Welt S, Ort 3 in Welt A
+193,197   5,3    d'b    206,208   Ort 1 in beiden
+ea wird durch eigenen Vollfund positiv. Bei eb ist nur die gemeinsame
+Quelle gesperrt. In S ist der alte Anker für e falsch, in A ist c
+die lokale Ausnahme. Die Welten sind bis zur Wahl 190 ununterscheidbar.
+Für d'b bleibt über bb das positive gemeinsame Angebot verfügbar.
+Den echten Lesezugriff vor 206 belegen. Als isolierte Kontrolle nur
+bei 205 den gelesenen gemeinsamen Wert invertieren, Inhalte, direkte
+Zellen und Prüfbit erhalten. Erwartet Wahl 3 statt 1. Sofortiger
+Rücktausch stellt 1 her, spätes Invertieren vor 206 lässt 1 bestehen.
+Ein reiner Entzug bleibt wirkungslos. Eine solche Inversion zeigt
+Empfindlichkeit, keinen Mehrertrag gegenüber globaler Auflösung.
+
+5. Rechnung und Kontrollen
+Nach jeweils zweitem Suchfund neun Schritte zur ersten freien Chance.
+Wie in 23 ist bei r=exp(−0,3) der gerichtete Vorsprung in Einheiten
+1e−5 zwischen (1+r)(1−r²)(1+r⁴)+r⁸ ± r⁹/(1−r), also über 0,85
+und unter 1,38. Die Altlast ist darin enthalten. Zwei gleichgerichtete
+Gegenangebote überwiegen nach Leere, da r² mal 1,38 kleiner als 1+r
+ist. Ein invertiertes letztes Angebot ändert den Vorsprung um zwei.
+Voraussetzungen sind volle Zulassung, positive Gradienten über 0,01,
+relative Spreizung unter 0,01 und unveränderter Differenzfokus.
+Ein Wechsel der Angebotsphase kann die Reihenfolge umkehren.
+
+Abschnitt 3 ab 161 umfasst 32 Kontakte, vier Suchfunde, vier freie
+Chancen, 24 beidseits leer. Lokal gesperrt 7/32, erster Anker ohne
+Sperre 6/32, globale Auflösung und Einzelzellen 7/32. Bis 192
+entsprechend 31,30,31,32 Treffer bei 193 Kontakten. Für die isolierte
+Trennung genügt schon der erste eb- bzw. d'b-Zugriff bei 190.
+Für kausale Zuordnung am selben Gruppenzustand ausschließlich die
+Sperre durch den alten Anker ersetzen. Die Einzelzellen starten
+dagegen aus ihrer eigenen Vorgeschichte.
+
+Abschnitt 4 ab 161 umfasst 48 Kontakte, sechs Suchfunde, sechs freie
+Chancen, 36 beidseits leer. Die rechte Spalte enthält die Gesamtkosten
+einschließlich der jeweiligen Vorgeschichte, je 209 Kontakte.
+Verfahren                                  S/A neu       S/A gesamt
+lokale Sperre                              12/11          36/35
+erster Anker ohne Sperre                   11/12          35/36
+globale Auflösung ab Widerspruch           12/11          36/35
+unabhängige Einzelzellen                   12/11          37/36
+Bei den beiden mittleren Varianten wird bis 160 dieselbe Gruppierung
+vorausgesetzt. Eine einfache Ankertabelle mit direktem Vorrang und
+erstem Anker stimmt mit der zweiten Zeile überein. Mit Konfliktprüfung
+stimmt sie mit der ersten überein. Ein zuletzt überschreibender Anker
+cb=+ imitiert hier ebenfalls die Sperre. Nur der ausdrücklich fixierte
+alte Anker liefert den trennenden Vergleich. Der lokale Vorteil in S
+kompensiert einen Fehler gegenüber dem alten Anker, gegenüber
+Einzelzellen bleibt der ursprüngliche Verlust bestehen.
+
+6. Grenze
+Ein Ausfall auch bei 160 hätte cb offen und die alte Gruppe nutzbar
+gelassen. Ein einmaliger falscher Vollfund kann dagegen unnötig
+sperren. Erst ein neuer direkter negativer cb-Fund kann vor weiterer
+positiver b-Evidenz die Einigkeit mit ab wiederherstellen. Bleibt cb
+positiv, kann dies eine stabile Ausnahme oder breitere Änderung sein.
+Auch ein einzelner erfolgreicher eb-Fund entscheidet das nicht für
+weitere unbekannte Mitglieder. Der Standard ist keine gelernte
+Korrekturrichtung. Für einen strikten gleichzeitigen Vorteil über
+globale Auflösung müsste außerdem der offene Leser der intakten
+Gruppe einen vom Standard verschiedenen Inhalt abrufen. Das fehlt
+hier unabhängig von der Länge der Leerfolge. Keine Umsetzung,
+Feldintegration, Wiederholung, Buchung oder Architekturübernahme.
